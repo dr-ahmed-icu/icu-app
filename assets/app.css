@@ -775,10 +775,11 @@ button {
 }
 
 .dr-route-on {
-    color: var(--accent-ink);
-    background: var(--accent-soft);
+    color: #fff;
+    background: var(--accent);
     border-color: var(--accent);
-    font-weight: 600;
+    font-weight: 700;
+    box-shadow: 0 2px 10px rgba(20, 90, 80, 0.22);
 }
 
 .dr-body {
@@ -901,12 +902,15 @@ button {
 
 /* section screens keep the calm reading rhythm */
 .abx-card {
-    padding: var(--s3) 0;
-    border-bottom: 1px solid var(--line);
+    margin: 0 0 var(--s2);
+    padding: var(--s3) var(--s4);
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: var(--radius-2);
 }
 
 .abx-card:last-child {
-    border-bottom: 0;
+    margin-bottom: 0;
 }
 
 .abx-title {
@@ -1366,7 +1370,8 @@ button {
 }
 
 .toast {
-    bottom: calc(20px + env(safe-area-inset-bottom));
+    /* sits above the drug page's bottom bar so the confirmation is never hidden by it */
+    bottom: calc(92px + env(safe-area-inset-bottom));
     pointer-events: none;
 }
 
@@ -2300,6 +2305,135 @@ button {
     }
 }
 
+
+/* ---------- design pass 2 ---------- */
+
+.pump-out {
+    margin: var(--s3) 0 var(--s4);
+    border-radius: var(--radius-3);
+    box-shadow: var(--shadow-1);
+}
+
+.pump-out.is-empty .pump-num {
+    color: var(--ink-3);
+}
+
+.pump-empty-hint {
+    margin: var(--s2) 0 0;
+    font-size: var(--fs-meta);
+    color: var(--ink-3);
+}
+
+.abg-answer {
+    border-color: var(--accent);
+}
+
+.abg-answer .answer-title {
+    font-size: 21px;
+}
+
+.abg-miss {
+    margin: 0;
+    font-size: var(--fs-body);
+    line-height: 1.6;
+    color: var(--ink-2);
+}
+
+
+/* chips used by the drip calculator, which had no styling of their own */
+.dr-chips {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    margin: 0 0 var(--s2);
+}
+
+.dr-chip {
+    flex: 0 0 auto;
+    height: 34px;
+    padding: 0 var(--s3);
+    font-family: inherit;
+    font-size: var(--fs-meta);
+    color: var(--ink);
+    background: var(--surface-2);
+    border: 1px solid var(--line-2);
+    border-radius: 999px;
+    cursor: pointer;
+}
+
+.dr-chip-on {
+    color: #fff;
+    background: var(--accent);
+    border-color: var(--accent);
+    font-weight: 700;
+}
+
+/* a label with its field on the same line, so the number sits beside its name */
+.abx-line:has(input) {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: var(--s2);
+}
+
+.abx-line input {
+    flex: 0 0 auto;
+    width: 112px;
+    height: 38px;
+    padding: 0 10px;
+    font-family: inherit;
+    font-size: var(--fs-body);
+    text-align: center;
+    color: var(--ink);
+    background: var(--surface-2);
+    border: 1px solid var(--line-2);
+    border-radius: 10px;
+    outline: none;
+}
+
+.tab.on {
+    color: #fff;
+    background: var(--accent);
+    border-color: var(--accent);
+    font-weight: 700;
+}
+
+
+/* the interactions and antibiotic screens had a search row with no styling at all */
+.dr-search {
+    display: flex;
+    align-items: center;
+    gap: var(--s2);
+    height: 46px;
+    margin: 0 0 var(--s3);
+    padding: 0 var(--s3);
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: var(--radius-1);
+}
+
+.dr-search:focus-within {
+    border-color: var(--accent);
+    box-shadow: 0 0 0 3px var(--accent-soft);
+}
+
+.dr-search .dr-input {
+    flex: 1 1 auto;
+    height: 100%;
+}
+
+.dr-search .dr-go {
+    height: 34px;
+    padding: 0 var(--s3);
+    border-radius: 10px;
+}
+
+
+/* a Latin guideline citation inside an Arabic sentence: isolate it so the colon stays with the label */
+.src-ltr {
+    unicode-bidi: isolate;
+}
+
 /* The File component shim, restyled onto the app's design tokens. */
 
 .sh-card {
@@ -2336,7 +2470,11 @@ button {
 }
 
 .sh-group {
-    margin: var(--s4) 0 0;
+    margin: var(--s3) 0 0;
+    padding: var(--s3) var(--s4);
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: var(--radius-2);
 }
 
 .sh-group-title {
@@ -2344,13 +2482,12 @@ button {
     align-items: center;
     gap: var(--s2);
     margin: 0 0 var(--s2);
-    padding-top: var(--s2);
-    font-size: var(--fs-meta);
+    padding-top: 0;
+    font-size: var(--fs-item);
     font-weight: 700;
-    letter-spacing: 0.05em;
-    color: var(--ink-3);
+    letter-spacing: 0;
+    color: var(--ink);
     text-align: right;
-    border-top: 1px solid var(--line);
 }
 
 .sh-group-body {
