@@ -1747,6 +1747,74 @@ button {
     border: 0;
 }
 
+.pbadge-ok {
+    color: var(--accent-ink);
+    background: var(--accent-soft);
+    border-color: var(--accent);
+}
+
+.pbadge-ok .pbadge-body,
+.pbadge-ok .pbadge-quote {
+    color: var(--accent-ink);
+}
+
+.pbadge-rows {
+    margin-top: var(--s2);
+    border: 1px solid currentColor;
+    border-radius: var(--radius-1);
+    overflow: hidden;
+}
+
+.pbadge-row {
+    display: flex;
+    gap: var(--s2);
+    padding: 6px var(--s2);
+    font-size: var(--fs-meta);
+    line-height: 1.5;
+    color: var(--ink);
+    background: var(--surface);
+    border-bottom: 1px solid var(--line);
+}
+
+.pbadge-row:last-child {
+    border-bottom: 0;
+}
+
+.pbadge-row .band {
+    flex: 0 0 auto;
+    font-weight: 700;
+    color: var(--ink-2);
+}
+
+.pbadge-row .dose {
+    flex: 1 1 auto;
+    min-width: 0;
+}
+
+/* dose tables must fit the phone column, never push the page sideways */
+.dr-table-wrap {
+    max-width: 100%;
+}
+
+.dr-table {
+    width: 100%;
+    table-layout: fixed;
+    font-size: var(--fs-tiny);
+    line-height: 1.45;
+}
+
+.dr-table th,
+.dr-table td {
+    padding: 6px;
+    overflow-wrap: anywhere;
+    word-break: break-word;
+    white-space: normal;
+}
+
+.dr-table th {
+    white-space: normal;
+}
+
 /* The File component shim, restyled onto the app's design tokens. */
 
 .sh-card {
