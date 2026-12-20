@@ -1,4 +1,4 @@
-const CACHE = 'drug-ref-va5c2c03c1190';
+const CACHE = 'drug-ref-v291cea36326c';
 const ASSETS = ['./', './index.html', './assets/app.js', './assets/app.css', './manifest.webmanifest', './icons/icon-192.png', './icons/icon-512.png', './icons/icon-maskable-512.png'];
 
 self.addEventListener('install', (event) => {
