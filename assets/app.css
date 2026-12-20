@@ -2460,6 +2460,27 @@ button {
     width: 100%;
 }
 
+
+/* a caption under a dose row: the column header that carries the unit, or the note that says the
+   band shown is not his band. Small and muted so it reads as a caption, never as the dose. */
+.answer-note {
+    display: block;
+    width: 100%;
+    margin-top: 2px;
+    font-size: var(--fs-tiny);
+    color: var(--ink-3);
+    line-height: 1.35;
+}
+
+
+.answer-row-hasnote {
+    flex-wrap: wrap;
+}
+
+.answer-row-hasnote .answer-note {
+    flex: 0 0 100%;
+}
+
 /* The File component shim, restyled onto the app's design tokens. */
 
 .sh-card {
