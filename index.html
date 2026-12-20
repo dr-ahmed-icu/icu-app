@@ -12,14 +12,10 @@
 <link rel="stylesheet" href="./assets/app.css" />
 </head>
 <body>
-<div id="install-hint" class="install-hint">لتثبيت التطبيق على الشاشة: افتح العنوان ده في Chrome، دوس على القائمة (⋮) فوق، واختار "تثبيت التطبيق" أو "إضافة إلى الشاشة الرئيسية".</div>
 <div id="root"></div>
 <script src="./assets/app.js"></script>
 <script>
-if (window.matchMedia('(display-mode: standalone)').matches) {
-  var hint = document.getElementById('install-hint');
-  if (hint) hint.style.display = 'none';
-}
+/* install guidance now lives in the app's own install card */
 </script>
 <script>
 if ('serviceWorker' in navigator) {
