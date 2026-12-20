@@ -23,8 +23,20 @@ if (window.matchMedia('(display-mode: standalone)').matches) {
 </script>
 <script>
 if ('serviceWorker' in navigator) {
+  var hadController = !!navigator.serviceWorker.controller;
   window.addEventListener('load', function () {
-    navigator.serviceWorker.register('./sw.js').catch(function () {});
+    navigator.serviceWorker.register('./sw.js').then(function (reg) {
+      reg.addEventListener('updatefound', function () {
+        var next = reg.installing;
+        if (!next) return;
+        next.addEventListener('statechange', function () {
+          if (next.state === 'activated' && hadController) {
+            window.location.reload();
+          }
+        });
+      });
+      reg.update().catch(function () {});
+    }).catch(function () {});
   });
 }
 </script>
