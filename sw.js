@@ -1,4 +1,4 @@
-const VERSION = '14d4e2d0c637';
+const VERSION = '0034fef9d390';
 const CACHE = 'drug-ref-' + VERSION;
 const ASSETS = [
   './', './index.html', './assets/app.js', './assets/app.css',
