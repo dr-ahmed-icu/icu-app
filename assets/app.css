@@ -329,6 +329,13 @@ button {
     color: var(--ink-3);
 }
 
+.h-num {
+    margin-inline-start: 6px;
+    font-style: normal;
+    font-weight: 500;
+    color: var(--ink-3);
+}
+
 .h em {
     font-style: normal;
     font-weight: 500;
@@ -1882,6 +1889,21 @@ button {
 .answer-rows {
     margin-top: var(--s3);
     border-top: 1px solid var(--line);
+}
+
+.answer-rowhead {
+    display: flex;
+    align-items: baseline;
+    gap: var(--s3);
+    padding: 6px 0 2px;
+    border-bottom: 1px solid var(--line);
+}
+
+.answer-rowhead .answer-band,
+.answer-rowhead .answer-dose {
+    font-size: var(--fs-tiny);
+    font-weight: 700;
+    color: var(--ink-3);
 }
 
 .answer-row {
