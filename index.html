@@ -1,20 +1,32 @@
 <!doctype html>
 <html lang="ar" dir="rtl">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>ICU App</title>
-<style>
-  body{font-family:system-ui,-apple-system,"Segoe UI",Tahoma,sans-serif;margin:0;min-height:100vh;display:flex;align-items:center;justify-content:center;background:#0f172a;color:#e2e8f0}
-  main{max-width:32rem;padding:2rem;text-align:center;line-height:1.8}
-  h1{font-size:1.4rem;margin:0 0 .75rem}
-  p{margin:0;color:#94a3b8;font-size:.95rem}
-</style>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<title>دليل الدوا</title>
+<meta name="description" content="مرجع سريع للأدوية من نشرات FDA المفتوحة، بالعربي، مع الأسماء المصرية." />
+<meta name="theme-color" content="#4a2e2a" />
+<link rel="manifest" href="./manifest.webmanifest" />
+<link rel="apple-touch-icon" href="./icons/icon-192.png" />
+<link rel="icon" href="./icons/icon-192.png" />
+<link rel="stylesheet" href="./assets/app.css" />
 </head>
 <body>
-<main>
-  <h1>تطبيق العناية المركزة</h1>
-  <p>الصفحة دي مكان التطبيق. المحتوى هيتبدل بالنسخة الكاملة قريب.</p>
-</main>
+<div id="install-hint" class="install-hint">لتثبيت التطبيق على الشاشة: افتح العنوان ده في Chrome، دوس على القائمة (⋮) فوق، واختار "تثبيت التطبيق" أو "إضافة إلى الشاشة الرئيسية".</div>
+<div id="root"></div>
+<script src="./assets/app.js"></script>
+<script>
+if (window.matchMedia('(display-mode: standalone)').matches) {
+  var hint = document.getElementById('install-hint');
+  if (hint) hint.style.display = 'none';
+}
+</script>
+<script>
+if ('serviceWorker' in navigator) {
+  window.addEventListener('load', function () {
+    navigator.serviceWorker.register('./sw.js').catch(function () {});
+  });
+}
+</script>
 </body>
 </html>
