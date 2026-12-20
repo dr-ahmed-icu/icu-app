@@ -2434,6 +2434,32 @@ button {
     unicode-bidi: isolate;
 }
 
+
+/* the dose cell wraps; a unit never breaks inside itself */
+.answer-dose {
+    hyphens: none;
+    word-break: normal;
+    overflow-wrap: normal;
+}
+
+
+/* a dose cell that needs more room than the column beside the band: the band moves above it and
+   the dose takes the full width, still inside the three-line limit */
+.answer-row-wide {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 2px;
+}
+
+.answer-row-wide .answer-band {
+    font-size: var(--fs-tiny);
+    color: var(--ink-3);
+}
+
+.answer-row-wide .answer-dose {
+    width: 100%;
+}
+
 /* The File component shim, restyled onto the app's design tokens. */
 
 .sh-card {
