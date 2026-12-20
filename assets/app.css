@@ -2481,6 +2481,16 @@ button {
     flex: 0 0 100%;
 }
 
+
+/* the microphone says why it did not work, under the field, until he types */
+.voice-note {
+    margin: var(--s2) 0 0;
+    padding: 0 2px;
+    font-size: var(--fs-tiny);
+    line-height: 1.5;
+    color: var(--warn-ink, #8a4b00);
+}
+
 /* The File component shim, restyled onto the app's design tokens. */
 
 .sh-card {
