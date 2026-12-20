@@ -843,6 +843,9 @@ button {
 .dr-table-wrap {
     margin: 0 0 var(--s3);
     overflow-x: auto;
+    /* the table is English and reads left to right, so its scroll starts at the left edge */
+    direction: ltr;
+    overscroll-behavior-x: contain;
 }
 
 .dr-table-cap {
@@ -1797,22 +1800,28 @@ button {
 }
 
 .dr-table {
+    /* the table uses the phone column and wraps at word boundaries; only content that cannot fit
+       at all pushes it wider, and then the wrapper scrolls instead of dropping a column */
     width: 100%;
-    table-layout: fixed;
+    min-width: 100%;
+    table-layout: auto;
     font-size: var(--fs-tiny);
     line-height: 1.45;
 }
 
 .dr-table th,
 .dr-table td {
-    padding: 6px;
-    overflow-wrap: anywhere;
-    word-break: break-word;
+    padding: 6px 8px;
+    /* break a word only when it cannot fit its line at all, never in the middle of an ordinary one */
+    overflow-wrap: break-word;
+    word-break: normal;
+    hyphens: none;
     white-space: normal;
 }
 
 .dr-table th {
     white-space: normal;
+    line-height: 1.35;
 }
 
 /* The File component shim, restyled onto the app's design tokens. */
@@ -1948,6 +1957,30 @@ button {
 
 .sh-row:last-child {
     border-bottom: 0;
+}
+
+.sh-row-main {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+    min-width: 0;
+}
+
+.sh-row-name {
+    font-weight: 600;
+    color: var(--ink);
+}
+
+.sh-row-detail {
+    font-size: var(--fs-meta);
+    color: var(--ink-2);
+    line-height: 1.45;
+}
+
+.sh-row-value {
+    font-weight: 600;
+    color: var(--ink);
+    white-space: nowrap;
 }
 
 .sh-para {
