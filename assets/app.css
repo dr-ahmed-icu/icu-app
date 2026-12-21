@@ -3649,11 +3649,11 @@ body, .app {
 .cv-labels {
     position: absolute;
     top: 0;
-    right: 0;
+    left: 0;
     height: 100%;
     overflow: hidden;
     background: var(--surface-3);
-    border-inline-start: 2px solid var(--accent);
+    border-inline-end: 2px solid var(--accent);
     pointer-events: none;
 }
 
@@ -3686,6 +3686,50 @@ body, .app {
     font-weight: 700;
     line-height: 1.05;
     overflow: hidden;
+}
+
+/* The coverage screen is English, so it reads left to right: class names on the left, organisms
+   across the top, exactly the way the printed chart is laid out. */
+.cv-frame .cv-th-en {
+    font-family: "DejaVu Sans Mono", monospace;
+    font-size: 6px;
+    font-weight: 700;
+    color: var(--ink);
+    line-height: 1.15;
+    word-break: break-word;
+    max-width: 100%;
+}
+
+.cv-frame .cv-rowlabel {
+    justify-content: flex-start;
+    text-align: left;
+    direction: ltr;
+}
+
+/* The coverage screen is English throughout, so its prose reads left to right. */
+.cv-frame,
+.cv-frame ~ * {
+    text-align: left;
+}
+
+.cov-legend-row {
+    flex-direction: row-reverse;
+    justify-content: flex-end;
+}
+
+/* English prose on the coverage screen must not inherit the app's right-to-left paragraph flow:
+   a trailing full stop jumped to the front of the line until this was pinned. */
+.cov-source,
+.cov-source * {
+    direction: ltr;
+    text-align: left;
+    unicode-bidi: plaintext;
+}
+
+.cv-labels .cv-rowlabel {
+    white-space: normal;
+    word-break: break-word;
+    line-height: 1.05;
 }
 
 /* The File component shim, restyled onto the app's design tokens. */
