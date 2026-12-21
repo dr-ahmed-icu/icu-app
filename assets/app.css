@@ -2491,6 +2491,29 @@ button {
     color: var(--warn-ink, #8a4b00);
 }
 
+/* Egyptian products, grouped by form so a lone vial is not lost among tablets */
+.eg-form + .eg-form {
+    margin-top: 14px;
+}
+.eg-form-head {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 8px;
+    margin: 0 0 6px;
+    padding-bottom: 5px;
+    border-bottom: 1px solid var(--line, #e6e0d8);
+    font-size: 13px;
+    font-weight: 700;
+    color: var(--ink, #241f1b);
+}
+.eg-form-count {
+    font-size: 12px;
+    font-weight: 600;
+    color: var(--muted, #6b6259);
+    font-variant-numeric: tabular-nums;
+}
+
 /* The File component shim, restyled onto the app's design tokens. */
 
 .sh-card {
