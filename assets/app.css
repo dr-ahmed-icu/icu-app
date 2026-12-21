@@ -3876,6 +3876,21 @@ body, .app {
     margin: 4px 0;
 }
 
+/* A result and its unit are one piece: a number that ends a line with its unit on the next line is
+   a number without a unit for anyone reading fast. */
+.nb {
+    white-space: nowrap;
+}
+
+.abx-sub {
+    display: block;
+}
+
+.abx-src-line {
+    font-size: 12px;
+    color: var(--ink-3);
+}
+
 /* The File component shim, restyled onto the app's design tokens. */
 
 .sh-card {
