@@ -3110,6 +3110,26 @@ body, .app {
     text-align: right;
 }
 
+/* Long indication labels stack above their regimen so nothing clips at 390px. */
+.lab-row--stack {
+    grid-template-columns: 1fr;
+}
+
+.lab-row--stack .lab-k,
+.lab-row--stack .lab-v {
+    grid-column: 1;
+}
+
+.lab-row--stack .lab-k {
+    grid-row: 1;
+}
+
+.lab-row--stack .lab-v {
+    grid-row: 2;
+    text-align: left;
+    margin-top: 3px;
+}
+
 /* The File component shim, restyled onto the app's design tokens. */
 
 .sh-card {
