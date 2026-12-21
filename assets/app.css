@@ -3841,6 +3841,41 @@ body, .app {
     box-sizing: border-box;
 }
 
+/* An equation is never left to bidi: its own line, left to right, with the Arabic name above it.
+   A reversed formula reads as a different equation, so the direction is pinned, not inherited. */
+.abx-eq {
+    display: block;
+    margin: 6px 0;
+}
+
+.abx-eq-label {
+    display: block;
+    font-size: 13px;
+    color: var(--ink-2);
+}
+
+.abx-eq-math {
+    display: block;
+    direction: ltr;
+    unicode-bidi: isolate;
+    text-align: left;
+    font-family: "DejaVu Sans Mono", monospace;
+    font-size: 13px;
+    line-height: 1.5;
+    color: var(--ink);
+}
+
+.abx-cite {
+    display: block;
+    direction: ltr;
+    unicode-bidi: isolate;
+    text-align: left;
+    font-size: 12px;
+    line-height: 1.45;
+    color: var(--ink-3);
+    margin: 4px 0;
+}
+
 /* The File component shim, restyled onto the app's design tokens. */
 
 .sh-card {
