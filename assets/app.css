@@ -3437,7 +3437,7 @@ body, .app {
 
 .cv-th-en {
     font-family: "DejaVu Sans Mono", monospace;
-    font-size: 5px;
+    font-size: 4.6px;
     line-height: 1.1;
     color: var(--ink-3);
     word-break: break-word;
@@ -3490,7 +3490,8 @@ body, .app {
     font-family: "Bitstream Charter", "DejaVu Serif", serif;
     font-size: 6.5px;
     line-height: 1.05;
-    word-break: break-word;
+    word-break: normal;
+    overflow-wrap: normal;
     color: var(--ink);
     display: block;
     max-width: 100%;
@@ -3692,11 +3693,12 @@ body, .app {
    across the top, exactly the way the printed chart is laid out. */
 .cv-frame .cv-th-en {
     font-family: "DejaVu Sans Mono", monospace;
-    font-size: 6px;
+    font-size: 4.6px;
     font-weight: 700;
     color: var(--ink);
     line-height: 1.15;
-    word-break: break-word;
+    word-break: normal;
+    overflow-wrap: normal;
     max-width: 100%;
 }
 
@@ -3728,7 +3730,8 @@ body, .app {
 
 .cv-labels .cv-rowlabel {
     white-space: normal;
-    word-break: break-word;
+    word-break: normal;
+    overflow-wrap: normal;
     line-height: 1.05;
 }
 
@@ -3767,6 +3770,10 @@ body, .app {
     grid-template-columns: 1fr 1fr;
     gap: 8px;
     margin: 8px 0;
+}
+
+.inf-field--wide {
+    grid-column: span 2;
 }
 
 .inf-field {
