@@ -3732,6 +3732,12 @@ body, .app {
     line-height: 1.05;
 }
 
+.cv-labels .cv-rowlabel {
+    overflow-wrap: anywhere;
+    word-break: break-word;
+    hyphens: none;
+}
+
 /* The File component shim, restyled onto the app's design tokens. */
 
 .sh-card {
