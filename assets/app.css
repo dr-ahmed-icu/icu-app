@@ -2514,6 +2514,38 @@ button {
     font-variant-numeric: tabular-nums;
 }
 
+/* A label dosing subsection, with the label's own number kept visible */
+.dose-part {
+    border-top: 1px solid var(--line, #e6e0d8);
+    padding-top: 10px;
+    margin-top: 10px;
+}
+.dose-part:first-of-type {
+    border-top: 0;
+    padding-top: 0;
+    margin-top: 0;
+}
+.dose-part-num {
+    display: inline-block;
+    font-size: 11px;
+    font-weight: 700;
+    color: var(--accent-ink, #0d5c4f);
+    background: var(--accent-soft, #e3f1ea);
+    border-radius: 999px;
+    padding: 1px 8px;
+    margin-bottom: 6px;
+    font-variant-numeric: tabular-nums;
+}
+.sub-h {
+    margin: 12px 0 4px;
+    font-size: 13px;
+    font-weight: 700;
+    color: var(--ink, #241f1b);
+}
+.sub-h:first-child {
+    margin-top: 0;
+}
+
 /* The File component shim, restyled onto the app's design tokens. */
 
 .sh-card {
