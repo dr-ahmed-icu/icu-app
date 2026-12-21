@@ -3738,6 +3738,102 @@ body, .app {
     hyphens: none;
 }
 
+/* Infusion-rate calculator */
+.inf-chips {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    margin: 8px 0 10px;
+}
+
+.inf-chip {
+    font-family: "Noto Naskh Arabic", "Noto Sans Arabic", serif;
+    font-size: 13px;
+    padding: 5px 10px;
+    border: 1px solid var(--line-2);
+    border-radius: 999px;
+    background: var(--surface-2);
+    color: var(--ink-2);
+}
+
+.inf-chip--on {
+    border-color: var(--accent);
+    color: var(--accent);
+    background: var(--accent-soft);
+}
+
+.inf-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 8px;
+    margin: 8px 0;
+}
+
+.inf-field {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    font-size: 12px;
+    color: var(--ink-3);
+}
+
+.inf-field input,
+.inf-field select {
+    font-family: "Bitstream Charter", "DejaVu Serif", serif;
+    font-size: 16px;
+    padding: 7px 9px;
+    border: 1px solid var(--line-2);
+    border-radius: 2px;
+    background: var(--surface);
+    color: var(--ink);
+}
+
+.inf-conc {
+    font-size: 13px;
+    line-height: 1.6;
+    color: var(--ink-2);
+    margin: 6px 0;
+}
+
+.inf-prep {
+    font-size: 12px;
+    line-height: 1.6;
+    color: var(--ink-3);
+    border-inline-start: 2px solid var(--line-2);
+    padding-inline-start: 8px;
+    margin: 6px 0;
+}
+
+.inf-steps {
+    font-family: "DejaVu Sans Mono", monospace;
+    font-size: 11.5px;
+    line-height: 1.8;
+    color: var(--ink-2);
+    background: var(--surface-2);
+    border: 1px solid var(--line);
+    padding: 8px 10px;
+    margin: 8px 0;
+    overflow-x: auto;
+}
+
+.inf-out {
+    font-family: "Bitstream Charter", "DejaVu Serif", serif;
+    font-size: 17px;
+    color: var(--ink);
+    margin-top: 6px;
+}
+
+.inf-field {
+    min-width: 0;
+}
+
+.inf-field input,
+.inf-field select {
+    width: 100%;
+    min-width: 0;
+    box-sizing: border-box;
+}
+
 /* The File component shim, restyled onto the app's design tokens. */
 
 .sh-card {
