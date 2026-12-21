@@ -280,10 +280,14 @@ button {
     font-size: var(--fs-body);
     font-weight: 600;
     color: var(--surface);
-    background: var(--ink);
+    background: var(--accent);
     border: 0;
-    border-radius: var(--radius-1);
+    border-radius: 2px;
     cursor: pointer;
+}
+
+.dr-go:active {
+    background: var(--accent-ink);
 }
 
 .dr-go:active {
