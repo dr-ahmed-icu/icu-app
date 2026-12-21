@@ -3982,6 +3982,39 @@ body, .app {
     white-space: nowrap;
 }
 
+/* A newer build is announced, never swapped in silently: a clinical screen that changes under him
+   without saying so is the same defect as one that never changes at all. */
+.updbanner {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    width: 100%;
+    padding: 10px 14px;
+    border: 0;
+    border-bottom: 1px solid var(--line, #d8d2c4);
+    background: #f6e9c9;
+    color: var(--ink);
+    font: inherit;
+    font-size: 13px;
+    text-align: right;
+}
+
+.buildline {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    margin: 18px auto 6px;
+    padding: 8px 12px;
+    border: 1px solid var(--line, #d8d2c4);
+    border-radius: 9px;
+    background: transparent;
+    color: var(--ink-3);
+    font: inherit;
+    font-size: 12px;
+    max-width: 100%;
+    white-space: normal;
+}
+
 /* The File component shim, restyled onto the app's design tokens. */
 
 .sh-card {

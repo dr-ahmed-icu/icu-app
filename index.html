@@ -9,29 +9,30 @@
 <link rel="manifest" href="./manifest.webmanifest" />
 <link rel="apple-touch-icon" href="./icons/icon-192.png" />
 <link rel="icon" href="./icons/icon-192.png" />
-<link rel="stylesheet" href="./assets/app.css?v=36e76fd43cba" />
+<link rel="stylesheet" href="./assets/app.css?v=19b5764fab07" />
 </head>
 <body>
 <div id="root"></div>
-<script src="./assets/app.js?v=36e76fd43cba"></script>
+<script src="./assets/app.js?v=19b5764fab07&b=2026-12-21T07%3A41%3A15.213Z"></script>
 <script>
 /* install guidance now lives in the app's own install card */
 </script>
 <script>
 if ('serviceWorker' in navigator) {
+  /* A new build takes over as soon as it installs: the old worker does not get to keep answering with
+     yesterday's screen. When that swap needs the page reloaded, the page reloads itself once. */
   var hadController = !!navigator.serviceWorker.controller;
+  navigator.serviceWorker.addEventListener('controllerchange', function () {
+    if (!hadController) return;
+    if (sessionStorage.getItem('dr-reloaded') === '1') return;
+    sessionStorage.setItem('dr-reloaded', '1');
+    window.location.reload();
+  });
   window.addEventListener('load', function () {
-    navigator.serviceWorker.register('./sw.js?v=36e76fd43cba').then(function (reg) {
-      reg.addEventListener('updatefound', function () {
-        var next = reg.installing;
-        if (!next) return;
-        next.addEventListener('statechange', function () {
-          if (next.state === 'activated' && hadController) {
-            window.location.reload();
-          }
-        });
-      });
-      reg.update().catch(function () {});
+    navigator.serviceWorker.register('./sw.js?v=19b5764fab07').then(function (reg) {
+      var check = function () { reg.update().catch(function () {}); };
+      check();
+      setInterval(check, 60 * 60 * 1000);
     }).catch(function () {});
   });
 }

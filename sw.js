@@ -1,8 +1,8 @@
-const VERSION = '36e76fd43cba';
+const VERSION = '19b5764fab07';
 const DATA_V = 'e7c6eb1a1a5a';
 const CACHE = 'drug-ref-' + VERSION;
 const ASSETS = [
-  './', './index.html', './assets/app.js?v=36e76fd43cba', './assets/app.css?v=36e76fd43cba',
+  './', './index.html', './assets/app.js?v=19b5764fab07', './assets/app.css?v=19b5764fab07',
   './manifest.webmanifest', './icons/icon-192.png', './icons/icon-512.png', './icons/icon-maskable-512.png',
   // the drug manifest is small and stamped, so it is precached under the exact URL the app asks for
   './data/index.json?v=' + DATA_V
@@ -26,6 +26,10 @@ self.addEventListener('activate', (event) => {
     const keys = await caches.keys();
     await Promise.all(keys.filter((k) => k !== CACHE).map((k) => caches.delete(k)));
     await self.clients.claim();
+    // The page that was open when the new worker took over is still running the old bundle. It has to
+    // know, so it can reload itself instead of showing yesterday's screen with today's cache behind it.
+    const pages = await self.clients.matchAll({ type: 'window' });
+    pages.forEach((page) => page.postMessage({ type: 'sw-activated', version: VERSION }));
   })());
 });
 
@@ -33,6 +37,10 @@ self.addEventListener('fetch', (event) => {
   const request = event.request;
   const url = new URL(request.url);
   if (url.origin !== location.origin) return;
+
+  // version.json is the one file that must always come from the network: caching it would let the app
+  // compare itself against a copy of itself and conclude it is current.
+  if (url.pathname.endsWith('/version.json')) return;
 
   if (request.mode === 'navigate') {
     event.respondWith((async () => {
@@ -68,7 +76,9 @@ self.addEventListener('fetch', (event) => {
   }
 
   event.respondWith((async () => {
-    const hit = await caches.match(request, { ignoreSearch: true });
+    // Exact match only: every asset URL is stamped with the build id, so a loose match could hand back
+    // an older stamped file from the same cache.
+    const hit = await caches.match(request);
     if (hit) return hit;
     try {
       const response = await fetch(request);
