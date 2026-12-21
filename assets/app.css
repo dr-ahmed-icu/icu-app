@@ -3130,6 +3130,235 @@ body, .app {
     margin-top: 3px;
 }
 
+/* ── Coverage map, «خريطة التغطية» ─────────────────────────────────────────────────
+   The hospital's printed sensitivity chart, transcribed cell by cell. It is allowed to be
+   wide: the matrix scrolls inside its own container and the row labels stay pinned. */
+
+.cov-scroll {
+    overflow-x: auto;
+    overflow-y: visible;
+    margin: var(--s3) 0 var(--s4);
+    border: 1px solid var(--line-2);
+    background: var(--surface-2);
+    -webkit-overflow-scrolling: touch;
+}
+
+.cov-grid {
+    display: grid;
+    gap: 1px;
+    background: var(--line-2);
+    width: max-content;
+    padding: 1px;
+}
+
+.cov-corner,
+.cov-band-label {
+    position: sticky;
+    right: 0;
+    z-index: 3;
+    background: var(--surface-3);
+    color: var(--ink);
+    font-family: "Noto Naskh Arabic", "Noto Sans Arabic", serif;
+    font-size: 12px;
+    font-weight: 700;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 6px 4px;
+    text-align: center;
+    line-height: 1.3;
+}
+
+.cov-th {
+    background: var(--surface-3);
+    padding: 6px 5px;
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+.cov-th-ar {
+    font-family: "Noto Naskh Arabic", "Noto Sans Arabic", serif;
+    font-size: 11px;
+    font-weight: 700;
+    color: var(--ink);
+    line-height: 1.25;
+}
+
+.cov-th-en {
+    font-family: "DejaVu Sans Mono", monospace;
+    font-size: 8px;
+    line-height: 1.2;
+    color: var(--ink-3);
+    word-break: break-word;
+    max-width: 96px;
+}
+
+.cov-band {
+    background: var(--accent-soft);
+    color: var(--accent-ink);
+    font-family: "Noto Naskh Arabic", "Noto Sans Arabic", serif;
+    font-size: 11px;
+    font-weight: 700;
+    text-align: center;
+    padding: 4px 2px;
+    line-height: 1.2;
+}
+
+.cov-rowlabel {
+    position: sticky;
+    right: 0;
+    z-index: 2;
+    background: var(--surface-3);
+    color: var(--ink);
+    font-family: "Noto Naskh Arabic", "Noto Sans Arabic", serif;
+    font-size: 12px;
+    font-weight: 700;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    padding: 6px 7px;
+    line-height: 1.3;
+    border-left: 2px solid var(--accent);
+}
+
+.cov-cell {
+    background: var(--surface);
+    min-height: 34px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 4px 5px;
+    border: 0;
+    font: inherit;
+    color: var(--ink);
+    text-align: center;
+}
+
+.cov-empty {
+    background: var(--surface-2);
+}
+
+.cov-cont {
+    background: var(--surface-2);
+}
+
+.cov-filled {
+    background: var(--accent-soft);
+    box-shadow: inset 0 0 0 1px rgba(124, 31, 43, 0.22);
+}
+
+.cov-drug {
+    font-family: "Bitstream Charter", "DejaVu Serif", serif;
+    font-size: 10px;
+    line-height: 1.2;
+    letter-spacing: 0;
+    word-break: break-word;
+    color: var(--ink);
+}
+
+.cov-tap {
+    cursor: pointer;
+    background: var(--accent-soft);
+    border-bottom: 2px solid var(--accent);
+}
+
+.cov-tap:active {
+    background: var(--accent);
+}
+
+.cov-unread {
+    background: repeating-linear-gradient(135deg, var(--surface-2), var(--surface-2) 5px, var(--surface-3) 5px, var(--surface-3) 10px);
+    color: var(--ink-3);
+    font-family: "Noto Naskh Arabic", "Noto Sans Arabic", serif;
+    font-size: 9px;
+    line-height: 1.2;
+}
+
+.cov-legend {
+    border-top: 2px solid var(--accent);
+    padding-top: 10px;
+    margin: var(--s4) 0 var(--s3);
+}
+
+.cov-legend-title {
+    font-family: "Noto Naskh Arabic", "Noto Sans Arabic", serif;
+    font-size: 15px;
+    font-weight: 700;
+    color: var(--ink);
+    margin-bottom: 6px;
+}
+
+.cov-legend-row {
+    display: flex;
+    gap: 8px;
+    align-items: baseline;
+    padding: 4px 0;
+    border-bottom: 1px solid var(--line);
+}
+
+.cov-legend-code {
+    font-family: "DejaVu Sans Mono", monospace;
+    font-size: 11px;
+    font-weight: 700;
+    color: var(--accent);
+    flex: 0 0 auto;
+    max-width: 112px;
+    word-break: break-word;
+    line-height: 1.35;
+}
+
+.cov-legend-ar {
+    font-size: 12px;
+    line-height: 1.5;
+    color: var(--ink-2);
+}
+
+.cov-rowlabel--blank {
+    border-left: 2px solid var(--accent);
+    background: var(--surface-3);
+}
+
+.crash-lead {
+    font-family: "Noto Naskh Arabic", "Noto Sans Arabic", serif;
+    font-size: 11px;
+    color: var(--ink-3);
+    margin-inline-end: 3px;
+    white-space: nowrap;
+}
+
+.cov-scroll {
+    scroll-snap-type: x proximity;
+}
+
+.cov-th,
+.cov-cell {
+    scroll-snap-align: start;
+}
+
+.crash-tag {
+    font-family: "Noto Naskh Arabic", "Noto Sans Arabic", serif;
+    font-size: 10px;
+    color: var(--accent);
+    border: 1px solid var(--accent);
+    border-radius: 2px;
+    padding: 1px 4px;
+    margin-inline-start: 5px;
+    white-space: nowrap;
+    line-height: 1.3;
+}
+
+
+/* A cell that spans several organism columns starts at its right edge, next to the pinned label,
+   so a drug name is never met as a fragment cut off at the scroll edge. */
+.cov-wide {
+    justify-content: flex-start;
+    padding-inline-start: 8px;
+}
+
 /* The File component shim, restyled onto the app's design tokens. */
 
 .sh-card {
