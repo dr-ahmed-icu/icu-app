@@ -1,8 +1,8 @@
-const VERSION = '36259609a50b';
+const VERSION = 'ad180ac421a7';
 const DATA_V = 'e7c6eb1a1a5a';
 const CACHE = 'drug-ref-' + VERSION;
 const ASSETS = [
-  './', './index.html', './assets/app.js?v=36259609a50b', './assets/app.css?v=36259609a50b',
+  './', './index.html', './assets/app.js?v=ad180ac421a7', './assets/app.css?v=ad180ac421a7',
   './manifest.webmanifest', './icons/icon-192.png', './icons/icon-512.png', './icons/icon-maskable-512.png',
   // the drug manifest is small and stamped, so it is precached under the exact URL the app asks for
   './data/index.json?v=' + DATA_V
