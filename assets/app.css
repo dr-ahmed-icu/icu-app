@@ -2633,6 +2633,91 @@ button {
     text-decoration: underline;
 }
 
+/* Sedation screen */
+.sed-card {
+    margin-top: var(--s3);
+    padding: var(--s4);
+    border: 1px solid var(--line);
+    border-radius: var(--r-lg);
+    background: var(--surface);
+}
+
+.sed-head {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: var(--s3);
+    margin-bottom: var(--s2);
+}
+
+.sed-name {
+    font-size: var(--fs-lead);
+    font-weight: 700;
+    color: var(--ink);
+}
+
+.sed-role {
+    font-size: var(--fs-tiny);
+    color: var(--ink-3);
+}
+
+.sed-passage {
+    margin: 0 0 var(--s2);
+    font-size: var(--fs-small);
+    line-height: 1.6;
+    color: var(--ink-2);
+    text-align: left;
+}
+
+.sed-src {
+    font-size: var(--fs-tiny);
+    line-height: 1.5;
+    color: var(--ink-3);
+    margin: 6px 0 0;
+    text-align: left;
+}
+
+.sed-rass {
+    margin: var(--s3) 0;
+    border-top: 1px solid var(--line);
+}
+
+.sed-rass-row {
+    display: flex;
+    align-items: baseline;
+    gap: var(--s3);
+    padding: 5px 0;
+    border-bottom: 1px solid var(--line);
+    font-size: var(--fs-small);
+}
+
+.sed-rass-score {
+    min-width: 32px;
+    font-weight: 700;
+    color: var(--ink);
+    font-variant-numeric: tabular-nums;
+}
+
+.sed-rass-en {
+    flex: 1;
+    color: var(--ink-2);
+    text-align: left;
+}
+
+.sed-rass-ar {
+    color: var(--ink-2);
+}
+
+.sed-full {
+    white-space: pre-wrap;
+    max-height: 60vh;
+    overflow-y: auto;
+    padding: var(--s3);
+    border: 1px solid var(--line);
+    border-radius: var(--r-md);
+    background: var(--surface-2, #fbfaf7);
+}
+
 /* The File component shim, restyled onto the app's design tokens. */
 
 .sh-card {
