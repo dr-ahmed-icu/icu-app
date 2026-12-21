@@ -3944,6 +3944,44 @@ body, .app {
     font-weight: 700;
 }
 
+/* A number the reader types is its own box, with its unit inside it and its points beside it, so the
+   score never depends on a unit the reader had to remember from another line. */
+.abx-num {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    max-width: 100%;
+    padding: 6px 9px;
+    border: 1px solid var(--line, #d8d2c4);
+    border-radius: 9px;
+}
+
+.abx-num input {
+    width: 96px;
+    padding: 0;
+    border: 0;
+    outline: none;
+    background: transparent;
+    font: inherit;
+    font-size: 14px;
+    color: var(--ink);
+    text-align: right;
+    direction: ltr;
+}
+
+.abx-num-unit {
+    font-size: 12px;
+    color: var(--ink-3);
+    white-space: nowrap;
+}
+
+.abx-num-pts {
+    font-weight: 700;
+    font-size: 12.5px;
+    color: var(--ink);
+    white-space: nowrap;
+}
+
 /* The File component shim, restyled onto the app's design tokens. */
 
 .sh-card {

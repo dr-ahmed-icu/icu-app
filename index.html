@@ -9,11 +9,11 @@
 <link rel="manifest" href="./manifest.webmanifest" />
 <link rel="apple-touch-icon" href="./icons/icon-192.png" />
 <link rel="icon" href="./icons/icon-192.png" />
-<link rel="stylesheet" href="./assets/app.css?v=3d1192437d45" />
+<link rel="stylesheet" href="./assets/app.css?v=36e76fd43cba" />
 </head>
 <body>
 <div id="root"></div>
-<script src="./assets/app.js?v=3d1192437d45"></script>
+<script src="./assets/app.js?v=36e76fd43cba"></script>
 <script>
 /* install guidance now lives in the app's own install card */
 </script>
@@ -21,7 +21,7 @@
 if ('serviceWorker' in navigator) {
   var hadController = !!navigator.serviceWorker.controller;
   window.addEventListener('load', function () {
-    navigator.serviceWorker.register('./sw.js?v=3d1192437d45').then(function (reg) {
+    navigator.serviceWorker.register('./sw.js?v=36e76fd43cba').then(function (reg) {
       reg.addEventListener('updatefound', function () {
         var next = reg.installing;
         if (!next) return;
