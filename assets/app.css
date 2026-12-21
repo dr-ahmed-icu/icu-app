@@ -2718,6 +2718,16 @@ button {
     background: var(--surface-2, #fbfaf7);
 }
 
+.honest-note {
+    margin: var(--s3) 0;
+    padding: 12px 14px;
+    border: 1px dashed var(--line-2);
+    border-radius: var(--r-md);
+    font-size: var(--fs-small);
+    line-height: 1.65;
+    color: var(--ink-2);
+}
+
 /* The File component shim, restyled onto the app's design tokens. */
 
 .sh-card {
