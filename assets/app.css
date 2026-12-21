@@ -2728,6 +2728,259 @@ button {
     color: var(--ink-2);
 }
 
+/* ── Direction B, "the sourced brief" ─────────────────────────────────────────────
+   Paper, one oxblood accent, a serif for every number and for label text, a Naskh
+   heading, citation numbers in the margin and a reference list at the foot. */
+
+:root {
+    --ink: #12100c;
+    --ink-2: #4c473d;
+    --ink-3: #8f8877;
+    --surface: #fffdf8;
+    --surface-2: #fbf8f1;
+    --surface-3: #f4efe4;
+    --line: #e3ddcf;
+    --line-2: #d3cbb9;
+    --accent: #7c1f2b;
+    --accent-ink: #641620;
+    --accent-soft: #f6e9e6;
+}
+
+body, .app {
+    background: var(--surface);
+}
+
+.card {
+    position: relative;
+    border-radius: 2px;
+    box-shadow: none;
+    border: 1px solid var(--line);
+}
+
+.card-cite {
+    position: absolute;
+    inset-inline-start: -6px;
+    top: 18px;
+    font-family: "DejaVu Sans Mono", monospace;
+    font-size: 10px;
+    line-height: 1;
+    color: var(--accent);
+    background: var(--surface);
+    padding: 2px 3px;
+}
+
+.card-title,
+.sec-ar,
+.abx-title {
+    font-family: "Noto Naskh Arabic", "Noto Sans Arabic", serif;
+    letter-spacing: 0;
+}
+
+.card-title {
+    font-size: 19px;
+    font-weight: 700;
+}
+
+.answer {
+    border-radius: 2px;
+    border: none;
+    border-top: 2.5px solid var(--accent);
+    border-bottom: 1px solid var(--line);
+    box-shadow: none;
+    padding: var(--s4) 0;
+    background: transparent;
+}
+
+.answer-kicker {
+    font-family: "DejaVu Sans Mono", monospace;
+    font-size: 10px;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    color: var(--ink-3);
+}
+
+.answer-title {
+    font-family: "Noto Naskh Arabic", "Noto Sans Arabic", serif;
+    font-size: 24px;
+    line-height: 1.32;
+    color: var(--accent);
+}
+
+.answer-crcl {
+    font-family: "Bitstream Charter", "DejaVu Serif", serif;
+    text-transform: none;
+    letter-spacing: -0.01em;
+    font-size: 30px;
+    line-height: 1;
+    letter-spacing: -0.02em;
+    color: var(--ink);
+    background: none;
+    border: none;
+    padding: 0;
+}
+
+.answer-body {
+    font-size: 15px;
+    line-height: 1.72;
+    color: var(--ink-2);
+}
+
+.dr-hint,
+.dose-part,
+.answer-body,
+.sed-passage,
+.rrt-t,
+.honest-note {
+    font-family: "Noto Sans Arabic", "DejaVu Sans", sans-serif;
+    font-size: 15px;
+    line-height: 1.72;
+}
+
+[dir="ltr"],
+.dose-part [dir="ltr"] {
+    font-family: "Bitstream Charter", "DejaVu Serif", serif;
+}
+
+.refs-block {
+    margin: var(--s5) 0 var(--s4);
+    padding-top: var(--s3);
+    border-top: 2px solid var(--ink);
+}
+
+.refs-block h3 {
+    margin: 0 0 var(--s3);
+    font-family: "DejaVu Sans Mono", monospace;
+    font-size: 10px;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: var(--ink-3);
+    font-weight: 400;
+}
+
+.refs-block ol {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    counter-reset: ref;
+}
+
+.refs-block li {
+    counter-increment: ref;
+    position: relative;
+    padding-inline-start: 26px;
+    margin-bottom: var(--s3);
+    font-size: 12px;
+    line-height: 1.65;
+    color: var(--ink-2);
+}
+
+.refs-block li::before {
+    content: counter(ref);
+    position: absolute;
+    inset-inline-start: 0;
+    top: 0;
+    font-family: "DejaVu Sans Mono", monospace;
+    font-size: 10.5px;
+    color: var(--accent);
+}
+
+.refs-block a {
+    color: var(--ink-2);
+    text-decoration: underline;
+}
+
+.refs-note {
+    display: block;
+    margin-top: 3px;
+    font-family: "DejaVu Sans Mono", monospace;
+    font-size: 10px;
+    color: var(--ink-3);
+    word-break: break-all;
+}
+
+/* Direction B across the shell: tiles, result rows and the section cards share one
+   paper ground, one hairline and one radius. */
+.tile,
+.abx-card,
+.sed-card,
+.rrt-row,
+.nut-product {
+    border-radius: 2px;
+    background: var(--surface);
+    border: 1px solid var(--line);
+    box-shadow: none;
+}
+
+.tile .t,
+.abx-title,
+.sed-name {
+    font-family: "Noto Naskh Arabic", "Noto Sans Arabic", serif;
+    letter-spacing: 0;
+}
+
+.tile .t {
+    font-size: 20px;
+    font-weight: 700;
+    color: var(--ink);
+}
+
+.tile .s,
+.abx-sub,
+.sed-role,
+.dr-result-sub {
+    font-size: 12.5px;
+    color: var(--ink-3);
+    line-height: 1.6;
+}
+
+.tile .ic {
+    color: var(--accent);
+}
+
+.dr-result {
+    border-radius: 2px;
+    border: 1px solid var(--line);
+    background: var(--surface);
+    box-shadow: none;
+}
+
+.dr-result-name {
+    font-family: "Bitstream Charter", "DejaVu Serif", serif;
+    font-size: 18px;
+    letter-spacing: -0.01em;
+    color: var(--ink);
+}
+
+.rrt-k,
+.sed-rass-score {
+    font-family: "Bitstream Charter", "DejaVu Serif", serif;
+    font-size: 15px;
+    color: var(--ink);
+}
+
+.abx-title {
+    font-size: 18px;
+    font-weight: 700;
+    color: var(--ink);
+}
+
+.nut-product-name {
+    font-family: "Noto Naskh Arabic", "Noto Sans Arabic", serif;
+    font-size: 16px;
+}
+
+.toast {
+    border-radius: 2px;
+}
+
+.rrt-cite {
+    display: inline-block;
+    margin-inline-end: 6px;
+    font-family: "DejaVu Sans Mono", monospace;
+    font-size: 10px;
+    color: var(--accent);
+}
+
 /* The File component shim, restyled onto the app's design tokens. */
 
 .sh-card {
