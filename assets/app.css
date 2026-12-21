@@ -3891,6 +3891,59 @@ body, .app {
     color: var(--ink-3);
 }
 
+/* A threshold can be a whole sentence, and a select clips it. Every option is its own wrapping
+   block with its score beside it, so the longest row in the app still fits the card. */
+.abx-row {
+    display: block;
+    margin: 10px 0;
+}
+
+.abx-row-label {
+    display: block;
+    font-size: 13px;
+    color: var(--ink-2);
+    margin-bottom: 5px;
+}
+
+.abx-opts {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+}
+
+.abx-opt {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    max-width: 100%;
+    padding: 6px 9px;
+    border: 1px solid var(--line, #d8d2c4);
+    border-radius: 9px;
+    background: transparent;
+    font: inherit;
+    font-size: 12.5px;
+    line-height: 1.35;
+    color: var(--ink);
+    text-align: right;
+    white-space: normal;
+    overflow-wrap: break-word;
+}
+
+.abx-opt--on {
+    border-color: var(--ink);
+    background: rgba(0, 0, 0, 0.05);
+}
+
+.abx-opt-text {
+    flex: 1 1 auto;
+    min-width: 0;
+}
+
+.abx-opt-score {
+    flex: 0 0 auto;
+    font-weight: 700;
+}
+
 /* The File component shim, restyled onto the app's design tokens. */
 
 .sh-card {
