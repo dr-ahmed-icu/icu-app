@@ -2559,6 +2559,80 @@ button {
 .nut-product-eg { display: block; font-size: 11.5px; color: var(--accent-ink, #0d5c4f); margin-top: 2px; }
 .nut-source { font-size: 11.5px; color: var(--muted, #6b6259); line-height: 1.8; border-top: 1px solid var(--line, #e6e0d8); margin-top: 14px; padding-top: 10px; }
 
+/* RRT rows: one line per modality, source under each. */
+.answer-rrt {
+    margin-top: var(--s3);
+    padding-top: var(--s3);
+    border-top: 1px solid var(--line);
+}
+
+.answer-rrt-head {
+    font-size: var(--fs-tiny);
+    font-weight: 700;
+    color: var(--ink-3);
+    margin-bottom: 6px;
+}
+
+.answer-rrt-row {
+    padding: 6px 0;
+    border-bottom: 1px dashed var(--line);
+}
+
+.answer-rrt-row:last-child {
+    border-bottom: none;
+}
+
+.answer-rrt-k {
+    display: block;
+    font-size: var(--fs-tiny);
+    font-weight: 700;
+    color: var(--ink-2);
+    margin-bottom: 2px;
+}
+
+.answer-rrt-t {
+    display: block;
+    font-size: var(--fs-small);
+    line-height: 1.55;
+    color: var(--ink-2);
+    text-align: left;
+}
+
+.rrt-row {
+    padding: var(--s3) 0;
+    border-bottom: 1px solid var(--line);
+}
+
+.rrt-row:last-of-type {
+    border-bottom: none;
+}
+
+.rrt-k {
+    font-size: var(--fs-small);
+    font-weight: 700;
+    color: var(--ink);
+    margin-bottom: 6px;
+}
+
+.rrt-t {
+    font-size: var(--fs-small);
+    line-height: 1.6;
+    color: var(--ink-2);
+    text-align: left;
+    margin: 0 0 6px;
+}
+
+.rrt-s {
+    font-size: var(--fs-tiny);
+    line-height: 1.5;
+    color: var(--ink-3);
+}
+
+.rrt-s a {
+    color: inherit;
+    text-decoration: underline;
+}
+
 /* The File component shim, restyled onto the app's design tokens. */
 
 .sh-card {
