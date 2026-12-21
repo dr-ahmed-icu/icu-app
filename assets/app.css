@@ -2546,6 +2546,19 @@ button {
     margin-top: 0;
 }
 
+/* Nutrition screen */
+.nut-rec { border-top: 1px solid var(--line, #e6e0d8); padding: 10px 0 4px; }
+.nut-rec:first-child { border-top: 0; }
+.nut-num { display: inline-block; font-size: 11px; font-weight: 700; color: var(--accent-ink, #0d5c4f); background: var(--accent-soft, #e3f1ea); border-radius: 999px; padding: 1px 8px; margin-bottom: 6px; }
+.nut-en { direction: ltr; text-align: left; font-size: 12.5px; line-height: 1.7; color: var(--ink, #241f1b); margin: 4px 0; }
+.nut-ar { font-size: 13px; line-height: 1.7; margin: 4px 0; }
+.nut-grade { font-size: 11px; color: var(--muted, #6b6259); }
+.nut-product { display: block; width: 100%; text-align: right; background: #fff; border: 1px solid var(--line, #e6e0d8); border-radius: 12px; padding: 10px 12px; margin: 8px 0; }
+.nut-product-name { display: block; font-weight: 700; font-size: 14px; }
+.nut-product-kind { display: block; font-size: 12px; color: var(--muted, #6b6259); }
+.nut-product-eg { display: block; font-size: 11.5px; color: var(--accent-ink, #0d5c4f); margin-top: 2px; }
+.nut-source { font-size: 11.5px; color: var(--muted, #6b6259); line-height: 1.8; border-top: 1px solid var(--line, #e6e0d8); margin-top: 14px; padding-top: 10px; }
+
 /* The File component shim, restyled onto the app's design tokens. */
 
 .sh-card {
