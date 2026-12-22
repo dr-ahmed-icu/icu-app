@@ -9,11 +9,11 @@
 <link rel="manifest" href="./manifest.webmanifest" />
 <link rel="apple-touch-icon" href="./icons/icon-192.png" />
 <link rel="icon" href="./icons/icon-192.png" />
-<link rel="stylesheet" href="./assets/app.css?v=67b2c1ebb3b7" />
+<link rel="stylesheet" href="./assets/app.css?v=b1c60179783e" />
 </head>
 <body>
 <div id="root"></div>
-<script src="./app.67b2c1ebb3b7.js?v=67b2c1ebb3b7"></script>
+<script src="./app.b1c60179783e.js?v=b1c60179783e"></script>
 <script>
 /* install guidance now lives in the app's own install card */
 </script>
@@ -29,7 +29,7 @@ if ('serviceWorker' in navigator) {
     window.location.reload();
   });
   window.addEventListener('load', function () {
-    navigator.serviceWorker.register('./sw.js?v=67b2c1ebb3b7').then(function (reg) {
+    navigator.serviceWorker.register('./sw.js?v=b1c60179783e').then(function (reg) {
       var check = function () { reg.update().catch(function () {}); };
       check();
       setInterval(check, 60 * 60 * 1000);
