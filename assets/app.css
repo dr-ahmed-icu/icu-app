@@ -4250,3 +4250,275 @@ body, .app {
 [dir="ltr"] .sh-callout { text-align: left; }
 [dir="ltr"] .sh-closing { text-align: left; }
 [dir="ltr"] .install-hint { text-align: left; }
+
+/* ── Coverage map, organism-first view ───────────────────────────────────────────
+   The wide matrix was hard to read on a phone, so the default view is one card per
+   organism with its covering drugs listed by class. The original matrix is still
+   there behind the tab. Nothing here changes the tokens or any other screen. */
+
+.cov-note {
+    margin: 0 0 var(--s3);
+    padding: var(--s3) var(--s4);
+    background: var(--warn-bg);
+    border: 1px solid var(--warn-line);
+    border-radius: var(--radius-2);
+}
+
+html[dir="rtl"] .cov-note-en,
+html[dir="rtl"] .cov-note-src {
+    text-align: right;
+}
+
+.cov-note-h {
+    margin: 0;
+    font-size: var(--fs-item);
+    font-weight: 700;
+    line-height: 1.35;
+    color: var(--warn-ink);
+    text-align: start;
+}
+
+.cov-note-en {
+    margin-inline-start: 4px;
+    font-size: var(--fs-meta);
+    font-weight: 400;
+    color: var(--ink-3);
+}
+
+.cov-note-lead {
+    margin: 0 0 var(--s2);
+    font-size: var(--fs-meta);
+    line-height: 1.7;
+    color: var(--ink-2);
+    text-align: start;
+}
+
+.cov-note-list {
+    margin: 0;
+    padding-inline-start: 16px;
+}
+
+.cov-note-list li {
+    margin: 3px 0;
+    font-size: var(--fs-meta);
+    line-height: 1.6;
+    color: var(--ink-2);
+    text-align: start;
+}
+
+.cov-more {
+    margin-top: var(--s2);
+    padding: 6px 10px;
+    font-family: inherit;
+    font-size: var(--fs-tiny);
+    font-weight: 700;
+    color: var(--ink-2);
+    background: var(--surface);
+    border: 1px solid var(--line-2);
+    border-radius: var(--radius-1);
+    cursor: pointer;
+}
+
+.cov-abbr {
+    margin-top: var(--s2);
+    padding-top: var(--s2);
+    border-top: 1px solid var(--warn-line);
+}
+
+.cov-abbr-row {
+    display: flex;
+    gap: var(--s2);
+    padding: 3px 0;
+}
+
+.cov-abbr-code {
+    flex: none;
+    min-width: 62px;
+    font-size: var(--fs-tiny);
+    font-weight: 700;
+    color: var(--ink);
+}
+
+.cov-abbr-ar {
+    font-size: var(--fs-tiny);
+    line-height: 1.55;
+    color: var(--ink-2);
+    text-align: start;
+}
+
+.cov-note-src {
+    margin: var(--s2) 0 0;
+    padding-top: var(--s2);
+    font-size: var(--fs-tiny);
+    line-height: 1.55;
+    color: var(--ink-3);
+    text-align: start;
+    unicode-bidi: plaintext;
+    border-top: 1px solid var(--warn-line);
+}
+
+.cov-jump {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    margin: 0 0 var(--s3);
+}
+
+.cov-jump-btn {
+    padding: 5px 10px;
+    font-family: inherit;
+    font-size: var(--fs-tiny);
+    font-weight: 700;
+    color: var(--ink-2);
+    background: var(--surface);
+    border: 1px solid var(--line-2);
+    border-radius: 999px;
+    cursor: pointer;
+}
+
+.cov-jump-btn:active {
+    color: var(--accent-ink);
+    background: var(--accent-soft);
+    border-color: var(--accent);
+}
+
+.cov-group {
+    margin: 0 0 var(--s4);
+    scroll-margin-top: 72px;
+}
+
+.cov-group-h {
+    display: flex;
+    align-items: baseline;
+    gap: var(--s2);
+    margin: 0 0 var(--s2);
+    font-size: var(--fs-body);
+    font-weight: 700;
+    color: var(--ink);
+    text-align: start;
+}
+
+.cov-group-en {
+    font-size: var(--fs-tiny);
+    font-weight: 400;
+    color: var(--ink-3);
+}
+
+.cov-org {
+    margin: 0 0 var(--s2);
+    padding: var(--s3) var(--s4);
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: var(--radius-2);
+}
+
+.cov-org:last-child {
+    margin-bottom: 0;
+}
+
+.cov-org-h {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: var(--s2);
+}
+
+.cov-org-name {
+    font-size: var(--fs-item);
+    font-weight: 700;
+    line-height: 1.35;
+    color: var(--ink);
+    text-align: start;
+    overflow-wrap: anywhere;
+}
+
+.cov-org-count {
+    flex: none;
+    font-size: var(--fs-tiny);
+    color: var(--ink-3);
+}
+
+.cov-org-gloss {
+    margin: 2px 0 0;
+    font-size: var(--fs-tiny);
+    line-height: 1.55;
+    color: var(--ink-3);
+    text-align: start;
+}
+
+.cov-cls {
+    margin-top: var(--s2);
+    padding-top: var(--s2);
+    border-top: 1px solid var(--line);
+}
+
+.cov-cls-h {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    gap: 6px;
+    margin: 0 0 4px;
+    text-align: start;
+}
+
+.cov-cls-en {
+    font-size: var(--fs-tiny);
+    font-weight: 700;
+    letter-spacing: 0.02em;
+    color: var(--ink-2);
+}
+
+.cov-cls-ar {
+    font-size: var(--fs-tiny);
+    color: var(--ink-3);
+}
+
+.cov-drugs {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+}
+
+.cov-drug {
+    display: inline-block;
+    max-width: 100%;
+    padding: 3px 9px;
+    font-family: inherit;
+    font-size: var(--fs-meta);
+    line-height: 1.45;
+    color: var(--ink);
+    text-align: start;
+    background: var(--surface-2);
+    border: 1px solid var(--line);
+    border-radius: 999px;
+    overflow-wrap: anywhere;
+}
+
+button.cov-drug {
+    cursor: pointer;
+}
+
+button.cov-drug:active {
+    color: var(--accent-ink);
+    background: var(--accent-soft);
+    border-color: var(--accent);
+}
+
+.cov-drug--off {
+    color: var(--ink-3);
+    background: transparent;
+    border-style: dashed;
+}
+
+.cov-org-empty,
+.cov-org-unread {
+    margin: var(--s2) 0 0;
+    font-size: var(--fs-tiny);
+    line-height: 1.6;
+    color: var(--ink-3);
+    text-align: start;
+}
+
+.cov-org-unread {
+    color: var(--warn-ink);
+}
