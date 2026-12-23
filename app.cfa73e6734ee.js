@@ -3274,6 +3274,12 @@ function ShiftScreen() {
     var c = data[card.id] || (data[card.id] = {});
     var bag = c[kind] || (c[kind] = {});
     bag[k] = v;
+    /* writing a note is itself a record that the item was dealt with, so the card ticks it;
+       an item he ticks by hand and leaves blank still prints as done. */
+    if (kind === "n" && shStr(v).trim()) {
+      var ticks = c.t || (c.t = {});
+      ticks[k] = true;
+    }
     save({ tab: state.tab, data: data });
   }
   var api = {

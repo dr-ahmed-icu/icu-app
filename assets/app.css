@@ -4658,4 +4658,7 @@ button.cov-drug:active {
     .sk-wrap { padding: 0 !important; }
     .sk-sheetwrap { margin: 0 !important; }
     .sk-sheet { border: 0 !important; box-shadow: none !important; padding: 0 !important; max-width: none !important; }
+    /* a tick has to survive a black-and-white printer, so it prints as ink, not as the accent colour */
+    .sk-smark { color: #000 !important; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+    .sk-smark.on { color: #000 !important; font-weight: 700; font-size: 15px; }
 }
