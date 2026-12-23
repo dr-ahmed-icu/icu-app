@@ -4680,3 +4680,6 @@ button.cov-drug:active {
 .cstat-names{font-size:12px;line-height:1.7;opacity:.8;word-break:break-word}
 .cstat-foot{margin-top:14px}
 @media (max-width:430px){.cstat-row{flex-wrap:wrap}.cstat-k{flex:1 1 100%}.cstat-d{flex:1 1 100%;text-align:start}}
+
+/* emergency strip: maintenance total under the starting dose */
+.crash-maint{grid-column:1 / -1;font-size:11.5px;line-height:1.45;color:var(--ink-3, #6b5b57);opacity:.85;text-align:right;margin-top:1px}
