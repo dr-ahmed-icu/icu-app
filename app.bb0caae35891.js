@@ -3009,7 +3009,7 @@ SH_CARDS.push(
 SH_CARDS.push({
   id: "rounds",
   tab: { ar: "راوند يومي", en: "Daily rounds" },
-  title: { ar: "الراوند اليومي — جهازًا جهازًا", en: "Daily rounds — system by system" },
+  title: { ar: "الراوند اليومي — من فوق لتحت", en: "Daily rounds — system by system" },
   intro: { ar: "من فوق لتحت: الأجهزة الأولى، وبعدهم خطة اليوم. وكل جهاز اكتب فيه اللي اتغير، مش الوضع كله.", en: "Top to bottom: the systems first, then today's plan. Under each system write what changed, not the whole state." },
   head: [
     { k: "bed", t: { ar: "المريض / السرير", en: "Patient / bed" }, ph: { ar: "سرير 7 · م.أ", en: "Bed 7 · M.A" }, w: 2 },
@@ -3180,7 +3180,8 @@ function shSheet(card, state) {
     var v = shVal(state, card.id, card.head[i].k).trim();
     if (v) meta.push(v);
   }
-  var srcs = (card.src || []).map(function (s, idx) { return prE("li", { key: idx, className: "sk-src" }, shT(s.ar, s.en)); });
+  /* a citation is published in Latin script; rendering it as written keeps the line readable in both languages */
+  var srcs = (card.src || []).map(function (s, idx) { return prE("li", { key: idx, className: "sk-src", dir: "ltr" }, s.en); });
   var body = shSheetRows(card, state);
   return prE("article", { className: "sk-sheet" },
     prE("header", { className: "sk-shead" },

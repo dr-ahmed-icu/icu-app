@@ -4,7 +4,7 @@ import hashlib, io, json, os, re, sys, time
 
 ROOT = os.path.dirname(os.path.abspath(__file__)) + "/.."
 ROOT = os.path.normpath(ROOT)
-OLD = os.path.join(ROOT, "app.f7bf85e629e6.js")
+OLD = os.path.join(ROOT, "_patch", "base.js")
 s = open(OLD, encoding="utf-8").read()
 orig_len = len(s)
 log = []
@@ -131,7 +131,8 @@ sub_once(r"var Q5=V\(ia\(\)\);\(0,J5\.createRoot\)",
 # 9. the stylesheet
 css = open(os.path.join(ROOT, "_patch", "shift.css"), encoding="utf-8").read()
 css_path = os.path.join(ROOT, "assets", "app.css")
-open(css_path, "a", encoding="utf-8").write(css)
+base_css = open(os.path.join(ROOT, "_patch", "base.css"), encoding="utf-8").read()
+open(css_path, "w", encoding="utf-8").write(base_css + css)
 log.append("%-40s +%d bytes" % ("stylesheet appended", len(css)))
 
 # 10. write the new bundle under its own content hash
@@ -142,16 +143,16 @@ open(os.path.join(ROOT, new_name), "w", encoding="utf-8").write(s)
 # 11. point index.html, sw.js and version.json at the new build
 idx_path = os.path.join(ROOT, "index.html")
 idx = open(idx_path, encoding="utf-8").read()
-idx = idx.replace("./app.f7bf85e629e6.js?v=f7bf85e629e6", "./%s?v=%s" % (new_name, build))
-idx = idx.replace("app.css?v=f7bf85e629e6", "app.css?v=" + build)
-idx = idx.replace("sw.js?v=c609a79e3c87", "sw.js?v=" + build)
+idx = re.sub(r"app\.[0-9a-f]{12}\.js\?v=[0-9a-f]{12}", new_name + "?v=" + build, idx)
+idx = re.sub(r"app\.css\?v=[0-9a-f]{12}", "app.css?v=" + build, idx)
+idx = re.sub(r"sw\.js\?v=[0-9a-f]{12}", "sw.js?v=" + build, idx)
 open(idx_path, "w", encoding="utf-8").write(idx)
 
 sw_path = os.path.join(ROOT, "sw.js")
 sw = open(sw_path, encoding="utf-8").read()
-sw = sw.replace("const VERSION = 'f7bf85e629e6';", "const VERSION = '%s';" % build)
-sw = sw.replace("./app.f7bf85e629e6.js?v=f7bf85e629e6", "./%s?v=%s" % (new_name, build))
-sw = sw.replace("app.css?v=f7bf85e629e6", "app.css?v=" + build)
+sw = re.sub(r"const VERSION = '[0-9a-f]{12}';", "const VERSION = '%s';" % build, sw)
+sw = re.sub(r"\./app\.[0-9a-f]{12}\.js\?v=[0-9a-f]{12}", "./" + new_name + "?v=" + build, sw)
+sw = re.sub(r"app\.css\?v=[0-9a-f]{12}", "app.css?v=" + build, sw)
 open(sw_path, "w", encoding="utf-8").write(sw)
 
 json.dump({"version": build, "builtAt": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime())},
