@@ -7,3 +7,5 @@
 .cl-x:first-of-type{border-top:0;padding-top:0}
 .cl-xk{color:var(--ink-3)}
 .cl-xv{font-weight:700;color:var(--ink);white-space:nowrap}
+.cl-f{text-align:start;line-height:1.75;margin:4px 0}
+.cl-otltr{text-align:center}

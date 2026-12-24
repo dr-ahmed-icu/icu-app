@@ -439,7 +439,7 @@ s.inputs.forEach(function(it){
     body.push(H("div",{className:"cl-item",key:it.k},
       H("span",{className:"sc-lbl"},scTx(it.l,it.le)),
       H("div",{className:"sc-opts cl-pick"},it.opts.map(function(o){
-        return H("button",{type:"button",key:o[0],className:"sc-opt"+(cur2===o[0]?" sc-opt--on":""),onClick:function(){setVals(function(p){var n2={};for(var k in p)n2[k]=p[k];n2[it.k]=o[0];return n2;});}},H("span",{className:"sc-ot"},o[1]));
+        return H("button",{type:"button",key:o[0],className:"sc-opt"+(cur2===o[0]?" sc-opt--on":""),onClick:function(){setVals(function(p){var n2={};for(var k in p)n2[k]=p[k];n2[it.k]=o[0];return n2;});}},H("span",{className:"sc-ot cl-otltr",dir:"ltr"},o[1]));
       }))));
     return;
   }
@@ -471,7 +471,7 @@ if(res){
   body.push(H("p",{className:"dr-hint",key:"idle"},scTx("املا الخانات اللي فوق عشان النتيجة تطلع.","Fill the fields above for the result to appear.")));
 }
 body.push(H("div",{className:"sc-evi",key:"form"},H("div",{className:"sc-evi-h"},scTx("المعادلة","The equation")),
-  s.formula.map(function(f,i){return H("p",{className:"abx-line",key:i},scTx(f[0],f[1]));})));
+  s.formula.map(function(f,i){return H("p",{className:"abx-line cl-f",dir:"ltr",key:i},scTx(f[0],f[1]));})));
 body.push(H("div",{className:"sc-evi",key:"evi"},
   H("div",{className:"sc-evi-h"},scTx("المصدر","Source")+" · "+s.y),
   H("p",{className:"abx-cite"},s.s),
