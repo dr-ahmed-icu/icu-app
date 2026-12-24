@@ -1,11 +1,12 @@
-const VERSION = 'fb6e136a490c';
+const VERSION = 'c0ad6be7b2b0';
 const DATA_V = '32577665505a';
 const CACHE = 'drug-ref-' + VERSION;
+/* Drug data lives in its own cache keyed on the DATA version, not the build: a new build
+   keeps every label the doctor already downloaded, and only a data change replaces them. */
+const DATA_CACHE = 'drug-data-' + DATA_V;
 const ASSETS = [
-  './', './index.html', './app.fb6e136a490c.js?v=fb6e136a490c', './assets/app.css?v=fb6e136a490c',
+  './', './index.html', './app.c0ad6be7b2b0.js?v=c0ad6be7b2b0', './assets/app.css?v=c0ad6be7b2b0',
   './manifest.webmanifest', './icons/icon-192.png', './icons/icon-512.png', './icons/icon-maskable-512.png',
-  // the drug manifest is small and stamped, so it is precached under the exact URL the app asks for
-  './data/index.json?v=' + DATA_V
 ];
 
 self.addEventListener('install', (event) => {
@@ -17,6 +18,12 @@ self.addEventListener('install', (event) => {
       const response = await fetch(request);
       if (response && response.ok) await cache.put(url, response);
     }));
+    try {
+      const dc = await caches.open(DATA_CACHE);
+      const req = new Request('./data/index.json?v=' + DATA_V, { cache: 'reload' });
+      const res = await fetch(req);
+      if (res && res.ok) await dc.put('./data/index.json?v=' + DATA_V, res);
+    } catch {}
     await self.skipWaiting();
   })());
 });
@@ -24,7 +31,7 @@ self.addEventListener('install', (event) => {
 self.addEventListener('activate', (event) => {
   event.waitUntil((async () => {
     const keys = await caches.keys();
-    await Promise.all(keys.filter((k) => k !== CACHE).map((k) => caches.delete(k)));
+    await Promise.all(keys.filter((k) => k !== CACHE && k !== DATA_CACHE).map((k) => caches.delete(k)));
     await self.clients.claim();
     // The page that was open when the new worker took over is still running the old bundle. It has to
     // know, so it can reload itself instead of showing yesterday's screen with today's cache behind it.
@@ -61,7 +68,7 @@ self.addEventListener('fetch', (event) => {
   // the match is exact, and the fetch bypasses the HTTP cache that GitHub Pages sets to ten minutes.
   if (url.pathname.indexOf('/data/') !== -1) {
     event.respondWith((async () => {
-      const cache = await caches.open(CACHE);
+      const cache = await caches.open(DATA_CACHE);
       const hit = await cache.match(request);
       if (hit) return hit;
       try {
