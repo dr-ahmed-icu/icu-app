@@ -16,6 +16,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import optt_src as S  # noqa: E402
 import optt_op as O  # noqa: E402
 import optt_tt as T  # noqa: E402
+import optt_hn as H  # noqa: E402
 
 ROOT = os.path.normpath(os.path.dirname(os.path.abspath(__file__)) + "/..")
 log = []
@@ -60,10 +61,11 @@ data["ui"]["intro"] = S.UI_INTRO
 log.append("ui.intro updated to nine protocols")
 
 ids = [p["id"] for p in data["protocols"]]
-for new in (O.OP, T.TT):
+for new in (O.OP, T.TT, H.HN):
     if new["id"] in ids:
         sys.exit("protocol id already exists: " + new["id"])
 # the two commonest local emergencies go first, in the order he was told about them
+data["protocols"].insert(0, H.HN)
 data["protocols"].insert(0, T.TT)
 data["protocols"].insert(0, O.OP)
 log.append("protocols now: %s" % ", ".join(p["id"] for p in data["protocols"]))
@@ -89,7 +91,7 @@ if missing:
     sys.exit("sources referenced but not defined: %s" % missing)
 log.append("source keys checked: %d used, all defined" % len(used))
 
-for p in (O.OP, T.TT):
+for p in (O.OP, T.TT, H.HN):
     log.append("%s: %d sections, %d steps, %d open, srcs=%s"
                % (p["id"], len(p["sections"]), len(p["steps"]), len(p["open"]), p["srcs"]))
     for p2 in (p,):

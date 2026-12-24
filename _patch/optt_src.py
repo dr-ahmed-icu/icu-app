@@ -58,12 +58,51 @@ SRC = {
         "url": "https://www.gov.uk/government/publications/tetanus-advice-for-health-professionals/"
                "guidance-on-the-management-of-suspected-tetanus-cases-and-the-assessment-and-management-of-tetanus-prone-wounds",
     },
+    "ese14": {
+        "short": "ESE 2014",
+        "full": "Spasovski G, Vanholder R, Allolio B, et al. Clinical practice guideline on diagnosis and "
+                "treatment of hyponatraemia. Eur J Endocrinol 2014;170(3):G1-G47 (European Society of "
+                "Endocrinology, European Renal Association, European Society of Intensive Care Medicine).",
+        "date": "2014",
+        "url": "https://www.european-renal-best-practice.org/sites/default/files/u33/"
+               "short%20version%20hyponatraemia%20English%20FINAL.pdf",
+    },
+    "sfe22": {
+        "short": "Society for Endocrinology 2022",
+        "full": "Ball S, Barth J, Levy M and the Society for Endocrinology Clinical Committee. Emergency "
+                "management of severe and moderately severely symptomatic hyponatraemia in adult patients. "
+                "Society for Endocrinology, 2022.",
+        "date": "2022",
+        "url": "https://www.endocrinology.org/media/xhrhxhxm/emergency-management-of-severe-and-"
+               "moderately-severely-symptomatic-hyponatraemia-in-adult-patients-2022.pdf",
+    },
+    "sterns23": {
+        "short": "Sterns, CJASN 2023",
+        "full": "Sterns RH, Rondon-Berrios H, Adrogu\u00e9 HJ, et al. Treatment guidelines for hyponatremia: "
+                "stay the course. Clin J Am Soc Nephrol 2024;19(1):129-135 (published online 28 June 2023).",
+        "date": "28/06/2023",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10843202/",
+    },
+    "bastos23": {
+        "short": "Bastos & Rocha 2023",
+        "full": "Pires Bastos A, Rocha PN. Osmotic demyelination as a complication of hyponatremia "
+                "correction: a systematic review. J Bras Nefrol 2024;46(1):47-55 (published online 28 July 2023).",
+        "date": "28/07/2023",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10962407/",
+    },
+    "pseudo23": {
+        "short": "Aziz, J Clin Med 2023",
+        "full": "Aziz F, Sam R, Lew SQ, et al. Pseudohyponatremia: mechanism, diagnosis, clinical "
+                "associations and management. J Clin Med 2023;12(12):4076.",
+        "date": "15/06/2023",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10299669/",
+    },
 }
 
 UI_INTRO = {
-    "ar": "تسعة بروتوكولات، كل واحد شاشة واحدة: الخطوات بالترتيب، والرقم اللي بيحرّك كل خطوة، "
+    "ar": "عشرة بروتوكولات، كل واحد شاشة واحدة: الخطوات بالترتيب، والرقم اللي بيحرّك كل خطوة، "
           "ومصدر كل جرعة وسنته. وأي حاجة الدليل سايبها مفتوحة مكتوب إنها مفتوحة، ومش باحطّ فيها رقم من عندي.",
-    "en": "Nine protocols, one screen each: the steps in order, the number that moves each step, "
+    "en": "Ten protocols, one screen each: the steps in order, the number that moves each step, "
           "and the source and year on every dose. Anything the guideline leaves open is marked "
           "open, not filled in by me.",
 }
