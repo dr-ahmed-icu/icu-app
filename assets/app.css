@@ -4768,3 +4768,12 @@ button.cov-drug:active {
 .cpick-b{display:block;width:100%;text-align:start;background:none;border:1px solid var(--line);border-radius:12px;padding:14px;margin:10px 0;font:inherit;color:inherit}
 .cpick-t{display:block;font-weight:600;font-size:15px;margin-bottom:4px}
 .cpick-s{display:block;font-size:12.5px;opacity:.75;line-height:1.5}
+
+/* antibiotic duration table */
+.dur-rows{display:flex;flex-direction:column;gap:8px}
+.dur-row{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius-2);padding:10px 12px}
+.dur-top{display:flex;align-items:baseline;justify-content:space-between;gap:8px;flex-wrap:wrap}
+.dur-inf{flex:1 1 140px;min-width:0;font-size:var(--fs-meta);font-weight:700;color:var(--ink)}
+.dur-dur{flex:0 1 auto;max-width:100%;font-size:var(--fs-meta);font-weight:700;color:var(--accent-ink);background:var(--accent-soft);border-radius:8px;padding:2px 8px;white-space:normal;overflow-wrap:break-word;line-height:1.6}
+.dur-alt{display:block;margin-top:2px;font-size:var(--fs-tiny);color:var(--ink-3);direction:ltr;text-align:start}
+.dur-note{margin:6px 0 0;font-size:var(--fs-meta);line-height:1.75;color:var(--ink-2)}
