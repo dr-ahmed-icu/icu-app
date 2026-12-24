@@ -4746,7 +4746,7 @@ button.cov-drug:active {
 .vm-lname { display: block; font-size: 13px; font-weight: 700; color: var(--ink); }
 .vm-luse { display: block; margin-top: 1px; font-size: 12px; line-height: 1.5; color: var(--ink-3); }
 .vm-card .abx-line { display: block; font-size: 13px; line-height: 1.65; color: var(--ink); }
-.vm-lbl { display: block; margin: 10px 0 2px; font-size: 11.5px; font-weight: 700; letter-spacing: .04em; color: var(--ink-3); }
+.vm-lbl { display: block; margin: 12px 0 4px; font-size: 11.5px; font-weight: 700; letter-spacing: .04em; line-height: 1.9; color: var(--ink-3); }
 .vm-ul { margin: 0; padding-inline-start: 18px; }
 .vm-ul li { font-size: 12.5px; line-height: 1.6; color: var(--ink); margin: 2px 0; }
 .vm-ul--no li { color: var(--ink-2); }
