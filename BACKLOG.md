@@ -4,6 +4,9 @@ Kept by the standing update task. A cycle fixes defects first, then adds one thi
 
 ## Shipped
 
+- **Build c0ad6be7b2b0** — offline pack. Drug data now lives in its own cache keyed on the DATA version (`drug-data-<DATA_V>`) instead of the build cache, so an app update keeps every label already downloaded and only a data change replaces them. A «نزّل الكل» card on the content status screen downloads all 23 data files with a live count, and says what it did.
+- **Build fb6e136a490c** — emergency strip rows with no matching label sentence now render with the app's honest line instead of vanishing (calcium gluconate was missing entirely).
+
 - **Build a34ec89aecd8** — one count for Egyptian products. Every search entry now builds its product list with the same function the drug page uses (`egList`), and the result card counts the list it shows. Before: a trade name could show a different number from its own page.
 - **Build f71026a07519 / 64bd30cf288b** — Egyptian trade names land on the real label. The active-ingredient-to-drug-key map resolved only against entries already loaded in memory, which are empty when the index table is built, so every salt kept its own key ("bisoprolol fumarate") and the card said "no label" while the label was there. It now resolves against the bundled index and re-resolves at search time. Same build: calculator drawer names match the screens they open, and the interaction screen states its gap up front (77 of 473 labels carry no interaction section, computed from data).
 - **Build 99296927a97f** — emergency strip: the first number is the dose given first. Amiodarone's row led with the label's 24-hour total ("about 1000 mg over the first 24 hours") tagged "جرعة البداية"; it now leads with "First Rapid: 150 mg over the FIRST 10 minutes (15 mg/min)" and keeps the 24-hour figure underneath as a maintenance total.
@@ -12,13 +15,13 @@ Kept by the standing update task. A cycle fixes defects first, then adds one thi
 
 ## Open, in order
 
-1. **Offline pack**: a local snapshot of the Egyptian index plus a «نزّل الكل» button in a store keyed on the data version, so a new build stops wiping what he downloaded.
-2. **Merge decision**: «حاسبة التنقيط والمضخة» (ampoule + pump) and «حاسبة التقطير من الكيس» (bag concentration) overlap. Merging is a design decision, not a rename; needs his answer.
-3. **Emergency strip rows with no match**: calcium gluconate does not appear at all because no sentence in its stored label matches the row's pattern. The row should say so instead of vanishing.
-4. **Design direction "ب"** on screens that still lack it (source as part of the design).
-5. **Enteral nutrition** remaining feeds with manufacturer product files; then the **RRT/CRRT settings** section.
-6. **Sedation/analgesia ladder**; **concentrated potassium protocol**.
-7. Thrombolytics — handled by a separate task.
+1. **Merge decision**: «حاسبة التنقيط والمضخة» (ampoule + pump) and «حاسبة التقطير من الكيس» (bag concentration) overlap. Merging is a design decision, not a rename; needs his answer.
+2. **Design direction "ب"** on screens that still lack it (source as part of the design).
+3. **Enteral nutrition** remaining feeds with manufacturer product files; then the **RRT/CRRT settings** section.
+4. **Sedation/analgesia ladder**; **concentrated potassium protocol**.
+5. Thrombolytics — handled by a separate task.
+
+Settled by main on 2026-12-24: the two drip calculators become one calculator that first asks ampoule or bag, then continues. Not started; the calculators are being tested by the user, so it must not ride along with another change.
 
 ## Findings
 
