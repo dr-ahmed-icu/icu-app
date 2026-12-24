@@ -1,11 +1,11 @@
-const VERSION = '5f417869628b';
+const VERSION = 'a77ddf610288';
 const DATA_V = '32577665505a';
 const CACHE = 'drug-ref-' + VERSION;
 /* Drug data lives in its own cache keyed on the DATA version, not the build: a new build
    keeps every label the doctor already downloaded, and only a data change replaces them. */
 const DATA_CACHE = 'drug-data-' + DATA_V;
 const ASSETS = [
-  './', './index.html', './app.5f417869628b.js?v=5f417869628b', './assets/app.css?v=53453934ec28',
+  './', './index.html', './app.a77ddf610288.js?v=a77ddf610288', './assets/app.css?v=a77ddf610288',
   './manifest.webmanifest', './icons/icon-192.png', './icons/icon-512.png', './icons/icon-maskable-512.png',
 ];
 
