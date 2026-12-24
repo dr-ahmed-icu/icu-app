@@ -4,6 +4,8 @@ Kept by the standing update task. A cycle fixes defects first, then adds one thi
 
 ## Shipped
 
+- **Build 5c81b22ed56c / a77ddf610288b / a77ddf610288** — the two drip calculators are one calculator. Opening «حاسبة التنقيط والمضخة» or «حاسبة التقطير من الكيس» now lands on a first question, «التركيز جاي منين؟», with two cards: **من الأمبولة** (ampoule concentration: drip rate or syringe pump) and **من الكيس** (amount in the bag and its volume: dose to rate, rate to dose). Each card opens the screen that existed before, unchanged; the drawer keeps one calculator entry instead of two; the old `infusion` route lands on the same first question. `a77ddf610288b` is a cache-key bump (the stylesheet for the first question had shipped without its cache key changing, so phones that had already loaded the app kept the old stylesheet and the cards rendered as run-together text); `5c81b22ed56c` fixes the header title on the old `infusion` route, which said «حاسبة التقطير من الكيس» above a screen asking which source. Two unreferenced bundles deleted in the same push.
+
 - **Build 5f417869628b** — two ICU topic pages in the protocol screen, at his request. **ما قبل تسمم الحمل وتسمم الحمل** is new: cause, symptoms, severe features, HELLP, what it does to mother and baby, the magnesium toxicity ladder, blood-pressure treatment, magnesium loading and maintenance (IV and IM), the renal adjustment, the antidote, eclampsia seizure management, the explicit answer that magnesium is not sedation, delivery timing and aspirin prophylaxis. **الحالة الصرعية** is the same page extended in place, not duplicated: the stages by number, what it does to the patient, the investigations, and seven added steps (critical-care admission, ventilation targets, cEEG, maintenance therapy, weaning, super-refractory management). The protocol renderer gained an optional `sections` block and per-row source chips; nothing else in the app was touched. Every number carries its source and date: ACOG PB 222 (2020), the ACOG 2023 acute-hypertension and eclampsia algorithms, NICE NG133 (2019, updated 2023), WHO 2011, the magnesium label the app already carries, and JICS 2025 for status epilepticus.
 
 - **Build c0ad6be7b2b0** — offline pack. Drug data now lives in its own cache keyed on the DATA version (`drug-data-<DATA_V>`) instead of the build cache, so an app update keeps every label already downloaded and only a data change replaces them. A «نزّل الكل» card on the content status screen downloads all 23 data files with a live count, and says what it did.
@@ -17,13 +19,12 @@ Kept by the standing update task. A cycle fixes defects first, then adds one thi
 
 ## Open, in order
 
-1. **Merge decision**: «حاسبة التنقيط والمضخة» (ampoule + pump) and «حاسبة التقطير من الكيس» (bag concentration) overlap. Merging is a design decision, not a rename; needs his answer.
-2. **Design direction "ب"** on screens that still lack it (source as part of the design).
-3. **Enteral nutrition** remaining feeds with manufacturer product files; then the **RRT/CRRT settings** section.
-4. **Sedation/analgesia ladder**; **concentrated potassium protocol**.
-5. Thrombolytics — handled by a separate task.
+1. **Design direction "ب"** on screens that still lack it (source as part of the design).
+2. **Enteral nutrition** remaining feeds with manufacturer product files; then the **RRT/CRRT settings** section.
+3. **Sedation/analgesia ladder**; **concentrated potassium protocol**.
+4. Thrombolytics — handled by a separate task.
 
-Settled by main on 2026-12-24: the two drip calculators become one calculator that first asks ampoule or bag, then continues. Not started; the calculators are being tested by the user, so it must not ride along with another change.
+Settled and shipped 2026-12-24: the two drip calculators are one calculator that first asks ampoule or bag, then continues (build 5c81b22ed56c).
 
 ## Findings
 
