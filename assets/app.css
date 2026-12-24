@@ -4762,3 +4762,9 @@ button.cov-drug:active {
 .cl-xv{font-weight:700;color:var(--ink);white-space:nowrap}
 .cl-f{text-align:start;line-height:1.75;margin:4px 0}
 .cl-otltr{text-align:center}
+
+/* one drip calculator: the first question */
+.cpick{padding:6px 0 18px}
+.cpick-b{display:block;width:100%;text-align:start;background:none;border:1px solid var(--line);border-radius:12px;padding:14px;margin:10px 0;font:inherit;color:inherit}
+.cpick-t{display:block;font-weight:600;font-size:15px;margin-bottom:4px}
+.cpick-s{display:block;font-size:12.5px;opacity:.75;line-height:1.5}
