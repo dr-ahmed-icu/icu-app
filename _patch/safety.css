@@ -1,0 +1,255 @@
+
+/* ---------- safety strip: the first block on a drug page ---------- */
+
+.sf {
+    margin: var(--s3) 0 var(--s4);
+    padding: var(--s4) 0 0;
+    border-top: 2.5px solid var(--accent);
+    border-bottom: 1px solid var(--line);
+}
+
+.sf-kicker {
+    margin: 0;
+    font-family: "Noto Sans Arabic", "DejaVu Sans", sans-serif;
+    font-size: var(--fs-tiny);
+    font-weight: 700;
+    color: var(--ink-3);
+}
+
+.sf-title {
+    margin: 2px 0 0;
+    font-family: "Noto Naskh Arabic", "Noto Sans Arabic", serif;
+    font-size: 24px;
+    line-height: 1.3;
+    font-weight: 700;
+    color: var(--ink);
+}
+
+.sf-note {
+    margin: var(--s2) 0 var(--s3);
+    font-family: "Noto Sans Arabic", "DejaVu Sans", sans-serif;
+    font-size: var(--fs-meta);
+    line-height: 1.7;
+    color: var(--ink-3);
+}
+
+.sf-rows {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+}
+
+/* the numeral column is a printed margin: one hairline separates it from the text */
+.sf-rows::after {
+    content: "";
+    position: absolute;
+    inset-block: 0;
+    inset-inline-end: 37px;
+    width: 1px;
+    background: var(--line);
+    pointer-events: none;
+}
+
+.sf-row {
+    border-top: 1px solid var(--line);
+}
+
+.sf-row:first-child {
+    border-top: 1px solid var(--line-2);
+}
+
+.sf-rowbtn {
+    display: grid;
+    grid-template-columns: 1fr 30px;
+    gap: 3px var(--s2);
+    width: 100%;
+    padding: 9px 0;
+    background: none;
+    border: 0;
+    font: inherit;
+    color: inherit;
+    text-align: start;
+    cursor: pointer;
+}
+
+.sf-main {
+    grid-column: 1;
+    display: flex;
+    align-items: baseline;
+    flex-wrap: wrap;
+    gap: 2px var(--s2);
+}
+
+.sf-k {
+    font-family: "Noto Naskh Arabic", "Noto Sans Arabic", serif;
+    font-size: 18px;
+    font-weight: 700;
+    line-height: 1.25;
+    color: var(--ink);
+}
+
+.sf-tag {
+    padding: 1px 7px;
+    border: 1px solid var(--line-2);
+    border-radius: 2px;
+    background: var(--surface-2);
+    font-family: "Noto Sans Arabic", "DejaVu Sans", sans-serif;
+    font-size: 11.5px;
+    font-weight: 700;
+    line-height: 1.6;
+    color: var(--ink-2);
+    white-space: nowrap;
+}
+
+.sf-sec {
+    grid-column: 2;
+    justify-self: end;
+    padding-top: 5px;
+    font-family: "DejaVu Sans Mono", monospace;
+    font-size: 10.5px;
+    letter-spacing: -0.02em;
+    color: var(--ink-3);
+    font-variant-numeric: tabular-nums;
+}
+
+.sf-q {
+    grid-column: 1;
+    margin-top: 1px;
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+    font-family: "Noto Sans Arabic", "DejaVu Sans", sans-serif;
+    font-size: 12.5px;
+    line-height: 1.55;
+    color: var(--ink-2);
+    text-align: left;
+    unicode-bidi: plaintext;
+}
+
+.sf-row-none .sf-k {
+    color: var(--ink-2);
+    font-weight: 400;
+}
+
+.sf-row-contra .sf-tag,
+.sf-row-boxed .sf-tag {
+    color: var(--danger-ink);
+    border-color: var(--danger-line);
+    background: var(--danger-bg);
+}
+
+.sf-row-warn .sf-tag {
+    color: var(--warn-ink);
+    border-color: var(--warn-line);
+    background: var(--warn-bg);
+}
+
+.sf-row-section .sf-tag {
+    color: var(--accent-ink);
+    border-color: var(--accent);
+    background: var(--accent-soft);
+}
+
+.sf-row-indication .sf-tag {
+    color: var(--ink-2);
+    border-color: var(--line-2);
+    background: transparent;
+}
+
+.sf-row-none .sf-tag {
+    padding: 0;
+    border: 0;
+    background: transparent;
+    color: var(--ink-3);
+    font-weight: 400;
+}
+
+.sf-row-contra .sf-k,
+.sf-row-boxed .sf-k {
+    color: var(--danger-ink);
+}
+
+.sf-row-open .sf-rowbtn {
+    padding-bottom: 4px;
+}
+
+.sf-open {
+    padding: 0 var(--s2) var(--s3) 0;
+    padding-inline-end: 40px;
+}
+
+.sf-row-open .sf-q {
+    display: none;
+}
+
+.sf-quote {
+    margin: 0 0 6px;
+    font-family: "Noto Sans Arabic", "DejaVu Sans", sans-serif;
+    font-size: 12.5px;
+    line-height: 1.6;
+    color: var(--ink);
+    text-align: left;
+    unicode-bidi: plaintext;
+}
+
+.sf-from {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    gap: 5px;
+    margin: 0;
+    font-family: "Noto Sans Arabic", "DejaVu Sans", sans-serif;
+    font-size: 11.5px;
+    line-height: 1.6;
+    color: var(--ink-3);
+}
+
+.sf-num {
+    font-family: "DejaVu Sans Mono", monospace;
+    font-size: 10.5px;
+    color: var(--ink-2);
+}
+
+.sf-der {
+    margin: 4px 0 0;
+    font-family: "Noto Sans Arabic", "DejaVu Sans", sans-serif;
+    font-size: 11.5px;
+    line-height: 1.65;
+    color: var(--warn-ink);
+}
+
+.sf-foot {
+    margin: var(--s3) 0 0;
+    padding: var(--s2) 0 var(--s3);
+    border-top: 1px solid var(--line);
+}
+
+.sf-foot-l {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    gap: 5px;
+    margin: 0 0 2px;
+    font-family: "Noto Sans Arabic", "DejaVu Sans", sans-serif;
+    font-size: 11.5px;
+    line-height: 1.65;
+    color: var(--ink-3);
+}
+
+.sf-foot b {
+    font-family: "DejaVu Sans Mono", monospace;
+    font-size: 10.5px;
+    font-weight: 400;
+    color: var(--ink-2);
+}
+
+.dr-grouph {
+    margin: var(--s5) 0 var(--s2);
+    padding-bottom: 5px;
+    border-bottom: 1px solid var(--line-2);
+    font-family: "Naskh Arabic", "Noto Sans Arabic", serif;
+    font-size: var(--fs-item);
+    font-weight: 700;
+    color: var(--ink-2);
+}
