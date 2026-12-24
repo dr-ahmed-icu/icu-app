@@ -1,0 +1,9 @@
+/* ---- bedside calculators screen ---- */
+.cl-wrap .cl-item{display:block;padding:10px 12px;margin:0 0 8px;background:var(--surface);border:1px solid var(--line);border-radius:12px}
+.cl-in{width:100%;box-sizing:border-box;margin-top:6px;padding:12px 13px;min-height:48px;border:1px solid var(--line-2);border-radius:10px;background:var(--surface);font:inherit;font-size:18px;font-weight:700;color:var(--ink)}
+.cl-in:focus{outline:2px solid var(--accent);outline-offset:1px}
+.cl-pick .sc-opt{min-height:46px}
+.cl-x{display:flex;align-items:baseline;justify-content:space-between;gap:10px;padding:6px 0;border-top:1px dashed var(--line-2);font-size:12.5px;line-height:1.5}
+.cl-x:first-of-type{border-top:0;padding-top:0}
+.cl-xk{color:var(--ink-3)}
+.cl-xv{font-weight:700;color:var(--ink);white-space:nowrap}
