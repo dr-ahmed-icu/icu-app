@@ -55,8 +55,8 @@ SRC = {
 }
 
 UI_INTRO = {
-    "ar": "ثمانية بروتوكولات، كل واحد شاشة واحدة: الخطوات بالترتيب، والرقم اللي بيحرّك الخطوة، "
-          "ومصدر كل جرعة وسنته. اللي الدليل سايبه مفتوح مكتوب إنه مفتوح، مش متكمّل من عندي.",
+    "ar": "ثمانية بروتوكولات، كل واحد شاشة واحدة: الخطوات بالترتيب، والرقم اللي بيحرّك كل خطوة، "
+          "ومصدر كل جرعة وسنته. وأي حاجة الدليل سايبها مفتوحة مكتوب إنها مفتوحة، ومش باحطّ فيها رقم من عندي.",
     "en": "Eight protocols, one screen each: the steps in order, the number that moves each step, "
           "and the source and year on every dose. Anything the guideline leaves open is marked "
           "open, not filled in by me.",
@@ -68,7 +68,7 @@ PE = {
     "ar": "ما قبل تسمم الحمل وتسمم الحمل",
     "en": "Pre-eclampsia and eclampsia",
     "when": {
-        "ar": "حامل بعد 20 أسبوع، أو ولدت خلال 6 أسابيع، وضغط 140/90 أو أكتر، مع بروتين في البول "
+        "ar": "حامل بعد 20 أسبوع (أو ولدت خلال 6 أسابيع)، وضغطها 140/90 أو أكتر، مع بروتين في البول "
               "أو علامة على تأثر عضو. أول تشنج بيحوّلها لتسمم الحمل.",
         "en": "Pregnant beyond 20 weeks, or delivered within the last 6 weeks, with a blood pressure "
               "of 140/90 or more, plus proteinuria or a sign of organ involvement. The first seizure "
@@ -121,14 +121,14 @@ PE = {
                        "or in the epigastrium, vomiting, and sudden swelling of the face, hands or feet.",
                  "s": ["nice133"]},
                 {"k": {"ar": "علامات الشدة", "en": "Severe features"},
-                 "ar": "ضغط 160/110 أو أكتر، صفائح أقل من 100 ألف، AST أو ALT الضعف، كرياتينين فوق "
+                 "ar": "ضغط 160/110 أو أكتر، صفائح أقل من 100 ألف، إنزيمات كبد (AST أو ALT) الضعف، كرياتينين فوق "
                        "1.1 مجم/دل أو الضعف، وذمة رئة، صداع مش بيستجيب للدوا، أو زغللة.",
                  "en": "160/110 or more, platelets under 100,000, AST or ALT twice normal, creatinine "
                        "above 1.1 mg/dL or double, pulmonary oedema, headache unresponsive to medication, "
                        "or visual disturbance.",
                  "s": ["acog22"]},
                 {"k": {"ar": "HELLP", "en": "HELLP"},
-                 "ar": "LDH 600 أو أكتر، وإنزيمات الكبد الضعف، وصفائح أقل من 100 ألف، أخطر صورة من "
+                 "ar": "LDH 600 أو أكتر، وإنزيمات الكبد الضعف، وصفائح أقل من 100 ألف. دي أخطر صورة من "
                        "تسمم الحمل.",
                  "en": "LDH of 600 or more, liver enzymes twice normal, and platelets under 100,000, "
                        "the most dangerous form of pre-eclampsia.",
@@ -140,7 +140,7 @@ PE = {
             "rows": [
                 {"k": {"ar": "على الأم", "en": "Mother"},
                  "ar": "وذمة رئة، جلطة قلبية، جلطة أو نزيف مخي، ARDS، تخثر منتشر، فشل كلوي، وإصابة "
-                       "شبكية، وأخطرهم التشنج والوفاة.",
+                       "شبكية. وأخطرهم التشنج والوفاة.",
                  "en": "Pulmonary oedema, myocardial infarction, cerebral infarction or haemorrhage, "
                        "ARDS, coagulopathy, renal failure and retinal injury, and, worst of all, "
                        "eclampsia and death.",
@@ -160,31 +160,31 @@ PE = {
         {
             "h": {"ar": "سلّم تسمم الماغنيسيوم (مجم/دل)", "en": "Magnesium toxicity ladder (mg/dL)"},
             "rows": [
-                {"k": {"ar": "4.9–8.5", "en": "4.9-8.5"},
-                 "ar": "المدى العلاجي للوقاية من التشنج.",
-                 "en": "The therapeutic range for seizure prophylaxis.",
+                {"k": {"ar": "المدى العلاجي", "en": "Therapeutic range"},
+                 "ar": "من 4.9 لـ8.5: المدى اللي بيوقف التشنج.",
+                 "en": "4.9 to 8.5: the range that prevents seizures.",
                  "s": ["acog23ecl"]},
-                {"k": {"ar": "8.5–12.2", "en": "8.5-12.2"},
-                 "ar": "فقد ردود الفعل العميقة.",
-                 "en": "Loss of deep tendon reflexes.",
+                {"k": {"ar": "فقد ردود الفعل", "en": "Reflexes lost"},
+                 "ar": "من 8.5 لـ12.2: ردود الفعل العميقة بتختفي.",
+                 "en": "8.5 to 12.2: the deep tendon reflexes disappear.",
                  "s": ["acog23ecl"]},
-                {"k": {"ar": "12.2–15.8", "en": "12.2-15.8"},
-                 "ar": "شلل تنفسي.",
-                 "en": "Respiratory paralysis.",
+                {"k": {"ar": "شلل تنفسي", "en": "Respiratory paralysis"},
+                 "ar": "من 12.2 لـ15.8: شلل تنفسي.",
+                 "en": "12.2 to 15.8: respiratory paralysis.",
                  "s": ["acog23ecl"]},
-                {"k": {"ar": "فوق 18.2", "en": "Above 18.2"},
-                 "ar": "اضطراب في توصيل القلب.",
-                 "en": "Altered cardiac conduction.",
+                {"k": {"ar": "اضطراب التوصيل", "en": "Conduction change"},
+                 "ar": "فوق 18.2: اضطراب في توصيل القلب.",
+                 "en": "Above 18.2: altered cardiac conduction.",
                  "s": ["acog23ecl"]},
-                {"k": {"ar": "فوق 30", "en": "Above 30"},
-                 "ar": "وقوف القلب.",
-                 "en": "Cardiac arrest.",
+                {"k": {"ar": "وقوف القلب", "en": "Cardiac arrest"},
+                 "ar": "فوق 30: وقوف القلب.",
+                 "en": "Above 30: cardiac arrest.",
                  "s": ["acog23ecl"]},
             ],
         },
     ],
     "steps": [
-        {"ar": "أول ما تشك: اقيس الضغط صح، واطلب التحاليل قبل أي قرار.",
+        {"ar": "أول ما تشك: قيس الضغط صح، واطلب التحاليل قبل أي قرار.",
          "en": "The moment you suspect it: measure the pressure properly and send the bloods before deciding anything.",
          "dose": {"ar": "صورة دم كاملة، AST وALT، كرياتينين، LDH، وتحليل بروتين في البول (24 ساعة أو نسبة بروتين/كرياتينين).",
                   "en": "Full blood count, AST and ALT, creatinine, LDH, and protein in the urine (24-hour collection or protein/creatinine ratio)."},
@@ -222,20 +222,20 @@ PE = {
          "s": ["acog23ecl"]},
         {"ar": "المريضة اتشنجت (إكلامبسيا): الماغنيسيوم هو أول دوا، مش البنزوديازيبين.",
          "en": "She has seized (eclampsia): magnesium is the first drug, not a benzodiazepine.",
-         "dose": {"ar": "تحميل 4–6 جم وريد على 20–30 دقيقة وبعدها 1–2 جم/ساعة. نيّمها على جنبها الشمال، أوكسجين، وأشعة مقطعية على المخ بعد ما تستقر.",
+         "dose": {"ar": "تحميل 4–6 جم وريد على 20–30 دقيقة وبعدها 1–2 جم/ساعة. خلّيها على جنبها الشمال، أوكسجين، وأشعة مقطعية على المخ بعد ما تستقر.",
                   "en": "4-6 g IV over 20-30 minutes, then 1-2 g/hour. Left lateral position, oxygen, and a CT head once she is stable."},
          "s": ["acog23ecl"]},
-        {"ar": "التشنج كمّل بعد تحميل الماغنيسيوم: كمّل الصيانة، ضيف بنزوديازيبين، واستعد للتنبيب.",
+        {"ar": "التشنج فضل بعد تحميل الماغنيسيوم: كمّل الصيانة، ضيف بنزوديازيبين، واستعد للتنبيب.",
          "en": "The seizure continues after the magnesium loading dose: continue maintenance, add a benzodiazepine, and prepare to intubate.",
          "trig": {"ar": "التشنج مستمر أو رجع بعد التحميل", "en": "the seizure persists or recurs after the loading dose"},
          "dose": {"ar": "لورازيبام 4 مجم وريد على 3–5 دقايق، أو ديازيبام 5–10 مجم وريد ببطء، أو ميدازولام 10 مجم عضل لو مفيش وريد. لو لسه بيتشنج: فوسفينيتوين 20 مجم PE/كجم وريد بمعدل 150 مجم PE/دقيقة، وبعدها ليفيتيراسيتام 60 مجم/كجم وريد (حد أقصى 4.5 جم).",
                   "en": "Lorazepam 4 mg IV over 3-5 minutes, or diazepam 5-10 mg IV slowly, or midazolam 10 mg IM if there is no IV access. If still seizing: fosphenytoin 20 mg PE/kg IV at 150 mg PE/min, then levetiracetam 60 mg/kg IV (maximum 4.5 g)."},
          "s": ["acog23ecl"]},
-        {"ar": "الماغنيسيوم تهدئة ولا لأ؟ لأ. هو مضاد تشنج، والمريضة بتفضل صاحية، وده اللي بيسمح لك تراقب ردود الفعل والوعي. مش بتخدّر مريضة إكلامبسيا عشان تشنجها يوقف: التنبيب والتخدير مكانهم لما التشنج يكمل بعد الماغنيسيوم والبنزوديازيبين، أو لما المجرى الهوائي مش مأمّن. ولو مريضة على ماغنيسيوم داخلة تخدير، قول للتخدير: الماغنيسيوم بيقوّي ويطوّل تأثير مرخيات العضل، والمراقبة بـtrain-of-four.",
+        {"ar": "الماغنيسيوم تهدئة ولا لأ؟ لأ. هو مضاد تشنج، والمريضة بتفضل صاحية، وده اللي بيسمح لك تراقب ردود الفعل والوعي. مش بتخدّر مريضة إكلامبسيا عشان تشنجها يوقف: التنبيب والتخدير مكانهم لما التشنج يكمل بعد الماغنيسيوم والبنزوديازيبين، أو لما المجرى الهوائي مش مأمّن. ولو مريضة على ماغنيسيوم داخلة تخدير، قول لطبيب التخدير: الماغنيسيوم بيقوّي ويطوّل تأثير مرخيات العضل، والمراقبة بـtrain-of-four.",
          "en": "Is magnesium sedation? No. It is an anticonvulsant and the patient stays awake, which is what lets you watch her reflexes and her conscious level. You do not sedate an eclamptic patient to stop the seizure: intubation and anaesthesia are for a seizure that continues after magnesium and a benzodiazepine, or for an airway you cannot protect. And if a patient on magnesium goes for anaesthesia, tell the anaesthetist: magnesium potentiates and prolongs neuromuscular blockade, and the block is monitored with train-of-four.",
          "s": ["mg_lbl"]},
-        {"ar": "الولادة هي العلاج النهائي، بس بعد التثبيت، ومش مستعجلة على حساب الأم.",
-         "en": "Delivery is the definitive treatment, after stabilisation, and never delayed for convenience.",
+        {"ar": "الولادة هي العلاج النهائي، بس بعد ما تثبّت المريضة وضغطها.",
+         "en": "Delivery is the definitive treatment, but only after she has been stabilised.",
          "dose": {"ar": "من غير شدة ومن 37 أسبوع: ولّد. بشدة ومن 34 أسبوع: الولادة هي القرار بعد تثبيت الأم، ومتأجّلهاش عشان الكورتيزون. قبل 34 أسبوع وحالتها وحالة الجنين ثابتة: ممكن تنتظر تحت مراقبة لصيقة. إكلامبسيا: ثبّت الأول (ماغنيسيوم وضغط) وبعدها ولّد، مفيش انتظار لسن حمل معين.",
                   "en": "Without severe features from 37 weeks: deliver. With severe features from 34 weeks: deliver once the mother is stable, and do not delay for steroids. Before 34 weeks with a stable mother and fetus: expectant management under close surveillance may be considered. Eclampsia: stabilise first (magnesium and blood pressure), then deliver, no gestational age is waited for."},
          "s": ["acog22"]},
@@ -259,7 +259,7 @@ PE = {
          "en": "The blood-pressure target is not one number: the ACOG 2023 algorithm sets 130-150/80-100, while NICE aims for 135/85 in pregnancy. The two are not the same, and both are shown as written."},
         {"ar": "الأسبرين: NICE بتحدد 75–150 مجم؛ ACOG بتحدد التوقيت (12–28 أسبوع) وسايبة الجرعة في جدولها. عشان كده الرقم في الشاشة دي هو رقم NICE.",
          "en": "Aspirin: NICE states 75-150 mg; ACOG states the timing (12-28 weeks) and keeps the dose in its own table. So the number on this screen is NICE's."},
-        {"ar": "WHO 2011: الماغنيسيوم موصى به بقوة للوقاية في تسمم الحمل الشديد وللعلاج في الإكلامبسيا، بنظام وريدي أو عضلي كامل، من غير ما تحدد جرعة واحدة في توصيتها.",
+        {"ar": "WHO 2011: الماغنيسيوم موصى به بقوة للوقاية في تسمم الحمل الشديد وللعلاج في الإكلامبسيا، بنظام وريدي أو عضلي كامل، من غير ما تحدد توصيتها جرعة واحدة.",
          "en": "WHO 2011: magnesium is strongly recommended for prevention in severe pre-eclampsia and for treatment of eclampsia, as a full intravenous or intramuscular regimen, without naming a single dose in the recommendation itself."},
     ],
     "srcs": ["acog22", "acog23htn", "acog23ecl", "nice133", "mg_lbl", "who11"],
@@ -278,8 +278,8 @@ SE_SECTIONS = [
                    "treatment worsens the outcome.",
              "s": ["se25"]},
             {"k": {"ar": "تشنجي / غير تشنجي", "en": "Convulsive / non-convulsive"},
-             "ar": "التشنجي هو الشائع. غير التشنجي بيتشخص بالرسم، ومريضه ممكن يبان بس إن «وعيه مش زي "
-                   "ما كان»؛ وغير التشنجي اللي بييجي بعد تشنج سبب مهم للغيبوبة وبيتعامل زي التشنجي.",
+             "ar": "التشنجي هو الشائع. غير التشنجي بيتشخص بالرسم، ومريضه ممكن يبان بس وعيه مش زي "
+                   "ما كان. وغير التشنجي اللي بييجي بعد تشنج سبب مهم للغيبوبة، وبيتعامل زي التشنجي.",
              "en": "Convulsive is the common type. Non-convulsive is diagnosed on the EEG, and its "
                    "patient may only look less alert than usual; non-convulsive SE following convulsive "
                    "SE is an important treatable cause of coma and is treated like convulsive SE.",
@@ -320,8 +320,8 @@ SE_SECTIONS = [
         "h": {"ar": "التحاليل والدور على السبب", "en": "Investigations and the search for the cause"},
         "rows": [
             {"k": {"ar": "سكر", "en": "Glucose"},
-             "ar": "سكر الدم فورًا قبل أي حاجة، نقص السكر أشهر سبب بيتعالج في دقيقة.",
-             "en": "Blood glucose immediately, before anything else, hypoglycaemia is the commonest "
+             "ar": "سكر الدم فورًا قبل أي حاجة، لأن نقص السكر أشهر سبب بيتعالج في دقيقة.",
+             "en": "Blood glucose immediately, before anything else, because hypoglycaemia is the commonest "
                    "cause you can fix in a minute.",
              "s": ["se25"]},
             {"k": {"ar": "دم", "en": "Blood"},
@@ -331,9 +331,9 @@ SE_SECTIONS = [
              "s": ["se25"]},
             {"k": {"ar": "أدوية وسُموم", "en": "Drugs and toxins"},
              "ar": "مستوى مضادات الصرع لو المريض بياخدها، وتحليل سموم في البول لو فيه شك. وما توقفش "
-                   "جرعة عشان بتستنى النتيجة، عدم الالتزام بالدوا سبب شائع للتشنج.",
+                   "جرعة عشان بتستنى النتيجة؛ عدم الالتزام بالدوا سبب شائع للتشنج.",
              "en": "Antiepileptic levels if the patient takes them, and a urine toxicology screen if a "
-                   "toxic cause is suspected. Never withhold a dose while waiting for the level, "
+                   "toxic cause is suspected. Never withhold a dose while waiting for the level; "
                    "non-adherence is a common cause of SE.",
              "s": ["se25"]},
             {"k": {"ar": "مخ", "en": "Brain"},
@@ -345,7 +345,7 @@ SE_SECTIONS = [
              "ar": "تحليل حمل لكل مريضة في سن الإنجاب. ولو حامل: فكّر في إكلامبسيا الأول، الماغنيسيوم "
                    "هو الدوا، مش البنزوديازيبين (صفحة تسمم الحمل).",
              "en": "A pregnancy test in every patient of childbearing age. If she is pregnant, think of "
-                   "eclampsia first, magnesium is the drug, not a benzodiazepine (see the "
+                   "eclampsia first: magnesium is the drug, not a benzodiazepine (see the "
                    "pre-eclampsia page).",
              "s": ["se25", "acog23ecl"]},
         ],
@@ -358,9 +358,9 @@ SE_NEW_STEPS = [
      "dose": {"ar": "أربع حالات: تشنج محتاج تنبيب عشان يوقف · وعي مش كافي لحماية المجرى الهوائي بعد وقف التشنج · تثبيط تنفسي من البنزوديازيبين مش آمن في القسم · اختلال أيضي محتاج مراقبة مش متاحة في القسم.",
               "en": "Four situations: a seizure that needs intubation to stop · a conscious level too low to protect the airway once seizures stop · respiratory depression from the benzodiazepine that cannot be managed safely on the ward · metabolic derangement needing monitoring the ward cannot provide."},
      "s": ["se25"]},
-    {"ar": "لو اتنبّت: تهوية واقية للرئة، ومش هدفها الأكسجين لوحده.",
+    {"ar": "لو اتعمله تنبيب: تهوية واقية للرئة بإعدادات محددة، مش أكسجين لوحده.",
      "en": "If intubated: lung-protective ventilation, and oxygen alone is not the target.",
-     "trig": {"ar": "المريض اتنبّت", "en": "the patient is intubated"},
+     "trig": {"ar": "المريض اتعمله تنبيب", "en": "the patient is intubated"},
      "dose": {"ar": "6–8 مل/كجم من الوزن المثالي، ضغط هضبي أقل من 30 سم ماء، PEEP فوق 5، وPaO2 فوق 8 كيلوباسكال. متوسط الضغط 65 مم زئبق على الأقل، وسكر الدم 8–12 ممول/لتر كهدف عملي.",
               "en": "6-8 mL/kg of ideal body weight, plateau pressure under 30 cmH2O, PEEP above 5, and PaO2 above 8 kPa. Keep mean arterial pressure at 65 mmHg or more, and a pragmatic glucose target of 8-12 mmol/L."},
      "s": ["se25"]},
@@ -379,16 +379,16 @@ SE_NEW_STEPS = [
      "dose": {"ar": "أقل مدة 24 ساعة قبل الفطام. الفطام السريع سبب شائع لرجوع التشنج.",
               "en": "A minimum of 24 hours before tapering. Rapid weaning is a common cause of recurrence."},
      "s": ["se25"]},
-    {"ar": "لسه بيتشنج رغم كل ده (فوق مقاوم): غيّر التخدير، ضيف دوا، وفكّر في السبب المناعي.",
+    {"ar": "لسه بيتشنج رغم كل ده (فوق المقاوم): غيّر التخدير، ضيف دوا، وفكّر في السبب المناعي.",
      "en": "Still seizing despite all of that (super-refractory): change the anaesthetic, add a drug, and think of an immune cause.",
      "trig": {"ar": "مستمر أو رجع رغم تسريب تخدير كافي أكتر من 24 ساعة", "en": "continues or recurs despite an adequate anaesthetic infusion for more than 24 hours"},
-     "dose": {"ar": "تكرار التخدير 48 ساعة بدوا تاني (زي ثيوبنتون)، أو كيتامين وريدي أو مخدر استنشاقي، أو دوا صرع إضافي (لاكوزاميد أو فينوباربيتون)، وخلي الماغنيسيوم 1.0–1.5 ممول/لتر. لو الشك في التهاب مخ مناعي (NORSE أو FIRES): ميثيل بريدنيزولون 1 جم/يوم لـ3 أيام، أو IVIG، أو تبادل بلازما، بالتنسيق مع أعصاب.",
+     "dose": {"ar": "تكرار التخدير 48 ساعة بدوا تاني (زي ثيوبنتون)، أو كيتامين وريدي أو مخدر استنشاقي، أو دوا صرع إضافي (لاكوزاميد أو فينوباربيتون)، وخلي الماغنيسيوم 1.0–1.5 ممول/لتر. ولو فيه شك في التهاب مخ مناعي (NORSE أو FIRES): ميثيل بريدنيزولون 1 جم/يوم لـ3 أيام، أو IVIG، أو تبادل بلازما، بالتنسيق مع أعصاب.",
               "en": "Repeat anaesthesia for 48 hours with a different agent (such as thiopentone), or intravenous ketamine or an inhalational agent, or an additional anticonvulsant (lacosamide or phenobarbitone), and keep magnesium at 1.0-1.5 mmol/L. If an immune encephalitis is suspected (NORSE or FIRES): methylprednisolone 1 g/day for 3 days, IVIG, or plasma exchange, with neurology."},
      "s": ["se25"]},
 ]
 
 SE_EXTRA_OPEN = [
-    {"ar": "فيه مريض فوق مقاوم، والنتيجة مش محسومة: الدليل بيقول العلاج يتكمّل طول ما مفيش دليل على تلف مخي كارثي في الرسم، والشفاء ممكن يحصل بعد أسابيع أو شهور. مفيش مدة محددة يوقف عندها العلاج.",
+    {"ar": "الحالة فوق المقاومة مش محسومة: الدليل بيقول العلاج يتكمّل طول ما مفيش دليل على تلف مخي كارثي في الرسم، والشفاء ممكن يحصل بعد أسابيع أو شهور. مفيش مدة محددة يوقف عندها العلاج.",
      "en": "Super-refractory patients are not a settled case: the guidance says to continue treatment as long as MRI shows no devastating brain injury, and recovery can happen weeks to months later. No fixed duration is given for stopping."},
     {"ar": "الرسم المستمر مش متاح في كل وحدة؛ الدليل نفسه بيعترف بده وبيطلب التشاور مع مركز أعصاب. لو مش موجود عندك، ده مش سبب تأجيل العلاج، بس اعرف إن غير التشنجي ممكن يفوتك.",
      "en": "Continuous EEG is not available everywhere; the guidance itself says so and asks for discussion with a neuroscience centre. Not having it is not a reason to delay treatment, but understand that non-convulsive SE can be missed."},
