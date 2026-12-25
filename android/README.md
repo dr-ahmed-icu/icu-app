@@ -11,3 +11,5 @@ and `localStorage` behave exactly as they do on the web and no network is needed
   CI reads them from the repository secrets; the keystore is never committed.
 
 Version name is the web build id from `version.json`; version code is the commit count.
+
+<!-- rebuilt for build 95f1281fbad4 -->
