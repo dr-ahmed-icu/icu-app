@@ -5032,3 +5032,10 @@ button.cov-drug:active {
     font-weight: 700;
     color: var(--ink-2);
 }
+
+/* the label's own facts: generic name, brand in the label, company, label date */
+.sh-facts{display:flex;flex-direction:column;margin:10px 0 4px;border:1px solid var(--line);border-radius:12px;padding:2px 12px}
+.sh-fact{display:flex;align-items:baseline;justify-content:space-between;gap:12px;padding:8px 0;border-top:1px dashed var(--line-2);text-align:start}
+.sh-fact:first-child{border-top:0}
+.sh-fact-k{font-size:12.5px;color:var(--ink-3);flex:0 0 auto}
+.sh-fact-v{font-weight:600;font-size:13px;text-align:end;word-break:break-word}
