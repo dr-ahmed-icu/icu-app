@@ -5042,3 +5042,10 @@ button.cov-drug:active {
 
 /* signed scores read exactly as written: +4 and -1, not 4+ and 1- in an RTL row */
 .sed-rass-score{direction:ltr;unicode-bidi:isolate;display:inline-block}
+
+/* what product this label is for, said before the dose */
+.pg{display:flex;flex-direction:column;gap:6px;margin:10px 0 2px;padding:10px 12px;border-radius:12px;border:1px solid var(--line);text-align:start}
+.pg-warn{border-color:#c9a227;background:rgba(201,162,39,.08)}
+.pg-hide{border-color:#b3261e;background:rgba(179,38,30,.07)}
+.pg-line{font-size:12.5px;font-weight:600;color:var(--ink)}
+.pg-body{font-size:12.5px;line-height:1.6;color:var(--ink-2)}
