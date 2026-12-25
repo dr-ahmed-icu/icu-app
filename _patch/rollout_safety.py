@@ -2,13 +2,12 @@
 # -*- coding: utf-8 -*-
 """Roll the safety strip out to the drugs where its six conditions matter.
 
-For every target drug this derives each cell mechanically from that drug's own
-FDA label: the sentence that contains the condition's keyword, kept verbatim,
-with the label section it came from. A condition the label does not mention is
-left out entirely — the strip never prints «غير مذكور».
+For every target drug this derives each cell mechanically from that drug's own FDA
+label: the sentence that contains the condition's keyword, kept verbatim, with the
+label section it came from. A condition the label does not mention is left out
+entirely, so the strip never prints «غير مذكور».
 
-Nothing here writes a dose or a threshold: the cells are quotes and the section
-number they came from.
+Nothing here writes a dose or a threshold: a cell is a quote and its section number.
 """
 import hashlib
 import json
@@ -19,10 +18,10 @@ import sys
 ROOT = os.path.normpath(os.path.dirname(os.path.abspath(__file__)) + "/..")
 os.chdir(ROOT)
 DRY = "--dry" in sys.argv
+log = []
 
-# ------------------------------------------------------------------ targets
-# Antibiotics and antifungals/antivirals used in ICU, cardiac drugs,
-# anaesthesia and sedation, analgesics. Only names that exist in data/ survive.
+# Antibiotics and antifungals/antivirals used in ICU, cardiac drugs, anaesthesia and
+# sedation, analgesics. Only names that exist in data/ survive.
 TARGETS = [t.strip() for t in """
 amikacin, amoxicillin clavulanate, amphotericin b, ampicillin, ampicillin sulbactam, azithromycin,
 aztreonam, cefazolin, cefepime, cefiderocol, cefotaxime, ceftaroline, ceftazidime,
@@ -44,21 +43,6 @@ ketorolac, ibuprofen, diclofenac, naproxen, celecoxib, acetaminophen, tramadol, 
 methadone, buprenorphine, meperidine, ketoprofen, meloxicam, piroxicam, indomethacin
 """.replace("\n", " ").split(",") if t.strip()]
 
-# ------------------------------------------------------------------ labels
-def load_labels():
-    out = {}
-    for name in sorted(os.listdir("data")):
-        if not re.match(r"^[A-Z]\.json$", name):
-            continue
-        d = json.load(open(os.path.join("data", name), encoding="utf-8"))
-        for generic, v in d.items():
-            routes = v.get("g") or []
-            out[generic] = routes
-    return out
-
-
-LABELS = load_labels()
-
 SECTION_NO = {
     "indications_and_usage": "1", "dosage_and_administration": "2", "contraindications": "4",
     "warnings": "5", "warnings_and_cautions": "5", "drug_interactions": "7", "pregnancy": "8.1",
@@ -66,31 +50,52 @@ SECTION_NO = {
     "use_in_specific_populations": "8", "labor_and_delivery": "8.2",
     "boxed_warning": "التحذير المحاط بإطار",
 }
+STATUS_OF_SECTION = {"contraindications": "contra", "warnings": "warn",
+                     "warnings_and_cautions": "warn", "boxed_warning": "warn",
+                     "indications_and_usage": "indication", "pregnancy": "section",
+                     "nursing_mothers": "section", "lactation": "section",
+                     "use_in_specific_populations": "section"}
 
-# k: (keyword regex, sections to look in, order, status, derived?)
+# key, keyword, sections in order (None = the broad order), default status, derived?
 CELLS = [
-    ("pregnancy", r"pregnan", ["pregnancy", "use_in_specific_populations", "warnings_and_cautions", "warnings", "boxed_warning"], "section", 0),
+    ("pregnancy", r"pregnan",
+     ["pregnancy", "use_in_specific_populations", "warnings_and_cautions", "warnings", "boxed_warning"],
+     "section", 0),
     ("lactation", r"human milk|breast[- ]?feed|breastfeeding", None, "section", 0),
     ("g6pd", r"glucose-6-phosphate dehydrogenase|\bG6PD\b", None, "contra", 0),
-    ("htn", r"hypertens", ["contraindications", "warnings_and_cautions", "warnings", "boxed_warning"], None, 0),
-    ("dm", r"diabet|hypoglyc|hyperglyc", ["warnings_and_cautions", "warnings", "contraindications", "boxed_warning"], None, 1),
-    ("asthma", r"asthma|bronchospastic|reactive airway|bronchial asthma", ["contraindications", "warnings_and_cautions", "warnings", "boxed_warning"], None, 1),
+    ("htn", r"hypertens", ["contraindications", "warnings_and_cautions", "warnings", "boxed_warning"],
+     None, 0),
+    ("dm", r"diabet|hypoglyc|hyperglyc",
+     ["warnings_and_cautions", "warnings", "contraindications", "boxed_warning"], None, 1),
+    ("asthma", r"asthma|bronchospastic|reactive airway|bronchial asthma",
+     ["contraindications", "warnings_and_cautions", "warnings", "boxed_warning"], None, 1),
 ]
-STATUS_OF_SECTION = {"contraindications": "contra", "warnings": "warn", "warnings_and_cautions": "warn",
-                     "boxed_warning": "warn", "indications_and_usage": "indication",
-                     "pregnancy": "section", "nursing_mothers": "section", "lactation": "section",
-                     "use_in_specific_populations": "section"}
+BROAD = ["contraindications", "warnings_and_cautions", "warnings", "boxed_warning",
+         "drug_interactions", "pregnancy", "nursing_mothers"]
+
+
+def load_labels():
+    out = {}
+    for name in sorted(os.listdir("data")):
+        if not re.match(r"^[A-Z]\.json$", name):
+            continue
+        d = json.load(open(os.path.join("data", name), encoding="utf-8"))
+        for generic, v in d.items():
+            out[generic] = v.get("g") or []
+    return out
+
+
+LABELS = load_labels()
 
 
 def clean(t):
     t = re.sub(r"\[\d+(?:\.\d+)?\]", " ", t)
-    t = re.sub(r"\s+", " ", t).strip()
-    return t
+    return re.sub(r"\s+", " ", t).strip()
 
 
 def sentences(t):
-    """Split on sentence ends and on numbered label headings, so a quote never starts
-    mid-section with someone else's heading glued to it."""
+    """Split on sentence ends and before numbered label headings, so a quote never
+    starts with someone else's heading glued to it."""
     t = re.sub(r"(?<=\S)\s+(?=\d+(?:\.\d+)?\s+[A-Z][a-z])", ". ", t)
     parts = [x for x in re.split(r"(?<=[.;:])\s+", t) if x.strip()]
     out = []
@@ -98,21 +103,18 @@ def sentences(t):
         m = re.match(r"\s*\(?\s*(\d+(?:\.\d+)?)\s*\)?\s+", part)
         if m and len(part) > m.end() + 20:
             out.append(part[m.end():])
-            out.append(part)
-        else:
-            out.append(part)
+        out.append(part)
     return out
 
 
-def pick(section_text, pattern, limit=340, reject=None):
-    """The sentence that contains the keyword, verbatim, trimmed at a word boundary.
+def pick(text, pattern, limit=340, reject=None):
+    """The sentence that contains the keyword, verbatim.
 
-    Two rules keep the quote about the right thing: a fragment that is only a heading
-    is joined to what follows it, and if the keyword sits far into a long fragment the
-    quote starts at the sentence boundary nearest before it, so the row is not led by
-    a different topic.
+    A fragment that is only a heading reads on to the end of the next sentence; a
+    keyword far into a long fragment starts the quote at the nearest boundary before
+    it, so the row is not led by a different topic.
     """
-    whole = clean(section_text)
+    whole = clean(text)
     parts = sentences(whole)
     for i, sent in enumerate(parts):
         m = re.search(pattern, sent, re.I)
@@ -133,11 +135,7 @@ def pick(section_text, pattern, limit=340, reject=None):
         dup = re.match(r"^(.{3,44}?):\s*\1\b", sent)
         if dup:
             sent = sent[dup.end(1) + 1:].lstrip()
-        head_only = re.match(r"^([A-Z][A-Za-z ]{3,40}):\s*(.*)$", sent)
-        if head_only and head_only.group(2).startswith(head_only.group(1)):
-            sent = head_only.group(2)
         if len(sent) < 70:
-            # a heading on its own says too little: keep reading to the end of the next sentence
             at = whole.find(sent)
             if at >= 0:
                 nxt = whole.find(". ", at + len(sent))
@@ -165,11 +163,7 @@ def build_for(generic, routes):
         return None
     cells = []
     for key, pattern, sections, status, derived in CELLS:
-        if sections is None:
-            order = ["contraindications", "warnings_and_cautions", "warnings", "boxed_warning",
-                     "drug_interactions", "pregnancy", "nursing_mothers"]
-        else:
-            order = sections
+        order = sections if sections is not None else BROAD
         hit = None
         for sec in order:
             text = l.get(sec)
@@ -180,24 +174,26 @@ def build_for(generic, routes):
                 hit = (sec, q)
                 break
         if not hit and key == "lactation":
-            # nothing about human milk: try the label's own lactation wording, never an
-            # animal-reproduction sentence, and say nothing if that is all there is.
+            # nothing about human milk: the label's own lactation wording, never an
+            # animal-reproduction sentence, and nothing at all if that is all there is
             for sec in order:
                 text = l.get(sec)
                 if not text:
                     continue
-                for q in [pick(str(text), r"nursing mothers|lactation|excreted in")]:
-                    if q and not re.search(r"\brats?\b|\bmice\b|\banimals?\b|pup|reproduction stud", q, re.I):
-                        hit = (sec, q)
-                        break
-                if hit:
+                q = pick(str(text), r"nursing mothers|lactation|excreted in")
+                if q and not re.search(r"\brats?\b|\bmice\b|\banimals?\b|pup|reproduction stud", q, re.I):
+                    hit = (sec, q)
                     break
+            if hit:
+                pass
         if not hit:
             continue  # the label does not support this cell: leave it out
         sec, q = hit
         no = leading_no(str(l.get(sec))) or SECTION_NO.get(sec, "")
-        cells.append({"k": key, "s": STATUS_OF_SECTION.get(sec, status), "sec": no, "q": q,
-                      **({"der": 1} if derived and sec in ("warnings", "warnings_and_cautions", "boxed_warning") else {})})
+        cell = {"k": key, "s": STATUS_OF_SECTION.get(sec, status), "sec": no, "q": q}
+        if derived and sec in ("warnings", "warnings_and_cautions", "boxed_warning"):
+            cell["der"] = 1
+        cells.append(cell)
     if not cells:
         return None
     eff = str(route.get("effective_time") or "")
@@ -205,7 +201,6 @@ def build_for(generic, routes):
     return {"r": 0, "dt": dt, "c": cells}
 
 
-# ------------------------------------------------------------------ build
 def main():
     payload, hidden, stats = {}, 0, []
     missing = [g for g in TARGETS if g not in LABELS]
@@ -216,23 +211,24 @@ def main():
         if not spec:
             continue
         payload[g] = spec
-        got = {c["k"] for c in spec["c"]}
-        hidden += 6 - len(got)
-        stats.append((g, len(got), 6 - len(got)))
+        got = len(spec["c"])
+        hidden += 6 - got
+        stats.append((g, got, 6 - got))
     print("targets listed: %d, present in data: %d, with a strip: %d" % (
         len(TARGETS), len(TARGETS) - len(missing), len(payload)))
-    print("cells hidden as unsupported: %d" % hidden)
+    print("cells hidden as unsupported: %d of %d" % (hidden, 6 * len(payload)))
     if missing:
         print("not in data (skipped):", ", ".join(missing))
     for g, n, h in stats:
         print("  %-28s %d cells, %d hidden" % (g, n, h))
-    data_js = "var SF_DATA=" + json.dumps(payload, ensure_ascii=False, separators=(",", ":")) + ";"
     if DRY:
         return
+
+    data_js = "var SF_DATA=" + json.dumps(payload, ensure_ascii=False, separators=(",", ":")) + ";"
     idx = open("index.html", encoding="utf-8").read()
     old = re.search(r"app\.([0-9a-f]{12})\.js\?v=", idx).group(1)
     raw = open("app.%s.js" % old, encoding="utf-8").read()
-    # replace the whole SF_DATA assignment
+
     start = raw.index("var SF_DATA=")
     i = raw.index("{", start)
     depth, j = 0, i
@@ -255,30 +251,41 @@ def main():
     new_raw = raw[:start] + data_js + raw[end:]
     assert "var SF_DATA=" in new_raw
 
-    # ---- the strip itself: hide unsupported cells, no six-cell promise, no empty date
+    # ---- the strip itself: no six-cell promise, no empty date, no unsupported row
     old_note = ("ست خانات من نص النشرة نفسها. الرقم جنب كل خانة هو رقم القسم، "
                 "واللي النشرة ما بتتكلمش عنه مكتوب «غير مذكور».")
     new_note = ("خانات من نص النشرة نفسها. الرقم جنب كل خانة هو رقم القسم. "
                 "الخانة اللي النشرة ما بتتكلمش عنها مش موجودة هنا، بدل ما نحطّ فيها رقم من عندنا.")
-    assert new_raw.count(old_note) == 2, "note anchor (dictionary + jsx)"
-    en_old = '"Six cells, all from the label itself. The number beside each cell is its section, and a condition the label never addresses says so rather than being guessed."'
+    en_old = ('"Six cells, all from the label itself. The number beside each cell is its section, '
+              'and a condition the label never addresses says so rather than being guessed."')
     en_new = ('"Cells taken from the label itself. The number beside each cell is its section. '
               'A condition the label never addresses is left out rather than filled in."')
     pair_old = '"%s":%s' % (old_note, en_old)
     pair_new = '"%s":%s' % (new_note, en_new)
-    assert new_raw.count(pair_old) == 1, "dictionary pair anchor"
-    new_raw = new_raw.replace(pair_old, pair_new)
-    assert new_raw.count(old_note) == 1, "jsx note anchor"
-    new_raw = new_raw.replace(old_note, new_note)
-    old_loop = 'for(var i=0;i<data.c.length;i++){\n    var cell=data.c[i];'
-    assert new_raw.count(old_loop) == 1, "cell loop anchor"
-    new_raw = new_raw.replace(old_loop, 'for(var i=0;i<data.c.length;i++){\n    var cell=data.c[i];\n    if(!cell||cell.s==="none")continue;')
-    old_foot = '(0,c.jsx)("b",{dir:"ltr",children:data.dt})'
-    assert new_raw.count(old_foot) == 1, "footer date anchor"
-    new_raw = new_raw.replace(old_foot, 'data.dt?(0,c.jsx)("b",{dir:"ltr",children:data.dt}):null')
-    old_ret = 'return (0,c.jsxs)("section",{className:"sf",children:['
-    assert new_raw.count(old_ret) == 1, "section return anchor"
-    new_raw = new_raw.replace(old_ret, 'if(!rows.length)return null;\n  ' + old_ret)
+    if new_raw.count(pair_old) == 1:
+        new_raw = new_raw.replace(pair_old, pair_new)
+        assert new_raw.count(old_note) == 1, "jsx note anchor"
+        new_raw = new_raw.replace(old_note, new_note)
+    else:
+        log.append("note already carries the new wording")
+
+    def once(before, after, label):
+        nonlocal new_raw
+        if after in new_raw and before not in new_raw:
+            log.append("already patched: " + label)
+            return
+        assert new_raw.count(before) == 1, "anchor: " + label
+        new_raw = new_raw.replace(before, after)
+
+    once('for(var i=0;i<data.c.length;i++){\n    var cell=data.c[i];',
+         'for(var i=0;i<data.c.length;i++){\n    var cell=data.c[i];\n    if(!cell||cell.s==="none")continue;',
+         "skip unsupported cells")
+    once('(0,c.jsx)("b",{dir:"ltr",children:data.dt})',
+         'data.dt?(0,c.jsx)("b",{dir:"ltr",children:data.dt}):null', "empty label date")
+    once('return (0,c.jsxs)("section",{className:"sf",children:[',
+         'if(!rows.length)return null;\n  return (0,c.jsxs)("section",{className:"sf",children:[',
+         "no strip when nothing is supported")
+
     css = open("assets/app.css", encoding="utf-8").read()
     new_id = hashlib.sha256((new_raw + css).encode()).hexdigest()[:12]
     open("app.%s.js" % new_id, "w", encoding="utf-8").write(new_raw)
