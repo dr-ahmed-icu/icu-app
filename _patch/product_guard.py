@@ -43,7 +43,7 @@ NON_SYSTEMIC = ("قطرة عين", "قطرة أذن", "لبوس/رغوة شرج�
 # the label is a different product from the one an ICU doctor means: no dose on screen
 # after the openFDA fetch these are the only ones still without a label that matches
 # what an ICU doctor means; everything else now opens on the right product
-HIDE = {"ethanol", "dextrose"}  # no plain IV dextrose label found: only bulk packages and admixtures
+HIDE = {"ethanol"}  # dextrose was closed by hand: plain D5W and D50W labels, checked in _patch/dextrose_by_hand.py
 
 def classify(route):
     r = (route or "").upper()
