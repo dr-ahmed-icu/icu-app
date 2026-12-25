@@ -5039,3 +5039,6 @@ button.cov-drug:active {
 .sh-fact:first-child{border-top:0}
 .sh-fact-k{font-size:12.5px;color:var(--ink-3);flex:0 0 auto}
 .sh-fact-v{font-weight:600;font-size:13px;text-align:end;word-break:break-word}
+
+/* signed scores read exactly as written: +4 and -1, not 4+ and 1- in an RTL row */
+.sed-rass-score{direction:ltr;unicode-bidi:isolate;display:inline-block}
