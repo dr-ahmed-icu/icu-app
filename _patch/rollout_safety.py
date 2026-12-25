@@ -112,7 +112,8 @@ def pick(section_text, pattern, limit=340, reject=None):
     quote starts at the sentence boundary nearest before it, so the row is not led by
     a different topic.
     """
-    parts = sentences(clean(section_text))
+    whole = clean(section_text)
+    parts = sentences(whole)
     for i, sent in enumerate(parts):
         m = re.search(pattern, sent, re.I)
         if not m:
@@ -135,6 +136,13 @@ def pick(section_text, pattern, limit=340, reject=None):
         head_only = re.match(r"^([A-Z][A-Za-z ]{3,40}):\s*(.*)$", sent)
         if head_only and head_only.group(2).startswith(head_only.group(1)):
             sent = head_only.group(2)
+        if len(sent) < 70:
+            # a heading on its own says too little: keep reading to the end of the next sentence
+            at = whole.find(sent)
+            if at >= 0:
+                nxt = whole.find(". ", at + len(sent))
+                if nxt > 0:
+                    sent = whole[at: nxt + 1]
         if len(sent) > limit:
             head = sent[:limit]
             head = head[: max(head.rfind(", "), head.rfind("; "), head.rfind(" "))]
