@@ -41,8 +41,9 @@ NON_SYSTEMIC = ("قطرة عين", "قطرة أذن", "لبوس/رغوة شرج�
                 "تحت اللسان", "لاصقة جلدية", "دهان/موضعي")
 
 # the label is a different product from the one an ICU doctor means: no dose on screen
-HIDE = {"hydrocortisone", "dextrose", "ethanol", "povidone-iodine", "naloxone",
-        "lidocaine", "diltiazem", "hydromorphone"}
+# after the openFDA fetch these are the only ones still without a label that matches
+# what an ICU doctor means; everything else now opens on the right product
+HIDE = {"ethanol", "dextrose"}  # no plain IV dextrose label found: only bulk packages and admixtures
 
 def classify(route):
     r = (route or "").upper()
@@ -86,9 +87,15 @@ def main():
     raw = io.open("app.%s.js" % old, encoding="utf-8").read()
 
     data_js = "var DRUG_FORM=" + json.dumps(table, ensure_ascii=False, separators=(",", ":")) + ";"
-    anchor = "var SF_DATA="
-    assert raw.count(anchor) == 1
-    raw = raw.replace(anchor, data_js + "\n" + anchor)
+    if "var DRUG_FORM=" in raw:
+        # rebuilding: replace the table in place
+        start = raw.index("var DRUG_FORM=")
+        end = raw.index(";", raw.index("}", raw.index("{", start))) + 1
+        raw = raw[:start] + data_js + raw[end:]
+    else:
+        anchor = "var SF_DATA="
+        assert raw.count(anchor) == 1
+        raw = raw.replace(anchor, data_js + "\n" + anchor)
 
     helpers = '''
 function DF(g){return DRUG_FORM[g]||null;}
@@ -117,23 +124,34 @@ function FormGuard(props){
 '''
     anchor2 = "function SafetyStrip(props){"
     assert raw.count(anchor2) == 1
-    raw = raw.replace(anchor2, helpers + anchor2)
+    if "function FormGuard(props){" not in raw:
+        raw = raw.replace(anchor2, helpers + anchor2)
 
     # the guard sits right above the label facts
     z = "Na?(0,c.jsx)(Zp,"
-    assert raw.count(z) == 1
-    raw = raw.replace(z, '(0,c.jsx)(FormGuard,{g:f.generic}),' + z)
+    if "(0,c.jsx)(FormGuard,{g:f.generic})," + z in raw:
+        pass
+    else:
+        assert raw.count(z) == 1
+        raw = raw.replace(z, '(0,c.jsx)(FormGuard,{g:f.generic}),' + z)
 
     # no dose, no patient answer, no safety strip built from a product that is not this drug
-    d1 = "_!=null&&_.dosage?(0,c.jsxs)(ae,{icon:\"calc\",title:\"الجرعة كاملة\""
-    assert raw.count(d1) == 1, "dose card anchor"
-    raw = raw.replace(d1, "_!=null&&_.dosage&&!HD(f.generic)?(0,c.jsxs)(ae,{icon:\"calc\",title:\"الجرعة كاملة\"")
-    d2 = "p.length?(0,c.jsx)(wg,{patient:"
-    assert raw.count(d2) == 1, "patient card anchor"
-    raw = raw.replace(d2, "p.length&&!HD(f.generic)?(0,c.jsx)(wg,{patient:")
-    d3 = "(0,c.jsx)(SafetyStrip,{g:f.generic,route:d})"
-    assert raw.count(d3) == 1, "safety strip anchor"
-    raw = raw.replace(d3, "HD(f.generic)?null:(0,c.jsx)(SafetyStrip,{g:f.generic,route:d})")
+    state = {"raw": raw}
+
+    def once(before, after, label):
+        r = state["raw"]
+        if after in r and before not in r:
+            print("already patched:", label)
+            return
+        assert r.count(before) == 1, "anchor: " + label
+        state["raw"] = r.replace(before, after)
+
+    once("_!=null&&_.dosage?(0,c.jsxs)(ae,{icon:\"calc\",title:\"الجرعة كاملة\"",
+         "_!=null&&_.dosage&&!HD(f.generic)?(0,c.jsxs)(ae,{icon:\"calc\",title:\"الجرعة كاملة\"", "dose card")
+    once("p.length?(0,c.jsx)(wg,{patient:", "p.length&&!HD(f.generic)?(0,c.jsx)(wg,{patient:", "patient card")
+    once("(0,c.jsx)(SafetyStrip,{g:f.generic,route:d})",
+         "HD(f.generic)?null:(0,c.jsx)(SafetyStrip,{g:f.generic,route:d})", "safety strip")
+    raw = state["raw"]
 
     css = io.open("assets/app.css", encoding="utf-8").read()
     block = """
