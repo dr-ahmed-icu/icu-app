@@ -5221,3 +5221,11 @@ button.cov-drug:active {
   padding:0;border:0;background:transparent;color:inherit}
 .abx-card .abx-sub{display:block;font-size:11px;color:#6b5b57;opacity:.85;margin-top:2px}
 .abx-card .dr-hint{font-size:10.5px;margin:3px 0 0;opacity:.8}
+/* calculators: same row pattern as the home list */
+.sc-wrap .sc-row{display:grid;grid-template-columns:1fr auto;gap:2px 8px;align-items:start;
+  padding:11px 2px;border:0;border-bottom:1px solid var(--line);border-radius:0;background:transparent;box-shadow:none;text-align:start}
+.sc-wrap .sc-row:active{background:var(--surface-3)}
+.sc-wrap .sc-nm{font-size:14.5px;font-weight:600;line-height:1.35}
+.sc-wrap .sc-use{grid-column:1;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;
+  font-size:11px;color:#6b5b57;opacity:.85;line-height:1.5;margin:0}
+.sc-wrap .sc-go{grid-column:2;grid-row:1/span 2;align-self:center;color:#b9a9a3;font-size:16px}
