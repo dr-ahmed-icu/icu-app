@@ -32,6 +32,10 @@ for path in sorted(glob.glob(os.path.join(ROOT, "data", "*.json"))):
     if os.path.basename(path) == "index.json":
         continue
     for name, entry in json.load(open(path, encoding="utf-8")).items():
+        # data/ also holds files that are not drug maps (echo-us.json, iv.json, trade-eg.json);
+        # only a drug entry carries the label groups list
+        if not isinstance(entry, dict) or not isinstance(entry.get("g"), list):
+            continue
         present, dates = set(), []
         for g in entry.get("g", []):
             lab = g.get("l") or {}

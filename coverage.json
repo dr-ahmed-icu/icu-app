@@ -1,8 +1,8 @@
 {
- "drugs": 473,
+ "drugs": 478,
  "labelDates": {
-  "dated": 469,
-  "newest": "2026-12-11",
+  "dated": 468,
+  "newest": "2026-12-19",
   "oldest": "2016-09-08"
  },
  "sections": [
@@ -10,32 +10,40 @@
    "key": "indications_and_usage",
    "ar": "المؤشرات",
    "en": "Indications",
-   "have": 472,
-   "missing": 1,
+   "have": 473,
+   "missing": 5,
    "missingNames": [
-    "nephromed advance"
+    "ethanol",
+    "nephromed advance",
+    "phentolamine",
+    "pyridoxine",
+    "zinc"
    ],
-   "newest": "2026-12-11",
+   "newest": "2026-12-19",
    "oldest": "2016-09-08"
   },
   {
    "key": "dosage_and_administration",
    "ar": "الجرعة",
    "en": "Dosage",
-   "have": 472,
-   "missing": 1,
+   "have": 473,
+   "missing": 5,
    "missingNames": [
-    "nephromed advance"
+    "ethanol",
+    "nephromed advance",
+    "phentolamine",
+    "pyridoxine",
+    "zinc"
    ],
-   "newest": "2026-12-11",
+   "newest": "2026-12-19",
    "oldest": "2016-09-08"
   },
   {
    "key": "dosage_forms_and_strengths",
    "ar": "الأشكال والتركيزات",
    "en": "Dosage forms",
-   "have": 310,
-   "missing": 163,
+   "have": 311,
+   "missing": 167,
    "missingNames": [
     "acetaminophen",
     "acetazolamide",
@@ -78,6 +86,7 @@
     "clonidine",
     "clotrimazole",
     "colistimethate",
+    "colistin",
     "cyanocobalamin",
     "cyclobenzaprine",
     "dantrolene",
@@ -95,8 +104,7 @@
     "enalapril",
     "enalaprilat",
     "erythromycin",
-    "ethacrynic acid",
-    "ethambutol"
+    "ethacrynic acid"
    ],
    "newest": "2026-12-10",
    "oldest": "2016-09-08"
@@ -105,8 +113,8 @@
    "key": "boxed_warning",
    "ar": "التحذير في إطار",
    "en": "Boxed warning",
-   "have": 173,
-   "missing": 300,
+   "have": 174,
+   "missing": 304,
    "missingNames": [
     "acetaminophen",
     "acetazolamide",
@@ -176,8 +184,8 @@
    "key": "contraindications",
    "ar": "موانع الاستخدام",
    "en": "Contraindications",
-   "have": 460,
-   "missing": 13,
+   "have": 463,
+   "missing": 15,
    "missingNames": [
     "acetaminophen",
     "activated charcoal",
@@ -189,19 +197,21 @@
     "loratadine",
     "miconazole",
     "nephromed advance",
+    "phentolamine",
     "polyethylene glycol",
+    "pyridoxine",
     "tioconazole",
     "zinc"
    ],
-   "newest": "2026-12-10",
+   "newest": "2026-12-19",
    "oldest": "2016-09-08"
   },
   {
    "key": "warnings_and_cautions",
    "ar": "التحذيرات",
    "en": "Warnings",
-   "have": 308,
-   "missing": 165,
+   "have": 311,
+   "missing": 167,
    "missingNames": [
     "acetaminophen",
     "acetazolamide",
@@ -271,8 +281,8 @@
    "key": "drug_interactions",
    "ar": "التداخلات",
    "en": "Drug interactions",
-   "have": 396,
-   "missing": 77,
+   "have": 400,
+   "missing": 78,
    "missingNames": [
     "acetaminophen",
     "activated charcoal",
@@ -295,7 +305,6 @@
     "clobetasol propionate",
     "cyanocobalamin",
     "cyclobenzaprine",
-    "dextrose",
     "digoxin immune fab",
     "dobutamine",
     "dofetilide",
@@ -321,19 +330,20 @@
     "metolazone",
     "miconazole",
     "milrinone",
-    "naloxone",
     "nephromed advance",
     "nifedipine",
     "oxytocin",
     "penicillamine",
     "penicillin v",
     "pentoxifylline",
+    "phentolamine",
     "physostigmine",
     "plazomicin",
     "polyethylene glycol",
     "polymyxin b",
     "povidone-iodine",
-    "prednisolone"
+    "prednisolone",
+    "prednisone"
    ],
    "newest": "2026-12-10",
    "oldest": "2018-02-01"
@@ -342,8 +352,8 @@
    "key": "overdosage",
    "ar": "الجرعة الزائدة",
    "en": "Overdosage",
-   "have": 434,
-   "missing": 39,
+   "have": 437,
+   "missing": 41,
    "missingNames": [
     "acetaminophen",
     "activated charcoal",
@@ -369,16 +379,18 @@
     "loratadine",
     "metolazone",
     "miconazole",
-    "naloxone",
     "nephromed advance",
     "ofloxacin",
     "penicillamine",
     "penicillin v",
+    "phentolamine",
     "polyethylene glycol",
     "polymyxin b",
     "povidone-iodine",
     "prednisone",
     "prothrombin complex concentrate",
+    "pyridoxine",
+    "silver sulfadiazine",
     "smofkabiven",
     "sodium zirconium cyclosilicate",
     "tenecteplase",
@@ -392,8 +404,8 @@
    "key": "use_in_specific_populations",
    "ar": "فئات معينة",
    "en": "Specific populations",
-   "have": 302,
-   "missing": 171,
+   "have": 301,
+   "missing": 177,
    "missingNames": [
     "acetaminophen",
     "acetazolamide",
@@ -438,6 +450,7 @@
     "clonidine",
     "clotrimazole",
     "colistimethate",
+    "colistin",
     "cyanocobalamin",
     "cyclobenzaprine",
     "dantrolene",
@@ -453,8 +466,7 @@
     "domperidone",
     "doxycycline",
     "droperidol",
-    "enalapril",
-    "enalaprilat"
+    "enalapril"
    ],
    "newest": "2026-12-10",
    "oldest": "2016-09-08"
@@ -463,8 +475,8 @@
    "key": "pregnancy",
    "ar": "الحمل",
    "en": "Pregnancy",
-   "have": 408,
-   "missing": 65,
+   "have": 411,
+   "missing": 67,
    "missingNames": [
     "acetaminophen",
     "activated charcoal",
@@ -512,6 +524,7 @@
     "oxytocin",
     "penicillin v",
     "pentoxifylline",
+    "phentolamine",
     "polyethylene glycol",
     "polymyxin b",
     "prednisone",
@@ -521,21 +534,20 @@
     "propylthiouracil",
     "protamine",
     "prothrombin complex concentrate",
+    "pyridoxine",
     "sertraline",
     "smofkabiven",
-    "sodium phosphate",
-    "sugammadex",
-    "thiamine"
+    "sodium phosphate"
    ],
-   "newest": "2026-12-10",
+   "newest": "2026-12-19",
    "oldest": "2016-09-08"
   },
   {
    "key": "storage_and_handling",
    "ar": "التخزين",
    "en": "Storage and handling",
-   "have": 156,
-   "missing": 317,
+   "have": 164,
+   "missing": 314,
    "missingNames": [
     "acetazolamide",
     "adenosine",
@@ -595,18 +607,18 @@
     "chlorthalidone",
     "cidofovir",
     "cilostazol",
-    "ciprofloxacin",
-    "cisatracurium"
+    "cisatracurium",
+    "citalopram"
    ],
-   "newest": "2026-12-11",
+   "newest": "2026-12-19",
    "oldest": "2018-02-01"
   },
   {
    "key": "description",
    "ar": "وصف الدوا",
    "en": "Description",
-   "have": 455,
-   "missing": 18,
+   "have": 458,
+   "missing": 20,
    "missingNames": [
     "acetaminophen",
     "activated charcoal",
@@ -622,14 +634,16 @@
     "miconazole",
     "nephromed advance",
     "pancuronium",
+    "phentolamine",
     "polyethylene glycol",
+    "pyridoxine",
     "smofkabiven",
     "tioconazole",
     "zinc"
    ],
-   "newest": "2026-12-10",
+   "newest": "2026-12-19",
    "oldest": "2016-09-08"
   }
  ],
- "computedFrom": "data/*.json (473 drug entries, 23 files)"
+ "computedFrom": "data/*.json (478 drug entries, 27 files)"
 }
