@@ -2258,6 +2258,1029 @@
      "url": "https://pharonline.com/dawa/ampicillin-12741"
     }
    ]
+  },
+  "fluconazole": {
+   "names": [
+    {
+     "ar": "فلوكورال",
+     "en": "Fluconazole",
+     "strength": "150 مجم",
+     "form": "كبسولات جيلاتينية صلبة",
+     "maker": "فارو فارما",
+     "url": "https://pharonline.com/dawa/fluconazole-11766"
+    },
+    {
+     "ar": "فلوكونازول - دي جي بي",
+     "en": "Fluconazole - DGP",
+     "strength": "2 مجم/مل",
+     "form": "محلول للتسريب الوريدي",
+     "maker": "دلتا جراند فارما للصناعات الدوائية",
+     "url": "https://pharonline.com/dawa/fluconazole-dgp-4152"
+    },
+    {
+     "ar": "فلوكونازول-صني فارما",
+     "en": "Fluconazole-Sunny Phrmaceutical",
+     "strength": "2 مجم/مل",
+     "form": "محلول للتسريب الوريدي",
+     "maker": "شركة ساني للأدوية - مصر",
+     "url": "https://pharonline.com/dawa/fluconazole-sunny-phrmaceutical-11671"
+    },
+    {
+     "ar": "فلوكونازول-إي دي فارما",
+     "en": "Fluconazole-ED Pharma",
+     "strength": "150 مجم",
+     "form": "كبسولات جيلاتينية صلبة",
+     "maker": "الشركة المصرية الهولندية للصناعات الدوائية",
+     "url": "https://pharonline.com/dawa/fluconazole-ed-pharma-785"
+    },
+    {
+     "ar": "نافي لوكا",
+     "en": "Naviluca 150mg",
+     "strength": "150 مجم",
+     "form": "كبسولات جيلاتينية صلبة",
+     "maker": "روتابيوجين للاستثمارات الدوائية والكيماويات",
+     "url": "https://pharonline.com/dawa/naviluca-150mg-4744"
+    },
+    {
+     "ar": "فلوكازول",
+     "en": "FLOCAZOLE",
+     "strength": "150 مجم",
+     "form": "كبسولة",
+     "maker": "سبيماكو - مصر",
+     "url": "https://pharonline.com/dawa/flocazole-9424"
+    },
+    {
+     "ar": "فنجى كلير",
+     "en": "FUNGICLEAR",
+     "strength": "200 مجم",
+     "form": "كبسولات جيلاتينية صلبة",
+     "maker": "هيرو فارم للصناعات الدوائية",
+     "url": "https://pharonline.com/dawa/fungiclear-6852"
+    },
+    {
+     "ar": "ألكانازول 150 مجم",
+     "en": "Alkanazole 150 mg",
+     "strength": "150 مجم",
+     "form": "كبسولات جيلاتينية صلبة",
+     "maker": "المكتب الدولي للتجارة",
+     "url": "https://pharonline.com/dawa/alkanazole-150-mg-11080"
+    },
+    {
+     "ar": "فانجيكان 150 مجم",
+     "en": "Fungican 150mg",
+     "strength": "150 مجم",
+     "form": "كبسولات جيلاتينية صلبة",
+     "maker": "شركة آمون للأدوية",
+     "url": "https://pharonline.com/dawa/fungican-150mg-10647"
+    },
+    {
+     "ar": "فلوكورال",
+     "en": "FLUCORAL",
+     "strength": "150 مجم",
+     "form": "كبسولات جيلاتينية صلبة",
+     "maker": "شركة سيديكو للأدوية",
+     "url": "https://pharonline.com/dawa/flucoral-12399"
+    }
+   ]
+  },
+  "amphotericin b": {
+   "names": [
+    {
+     "ar": "أمبيسوم",
+     "en": "AmBisome",
+     "strength": "50 مجم",
+     "form": "مسحوق لمركز لـ مبعثر لـ وريدي تسريب",
+     "maker": "رامكو للاستيراد والتصدير والوكالات التجارية",
+     "url": "https://pharonline.com/dawa/ambisome-11329"
+    },
+    {
+     "ar": "فوتيريسين بي",
+     "en": "Photericin B",
+     "strength": "50 مجم/15 مل",
+     "form": "Freeze Dried مسحوق لـ محلول للتسريب الوريدي",
+     "maker": "ستار إنترناشيونال",
+     "url": "https://pharonline.com/dawa/photericin-b-9549"
+    }
+   ]
+  },
+  "caspofungin": {
+   "names": [
+    {
+     "ar": "كاسبوفنجين ساندوز 70 مجم",
+     "en": "Caspofungin Sandoz 70 mg",
+     "strength": "70 مجم",
+     "form": "مسحوق لمركز لـ محلول للتسريب / حقن",
+     "maker": "ساندوز مصر فارما",
+     "url": "https://pharonline.com/dawa/caspofungin-sandoz-70-mg-3432"
+    },
+    {
+     "ar": "كاسبوفنجين ساندوز 50 ملجم",
+     "en": "Caspofungin Sandoz 50 mg",
+     "strength": "50 مجم",
+     "form": "مسحوق لمركز لـ محلول للتسريب / حقن",
+     "maker": "ساندوز مصر فارما",
+     "url": "https://pharonline.com/dawa/caspofungin-sandoz-50-mg-3433"
+    },
+    {
+     "ar": "كاسبوغيناز 50 ملجم",
+     "en": "Caspoginase 50mg",
+     "strength": "50 مجم",
+     "form": "مسحوق مجفف بالتجميد لـ مركز لمحلول لـ بطيء وريدي تسريب",
+     "maker": "فارماتريت للصناعات الدوائية",
+     "url": "https://pharonline.com/dawa/caspoginase-50mg-3614"
+    },
+    {
+     "ar": "كانكيداس 70 مجم",
+     "en": "Cancidas 70 mg",
+     "strength": "70 مجم",
+     "form": "مسحوق لمركز لـ محلول للتسريب",
+     "maker": "MERCK SHARP and DOHME SCIENTIFIC OFFICE",
+     "url": "https://pharonline.com/dawa/cancidas-70-mg-7452"
+    },
+    {
+     "ar": "كاسبوفيتاي",
+     "en": "Caspovitae",
+     "strength": "50 مجم",
+     "form": "مسحوق لمركز لـ محلول لـ وريديتسريب",
+     "maker": "Pharma Solutions Egypt LLC",
+     "url": "https://pharonline.com/dawa/caspovitae-1668"
+    },
+    {
+     "ar": "كانكيداس 50 مجم",
+     "en": "Cancidas 50 mg",
+     "strength": "50 مجم",
+     "form": "مسحوق لمركز لـ محلول للتسريب",
+     "maker": "MERCK SHARP and DOHME SCIENTIFIC OFFICE",
+     "url": "https://pharonline.com/dawa/cancidas-50-mg-7451"
+    }
+   ]
+  },
+  "micafungin": {
+   "names": [
+    {
+     "ar": "زانديفونج 100 مجم",
+     "en": "Xandofunge 100 mg",
+     "strength": "100 مجم",
+     "form": "مسحوق مجفف بالتجميد لـ محلول للتسريب الوريدي",
+     "maker": "شركة الأنصار للتسويق",
+     "url": "https://pharonline.com/dawa/xandofunge-100-mg-1824"
+    },
+    {
+     "ar": "زانـدوفنج 50 ملجم",
+     "en": "Xandofunge 50 mg",
+     "strength": "50 مجم",
+     "form": "مسحوق مجفف بالتجميد لـ محلول للتسريب الوريدي",
+     "maker": "شركة الأنصار للتسويق",
+     "url": "https://pharonline.com/dawa/xandofunge-50-mg-1823"
+    },
+    {
+     "ar": "مايكامين",
+     "en": "Mycamine",
+     "strength": "50 مجم",
+     "form": "مسحوق لـ محلول للتسريب الوريدي",
+     "maker": "ساندوز مصر فارما",
+     "url": "https://pharonline.com/dawa/mycamine-8456"
+    }
+   ]
+  },
+  "voriconazole": {
+   "names": [
+    {
+     "ar": "فوريكونازول أكورد 200 مجم",
+     "en": "Voriconazole Accord 200 mg",
+     "strength": "200 مجم",
+     "form": "أقراص مغلفة بفيلم",
+     "maker": "Pharma Solutions Egypt LLC",
+     "url": "https://pharonline.com/dawa/voriconazole-accord-200-mg-3036"
+    },
+    {
+     "ar": "فوريكونازول-راميدا",
+     "en": "Voriconazole-Rameda",
+     "strength": "200 مجم",
+     "form": "مسحوق مجفف بالتجميد لـ إعادة الحل لـ وريدي تسريب",
+     "maker": "راميدا",
+     "url": "https://pharonline.com/dawa/voriconazole-rameda-1856"
+    },
+    {
+     "ar": "فوريكونازول أكورد 50 ملجم",
+     "en": "Voriconazole Accord 50 mg",
+     "strength": "50 مجم",
+     "form": "أقراص مغلفة بفيلم",
+     "maker": "Pharma Solutions Egypt LLC",
+     "url": "https://pharonline.com/dawa/voriconazole-accord-50-mg-3037"
+    },
+    {
+     "ar": "فانجيليمت",
+     "en": "fungilimit",
+     "strength": "200 مجم",
+     "form": "أقراص مغلفة بفيلم",
+     "maker": "بيو ميد للصناعات الدوائية",
+     "url": "https://pharonline.com/dawa/fungilimit-6400"
+    },
+    {
+     "ar": "فوريكوفانجال",
+     "en": "VORICOFUNGAL",
+     "strength": "200 مجم",
+     "form": "أقراص مغلفة بفيلم",
+     "maker": "الشركة الأوروبية المصرية للصناعات الدوائية",
+     "url": "https://pharonline.com/dawa/voricofungal-6884"
+    },
+    {
+     "ar": "أزولاكون 200 مجم",
+     "en": "Azolacone 200mg vial",
+     "strength": "200 مجم",
+     "form": "مسحوق مجفف بالتجميد لـ محلول للتسريب الوريدي",
+     "maker": "سيجما للصناعات الدوائية",
+     "url": "https://pharonline.com/dawa/azolacone-200mg-vial-6045"
+    },
+    {
+     "ar": "في فند",
+     "en": "Vfend",
+     "strength": "200 مجم",
+     "form": "مسحوق لـ محلول للتسريب الوريدي",
+     "maker": "فايزر بيوبارما مصر",
+     "url": "https://pharonline.com/dawa/vfend-9294"
+    },
+    {
+     "ar": "ففيند",
+     "en": "Vfend 200mg",
+     "strength": "200 مجم",
+     "form": "أقراص مغلفة بفيلم",
+     "maker": "فايزر بيوبارما مصر",
+     "url": "https://pharonline.com/dawa/vfend-200mg-9286"
+    },
+    {
+     "ar": "كونازوجلوب 200 مجم",
+     "en": "Conazoglob 200 mg",
+     "strength": "200 مجم",
+     "form": "أقراص مغلفة بفيلم",
+     "maker": "جلوبال فارما",
+     "url": "https://pharonline.com/dawa/conazoglob-200-mg-5818"
+    },
+    {
+     "ar": "إرجوكونازول 200 مجم",
+     "en": "Ergoconazol 200 mg",
+     "strength": "200 مجم",
+     "form": "أقراص مغلفة بفيلم",
+     "maker": "بيوكابيتال للصناعات الدوائية والكيميائية",
+     "url": "https://pharonline.com/dawa/ergoconazol-200-mg-6969"
+    }
+   ]
+  },
+  "posaconazole": {
+   "names": [
+    {
+     "ar": "بوساكونازول - دي جي كو",
+     "en": "Posaconazole - D G CO",
+     "strength": "100 مجم",
+     "form": "أقراص متأخرة الإطلاق",
+     "maker": "شركة دايموند جروب للصناعات الدوائية",
+     "url": "https://pharonline.com/dawa/posaconazole-d-g-co-801"
+    },
+    {
+     "ar": "بورجافيل",
+     "en": "Borgafil",
+     "strength": "200 مجم/5 مل",
+     "form": "معلق فموي",
+     "maker": "شركة برج للصناعات الدوائية",
+     "url": "https://pharonline.com/dawa/borgafil-2403"
+    },
+    {
+     "ar": "نوكساڤيل",
+     "en": "Noxafil",
+     "strength": "40 مجم/مل",
+     "form": "معلق فموي",
+     "maker": "MERCK SHARP and DOHME SCIENTIFIC OFFICE",
+     "url": "https://pharonline.com/dawa/noxafil-6731"
+    },
+    {
+     "ar": "بوساكونيكس",
+     "en": "Posaconex",
+     "strength": "300 مجم/16.7 مل",
+     "form": "محلول لـ بطيء وريدي تسريب",
+     "maker": "جلوبال فارما",
+     "url": "https://pharonline.com/dawa/posaconex-3593"
+    }
+   ]
+  },
+  "itraconazole": {
+   "names": [
+    {
+     "ar": "إترانوكس",
+     "en": "ITRANOX",
+     "strength": "100 مجم",
+     "form": "كبسولات جيلاتينية صلبة",
+     "maker": "شركة أدوية",
+     "url": "https://pharonline.com/dawa/itranox-10888"
+    },
+    {
+     "ar": "إيترايبيكس",
+     "en": "Itrapex",
+     "strength": "100 مجم",
+     "form": "كبسولات جيلاتينية صلبة تحتوي على حبيبات",
+     "maker": "أبيكس فارما",
+     "url": "https://pharonline.com/dawa/itrapex-10954"
+    },
+    {
+     "ar": "إيتراكون",
+     "en": "ITRACON",
+     "strength": "100 مجم",
+     "form": "كبسولة",
+     "maker": "جلوبال نابي للأدوية",
+     "url": "https://pharonline.com/dawa/itracon-9910"
+    },
+    {
+     "ar": "إيترافانجيكس 100 مجم",
+     "en": "ITRAFUNGEX 100 mg",
+     "strength": "100 مجم",
+     "form": "كبسولات جيلاتينية صلبة",
+     "maker": "يوتوبيا فارما",
+     "url": "https://pharonline.com/dawa/itrafungex-100-mg-8393"
+    },
+    {
+     "ar": "فنجيترازول",
+     "en": "Fungitranazole",
+     "strength": "100 مجم",
+     "form": "كبسولات جيلاتينية صلبة تحتوي على حبيبات",
+     "maker": "دي بي كي للصناعات الدوائية",
+     "url": "https://pharonline.com/dawa/fungitranazole-8025"
+    },
+    {
+     "ar": "تيرابيتات",
+     "en": "Terabitat",
+     "strength": "100 مجم",
+     "form": "كبسولات جيلاتينية صلبة تحتوي على حبيبات",
+     "maker": "بيو ميد للصناعات الدوائية",
+     "url": "https://pharonline.com/dawa/terabitat-5814"
+    },
+    {
+     "ar": "إترازول",
+     "en": "Itrazole-pharaonia pharmaceuticals (pharo pharma)",
+     "strength": "100 مجم",
+     "form": "كبسولات جيلاتينية صلبة تحتوي على حبيبات",
+     "maker": "فارو فارما",
+     "url": "https://pharonline.com/dawa/itrazole-pharaonia-pharmaceuticals-pharo-pharma-11753"
+    },
+    {
+     "ar": "إيتراكورال",
+     "en": "Itracorale",
+     "strength": "1",
+     "form": "معقم Eye / Ear معلق drops",
+     "maker": "كاردينال فارما",
+     "url": "https://pharonline.com/dawa/itracorale-523"
+    }
+   ]
+  },
+  "anidulafungin": {
+   "names": [
+    {
+     "ar": "إيكالتا",
+     "en": "Ecalta",
+     "strength": "100 مجم",
+     "form": "مسحوق لمركز لـ محلول لـ وريديتسريب",
+     "maker": "فايزر بيوبارما مصر",
+     "url": "https://pharonline.com/dawa/ecalta-6129"
+    },
+    {
+     "ar": "دالافنجيل 100 مجم",
+     "en": "Dalafungil 100 mg",
+     "strength": "100 مجم",
+     "form": "مسحوق لإعادة الحل لـ وريدي تسريب",
+     "maker": "إيفا فارما",
+     "url": "https://pharonline.com/dawa/dalafungil-100-mg-1237"
+    }
+   ]
+  },
+  "isavuconazole": {
+   "names": [
+    {
+     "ar": "كريسمبا",
+     "en": "Cresemba®",
+     "strength": "100 مجم",
+     "form": "كبسولة صلبة",
+     "maker": "شركة حكمة للاستيراد",
+     "url": "https://pharonline.com/dawa/cresemba-r-1788"
+    },
+    {
+     "ar": "كريسمبا 200 مجم",
+     "en": "Cresemba 200 mg ®",
+     "strength": "200 مجم",
+     "form": "مسحوق لمركز لـ محلول لـ وريديتسريب",
+     "maker": "شركة حكمة للاستيراد",
+     "url": "https://pharonline.com/dawa/cresemba-200-mg-r-1787"
+    },
+    {
+     "ar": "Isavuglost 200 mg",
+     "en": "Isavuglost 200 mg",
+     "strength": "200 مجم",
+     "form": "كبسولات جيلاتينية صلبة",
+     "maker": "جلوري ميديكال",
+     "url": "https://pharonline.com/dawa/isavuglost-200-mg-2347"
+    },
+    {
+     "ar": "Isavuglost 100 mg",
+     "en": "Isavuglost 100 mg",
+     "strength": "100 مجم",
+     "form": "كبسولات جيلاتينية صلبة",
+     "maker": "جلوري ميديكال",
+     "url": "https://pharonline.com/dawa/isavuglost-100-mg-2348"
+    }
+   ]
+  },
+  "ketoconazole": {
+   "names": [
+    {
+     "ar": "كونازول",
+     "en": "KONAZOLE",
+     "strength": "2 جم / 100 جم",
+     "form": "كريم موضعي",
+     "maker": "ألفاكير للأدوية",
+     "url": "https://pharonline.com/dawa/konazole-10809"
+    },
+    {
+     "ar": "زاكان",
+     "en": "ZAKAN",
+     "strength": "2 جم / 100 جم",
+     "form": "Shampoo",
+     "maker": "سيجما للصناعات الدوائية",
+     "url": "https://pharonline.com/dawa/zakan-12545"
+    },
+    {
+     "ar": "كيراكوز",
+     "en": "Keracoz",
+     "strength": "2%",
+     "form": "كريم موضعي",
+     "maker": "أبيكس فارما",
+     "url": "https://pharonline.com/dawa/keracoz-13503"
+    },
+    {
+     "ar": "نيزابكس",
+     "en": "Nizapex",
+     "strength": "20 مجم",
+     "form": "موضعي Shampoo",
+     "maker": "أبيكس فارما",
+     "url": "https://pharonline.com/dawa/nizapex-10993"
+    },
+    {
+     "ar": "نيزورال",
+     "en": "NIZORAL",
+     "strength": "20 مجم",
+     "form": "Shampoo",
+     "maker": "شركة مينافارم للصناعات الدوائية والكيماوية",
+     "url": "https://pharonline.com/dawa/nizoral-11532"
+    },
+    {
+     "ar": "كيتوكوفكت",
+     "en": "Ketocoffect",
+     "strength": "20 مجم",
+     "form": "موضعي Shampoo",
+     "maker": "فيرست إنترناشيونال فارما",
+     "url": "https://pharonline.com/dawa/ketocoffect-2201"
+    },
+    {
+     "ar": "ويلوفانج 2%",
+     "en": "WELLOFUNG 2%",
+     "strength": "2 جم / 100 جم",
+     "form": "كريم موضعي",
+     "maker": "هيلث ويل إيجيبت",
+     "url": "https://pharonline.com/dawa/wellofung-2-7831"
+    },
+    {
+     "ar": "نيزوديرم",
+     "en": "NIZODERM 2%",
+     "strength": "2",
+     "form": "كريم موضعي",
+     "maker": "يونيفارما",
+     "url": "https://pharonline.com/dawa/nizoderm-2-10117"
+    }
+   ]
+  },
+  "acyclovir": {
+   "names": [
+    {
+     "ar": "أسيكلوفير كريم",
+     "en": "Acyclovir 5 %",
+     "strength": "5 جم / 100 جم",
+     "form": "كريم موضعي",
+     "maker": "شركة مصر للأدوية",
+     "url": "https://pharonline.com/dawa/acyclovir-5-11507"
+    },
+    {
+     "ar": "أسيكلوفير 800 ستادا",
+     "en": "Acyclovir 800 STADA",
+     "strength": "800 مجم",
+     "form": "أقراص",
+     "maker": "جلوبال نابي للأدوية",
+     "url": "https://pharonline.com/dawa/acyclovir-800-stada-12402"
+    },
+    {
+     "ar": "أسيكلوفير 400",
+     "en": "Acyclovir 400 STADA",
+     "strength": "400 مجم",
+     "form": "أقراص",
+     "maker": "جلوبال نابي للأدوية",
+     "url": "https://pharonline.com/dawa/acyclovir-400-stada-12403"
+    },
+    {
+     "ar": "أسيكلوفير",
+     "en": "ACYCLOVIR",
+     "strength": "3",
+     "form": "مرهم عين",
+     "maker": "شركة مصر للأدوية",
+     "url": "https://pharonline.com/dawa/acyclovir-11521"
+    },
+    {
+     "ar": "لوفير 800 مجم",
+     "en": "Lovir 800 mg",
+     "strength": "800 مجم",
+     "form": "قرص قابل للتفريق",
+     "maker": "صن فارما إيجيبت ليميتد",
+     "url": "https://pharonline.com/dawa/lovir-800-mg-3451"
+    },
+    {
+     "ar": "لوفير",
+     "en": "LOVIR 400 mg",
+     "strength": "400 مجم",
+     "form": "قرص قابل للتفريق",
+     "maker": "صن فارما إيجيبت ليميتد",
+     "url": "https://pharonline.com/dawa/lovir-400-mg-10819"
+    },
+    {
+     "ar": "بورجافيراكس",
+     "en": "Borgavirax",
+     "strength": "200 مجم/5 مل",
+     "form": "معلق فموي",
+     "maker": "شركة برج للصناعات الدوائية",
+     "url": "https://pharonline.com/dawa/borgavirax-6125"
+    },
+    {
+     "ar": "أسي فيراكس 800 مجم",
+     "en": "Acivirax 800 mg",
+     "strength": "800 مجم",
+     "form": "أقراص",
+     "maker": "ماش للصناعات الدوائية ومستحضرات التجميل",
+     "url": "https://pharonline.com/dawa/acivirax-800-mg-8831"
+    },
+    {
+     "ar": "فيروستات ٢٠٠ مجم",
+     "en": "Virustat 200 mg",
+     "strength": "200 مجم",
+     "form": "أقراص",
+     "maker": "فارو فارما",
+     "url": "https://pharonline.com/dawa/virustat-200-mg-7946"
+    },
+    {
+     "ar": "فيروسات 400 ملغ",
+     "en": "VIRUSTAT 400mg",
+     "strength": "400 مجم",
+     "form": "أقراص",
+     "maker": "فارو فارما",
+     "url": "https://pharonline.com/dawa/virustat-400mg-7947"
+    }
+   ]
+  },
+  "valacyclovir": {
+   "names": [
+    {
+     "ar": "فالتريكس",
+     "en": "Valtrex",
+     "strength": "500 مجم",
+     "form": "أقراص مغلفة بفيلم",
+     "maker": "جلاكسو سميث كلاين - مصر",
+     "url": "https://pharonline.com/dawa/valtrex-10435"
+    },
+    {
+     "ar": "فلافوتال",
+     "en": "valafutal",
+     "strength": "500 مجم",
+     "form": "أقراص مغلفة بفيلم",
+     "maker": "شركة المستقبل للصناعات الدوائية - مصر",
+     "url": "https://pharonline.com/dawa/valafutal-6321"
+    },
+    {
+     "ar": "فاليزرنيكس 500",
+     "en": "VALYSERNEX 500",
+     "strength": "500 مجم",
+     "form": "أقراص كبسولية مغلفة بفيلم",
+     "maker": "إيفا فارما",
+     "url": "https://pharonline.com/dawa/valysernex-500-7910"
+    },
+    {
+     "ar": "فيراهيربس 1000 مجم",
+     "en": "Viraherpes 1000mg",
+     "strength": "1000 مجم",
+     "form": "أقراص مغلفة بفيلم",
+     "maker": "سيجما للصناعات الدوائية",
+     "url": "https://pharonline.com/dawa/viraherpes-1000mg-4797"
+    },
+    {
+     "ar": "فيراهيربس 500 مجم",
+     "en": "Viraherpes 500 mg",
+     "strength": "500 مجم",
+     "form": "أقراص مغلفة بفيلم",
+     "maker": "سيجما للصناعات الدوائية",
+     "url": "https://pharonline.com/dawa/viraherpes-500-mg-4796"
+    },
+    {
+     "ar": "فاليسيرنيكس 1000",
+     "en": "VALYSERNEX 1000",
+     "strength": "1000 مجم",
+     "form": "أقراص كبسولية مغلفة بفيلم",
+     "maker": "إيفا فارما",
+     "url": "https://pharonline.com/dawa/valysernex-1000-7911"
+    }
+   ]
+  },
+  "ganciclovir": {
+   "names": [
+    {
+     "ar": "سايميفين",
+     "en": "Cymevene",
+     "strength": "500 مجم",
+     "form": "مسحوق مجفف بالتجميد لـ محلول للتسريب الوريدي",
+     "maker": "Onco pharm Egypt LLC",
+     "url": "https://pharonline.com/dawa/cymevene-11462"
+    },
+    {
+     "ar": "جانلوفيرين",
+     "en": "Ganlovirin",
+     "strength": "1.5 مجم",
+     "form": "Eye Gel",
+     "maker": "إيفا فارما",
+     "url": "https://pharonline.com/dawa/ganlovirin-3055"
+    },
+    {
+     "ar": "جانفير",
+     "en": "Ganvir",
+     "strength": "1.5 مجم",
+     "form": "معقم عيني جل",
+     "maker": "شركة أوركيديا للصناعات الدوائية - مصر",
+     "url": "https://pharonline.com/dawa/ganvir-6184"
+    }
+   ]
+  },
+  "valganciclovir": {
+   "names": [
+    {
+     "ar": "فالسيت",
+     "en": "Valcyte ®",
+     "strength": "450 مجم",
+     "form": "أقراص مغلفة بفيلم",
+     "maker": "Onco pharm Egypt LLC",
+     "url": "https://pharonline.com/dawa/valcyte-r-7453"
+    }
+   ]
+  },
+  "oseltamivir": {
+   "names": [
+    {
+     "ar": "أوسيلتاميفير",
+     "en": "Oseltamivir",
+     "strength": "75 مجم",
+     "form": "كبسولات جيلاتينية صلبة",
+     "maker": "أكديما انترناشيونال تريدينج",
+     "url": "https://pharonline.com/dawa/oseltamivir-11738"
+    },
+    {
+     "ar": "إيبيميرافلو",
+     "en": "Epimiraflu",
+     "strength": "75 مجم",
+     "form": "كبسولات جيلاتينية صلبة",
+     "maker": "الشركة المصرية الدولية للصناعات الدوائية (إيبيكو)",
+     "url": "https://pharonline.com/dawa/epimiraflu-6195"
+    },
+    {
+     "ar": "تاميفلو",
+     "en": "Tamiflu ®75mg",
+     "strength": "75 مجم",
+     "form": "كبسولات جيلاتينية صلبة",
+     "maker": "هوفمان لا روش",
+     "url": "https://pharonline.com/dawa/tamiflu-r-75mg-10301"
+    },
+    {
+     "ar": "تامينيـل-ن",
+     "en": "TAMINIL- N",
+     "strength": "75 مجم",
+     "form": "كبسولات جيلاتينية صلبة",
+     "maker": "شركة النيل للأدوية والصناعات الكيماوية",
+     "url": "https://pharonline.com/dawa/taminil-n-12312"
+    },
+    {
+     "ar": "تاميلوفير",
+     "en": "Tamilavir",
+     "strength": "75 جم",
+     "form": "كبسولات جيلاتينية صلبة",
+     "maker": "إيفا فارما",
+     "url": "https://pharonline.com/dawa/tamilavir-4299"
+    },
+    {
+     "ar": "فلوتابيرول",
+     "en": "Flutabirole",
+     "strength": "75 مجم",
+     "form": "كبسولات جيلاتينية صلبة",
+     "maker": "سيجما للصناعات الدوائية",
+     "url": "https://pharonline.com/dawa/flutabirole-4302"
+    },
+    {
+     "ar": "فلوتابيرول",
+     "en": "Flutabirole",
+     "strength": "60 مجم/5 مل",
+     "form": "مسحوق لـ معلق فموي",
+     "maker": "سيجما للصناعات الدوائية",
+     "url": "https://pharonline.com/dawa/flutabirole-4424"
+    },
+    {
+     "ar": "تاميني-إن",
+     "en": "TAMINIL-N",
+     "strength": "12 مجم/مل",
+     "form": "حبيبات لـ معلق فموي",
+     "maker": "شركة النيل للأدوية والصناعات الكيماوية",
+     "url": "https://pharonline.com/dawa/taminil-n-12313"
+    }
+   ]
+  },
+  "remdesivir": {
+   "names": [
+    {
+     "ar": "ريميديسيفير - راميدا",
+     "en": "Remdesivir - Rameda",
+     "strength": "100 مجم/20 مل",
+     "form": "مركز لـ محلول للتسريب الوريدي",
+     "maker": "راميدا",
+     "url": "https://pharonline.com/dawa/remdesivir-rameda-4160"
+    },
+    {
+     "ar": "ريمديسيفير - إيفا فارما",
+     "en": "Remdesivir - Eva Pharma",
+     "strength": "100 مجم/20 مل",
+     "form": "مركز لـ محلول للتسريب الوريدي",
+     "maker": "إيفا فارما",
+     "url": "https://pharonline.com/dawa/remdesivir-eva-pharma-4297"
+    },
+    {
+     "ar": "ريميديسيفير - راميدا",
+     "en": "Remdesivir - Rameda",
+     "strength": "100 مجم",
+     "form": "مسحوق مجفف بالتجميد لـ محلول للتسريب الوريدي",
+     "maker": "راميدا",
+     "url": "https://pharonline.com/dawa/remdesivir-rameda-4153"
+    },
+    {
+     "ar": "ريميديسيفير – إيفا فارما",
+     "en": "Remdesivir – Eva Pharma",
+     "strength": "100 مجم",
+     "form": "مسحوق مجفف بالتجميد لـ إعادة الحل لـ وريدي تسريب",
+     "maker": "إيفا فارما",
+     "url": "https://pharonline.com/dawa/remdesivir-eva-pharma-1089"
+    },
+    {
+     "ar": "ريميديسباس",
+     "en": "Remdespes",
+     "strength": "100 مجم",
+     "form": "مسحوق مجفف بالتجميد لـ مركز لمحلول لـ وريديتسريب",
+     "maker": "جلوبال فارما",
+     "url": "https://pharonline.com/dawa/remdespes-4130"
+    },
+    {
+     "ar": "ريمايست",
+     "en": "Remaist",
+     "strength": "100 مجم",
+     "form": "مسحوق مجفف بالتجميد لـ مركز لمحلول لـ وريديتسريب",
+     "maker": "الشركة المصرية الدولية للصناعات الدوائية (إيبيكو)",
+     "url": "https://pharonline.com/dawa/remaist-4014"
+    },
+    {
+     "ar": "ريمايست",
+     "en": "Remaist",
+     "strength": "100 مجم/20 مل",
+     "form": "مركز لـ محلول للتسريب الوريدي",
+     "maker": "الشركة المصرية الدولية للصناعات الدوائية (إيبيكو)",
+     "url": "https://pharonline.com/dawa/remaist-4015"
+    }
+   ]
+  },
+  "ribavirin": {
+   "names": [
+    {
+     "ar": "ريبافيرين",
+     "en": "RIBAVIRIN",
+     "strength": "200 مجم",
+     "form": "كبسولة",
+     "maker": "شركة أدوية مصر العليا - يو بي فارما",
+     "url": "https://pharonline.com/dawa/ribavirin-12596"
+    },
+    {
+     "ar": "فيرينريست 400 مجم",
+     "en": "VIRINREST400 mg",
+     "strength": "400 مجم",
+     "form": "أقراص مغلفة بفيلم",
+     "maker": "مالتيكير مصر للصناعات الدوائية",
+     "url": "https://pharonline.com/dawa/virinrest400-mg-6533"
+    },
+    {
+     "ar": "ريبازول",
+     "en": "RIBAZOLE 400 mg",
+     "strength": "400 مجم",
+     "form": "كبسولات جيلاتينية صلبة",
+     "maker": "شركة أدوية",
+     "url": "https://pharonline.com/dawa/ribazole-400-mg-8878"
+    },
+    {
+     "ar": "ريبا 200 مجم",
+     "en": "Riba 200 mg",
+     "strength": "200 مجم",
+     "form": "كبسولات جيلاتينية صلبة",
+     "maker": "جلوبال نابي للأدوية",
+     "url": "https://pharonline.com/dawa/riba-200-mg-9640"
+    },
+    {
+     "ar": "فيراكور 400 مجم",
+     "en": "Viracure ® 400 mg",
+     "strength": "400 مجم",
+     "form": "كبسولات جيلاتينية صلبة",
+     "maker": "أكتوبر فارما",
+     "url": "https://pharonline.com/dawa/viracure-r-400-mg-11274"
+    },
+    {
+     "ar": "فيراكور",
+     "en": "Viracure ®200 mg",
+     "strength": "200 مجم",
+     "form": "كبسولات جيلاتينية صلبة",
+     "maker": "أكتوبر فارما",
+     "url": "https://pharonline.com/dawa/viracure-r-200-mg-11284"
+    },
+    {
+     "ar": "ريبوفينال",
+     "en": "Ribovinal 200 mg",
+     "strength": "200 مجم",
+     "form": "كبسولات جيلاتينية صلبة",
+     "maker": "ماش للصناعات الدوائية ومستحضرات التجميل",
+     "url": "https://pharonline.com/dawa/ribovinal-200-mg-8436"
+    },
+    {
+     "ar": "ريبوفينال 400 مجم",
+     "en": "Ribovinal 400 mg",
+     "strength": "400 مجم",
+     "form": "أقراص مغلفة بفيلم",
+     "maker": "ماش للصناعات الدوائية ومستحضرات التجميل",
+     "url": "https://pharonline.com/dawa/ribovinal-400-mg-4401"
+    }
+   ]
+  },
+  "foscarnet": {
+   "names": []
+  },
+  "miconazole": {
+   "names": [
+    {
+     "ar": "ميكونازول نترات-فارما فارما",
+     "en": "Miconazole Nitrate-Pharo Pharma",
+     "strength": "100 مجم / 5 جم",
+     "form": "كريم مهبلي",
+     "maker": "فارو فارما",
+     "url": "https://pharonline.com/dawa/miconazole-nitrate-pharo-pharma-3935"
+    },
+    {
+     "ar": "ميكونازول نترات - إي جي بي آي",
+     "en": "Miconazole nitrate – EGPI",
+     "strength": "20 مجم",
+     "form": "كريم موضعي",
+     "maker": "المجموعة المصرية للصناعات الدوائية",
+     "url": "https://pharonline.com/dawa/miconazole-nitrate-egpi-2019"
+    },
+    {
+     "ar": "ميكونازول نترات - إي جي بي آي 2%",
+     "en": "Miconazole Nitrate – EGPI 2%",
+     "strength": "2",
+     "form": "كريم مهبلي",
+     "maker": "المجموعة المصرية للصناعات الدوائية",
+     "url": "https://pharonline.com/dawa/miconazole-nitrate-egpi-2-905"
+    },
+    {
+     "ar": "إليكا-م",
+     "en": "ELICA-M",
+     "strength": "0.000 comb",
+     "form": "كريم موضعي",
+     "maker": "شركة الجمجوم للصناعات الدوائية",
+     "url": "https://pharonline.com/dawa/elica-m-9362"
+    },
+    {
+     "ar": "مومنتا",
+     "en": "Momenta",
+     "strength": "0.000 comb",
+     "form": "كريم موضعي",
+     "maker": "شركة الجمجوم للصناعات الدوائية",
+     "url": "https://pharonline.com/dawa/momenta-9361"
+    },
+    {
+     "ar": "بوليديرم",
+     "en": "Polyderm",
+     "strength": "0.000 comb",
+     "form": "كريم موضعي",
+     "maker": "شركة العامرية للصناعات الدوائية",
+     "url": "https://pharonline.com/dawa/polyderm-11084"
+    },
+    {
+     "ar": "داكتارين",
+     "en": "Daktarin",
+     "strength": "2",
+     "form": "كريم موضعي",
+     "maker": "شركة مينافارم للصناعات الدوائية والكيماوية",
+     "url": "https://pharonline.com/dawa/daktarin-10050"
+    },
+    {
+     "ar": "مونيكورت",
+     "en": "Monicort",
+     "strength": "0.000 comb",
+     "form": "كريم موضعي",
+     "maker": "فارو فارما",
+     "url": "https://pharonline.com/dawa/monicort-10713"
+    }
+   ]
+  },
+  "tioconazole": {
+   "names": [
+    {
+     "ar": "تيوكون",
+     "en": "Tiocon",
+     "strength": "10 مجم",
+     "form": "كريم موضعي",
+     "maker": "جلوبال نابي للأدوية",
+     "url": "https://pharonline.com/dawa/tiocon-10931"
+    },
+    {
+     "ar": "تروسيد",
+     "en": "trosyd 1%",
+     "strength": "10 مجم",
+     "form": "كريم موضعي",
+     "maker": "فايزر بيوبارما مصر",
+     "url": "https://pharonline.com/dawa/trosyd-1-11178"
+    },
+    {
+     "ar": "فانجيباكيد 1%",
+     "en": "Fungibacid 1%",
+     "strength": "10 مجم",
+     "form": "كريم موضعي",
+     "maker": "ماش للصناعات الدوائية ومستحضرات التجميل",
+     "url": "https://pharonline.com/dawa/fungibacid-1-2045"
+    },
+    {
+     "ar": "تروزال 1%",
+     "en": "Trozal 1%",
+     "strength": "1 جم / 100 مجم",
+     "form": "غسول موضعي",
+     "maker": "المجموعة المصرية للصناعات الدوائية",
+     "url": "https://pharonline.com/dawa/trozal-1-8594"
+    },
+    {
+     "ar": "نصركونال",
+     "en": "Nasrconal",
+     "strength": "10 مجم",
+     "form": "كريم موضعي",
+     "maker": "شركة النصر للكيماويات الدوائية",
+     "url": "https://pharonline.com/dawa/nasrconal-3608"
+    },
+    {
+     "ar": "توبزول-في",
+     "en": "TOPZOL-V",
+     "strength": "400 مجم / 20 جم",
+     "form": "كريم مهبلي",
+     "maker": "شركة حكمة فارما",
+     "url": "https://pharonline.com/dawa/topzol-v-10756"
+    },
+    {
+     "ar": "جينو بريمازول",
+     "en": "GYNO PREMAZOLE",
+     "strength": "2",
+     "form": "كريم مهبلي",
+     "maker": "زاد للصناعات الدوائية",
+     "url": "https://pharonline.com/dawa/gyno-premazole-8614"
+    },
+    {
+     "ar": "تروزال 1%",
+     "en": "Trozal 1%",
+     "strength": "1 جم / 100 جم",
+     "form": "كريم موضعي",
+     "maker": "المجموعة المصرية للصناعات الدوائية",
+     "url": "https://pharonline.com/dawa/trozal-1-8593"
+    },
+    {
+     "ar": "تروزال 28 %",
+     "en": "Trozal 28 %",
+     "strength": "28 جم / 100 مل",
+     "form": "موضعي Nail محلول",
+     "maker": "المجموعة المصرية للصناعات الدوائية",
+     "url": "https://pharonline.com/dawa/trozal-28-8518"
+    },
+    {
+     "ar": "فانجيباكيد",
+     "en": "Fungibacid",
+     "strength": "28 جم",
+     "form": "موضعي Nail محلول",
+     "maker": "ماش للصناعات الدوائية ومستحضرات التجميل",
+     "url": "https://pharonline.com/dawa/fungibacid-6836"
+    }
+   ]
   }
  }
 }
