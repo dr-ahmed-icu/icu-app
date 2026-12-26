@@ -13,7 +13,7 @@ old = (',_!=null&&_.boxed?(0,c.jsx)(ae,{icon:"warn",title:"تحذير في إط�
        'children:(0,c.jsx)(le,{text:_.boxed,limit:700})}):null,')
 new = (',(function(){var bw=(_&&_.boxed)||"",rte="";'
        'if(!bw&&typeof p!=="undefined"&&p){for(var qi=0;qi<p.length;qi++){var ql=(p[qi]||{}).chosen;'
-       'if(ql&&ql.boxed_warning){bw=ql.boxed_warning;rte=(p[qi]||{}).r||"";break;}}}'
+       'if(ql&&ql.boxed_warning){bw=ql.boxed_warning;rte=(p[qi]||{}).r||(p[qi]||{}).route||(p[qi]||{}).rte||"";break;}}}'
        'if(!bw)return null;'
        'return (0,c.jsx)(ae,{icon:"warn",title:"تحذير في إطار",subtitle:"Boxed warning",defaultOpen:!0,'
        'children:[(0,c.jsx)(le,{text:bw}),rte?(0,c.jsx)("p",{className:"dr-hint",children:(en?'
