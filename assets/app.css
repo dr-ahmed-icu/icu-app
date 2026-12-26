@@ -5299,3 +5299,22 @@ button.cov-drug:active {
     border: 1px dashed var(--line-2);
     border-radius: 2px;
 }
+
+/* Echo and ultrasound: the topic rows are rows, not cards. One hairline between
+   them, on the page's own ground, the number and the title exactly as they were. */
+.eu-list {
+    display: block;
+    margin-top: 4px;
+}
+
+.eu-item {
+    padding: 12px 2px;
+    background: none;
+    border: 0;
+    border-top: 1px solid var(--line);
+    border-radius: 0;
+}
+
+.eu-list > .eu-item:first-child {
+    border-top: 0;
+}
