@@ -32,6 +32,11 @@
    "name": "Argatroban Injection — US prescribing information",
    "authority": "US FDA (label the app already carries)",
    "version": "set id 0cdf3f67-5bf3-4d58-b330-03febdc652bf, effective 3 May 2026"
+  },
+  "pharonline": {
+   "name": "Pharonline — Egyptian pharmacy product catalogue",
+   "authority": "Pharonline (pharmacy catalogue, not the EDA register)",
+   "url": "https://pharonline.com"
   }
  },
  "drugs": {
@@ -138,7 +143,83 @@
     "sections": "32-36",
     "note": "No public Egyptian e-label was found for this product; the EDF 2025 blood disorders volume is the highest official Egyptian source available."
    },
-   "renal_note": "In STEMI at 75 and over with CrCl 15–30, the renal table gives 0.75 mg/kg SC then 0.75 mg/kg once daily; the main text's every-12-hours figure applies to normal renal function."
+   "renal_note": "In STEMI at 75 and over with CrCl 15–30, the renal table gives 0.75 mg/kg SC then 0.75 mg/kg once daily; the main text's every-12-hours figure applies to normal renal function.",
+   "trades": {
+    "source": "pharonline",
+    "items": [
+     {
+      "name": "Enoxaparin Sodium USP, Injection 60 mg/0.6 ml",
+      "strength": "60 مجم/0.6 مل",
+      "form": "محلول للحقن",
+      "maker": "بيوفاك مصر للأدوية والأمصال واللقاحات",
+      "url": "https://pharonline.com/dawa/enoxaparin-sodium-usp-injection-60-mg-0-6-ml-12886"
+     },
+     {
+      "name": "Enoxaparin Sodium USP, Injection 40 mg/0.4 ml",
+      "strength": "40 مجم/0.4 مل",
+      "form": "محلول للحقن",
+      "maker": "بيوفاك مصر للأدوية والأمصال واللقاحات",
+      "url": "https://pharonline.com/dawa/enoxaparin-sodium-usp-injection-40-mg-0-4-ml-12885"
+     },
+     {
+      "name": "Clexane 6000",
+      "strength": "60 مجم/0.6 مل",
+      "form": "محلول للحقن في سرنجة معبأة مسبقاً",
+      "maker": "سانوفي مصر",
+      "url": "https://pharonline.com/dawa/clexane-6000-12806"
+     },
+     {
+      "name": "Clexane 2000",
+      "strength": "20 مجم/0.2 مل",
+      "form": "محلول للحقن",
+      "maker": "سانوفي مصر",
+      "url": "https://pharonline.com/dawa/clexane-2000-12988"
+     },
+     {
+      "name": "Exapine 60mg",
+      "strength": "60 مجم/0.6 مل",
+      "form": "محلول للحقن",
+      "maker": "وادي النيل بنتا للأدوية والأجهزة الطبية",
+      "url": "https://pharonline.com/dawa/exapine-60mg-12955"
+     },
+     {
+      "name": "Clexane 10 000 IU (100mg)/1ml",
+      "strength": "10000 i.u. ml",
+      "form": "محلول للحقن",
+      "maker": "سانوفي",
+      "url": "https://pharonline.com/dawa/clexane-10-000-iu-100mg-1ml-12912"
+     },
+     {
+      "name": "Clexane 4000",
+      "strength": "40 مجم/0.4 مل",
+      "form": "محلول للحقن",
+      "maker": "سانوفي مصر",
+      "url": "https://pharonline.com/dawa/clexane-4000-12989"
+     },
+     {
+      "name": "Clexane 8000",
+      "strength": "80 مجم/0.8 مل",
+      "form": "محلول للحقن",
+      "maker": "سانوفي مصر",
+      "url": "https://pharonline.com/dawa/clexane-8000-12987"
+     },
+     {
+      "name": "Exapine 40 mg",
+      "strength": "40 مجم/0.4 مل",
+      "form": "محلول للحقن",
+      "maker": "وادي النيل بنتا للأدوية والأجهزة الطبية",
+      "url": "https://pharonline.com/dawa/exapine-40-mg-12957"
+     },
+     {
+      "name": "Exapine 20mg",
+      "strength": "20 مجم/0.2 مل",
+      "form": "محلول للحقن",
+      "maker": "وادي النيل بنتا للأدوية والأجهزة الطبية",
+      "url": "https://pharonline.com/dawa/exapine-20mg-12958"
+     }
+    ],
+    "note": "Egyptian trade names taken from a pharmacy catalogue listing, not from the EDA register; concentrations are as the catalogue lists them."
+   }
   },
   "heparin": {
    "family": "heparin",
@@ -286,6 +367,26 @@
     "source": "edf-blood-2025",
     "sections": "66-67",
     "note": "No public Egyptian e-label was found for this product; the EDF 2025 blood disorders volume is the highest official Egyptian source available."
+   },
+   "trades": {
+    "source": "pharonline",
+    "items": [
+     {
+      "name": "ARIXTRA 7.5 mg/ 0.6 ml",
+      "strength": "7.5 مجم/0.6 مل",
+      "form": "محلول في سرنجة معبأة مسبقاً لـ تحت الجلد حقن",
+      "maker": "فارماسين",
+      "url": "https://pharonline.com/dawa/arixtra-7-5-mg-0-6-ml-8519"
+     },
+     {
+      "name": "ARIXTRA 2.5mg/0.5ml",
+      "strength": "2.5 مجم/0.5 مل",
+      "form": "محلول في سرنجة معبأة مسبقاً لـ تحت الجلد حقن / وريدي حقن أو تسريب",
+      "maker": "فارماسين",
+      "url": "https://pharonline.com/dawa/arixtra-2-5mg-0-5ml-8786"
+     }
+    ],
+    "note": "Egyptian trade names taken from a pharmacy catalogue listing, not from the EDA register; concentrations are as the catalogue lists them."
    }
   },
   "dalteparin": {
@@ -294,7 +395,8 @@
    "source": null,
    "pages": null,
    "gaps": [
-    "Egyptian presentations unverified: the EDA registration search returned no results for dalteparin, Fragmin, or the control queries Clexane and enoxaparin, so the search itself is not answering. The gap is the source, not the drug — dalteparin is not shown as absent from Egypt."
+    "Egyptian presentations unverified: the EDA registration search returned no results for dalteparin, Fragmin, or the control queries Clexane and enoxaparin, so the search itself is not answering. The gap is the source, not the drug — dalteparin is not shown as absent from Egypt.",
+    "No Egyptian product found on the catalogue searched for this drug."
    ],
    "citation": {
     "kind": "formulary",
@@ -417,6 +519,33 @@
     "source": "edf-blood-2025",
     "sections": "24-27",
     "note": "No public Egyptian e-label was found for this product; the EDF 2025 blood disorders volume is the highest official Egyptian source available."
+   },
+   "trades": {
+    "source": "pharonline",
+    "items": [
+     {
+      "name": "Okanadab 150 mg",
+      "strength": "150 مجم",
+      "form": "كبسولة صلبة",
+      "maker": "ماش للصناعات الدوائية ومستحضرات التجميل",
+      "url": "https://pharonline.com/dawa/okanadab-150-mg-3068"
+     },
+     {
+      "name": "Okanadab 110 mg",
+      "strength": "110 مجم",
+      "form": "كبسولة صلبة",
+      "maker": "ماش للصناعات الدوائية ومستحضرات التجميل",
+      "url": "https://pharonline.com/dawa/okanadab-110-mg-3069"
+     },
+     {
+      "name": "Okanadab 75 mg",
+      "strength": "75 مجم",
+      "form": "كبسولة صلبة",
+      "maker": "ماش للصناعات الدوائية ومستحضرات التجميل",
+      "url": "https://pharonline.com/dawa/okanadab-75-mg-6229"
+     }
+    ],
+    "note": "Egyptian trade names taken from a pharmacy catalogue listing, not from the EDA register; concentrations are as the catalogue lists them."
    }
   },
   "edoxaban": {
@@ -458,7 +587,83 @@
    "reversal": "No specific anticoagulant reversal agent for edoxaban is available (SPC 4.4 and 4.9); haemodialysis does not significantly contribute to its clearance",
    "gaps": [
     "No Egyptian presentation source found; strengths are therefore not shown"
-   ]
+   ],
+   "trades": {
+    "source": "pharonline",
+    "items": [
+     {
+      "name": "Coaguloban 60mg",
+      "strength": "60 مجم",
+      "form": "أقراص مغلفة بفيلم",
+      "maker": "ماركيرل للصناعات الدوائية",
+      "url": "https://pharonline.com/dawa/coaguloban-60mg-4770"
+     },
+     {
+      "name": "Coaguloban 30 mg",
+      "strength": "30 مجم",
+      "form": "أقراص مغلفة بفيلم",
+      "maker": "ماركيرل للصناعات الدوائية",
+      "url": "https://pharonline.com/dawa/coaguloban-30-mg-4771"
+     },
+     {
+      "name": "Lixiana®30mg",
+      "strength": "0.000 UnDefined",
+      "form": "أقراص مغلفة بفيلم",
+      "maker": "ميدسايتس للتجارة الدوائية",
+      "url": "https://pharonline.com/dawa/lixiana-r-30mg-114"
+     },
+     {
+      "name": "Lixiana®60mg",
+      "strength": "0.000 UnDefined",
+      "form": "أقراص مغلفة بفيلم",
+      "maker": "ميدسايتس للتجارة الدوائية",
+      "url": "https://pharonline.com/dawa/lixiana-r-60mg-113"
+     },
+     {
+      "name": "Lixiana®15mg",
+      "strength": "0.000 UnDefined",
+      "form": "أقراص مغلفة بفيلم",
+      "maker": "ميدسايتس للتجارة الدوائية",
+      "url": "https://pharonline.com/dawa/lixiana-r-15mg-115"
+     },
+     {
+      "name": "Tampaxdel 30mg",
+      "strength": "30 مجم",
+      "form": "أقراص مغلفة بفيلم",
+      "maker": "شركة دلتا للصناعات الدوائية",
+      "url": "https://pharonline.com/dawa/tampaxdel-30mg-3212"
+     },
+     {
+      "name": "Edoxaprano 15mg",
+      "strength": "15 مجم",
+      "form": "أقراص مغلفة بفيلم",
+      "maker": "أكتوبر فارما",
+      "url": "https://pharonline.com/dawa/edoxaprano-15mg-805"
+     },
+     {
+      "name": "Edoxaprano 30mg",
+      "strength": "30 مجم",
+      "form": "أقراص مغلفة بفيلم",
+      "maker": "أكتوبر فارما",
+      "url": "https://pharonline.com/dawa/edoxaprano-30mg-804"
+     },
+     {
+      "name": "THITAXABAN",
+      "strength": "30 مجم",
+      "form": "أقراص",
+      "maker": "إنستا فارم",
+      "url": "https://pharonline.com/dawa/thitaxaban-1446"
+     },
+     {
+      "name": "Dvtpeloc 30mg",
+      "strength": "30 مجم",
+      "form": "أقراص مغلفة بفيلم",
+      "maker": "أدفوكير فارماسيوتيكالز",
+      "url": "https://pharonline.com/dawa/dvtpeloc-30mg-3686"
+     }
+    ],
+    "note": "Egyptian trade names taken from a pharmacy catalogue listing, not from the EDA register; concentrations are as the catalogue lists them."
+   }
   },
   "bivalirudin": {
    "family": "anticoagulant",
@@ -508,7 +713,20 @@
     "target": "ACT above 225 seconds at 5 minutes"
    },
    "reversal": "No antidote is stated in the product information; on overdose, stop the infusion and monitor closely for bleeding (SPC 4.9)",
-   "gaps": []
+   "gaps": [],
+   "trades": {
+    "source": "pharonline",
+    "items": [
+     {
+      "name": "Elivalirudin",
+      "strength": "250 مجم",
+      "form": "مسحوق لإعادة الحل لـ وريدي حقن / تسريب",
+      "maker": "سيجما تك للصناعات الدوائية - مصر",
+      "url": "https://pharonline.com/dawa/elivalirudin-2697"
+     }
+    ],
+    "note": "Egyptian trade names taken from a pharmacy catalogue listing, not from the EDA register; concentrations are as the catalogue lists them."
+   }
   },
   "argatroban": {
    "family": "anticoagulant",
@@ -550,7 +768,34 @@
     "target": "aPTT 1.5–3 times the baseline value, not exceeding 100 seconds",
     "stop_rule": "Reduce or stop for bleeding; titrate carefully in hepatic impairment"
    },
-   "gaps": []
+   "gaps": [],
+   "trades": {
+    "source": "pharonline",
+    "items": [
+     {
+      "name": "Antithrombogate",
+      "strength": "250 مجم/2.5 مل",
+      "form": "مركز لـ محلول للتسريب الوريدي",
+      "maker": "فارما جيت جلوبال",
+      "url": "https://pharonline.com/dawa/antithrombogate-2633"
+     },
+     {
+      "name": "Glotroban 250mg/2.5 ml",
+      "strength": "100 مجم/مل",
+      "form": "مركز لـ محلول للتسريب الوريدي",
+      "maker": "جلوبال فارما",
+      "url": "https://pharonline.com/dawa/glotroban-250mg-2-5-ml-1954"
+     },
+     {
+      "name": "Argacomed",
+      "strength": "100 مجم/مل",
+      "form": "مركز لـ محلول للتسريب الوريدي في متعدد الجرعات فيال",
+      "maker": "الشركة العربية للأدوية والمنتجات الطبية (أربكوميد)",
+      "url": "https://pharonline.com/dawa/argacomed-1361"
+     }
+    ],
+    "note": "Egyptian trade names taken from a pharmacy catalogue listing, not from the EDA register; concentrations are as the catalogue lists them."
+   }
   }
  }
 }
