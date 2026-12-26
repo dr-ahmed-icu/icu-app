@@ -25,9 +25,13 @@ try {
 </head>
 <body>
 <div id="root"></div>
-<script src="./app.6e9cd84ab3f3.js?v=6e9cd84ab3f3"></script>
+<script src="./app.97f821eab92e.js?v=97f821eab92e"></script>
 <script>
-/* install guidance now lives in the app's own install card */
+/* The install prompt is captured once and kept, so the drawer's «ثبّت التطبيق» row can fire it
+   at any time. No banner is shown; the row is the only entry point. */
+window.__bip = null;
+window.addEventListener('beforeinstallprompt', function (e) { e.preventDefault(); window.__bip = e; });
+window.addEventListener('appinstalled', function () { window.__bip = null; try { document.documentElement.setAttribute('data-installed', '1'); } catch (e) {} });
 </script>
 <script>
 if ('serviceWorker' in navigator) {
