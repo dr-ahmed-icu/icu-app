@@ -39,7 +39,8 @@
     "source": null
    }
   ],
-  "status": "unchecked"
+  "status": "unchecked",
+  "display": "unchecked"
  },
  "groups": [
   {
@@ -57,15 +58,22 @@
      "prep": {
       "neat_or_diluted": null,
       "diluent": null,
-      "final_volume": null
+      "final_volume": null,
+      "neat_or_diluted_display": "not_read",
+      "diluent_display": "not_read",
+      "final_volume_display": "not_read"
      },
      "administration": {
       "push_or_infusion": null,
-      "rate": null
+      "rate": null,
+      "push_or_infusion_display": "not_read",
+      "rate_display": "not_read"
      },
      "dose": {
       "arrest": null,
-      "other_uses": null
+      "other_uses": null,
+      "arrest_display": "not_read",
+      "other_uses_display": "not_read"
      },
      "max_dose": null,
      "source": null,
@@ -112,7 +120,9 @@
      "concentration": {
       "value": null,
       "note": "من نص النشرة نفسه؛ null يعني لسه ما اتقراش"
-     }
+     },
+     "max_dose_display": "not_read",
+     "source_display": "not_read"
     },
     {
      "key": "amiodarone",
@@ -125,15 +135,22 @@
      "prep": {
       "neat_or_diluted": null,
       "diluent": null,
-      "final_volume": null
+      "final_volume": null,
+      "neat_or_diluted_display": "not_read",
+      "diluent_display": "not_read",
+      "final_volume_display": "not_read"
      },
      "administration": {
       "push_or_infusion": null,
-      "rate": null
+      "rate": null,
+      "push_or_infusion_display": "not_read",
+      "rate_display": "not_read"
      },
      "dose": {
       "arrest": null,
-      "other_uses": null
+      "other_uses": null,
+      "arrest_display": "not_read",
+      "other_uses_display": "not_read"
      },
      "max_dose": null,
      "source": null,
@@ -180,7 +197,9 @@
      "concentration": {
       "value": null,
       "note": "من نص النشرة نفسه؛ null يعني لسه ما اتقراش"
-     }
+     },
+     "max_dose_display": "not_read",
+     "source_display": "not_read"
     },
     {
      "key": "lidocaine",
@@ -193,15 +212,22 @@
      "prep": {
       "neat_or_diluted": null,
       "diluent": null,
-      "final_volume": null
+      "final_volume": null,
+      "neat_or_diluted_display": "not_read",
+      "diluent_display": "not_read",
+      "final_volume_display": "not_read"
      },
      "administration": {
       "push_or_infusion": null,
-      "rate": null
+      "rate": null,
+      "push_or_infusion_display": "not_read",
+      "rate_display": "not_read"
      },
      "dose": {
       "arrest": null,
-      "other_uses": null
+      "other_uses": null,
+      "arrest_display": "not_read",
+      "other_uses_display": "not_read"
      },
      "max_dose": null,
      "source": null,
@@ -240,7 +266,10 @@
      "concentration": {
       "value": null,
       "note": "من نص النشرة نفسه؛ null يعني لسه ما اتقراش"
-     }
+     },
+     "presentation_label_display": "not_in_label",
+     "max_dose_display": "not_read",
+     "source_display": "not_read"
     },
     {
      "key": "atropine",
@@ -253,15 +282,22 @@
      "prep": {
       "neat_or_diluted": null,
       "diluent": null,
-      "final_volume": null
+      "final_volume": null,
+      "neat_or_diluted_display": "not_read",
+      "diluent_display": "not_read",
+      "final_volume_display": "not_read"
      },
      "administration": {
       "push_or_infusion": null,
-      "rate": null
+      "rate": null,
+      "push_or_infusion_display": "not_read",
+      "rate_display": "not_read"
      },
      "dose": {
       "arrest": null,
-      "other_uses": null
+      "other_uses": null,
+      "arrest_display": "not_read",
+      "other_uses_display": "not_read"
      },
      "max_dose": null,
      "source": null,
@@ -304,7 +340,9 @@
      "concentration": {
       "value": null,
       "note": "من نص النشرة نفسه؛ null يعني لسه ما اتقراش"
-     }
+     },
+     "max_dose_display": "not_read",
+     "source_display": "not_read"
     },
     {
      "key": "calcium chloride",
@@ -317,15 +355,22 @@
      "prep": {
       "neat_or_diluted": null,
       "diluent": null,
-      "final_volume": null
+      "final_volume": null,
+      "neat_or_diluted_display": "not_read",
+      "diluent_display": "not_read",
+      "final_volume_display": "not_read"
      },
      "administration": {
       "push_or_infusion": null,
-      "rate": null
+      "rate": null,
+      "push_or_infusion_display": "not_read",
+      "rate_display": "not_read"
      },
      "dose": {
       "arrest": null,
-      "other_uses": null
+      "other_uses": null,
+      "arrest_display": "not_read",
+      "other_uses_display": "not_read"
      },
      "max_dose": null,
      "source": null,
@@ -372,7 +417,9 @@
      "concentration": {
       "value": null,
       "note": "من نص النشرة نفسه؛ null يعني لسه ما اتقراش"
-     }
+     },
+     "max_dose_display": "not_read",
+     "source_display": "not_read"
     },
     {
      "key": "calcium gluconate",
@@ -385,15 +432,22 @@
      "prep": {
       "neat_or_diluted": null,
       "diluent": null,
-      "final_volume": null
+      "final_volume": null,
+      "neat_or_diluted_display": "not_read",
+      "diluent_display": "not_read",
+      "final_volume_display": "not_read"
      },
      "administration": {
       "push_or_infusion": null,
-      "rate": null
+      "rate": null,
+      "push_or_infusion_display": "not_read",
+      "rate_display": "not_read"
      },
      "dose": {
       "arrest": null,
-      "other_uses": null
+      "other_uses": null,
+      "arrest_display": "not_read",
+      "other_uses_display": "not_read"
      },
      "max_dose": null,
      "source": null,
@@ -438,7 +492,9 @@
      "concentration": {
       "value": null,
       "note": "من نص النشرة نفسه؛ null يعني لسه ما اتقراش"
-     }
+     },
+     "max_dose_display": "not_read",
+     "source_display": "not_read"
     },
     {
      "key": "sodium bicarbonate",
@@ -451,15 +507,22 @@
      "prep": {
       "neat_or_diluted": null,
       "diluent": null,
-      "final_volume": null
+      "final_volume": null,
+      "neat_or_diluted_display": "not_read",
+      "diluent_display": "not_read",
+      "final_volume_display": "not_read"
      },
      "administration": {
       "push_or_infusion": null,
-      "rate": null
+      "rate": null,
+      "push_or_infusion_display": "not_read",
+      "rate_display": "not_read"
      },
      "dose": {
       "arrest": null,
-      "other_uses": null
+      "other_uses": null,
+      "arrest_display": "not_read",
+      "other_uses_display": "not_read"
      },
      "max_dose": null,
      "source": null,
@@ -498,7 +561,10 @@
      "concentration": {
       "value": null,
       "note": "من نص النشرة نفسه؛ null يعني لسه ما اتقراش"
-     }
+     },
+     "presentation_label_display": "not_in_label",
+     "max_dose_display": "not_read",
+     "source_display": "not_read"
     },
     {
      "key": "magnesium sulfate",
@@ -511,15 +577,22 @@
      "prep": {
       "neat_or_diluted": null,
       "diluent": null,
-      "final_volume": null
+      "final_volume": null,
+      "neat_or_diluted_display": "not_read",
+      "diluent_display": "not_read",
+      "final_volume_display": "not_read"
      },
      "administration": {
       "push_or_infusion": null,
-      "rate": null
+      "rate": null,
+      "push_or_infusion_display": "not_read",
+      "rate_display": "not_read"
      },
      "dose": {
       "arrest": null,
-      "other_uses": null
+      "other_uses": null,
+      "arrest_display": "not_read",
+      "other_uses_display": "not_read"
      },
      "max_dose": null,
      "source": null,
@@ -560,7 +633,10 @@
      "concentration": {
       "value": null,
       "note": "من نص النشرة نفسه؛ null يعني لسه ما اتقراش"
-     }
+     },
+     "presentation_label_display": "not_in_label",
+     "max_dose_display": "not_read",
+     "source_display": "not_read"
     },
     {
      "key": "adenosine",
@@ -573,15 +649,22 @@
      "prep": {
       "neat_or_diluted": null,
       "diluent": null,
-      "final_volume": null
+      "final_volume": null,
+      "neat_or_diluted_display": "not_read",
+      "diluent_display": "not_read",
+      "final_volume_display": "not_read"
      },
      "administration": {
       "push_or_infusion": null,
-      "rate": null
+      "rate": null,
+      "push_or_infusion_display": "not_read",
+      "rate_display": "not_read"
      },
      "dose": {
       "arrest": null,
-      "other_uses": null
+      "other_uses": null,
+      "arrest_display": "not_read",
+      "other_uses_display": "not_read"
      },
      "max_dose": null,
      "source": null,
@@ -620,7 +703,10 @@
      "concentration": {
       "value": null,
       "note": "من نص النشرة نفسه؛ null يعني لسه ما اتقراش"
-     }
+     },
+     "presentation_label_display": "not_in_label",
+     "max_dose_display": "not_read",
+     "source_display": "not_read"
     }
    ]
   },
@@ -639,15 +725,22 @@
      "prep": {
       "neat_or_diluted": null,
       "diluent": null,
-      "final_volume": null
+      "final_volume": null,
+      "neat_or_diluted_display": "not_read",
+      "diluent_display": "not_read",
+      "final_volume_display": "not_read"
      },
      "administration": {
       "push_or_infusion": null,
-      "rate": null
+      "rate": null,
+      "push_or_infusion_display": "not_read",
+      "rate_display": "not_read"
      },
      "dose": {
       "arrest": null,
-      "other_uses": null
+      "other_uses": null,
+      "arrest_display": "not_read",
+      "other_uses_display": "not_read"
      },
      "max_dose": null,
      "source": null,
@@ -695,7 +788,9 @@
         "It is available as 4 mg/4 mL in single-dose amber glass vials Supplied as: Unit of Sale Concentration NDC 70377-121-12 10 vials in a Carton 4 mg/4 mL (1 mg/mL) Store at 20°C to 25°C (68°F to 77°F);"
        ]
       }
-     ]
+     ],
+     "max_dose_display": "not_read",
+     "source_display": "not_read"
     },
     {
      "key": "dopamine",
@@ -708,15 +803,22 @@
      "prep": {
       "neat_or_diluted": null,
       "diluent": null,
-      "final_volume": null
+      "final_volume": null,
+      "neat_or_diluted_display": "not_read",
+      "diluent_display": "not_read",
+      "final_volume_display": "not_read"
      },
      "administration": {
       "push_or_infusion": null,
-      "rate": null
+      "rate": null,
+      "push_or_infusion_display": "not_read",
+      "rate_display": "not_read"
      },
      "dose": {
       "arrest": null,
-      "other_uses": null
+      "other_uses": null,
+      "arrest_display": "not_read",
+      "other_uses_display": "not_read"
      },
      "max_dose": null,
      "source": null,
@@ -764,7 +866,9 @@
         "Unit of Sale Total Strength/Total Volume (Concentration) NDC 0409-7809-22 Case of 12 single-dose flexible containers 400 mg/250 mL (1,600 mcg/mL) NDC 0409-0042-12 Case of 12 single-dose flexible containers 400 mg/250 mL (1,600 mcg/mL) NDC 0409-7809-24 Case of 12 single-dose flexible containers 800 mg/500 mL (1,600 mcg/mL) NDC 0409-7810-22 Case of 12 single-dose flexible containers 800 mg/250 mL (3,200 mcg/mL) NDC 0409-1858-12 Case of 12 single-dose flexible containers 800 mg/250 mL (3,200 mcg/mL) Store at 20°C to 25°C (68°F to 77°F)."
        ]
       }
-     ]
+     ],
+     "max_dose_display": "not_read",
+     "source_display": "not_read"
     },
     {
      "key": "dobutamine",
@@ -777,15 +881,22 @@
      "prep": {
       "neat_or_diluted": null,
       "diluent": null,
-      "final_volume": null
+      "final_volume": null,
+      "neat_or_diluted_display": "not_read",
+      "diluent_display": "not_read",
+      "final_volume_display": "not_read"
      },
      "administration": {
       "push_or_infusion": null,
-      "rate": null
+      "rate": null,
+      "push_or_infusion_display": "not_read",
+      "rate_display": "not_read"
      },
      "dose": {
       "arrest": null,
-      "other_uses": null
+      "other_uses": null,
+      "arrest_display": "not_read",
+      "other_uses_display": "not_read"
      },
      "max_dose": null,
      "source": null,
@@ -824,7 +935,10 @@
         "DOBUTamine in 5% Dextrose Injection, USP is supplied in 250 LifeCare™ single-dose flexible containers as follows: NDC 51662-1664-2 250 mg/250 mL (1 mg/mL) Do not freeze."
        ]
       }
-     ]
+     ],
+     "presentation_label_display": "not_in_label",
+     "max_dose_display": "not_read",
+     "source_display": "not_read"
     },
     {
      "key": "vasopressin",
@@ -837,15 +951,22 @@
      "prep": {
       "neat_or_diluted": null,
       "diluent": null,
-      "final_volume": null
+      "final_volume": null,
+      "neat_or_diluted_display": "not_read",
+      "diluent_display": "not_read",
+      "final_volume_display": "not_read"
      },
      "administration": {
       "push_or_infusion": null,
-      "rate": null
+      "rate": null,
+      "push_or_infusion_display": "not_read",
+      "rate_display": "not_read"
      },
      "dose": {
       "arrest": null,
-      "other_uses": null
+      "other_uses": null,
+      "arrest_display": "not_read",
+      "other_uses_display": "not_read"
      },
      "max_dose": null,
      "source": null,
@@ -895,7 +1016,9 @@
         "Unopened Refrigerated 2°C to 8°C (36°F to 46°F) Unopened Room Temperature 20°C to 25°C (68°F to 77°F) Do not store above 25°C (77°F) 1 mL Vial Until manufacturer expiration date 12 months or until manufacturer expiration date, whichever is earlier 451491A Figure"
        ]
       }
-     ]
+     ],
+     "max_dose_display": "not_read",
+     "source_display": "not_read"
     },
     {
      "key": "phenylephrine",
@@ -908,15 +1031,22 @@
      "prep": {
       "neat_or_diluted": null,
       "diluent": null,
-      "final_volume": null
+      "final_volume": null,
+      "neat_or_diluted_display": "not_read",
+      "diluent_display": "not_read",
+      "final_volume_display": "not_read"
      },
      "administration": {
       "push_or_infusion": null,
-      "rate": null
+      "rate": null,
+      "push_or_infusion_display": "not_read",
+      "rate_display": "not_read"
      },
      "dose": {
       "arrest": null,
-      "other_uses": null
+      "other_uses": null,
+      "arrest_display": "not_read",
+      "other_uses_display": "not_read"
      },
      "max_dose": null,
      "source": null,
@@ -966,7 +1096,9 @@
         "The 1 mL vials are for single use only;"
        ]
       }
-     ]
+     ],
+     "max_dose_display": "not_read",
+     "source_display": "not_read"
     },
     {
      "key": "nitroglycerin",
@@ -979,15 +1111,22 @@
      "prep": {
       "neat_or_diluted": null,
       "diluent": null,
-      "final_volume": null
+      "final_volume": null,
+      "neat_or_diluted_display": "not_read",
+      "diluent_display": "not_read",
+      "final_volume_display": "not_read"
      },
      "administration": {
       "push_or_infusion": null,
-      "rate": null
+      "rate": null,
+      "push_or_infusion_display": "not_read",
+      "rate_display": "not_read"
      },
      "dose": {
       "arrest": null,
-      "other_uses": null
+      "other_uses": null,
+      "arrest_display": "not_read",
+      "other_uses_display": "not_read"
      },
      "max_dose": null,
      "source": null,
@@ -1024,7 +1163,10 @@
         "HOW SUPPLIED Nitroglycerin Extended-Release Capsules, 9 mg (Green and Yellow, imprinted TCL 1223) in 60 and 100 count bottles."
        ]
       }
-     ]
+     ],
+     "presentation_label_display": "not_in_label",
+     "max_dose_display": "not_read",
+     "source_display": "not_read"
     },
     {
      "key": "nitroprusside",
@@ -1037,15 +1179,22 @@
      "prep": {
       "neat_or_diluted": null,
       "diluent": null,
-      "final_volume": null
+      "final_volume": null,
+      "neat_or_diluted_display": "not_read",
+      "diluent_display": "not_read",
+      "final_volume_display": "not_read"
      },
      "administration": {
       "push_or_infusion": null,
-      "rate": null
+      "rate": null,
+      "push_or_infusion_display": "not_read",
+      "rate_display": "not_read"
      },
      "dose": {
       "arrest": null,
-      "other_uses": null
+      "other_uses": null,
+      "arrest_display": "not_read",
+      "other_uses_display": "not_read"
      },
      "max_dose": null,
      "source": null,
@@ -1085,7 +1234,10 @@
         "[See USP Controlled Room Temperature.] To protect Sodium nitroprusside injection from light, it should be stored in its carton until it is used."
        ]
       }
-     ]
+     ],
+     "presentation_label_display": "not_in_label",
+     "max_dose_display": "not_read",
+     "source_display": "not_read"
     },
     {
      "key": "labetalol",
@@ -1098,15 +1250,22 @@
      "prep": {
       "neat_or_diluted": null,
       "diluent": null,
-      "final_volume": null
+      "final_volume": null,
+      "neat_or_diluted_display": "not_read",
+      "diluent_display": "not_read",
+      "final_volume_display": "not_read"
      },
      "administration": {
       "push_or_infusion": null,
-      "rate": null
+      "rate": null,
+      "push_or_infusion_display": "not_read",
+      "rate_display": "not_read"
      },
      "dose": {
       "arrest": null,
-      "other_uses": null
+      "other_uses": null,
+      "arrest_display": "not_read",
+      "other_uses_display": "not_read"
      },
      "max_dose": null,
      "source": null,
@@ -1145,7 +1304,10 @@
         "HOW SUPPLIED Labetalol hydrochloride injection, USP 5 mg/mL, is supplied in: Unit of Sale Concentration Overbagged with 5 x 4 mL (Single-dose Carpuject™ cartridge with Luer Lock for the Carpuject Syringe System) in each bag, NDC 55154-4747-5 20 mg/4 mL 5mg/mL WARNING: This Unit Dose package is not child resistant and is Intended for Institutional Use Only."
        ]
       }
-     ]
+     ],
+     "presentation_label_display": "not_in_label",
+     "max_dose_display": "not_read",
+     "source_display": "not_read"
     },
     {
      "key": "hydralazine",
@@ -1158,15 +1320,22 @@
      "prep": {
       "neat_or_diluted": null,
       "diluent": null,
-      "final_volume": null
+      "final_volume": null,
+      "neat_or_diluted_display": "not_read",
+      "diluent_display": "not_read",
+      "final_volume_display": "not_read"
      },
      "administration": {
       "push_or_infusion": null,
-      "rate": null
+      "rate": null,
+      "push_or_infusion_display": "not_read",
+      "rate_display": "not_read"
      },
      "dose": {
       "arrest": null,
-      "other_uses": null
+      "other_uses": null,
+      "arrest_display": "not_read",
+      "other_uses_display": "not_read"
      },
      "max_dose": null,
      "source": null,
@@ -1202,7 +1371,10 @@
         "HOW SUPPLIED HydrALAZINE Hydrochloride Tablets, USP are available as: 25 mg – Round, peach, core tablet, debossed EP over 102 on one side and plain on the reverse side."
        ]
       }
-     ]
+     ],
+     "presentation_label_display": "not_in_label",
+     "max_dose_display": "not_read",
+     "source_display": "not_read"
     },
     {
      "key": "esmolol",
@@ -1215,15 +1387,22 @@
      "prep": {
       "neat_or_diluted": null,
       "diluent": null,
-      "final_volume": null
+      "final_volume": null,
+      "neat_or_diluted_display": "not_read",
+      "diluent_display": "not_read",
+      "final_volume_display": "not_read"
      },
      "administration": {
       "push_or_infusion": null,
-      "rate": null
+      "rate": null,
+      "push_or_infusion_display": "not_read",
+      "rate_display": "not_read"
      },
      "dose": {
       "arrest": null,
-      "other_uses": null
+      "other_uses": null,
+      "arrest_display": "not_read",
+      "other_uses_display": "not_read"
      },
      "max_dose": null,
      "source": null,
@@ -1269,7 +1448,9 @@
         "16 HOW SUPPLIED/STORAGE AND HANDLING 16.1 How Supplied Esmolol hydrochloride injection, Ready-to-use vials are supplied as: NDC 68083-211-25 Esmolol hydrochloride injection 100 mg/10 mL (10 mg/mL) 10 mL single dose vial Package Factor 25 vials per carton 16.2 Storage Store at 20° to 25°C (68° to 77°F) [see USP Controlled Room Temperature] ."
        ]
       }
-     ]
+     ],
+     "max_dose_display": "not_read",
+     "source_display": "not_read"
     },
     {
      "key": "nicardipine",
@@ -1282,15 +1463,22 @@
      "prep": {
       "neat_or_diluted": null,
       "diluent": null,
-      "final_volume": null
+      "final_volume": null,
+      "neat_or_diluted_display": "not_read",
+      "diluent_display": "not_read",
+      "final_volume_display": "not_read"
      },
      "administration": {
       "push_or_infusion": null,
-      "rate": null
+      "rate": null,
+      "push_or_infusion_display": "not_read",
+      "rate_display": "not_read"
      },
      "dose": {
       "arrest": null,
-      "other_uses": null
+      "other_uses": null,
+      "arrest_display": "not_read",
+      "other_uses_display": "not_read"
      },
      "max_dose": null,
      "source": null,
@@ -1336,7 +1524,9 @@
         "16.1 How Supplied Nicardipine Hydrochloride Injection is available in packages as follows: NDC Strength Packaged 0143-9593-10 25 mg/10 mL Single Dose Vial (2.5 mg/mL) 10 vials of 10 mL"
        ]
       }
-     ]
+     ],
+     "max_dose_display": "not_read",
+     "source_display": "not_read"
     },
     {
      "key": "isoproterenol",
@@ -1349,15 +1539,22 @@
      "prep": {
       "neat_or_diluted": null,
       "diluent": null,
-      "final_volume": null
+      "final_volume": null,
+      "neat_or_diluted_display": "not_read",
+      "diluent_display": "not_read",
+      "final_volume_display": "not_read"
      },
      "administration": {
       "push_or_infusion": null,
-      "rate": null
+      "rate": null,
+      "push_or_infusion_display": "not_read",
+      "rate_display": "not_read"
      },
      "dose": {
       "arrest": null,
-      "other_uses": null
+      "other_uses": null,
+      "arrest_display": "not_read",
+      "other_uses_display": "not_read"
      },
      "max_dose": null,
      "source": null,
@@ -1404,7 +1601,9 @@
         "[See USP Controlled Room Temperature.] Do not use if the injection is pinkish or darker than slightly yellow or contains a precipitate."
        ]
       }
-     ]
+     ],
+     "max_dose_display": "not_read",
+     "source_display": "not_read"
     }
    ]
   },
@@ -1423,15 +1622,22 @@
      "prep": {
       "neat_or_diluted": null,
       "diluent": null,
-      "final_volume": null
+      "final_volume": null,
+      "neat_or_diluted_display": "not_read",
+      "diluent_display": "not_read",
+      "final_volume_display": "not_read"
      },
      "administration": {
       "push_or_infusion": null,
-      "rate": null
+      "rate": null,
+      "push_or_infusion_display": "not_read",
+      "rate_display": "not_read"
      },
      "dose": {
       "arrest": null,
-      "other_uses": null
+      "other_uses": null,
+      "arrest_display": "not_read",
+      "other_uses_display": "not_read"
      },
      "max_dose": null,
      "source": null,
@@ -1477,7 +1683,9 @@
         "16 HOW SUPPLIED/STORAGE AND HANDLING Midazolam in Sodium Chloride Injection is a clear, colorless solution supplied in single-dose bags with an aluminum overwrap available as: Total Strength per Total Volume Strength per mL 10 single-dose bags NDC Bag and Overwrap NDC 50 mg per 50 mL 1 mg/mL 0143-9379-10 0143-9379-01 100 mg per 100 mL 1 mg/mL 0143-9380-10 0143-9380-01 Store at 20°C to 25°C (68°F to 77°F) [see USP Controlled Room Temperature]."
        ]
       }
-     ]
+     ],
+     "max_dose_display": "not_read",
+     "source_display": "not_read"
     },
     {
      "key": "propofol",
@@ -1490,15 +1698,22 @@
      "prep": {
       "neat_or_diluted": null,
       "diluent": null,
-      "final_volume": null
+      "final_volume": null,
+      "neat_or_diluted_display": "not_read",
+      "diluent_display": "not_read",
+      "final_volume_display": "not_read"
      },
      "administration": {
       "push_or_infusion": null,
-      "rate": null
+      "rate": null,
+      "push_or_infusion_display": "not_read",
+      "rate_display": "not_read"
      },
      "dose": {
       "arrest": null,
-      "other_uses": null
+      "other_uses": null,
+      "arrest_display": "not_read",
+      "other_uses_display": "not_read"
      },
      "max_dose": null,
      "source": null,
@@ -1544,7 +1759,9 @@
         "200 mg per 20 mL (10 mg/mL) 20 mL ready-to-use single-dose infusion vial in packages of 10 (NDC 23155-345-41) and in packages of 20 (NDC 23155-345-44) 500 mg per 50 mL (10 mg/mL) 50 mL ready-to-use single-dose infusion vial in packages of 20 (NDC 23155-345-42) 1,000 mg per 100 mL (10 mg/mL) 100 mL ready-to-use single-dose infusion vial in packages of 10 (NDC 23155-345-43) Store between 4° to 25°C (40° to 77°F)."
        ]
       }
-     ]
+     ],
+     "max_dose_display": "not_read",
+     "source_display": "not_read"
     },
     {
      "key": "dexmedetomidine",
@@ -1557,15 +1774,22 @@
      "prep": {
       "neat_or_diluted": null,
       "diluent": null,
-      "final_volume": null
+      "final_volume": null,
+      "neat_or_diluted_display": "not_read",
+      "diluent_display": "not_read",
+      "final_volume_display": "not_read"
      },
      "administration": {
       "push_or_infusion": null,
-      "rate": null
+      "rate": null,
+      "push_or_infusion_display": "not_read",
+      "rate_display": "not_read"
      },
      "dose": {
       "arrest": null,
-      "other_uses": null
+      "other_uses": null,
+      "arrest_display": "not_read",
+      "other_uses_display": "not_read"
      },
      "max_dose": null,
      "source": null,
@@ -1607,7 +1831,9 @@
         "(3) • 400 mcg/100 mL (4 mcg/mL) in 5% Dextrose, single-dose, single-port flexible plastic ready-to-use infusion bag."
        ]
       }
-     ]
+     ],
+     "max_dose_display": "not_read",
+     "source_display": "not_read"
     },
     {
      "key": "fentanyl",
@@ -1620,15 +1846,22 @@
      "prep": {
       "neat_or_diluted": null,
       "diluent": null,
-      "final_volume": null
+      "final_volume": null,
+      "neat_or_diluted_display": "not_read",
+      "diluent_display": "not_read",
+      "final_volume_display": "not_read"
      },
      "administration": {
       "push_or_infusion": null,
-      "rate": null
+      "rate": null,
+      "push_or_infusion_display": "not_read",
+      "rate_display": "not_read"
      },
      "dose": {
       "arrest": null,
-      "other_uses": null
+      "other_uses": null,
+      "arrest_display": "not_read",
+      "other_uses_display": "not_read"
      },
      "max_dose": null,
      "source": null,
@@ -1675,7 +1908,9 @@
         "Fentanyl Citrate Injection, USP, equivalent to 50 mcg fentanyl base per mL, is a preservative-free solution, supplied as follows: Product Code Unit of Sale Strength Each 806711 NDC 63323-808-11 Unit of 10 (Micro Vault ® ) 50 mcg/mL NDC 63323-808-01 1 mL Single-Dose Prefilled Syringe 806722 NDC 63323-810-20 Unit of 20 100 mcg/2 mL (50 mcg/mL) NDC 63323-810-00 2 mL Single-Dose Prefilled Syringe PROTECT FROM LIGHT."
        ]
       }
-     ]
+     ],
+     "max_dose_display": "not_read",
+     "source_display": "not_read"
     },
     {
      "key": "morphine",
@@ -1688,15 +1923,22 @@
      "prep": {
       "neat_or_diluted": null,
       "diluent": null,
-      "final_volume": null
+      "final_volume": null,
+      "neat_or_diluted_display": "not_read",
+      "diluent_display": "not_read",
+      "final_volume_display": "not_read"
      },
      "administration": {
       "push_or_infusion": null,
-      "rate": null
+      "rate": null,
+      "push_or_infusion_display": "not_read",
+      "rate_display": "not_read"
      },
      "dose": {
       "arrest": null,
-      "other_uses": null
+      "other_uses": null,
+      "arrest_display": "not_read",
+      "other_uses_display": "not_read"
      },
      "max_dose": null,
      "source": null,
@@ -1746,7 +1988,9 @@
         "Preservative-free Morphine Sulfate Injection should be subject to rigid accounting, rigorous control of wastage and restricted access."
        ]
       }
-     ]
+     ],
+     "max_dose_display": "not_read",
+     "source_display": "not_read"
     },
     {
      "key": "hydromorphone",
@@ -1759,15 +2003,22 @@
      "prep": {
       "neat_or_diluted": null,
       "diluent": null,
-      "final_volume": null
+      "final_volume": null,
+      "neat_or_diluted_display": "not_read",
+      "diluent_display": "not_read",
+      "final_volume_display": "not_read"
      },
      "administration": {
       "push_or_infusion": null,
-      "rate": null
+      "rate": null,
+      "push_or_infusion_display": "not_read",
+      "rate_display": "not_read"
      },
      "dose": {
       "arrest": null,
-      "other_uses": null
+      "other_uses": null,
+      "arrest_display": "not_read",
+      "other_uses_display": "not_read"
      },
      "max_dose": null,
      "source": null,
@@ -1816,7 +2067,9 @@
         "Access to drugs with a potential for abuse such as Hydromorphone Hydrochloride Injection, USP presents an occupational hazard for addiction in the health care industry."
        ]
       }
-     ]
+     ],
+     "max_dose_display": "not_read",
+     "source_display": "not_read"
     },
     {
      "key": "ketamine",
@@ -1829,15 +2082,22 @@
      "prep": {
       "neat_or_diluted": null,
       "diluent": null,
-      "final_volume": null
+      "final_volume": null,
+      "neat_or_diluted_display": "not_read",
+      "diluent_display": "not_read",
+      "final_volume_display": "not_read"
      },
      "administration": {
       "push_or_infusion": null,
-      "rate": null
+      "rate": null,
+      "push_or_infusion_display": "not_read",
+      "rate_display": "not_read"
      },
      "dose": {
       "arrest": null,
-      "other_uses": null
+      "other_uses": null,
+      "arrest_display": "not_read",
+      "other_uses_display": "not_read"
      },
      "max_dose": null,
      "source": null,
@@ -1883,7 +2143,9 @@
         "16 HOW SUPPLIED/STORAGE AND HANDLING How Supplied KETALAR injection is a clear, colorless solution supplied as the hydrochloride salt in concentrations equivalent to ketamine base, as follows: Unit of sale Strength NDC 42023-113-10 Unit of 10 200 mg in 20 mL multiple-dose vial (10 mg/mL) 10 mg ketamine base (equivalent to 11.53 mg ketamine hydrochloride) NDC 42023-114-10 Unit of 10 500 mg in 10 mL multiple-dose vial (50 mg/mL) 50 mg ketamine base (equivalent to 57.67 mg ketamine hydrochloride) NDC 42023-115-10 Unit of 10 500 mg in 5 mL multiple-dose vial (100 mg/mL) 100 mg ketamine base (equivalent to 115.33 mg ketamine hydrochloride) Storage and Handling KETALAR injection should be stored at 20°C to 25°C (68°F to 77°F);"
        ]
       }
-     ]
+     ],
+     "max_dose_display": "not_read",
+     "source_display": "not_read"
     },
     {
      "key": "rocuronium",
@@ -1896,15 +2158,22 @@
      "prep": {
       "neat_or_diluted": null,
       "diluent": null,
-      "final_volume": null
+      "final_volume": null,
+      "neat_or_diluted_display": "not_read",
+      "diluent_display": "not_read",
+      "final_volume_display": "not_read"
      },
      "administration": {
       "push_or_infusion": null,
-      "rate": null
+      "rate": null,
+      "push_or_infusion_display": "not_read",
+      "rate_display": "not_read"
      },
      "dose": {
       "arrest": null,
-      "other_uses": null
+      "other_uses": null,
+      "arrest_display": "not_read",
+      "other_uses_display": "not_read"
      },
      "max_dose": null,
      "source": null,
@@ -1959,7 +2228,9 @@
         "In case of eye contact, flush with water for at least 10 minutes."
        ]
       }
-     ]
+     ],
+     "max_dose_display": "not_read",
+     "source_display": "not_read"
     },
     {
      "key": "vecuronium",
@@ -1972,15 +2243,22 @@
      "prep": {
       "neat_or_diluted": null,
       "diluent": null,
-      "final_volume": null
+      "final_volume": null,
+      "neat_or_diluted_display": "not_read",
+      "diluent_display": "not_read",
+      "final_volume_display": "not_read"
      },
      "administration": {
       "push_or_infusion": null,
-      "rate": null
+      "rate": null,
+      "push_or_infusion_display": "not_read",
+      "rate_display": "not_read"
      },
      "dose": {
       "arrest": null,
-      "other_uses": null
+      "other_uses": null,
+      "arrest_display": "not_read",
+      "other_uses_display": "not_read"
      },
      "max_dose": null,
      "source": null,
@@ -2019,7 +2297,10 @@
         "HOW SUPPLIED Vecuronium Bromide for Injection is a sterile, nonpyrogenic, white to off-white lyophilized cake or powder and is supplied as follows: 10 mg per vial 10 Vials in a Carton NDC 55150-235-11 20 mg per vial 10 Vials in a Carton NDC 55150-236-21 Store dry powder at 20° to 25°C (68° to 77°F) [see USP Controlled Room Temperature]."
        ]
       }
-     ]
+     ],
+     "presentation_label_display": "not_in_label",
+     "max_dose_display": "not_read",
+     "source_display": "not_read"
     },
     {
      "key": "atracurium",
@@ -2032,15 +2313,22 @@
      "prep": {
       "neat_or_diluted": null,
       "diluent": null,
-      "final_volume": null
+      "final_volume": null,
+      "neat_or_diluted_display": "not_read",
+      "diluent_display": "not_read",
+      "final_volume_display": "not_read"
      },
      "administration": {
       "push_or_infusion": null,
-      "rate": null
+      "rate": null,
+      "push_or_infusion_display": "not_read",
+      "rate_display": "not_read"
      },
      "dose": {
       "arrest": null,
-      "other_uses": null
+      "other_uses": null,
+      "arrest_display": "not_read",
+      "other_uses_display": "not_read"
      },
      "max_dose": null,
      "source": null,
@@ -2080,7 +2368,10 @@
         "Upon removal from refrigeration to room temperature storage conditions (25°C/77°F), use Atracurium Besylate Injection within 14 days even if re-refrigerated."
        ]
       }
-     ]
+     ],
+     "presentation_label_display": "not_in_label",
+     "max_dose_display": "not_read",
+     "source_display": "not_read"
     },
     {
      "key": "cisatracurium",
@@ -2093,15 +2384,22 @@
      "prep": {
       "neat_or_diluted": null,
       "diluent": null,
-      "final_volume": null
+      "final_volume": null,
+      "neat_or_diluted_display": "not_read",
+      "diluent_display": "not_read",
+      "final_volume_display": "not_read"
      },
      "administration": {
       "push_or_infusion": null,
-      "rate": null
+      "rate": null,
+      "push_or_infusion_display": "not_read",
+      "rate_display": "not_read"
      },
      "dose": {
       "arrest": null,
-      "other_uses": null
+      "other_uses": null,
+      "arrest_display": "not_read",
+      "other_uses_display": "not_read"
      },
      "max_dose": null,
      "source": null,
@@ -2151,7 +2449,9 @@
         "Upon removal of the unused vial from refrigeration to room temperature storage conditions (25°C/77°F), use cisatracurium besylate injection, USP within 21 days, even if re-refrigerated."
        ]
       }
-     ]
+     ],
+     "max_dose_display": "not_read",
+     "source_display": "not_read"
     },
     {
      "key": "succinylcholine",
@@ -2164,15 +2464,22 @@
      "prep": {
       "neat_or_diluted": null,
       "diluent": null,
-      "final_volume": null
+      "final_volume": null,
+      "neat_or_diluted_display": "not_read",
+      "diluent_display": "not_read",
+      "final_volume_display": "not_read"
      },
      "administration": {
       "push_or_infusion": null,
-      "rate": null
+      "rate": null,
+      "push_or_infusion_display": "not_read",
+      "rate_display": "not_read"
      },
      "dose": {
       "arrest": null,
-      "other_uses": null
+      "other_uses": null,
+      "arrest_display": "not_read",
+      "other_uses_display": "not_read"
      },
      "max_dose": null,
      "source": null,
@@ -2218,7 +2525,9 @@
         "16 HOW SUPPLIED/STORAGE AND HANDLING Succinylcholine chloride injection, USP is supplied as a clear, colorless solution in the following concentrations and packages: Unit of Sale Concentration NDC 70710-1377-2 A box containing 25 Multiple-dose Fliptop Vials 200 mg/10 mL (20 mg/mL) Refrigeration of undiluted succinylcholine chloride injection will assure full potency until expiration date."
        ]
       }
-     ]
+     ],
+     "max_dose_display": "not_read",
+     "source_display": "not_read"
     },
     {
      "key": "pancuronium",
@@ -2231,15 +2540,22 @@
      "prep": {
       "neat_or_diluted": null,
       "diluent": null,
-      "final_volume": null
+      "final_volume": null,
+      "neat_or_diluted_display": "not_read",
+      "diluent_display": "not_read",
+      "final_volume_display": "not_read"
      },
      "administration": {
       "push_or_infusion": null,
-      "rate": null
+      "rate": null,
+      "push_or_infusion_display": "not_read",
+      "rate_display": "not_read"
      },
      "dose": {
       "arrest": null,
-      "other_uses": null
+      "other_uses": null,
+      "arrest_display": "not_read",
+      "other_uses_display": "not_read"
      },
      "max_dose": null,
      "source": null,
@@ -2285,7 +2601,9 @@
         "2 ml Type I clear glass ampoules."
        ]
       }
-     ]
+     ],
+     "max_dose_display": "not_read",
+     "source_display": "not_read"
     }
    ]
   },
@@ -2304,15 +2622,22 @@
      "prep": {
       "neat_or_diluted": null,
       "diluent": null,
-      "final_volume": null
+      "final_volume": null,
+      "neat_or_diluted_display": "not_read",
+      "diluent_display": "not_read",
+      "final_volume_display": "not_read"
      },
      "administration": {
       "push_or_infusion": null,
-      "rate": null
+      "rate": null,
+      "push_or_infusion_display": "not_read",
+      "rate_display": "not_read"
      },
      "dose": {
       "arrest": null,
-      "other_uses": null
+      "other_uses": null,
+      "arrest_display": "not_read",
+      "other_uses_display": "not_read"
      },
      "max_dose": null,
      "source": null,
@@ -2351,7 +2676,10 @@
         "HOW SUPPLIED Naloxone Hydrochloride Injection, USP for intravenous, intramuscular and subcutaneous administration is available as: Product Code Unit of Sale Strength Each 761120 NDC 76045-112-20 Unit of 24 2 mg/2 mL (1 mg/mL) NDC 76045-112-01 2 mL Single-Dose prefilled syringe (Needle not included) 761410 NDC 76045-114-10 Unit of 24 0.4 mg/mL NDC 76045-114-01 1 mL Single-Dose prefilled syringe (Needle not included) Store at 20º to 25ºC (68º to 77ºF) [See USP Controlled Room Temperature]."
        ]
       }
-     ]
+     ],
+     "presentation_label_display": "not_in_label",
+     "max_dose_display": "not_read",
+     "source_display": "not_read"
     },
     {
      "key": "flumazenil",
@@ -2364,15 +2692,22 @@
      "prep": {
       "neat_or_diluted": null,
       "diluent": null,
-      "final_volume": null
+      "final_volume": null,
+      "neat_or_diluted_display": "not_read",
+      "diluent_display": "not_read",
+      "final_volume_display": "not_read"
      },
      "administration": {
       "push_or_infusion": null,
-      "rate": null
+      "rate": null,
+      "push_or_infusion_display": "not_read",
+      "rate_display": "not_read"
      },
      "dose": {
       "arrest": null,
-      "other_uses": null
+      "other_uses": null,
+      "arrest_display": "not_read",
+      "other_uses_display": "not_read"
      },
      "max_dose": null,
      "source": null,
@@ -2413,7 +2748,10 @@
         "Product repackaged by: Henry Schein, Inc., Bastian, VA 24314 From Original Manufacturer/Distributor's NDC and Unit of Sale To Henry Schein Repackaged Product NDC and Unit of Sale Total Strength/Total Volume (Concentration) per unit NDC 0143-9784-10 5 mL multiple dose vials - boxes of 10 NDC 0404-9793-05 1 5 mL Vial in a bag (Vial bears NDC 0143-9784-01) 0.1 mg/mL NDC 0143-9783-10 10 mL multiple dose vials - boxes of 10 NDC 0404-9794-10 1 10 mL Vial in a bag (Vial bears NDC 0143-9783-01) 0.1 mg/mL"
        ]
       }
-     ]
+     ],
+     "presentation_label_display": "not_in_label",
+     "max_dose_display": "not_read",
+     "source_display": "not_read"
     },
     {
      "key": "glucagon",
@@ -2426,15 +2764,22 @@
      "prep": {
       "neat_or_diluted": null,
       "diluent": null,
-      "final_volume": null
+      "final_volume": null,
+      "neat_or_diluted_display": "not_read",
+      "diluent_display": "not_read",
+      "final_volume_display": "not_read"
      },
      "administration": {
       "push_or_infusion": null,
-      "rate": null
+      "rate": null,
+      "push_or_infusion_display": "not_read",
+      "rate_display": "not_read"
      },
      "dose": {
       "arrest": null,
-      "other_uses": null
+      "other_uses": null,
+      "arrest_display": "not_read",
+      "other_uses_display": "not_read"
      },
      "max_dose": null,
      "source": null,
@@ -2479,7 +2824,9 @@
         "16 HOW SUPPLIED/STORAGE AND HANDLING GVOKE glucagon injection is supplied as a clear, colorless to pale yellow solution in the following configurations: Strength Package Size NDC number For Subcutaneous Use 0.5 mg per 0.1 mL 1 single-dose Gvoke HypoPen auto-injector 72065-120-11 0.5 mg per 0.1 mL 2 single-dose Gvoke HypoPen auto-injectors 72065-120-12 1 mg per 0.2 mL 1 single-dose Gvoke HypoPen auto-injector 72065-121-11 1 mg per 0.2 mL 2 single-dose Gvoke HypoPen auto-injectors (HypoPen) 72065-121-12 1 mg per 0.2 mL 1 single-dose GVOKE PFS pre-filled syringe 72065-131-11 1 mg per 0.2 mL 2 single-dose GVOKE PFS pre-filled syringes 72065-131-12 1 mg per 0.2 mL 1 single-dose GVOKE Kit vial and syringe kit 72065-140-11 For Intravaneous Use 1 mg per 0.2 mL 1 single-dose GVOKE VialDx vial 0517-2901-01 1 mg per 0.2 mL 10 single-dose GVOKE VialDx vials 0517-2901-10 Store GVOKE HypoPen, GVOKE PFS, and GVOKE Kit (these three presentations are referred to as GVOKE in this labeling), and GVOKE VialDx at 20°C to 25°C (68°F to 77°F);"
        ]
       }
-     ]
+     ],
+     "max_dose_display": "not_read",
+     "source_display": "not_read"
     },
     {
      "key": "potassium chloride",
@@ -2492,15 +2839,22 @@
      "prep": {
       "neat_or_diluted": null,
       "diluent": null,
-      "final_volume": null
+      "final_volume": null,
+      "neat_or_diluted_display": "not_read",
+      "diluent_display": "not_read",
+      "final_volume_display": "not_read"
      },
      "administration": {
       "push_or_infusion": null,
-      "rate": null
+      "rate": null,
+      "push_or_infusion_display": "not_read",
+      "rate_display": "not_read"
      },
      "dose": {
       "arrest": null,
-      "other_uses": null
+      "other_uses": null,
+      "arrest_display": "not_read",
+      "other_uses_display": "not_read"
      },
      "max_dose": null,
      "source": null,
@@ -2535,7 +2889,10 @@
         "HOW SUPPLIED Potassium Chloride Injection in Viaflex Plus plastic containers is available as follows: 10 mEq/100 mL NDC 0338-0709-48 10 mEq/50 mL NDC 0338-0705-41 20 mEq/100 mL NDC 0338-0705-48 20 mEq/50 mL NDC 0338-0703-41 40 mEq/100 mL NDC 0338-0703-48 Exposure of pharmaceutical products to heat should be minimized."
        ]
       }
-     ]
+     ],
+     "presentation_label_display": "not_in_label",
+     "max_dose_display": "not_read",
+     "source_display": "not_read"
     },
     {
      "key": "sodium chloride",
@@ -2548,15 +2905,22 @@
      "prep": {
       "neat_or_diluted": null,
       "diluent": null,
-      "final_volume": null
+      "final_volume": null,
+      "neat_or_diluted_display": "not_read",
+      "diluent_display": "not_read",
+      "final_volume_display": "not_read"
      },
      "administration": {
       "push_or_infusion": null,
-      "rate": null
+      "rate": null,
+      "push_or_infusion_display": "not_read",
+      "rate_display": "not_read"
      },
      "dose": {
       "arrest": null,
-      "other_uses": null
+      "other_uses": null,
+      "arrest_display": "not_read",
+      "other_uses_display": "not_read"
      },
      "max_dose": null,
      "source": null,
@@ -2593,7 +2957,10 @@
         "NDC Size 0264-9375-88 10 mL Exposure of pharmaceutical products to heat should be minimized."
        ]
       }
-     ]
+     ],
+     "presentation_label_display": "not_in_label",
+     "max_dose_display": "not_read",
+     "source_display": "not_read"
     },
     {
      "key": "dextrose",
@@ -2606,15 +2973,22 @@
      "prep": {
       "neat_or_diluted": null,
       "diluent": null,
-      "final_volume": null
+      "final_volume": null,
+      "neat_or_diluted_display": "not_read",
+      "diluent_display": "not_read",
+      "final_volume_display": "not_read"
      },
      "administration": {
       "push_or_infusion": null,
-      "rate": null
+      "rate": null,
+      "push_or_infusion_display": "not_read",
+      "rate_display": "not_read"
      },
      "dose": {
       "arrest": null,
-      "other_uses": null
+      "other_uses": null,
+      "arrest_display": "not_read",
+      "other_uses_display": "not_read"
      },
      "max_dose": null,
      "source": null,
@@ -2662,7 +3036,9 @@
         "Minimize Exposure of Dextrose Injection USP (5% and 10%) to heat."
        ]
       }
-     ]
+     ],
+     "max_dose_display": "not_read",
+     "source_display": "not_read"
     },
     {
      "key": "insulin human",
@@ -2675,15 +3051,22 @@
      "prep": {
       "neat_or_diluted": null,
       "diluent": null,
-      "final_volume": null
+      "final_volume": null,
+      "neat_or_diluted_display": "not_read",
+      "diluent_display": "not_read",
+      "final_volume_display": "not_read"
      },
      "administration": {
       "push_or_infusion": null,
-      "rate": null
+      "rate": null,
+      "push_or_infusion_display": "not_read",
+      "rate_display": "not_read"
      },
      "dose": {
       "arrest": null,
-      "other_uses": null
+      "other_uses": null,
+      "arrest_display": "not_read",
+      "other_uses_display": "not_read"
      },
      "max_dose": null,
      "source": null,
@@ -2719,7 +3102,9 @@
         "16.1 How Supplied MYXREDLIN (insulin human) in 0.9% sodium chloride injection contains 100 units/100 mL (1 unit/mL) of insulin human in 0.9% sodium chloride and is a clear, colorless solution available as: 100 mL single-dose GALAXY container, package of 12, NDC 0338-0126-12"
        ]
       }
-     ]
+     ],
+     "max_dose_display": "not_read",
+     "source_display": "not_read"
     },
     {
      "key": "acetylcysteine",
@@ -2732,15 +3117,22 @@
      "prep": {
       "neat_or_diluted": null,
       "diluent": null,
-      "final_volume": null
+      "final_volume": null,
+      "neat_or_diluted_display": "not_read",
+      "diluent_display": "not_read",
+      "final_volume_display": "not_read"
      },
      "administration": {
       "push_or_infusion": null,
-      "rate": null
+      "rate": null,
+      "push_or_infusion_display": "not_read",
+      "rate_display": "not_read"
      },
      "dose": {
       "arrest": null,
-      "other_uses": null
+      "other_uses": null,
+      "arrest_display": "not_read",
+      "other_uses_display": "not_read"
      },
      "max_dose": null,
      "source": null,
@@ -2787,7 +3179,9 @@
         "Note: The color of Acetylcysteine Injection may turn from essentially colorless to a slight pink or purple once the stopper is punctured."
        ]
       }
-     ]
+     ],
+     "max_dose_display": "not_read",
+     "source_display": "not_read"
     },
     {
      "key": "phytonadione",
@@ -2800,15 +3194,22 @@
      "prep": {
       "neat_or_diluted": null,
       "diluent": null,
-      "final_volume": null
+      "final_volume": null,
+      "neat_or_diluted_display": "not_read",
+      "diluent_display": "not_read",
+      "final_volume_display": "not_read"
      },
      "administration": {
       "push_or_infusion": null,
-      "rate": null
+      "rate": null,
+      "push_or_infusion_display": "not_read",
+      "rate_display": "not_read"
      },
      "dose": {
       "arrest": null,
-      "other_uses": null
+      "other_uses": null,
+      "arrest_display": "not_read",
+      "other_uses_display": "not_read"
      },
      "max_dose": null,
      "source": null,
@@ -2852,7 +3253,9 @@
         "16 HOW SUPPLIED/STORAGE AND HANDLING Phytonadione Tablets USP, 5 mg are light yellow to yellow colored, round shaped, uncoated tablets engraved with \"10 14\" on one side and break line on other side and are supplied as follows: NDC 70710-1014-1 in bottle of 100 tablets NDC 70710-1014-3 in bottle of 30 tablets NDC 70710-1014-4 in carton of 100 tablets (10 x 10 unit-dose) Storage Store at 20°C to 25°C (68°F to 77°F);"
        ]
       }
-     ]
+     ],
+     "max_dose_display": "not_read",
+     "source_display": "not_read"
     },
     {
      "key": "protamine",
@@ -2865,15 +3268,22 @@
      "prep": {
       "neat_or_diluted": null,
       "diluent": null,
-      "final_volume": null
+      "final_volume": null,
+      "neat_or_diluted_display": "not_read",
+      "diluent_display": "not_read",
+      "final_volume_display": "not_read"
      },
      "administration": {
       "push_or_infusion": null,
-      "rate": null
+      "rate": null,
+      "push_or_infusion_display": "not_read",
+      "rate_display": "not_read"
      },
      "dose": {
       "arrest": null,
-      "other_uses": null
+      "other_uses": null,
+      "arrest_display": "not_read",
+      "other_uses_display": "not_read"
      },
      "max_dose": null,
      "source": null,
@@ -2915,7 +3325,10 @@
         "The large size 25 mL Vial is designed for antiheparin treatment only when large doses of heparin have been given during surgery and are to be neutralized by large doses of protamine sulfate after surgical procedures."
        ]
       }
-     ]
+     ],
+     "presentation_label_display": "not_in_label",
+     "max_dose_display": "not_read",
+     "source_display": "not_read"
     },
     {
      "key": "tranexamic acid",
@@ -2928,15 +3341,22 @@
      "prep": {
       "neat_or_diluted": null,
       "diluent": null,
-      "final_volume": null
+      "final_volume": null,
+      "neat_or_diluted_display": "not_read",
+      "diluent_display": "not_read",
+      "final_volume_display": "not_read"
      },
      "administration": {
       "push_or_infusion": null,
-      "rate": null
+      "rate": null,
+      "push_or_infusion_display": "not_read",
+      "rate_display": "not_read"
      },
      "dose": {
       "arrest": null,
-      "other_uses": null
+      "other_uses": null,
+      "arrest_display": "not_read",
+      "other_uses_display": "not_read"
      },
      "max_dose": null,
      "source": null,
@@ -2982,7 +3402,9 @@
         "16 HOW SUPPLIED/STORAGE AND HANDLING Tranexamic Acid Injection, USP is supplied as follows: Tranexamic Acid Injection, USP NDC (100 mg per mL) Package Factor 83634-401-10 1,000 mg per 10 mL Single-Dose Vial 10 vials per carton Storage Conditions Store at 20º to 25°C (68º to 77°F);"
        ]
       }
-     ]
+     ],
+     "max_dose_display": "not_read",
+     "source_display": "not_read"
     }
    ]
   },
@@ -3001,15 +3423,22 @@
      "prep": {
       "neat_or_diluted": null,
       "diluent": null,
-      "final_volume": null
+      "final_volume": null,
+      "neat_or_diluted_display": "not_read",
+      "diluent_display": "not_read",
+      "final_volume_display": "not_read"
      },
      "administration": {
       "push_or_infusion": null,
-      "rate": null
+      "rate": null,
+      "push_or_infusion_display": "not_read",
+      "rate_display": "not_read"
      },
      "dose": {
       "arrest": null,
-      "other_uses": null
+      "other_uses": null,
+      "arrest_display": "not_read",
+      "other_uses_display": "not_read"
      },
      "max_dose": null,
      "source": null,
@@ -3055,7 +3484,9 @@
         "Unit of Sale Concentration NDC 0409-7650-62 Case of 24 Single-dose flexible plastic containers 25,000 USP Units/250 mL (100 USP Units/mL) NDC 0409-7650-30 Case of 30 Single-dose flexible plastic containers 25,000 USP Units/250 mL (100 USP Units/mL) NDC 0409-7651-62 Case of 24 Single-dose flexible plastic containers 12,500 USP Units/250 mL (50 USP Units/mL) NDC 0409-0012-30 Case of 30 Single-dose flexible plastic containers 12,500 USP Units/250 mL (50 USP Units/mL) NDC 0409-7651-03 Case of 24 Single-dose flexible plastic containers 25,000 USP Units/500 mL (50 USP Units/mL) NDC 0409-3150-20 Case of 20 Single-dose flexible plastic containers 25,000 USP Units/500 mL (50 USP Units/mL) Store at 20°C to 25°C (68°F to 77°F)."
        ]
       }
-     ]
+     ],
+     "max_dose_display": "not_read",
+     "source_display": "not_read"
     },
     {
      "key": "octreotide",
@@ -3068,15 +3499,22 @@
      "prep": {
       "neat_or_diluted": null,
       "diluent": null,
-      "final_volume": null
+      "final_volume": null,
+      "neat_or_diluted_display": "not_read",
+      "diluent_display": "not_read",
+      "final_volume_display": "not_read"
      },
      "administration": {
       "push_or_infusion": null,
-      "rate": null
+      "rate": null,
+      "push_or_infusion_display": "not_read",
+      "rate_display": "not_read"
      },
      "dose": {
       "arrest": null,
-      "other_uses": null
+      "other_uses": null,
+      "arrest_display": "not_read",
+      "other_uses_display": "not_read"
      },
      "max_dose": null,
      "source": null,
@@ -3123,7 +3561,9 @@
         "Sandostatin Injection is stable in sterile isotonic saline solutions or sterile solutions of dextrose 5% in water for 24 hours."
        ]
       }
-     ]
+     ],
+     "max_dose_display": "not_read",
+     "source_display": "not_read"
     },
     {
      "key": "pantoprazole",
@@ -3136,15 +3576,22 @@
      "prep": {
       "neat_or_diluted": null,
       "diluent": null,
-      "final_volume": null
+      "final_volume": null,
+      "neat_or_diluted_display": "not_read",
+      "diluent_display": "not_read",
+      "final_volume_display": "not_read"
      },
      "administration": {
       "push_or_infusion": null,
-      "rate": null
+      "rate": null,
+      "push_or_infusion_display": "not_read",
+      "rate_display": "not_read"
      },
      "dose": {
       "arrest": null,
-      "other_uses": null
+      "other_uses": null,
+      "arrest_display": "not_read",
+      "other_uses_display": "not_read"
      },
      "max_dose": null,
      "source": null,
@@ -3190,7 +3637,9 @@
         "16 HOW SUPPLIED/STORAGE AND HANDLING Pantoprazole Sodium for Injection is a white to off-white freeze-dried powder for reconstitution and dilution is supplied as follows: NDC Pantoprazole Sodium for Injection Package Factor 71288- 600 -92 40 mg of pantoprazole in a Single-Dose Vial 10 vials per carton Storage and Handling Store Pantoprazole Sodium for Injection at 20° to 25°C (68° to 77°F);"
        ]
       }
-     ]
+     ],
+     "max_dose_display": "not_read",
+     "source_display": "not_read"
     },
     {
      "key": "furosemide",
@@ -3203,15 +3652,22 @@
      "prep": {
       "neat_or_diluted": null,
       "diluent": null,
-      "final_volume": null
+      "final_volume": null,
+      "neat_or_diluted_display": "not_read",
+      "diluent_display": "not_read",
+      "final_volume_display": "not_read"
      },
      "administration": {
       "push_or_infusion": null,
-      "rate": null
+      "rate": null,
+      "push_or_infusion_display": "not_read",
+      "rate_display": "not_read"
      },
      "dose": {
       "arrest": null,
-      "other_uses": null
+      "other_uses": null,
+      "arrest_display": "not_read",
+      "other_uses_display": "not_read"
      },
      "max_dose": null,
      "source": null,
@@ -3255,7 +3711,10 @@
         "NDC 23155-473-45 10 mL single dose amber colored vial (23155-473-33) packaged in boxes of 50."
        ]
       }
-     ]
+     ],
+     "presentation_label_display": "not_in_label",
+     "max_dose_display": "not_read",
+     "source_display": "not_read"
     },
     {
      "key": "tranexamic acid",
@@ -3268,15 +3727,22 @@
      "prep": {
       "neat_or_diluted": null,
       "diluent": null,
-      "final_volume": null
+      "final_volume": null,
+      "neat_or_diluted_display": "not_read",
+      "diluent_display": "not_read",
+      "final_volume_display": "not_read"
      },
      "administration": {
       "push_or_infusion": null,
-      "rate": null
+      "rate": null,
+      "push_or_infusion_display": "not_read",
+      "rate_display": "not_read"
      },
      "dose": {
       "arrest": null,
-      "other_uses": null
+      "other_uses": null,
+      "arrest_display": "not_read",
+      "other_uses_display": "not_read"
      },
      "max_dose": null,
      "source": null,
@@ -3322,7 +3788,9 @@
         "16 HOW SUPPLIED/STORAGE AND HANDLING Tranexamic Acid Injection, USP is supplied as follows: Tranexamic Acid Injection, USP NDC (100 mg per mL) Package Factor 83634-401-10 1,000 mg per 10 mL Single-Dose Vial 10 vials per carton Storage Conditions Store at 20º to 25°C (68º to 77°F);"
        ]
       }
-     ]
+     ],
+     "max_dose_display": "not_read",
+     "source_display": "not_read"
     },
     {
      "key": "insulin human",
@@ -3335,15 +3803,22 @@
      "prep": {
       "neat_or_diluted": null,
       "diluent": null,
-      "final_volume": null
+      "final_volume": null,
+      "neat_or_diluted_display": "not_read",
+      "diluent_display": "not_read",
+      "final_volume_display": "not_read"
      },
      "administration": {
       "push_or_infusion": null,
-      "rate": null
+      "rate": null,
+      "push_or_infusion_display": "not_read",
+      "rate_display": "not_read"
      },
      "dose": {
       "arrest": null,
-      "other_uses": null
+      "other_uses": null,
+      "arrest_display": "not_read",
+      "other_uses_display": "not_read"
      },
      "max_dose": null,
      "source": null,
@@ -3379,9 +3854,26 @@
         "16.1 How Supplied MYXREDLIN (insulin human) in 0.9% sodium chloride injection contains 100 units/100 mL (1 unit/mL) of insulin human in 0.9% sodium chloride and is a clear, colorless solution available as: 100 mL single-dose GALAXY container, package of 12, NDC 0338-0126-12"
        ]
       }
-     ]
+     ],
+     "max_dose_display": "not_read",
+     "source_display": "not_read"
     }
    ]
   }
- ]
+ ],
+ "display_states": {
+  "not_read": "لسه ما اتقراش من النشرة",
+  "not_in_label": "النشرة مش ذاكرة كذا",
+  "eg_unknown": "الشكل المصري مش متأكد منه",
+  "unchecked": "لسه ما اتراجعش",
+  "no_label": "مفيش نشرة للدوا ده في التطبيق",
+  "en": {
+   "not_read": "not yet read from the label",
+   "not_in_label": "the label does not state this",
+   "eg_unknown": "Egyptian pack not confirmed",
+   "unchecked": "not checked yet",
+   "no_label": "no label for this drug in the app"
+  },
+  "rule": "Every empty cell on the cart screen shows one of these, never a blank and never a plausible number. A row that cannot be sourced renders in the same third state the drug pages use."
+ }
 }
