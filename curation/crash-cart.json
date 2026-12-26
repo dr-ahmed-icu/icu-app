@@ -1376,7 +1376,7 @@
       "brand": "Nitroglycerin",
       "effective_time": "20210722"
      },
-     "cart_document_is_default": false
+     "cart_document_is_default": true
     },
     {
      "key": "nitroprusside",
@@ -1626,7 +1626,7 @@
       "brand": "HYDRALAZINE HYDROCHLORIDE",
       "effective_time": "20240409"
      },
-     "cart_document_is_default": false
+     "cart_document_is_default": true
     },
     {
      "key": "esmolol",
@@ -3857,7 +3857,7 @@
       "brand": "PHYTONADIONE PHYTONADIONE",
       "effective_time": "20190530"
      },
-     "cart_document_is_default": false
+     "cart_document_is_default": true
     },
     {
      "key": "protamine",
@@ -4589,5 +4589,11 @@
    "no_label": "no label for this drug in the app"
   },
   "rule": "Every empty cell on the cart screen shows one of these, never a blank and never a plausible number. A row that cannot be sourced renders in the same third state the drug pages use."
+ },
+ "display_rules": {
+  "section_note": "سطر واحد فوق القسم: الأرقام لسه بتتقرأ من النشرة — الشيب بيتحط بس على الصفوف اللي محتاجة.",
+  "quote": "النص بيتقطع عند كلمة كاملة، والجملة الكاملة بتتفتح بالضغط.",
+  "iv": "كل صف في الكراش كار بيعرض الشكل الوريدي. لو مفيش نشرة وريدية: «الشكل الوريدي مش موجود».",
+  "name_ar": "الاسم العربي من بيانات السوق المصرية في التطبيق. مفيش اسم عربي = الاسم الإنجليزي، ومفيش تخمين."
  }
 }
