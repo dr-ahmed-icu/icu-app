@@ -3,8 +3,20 @@
    Runs on every render because the app swaps drug pages in place. */
 (function(){
   function txt(e){return e?e.textContent.replace(/\s+/g," ").trim():"";}
+  function hideBoxedCard(){
+    var heads=[].slice.call(document.querySelectorAll(".card-title"));
+    for(var i=0;i<heads.length;i++){
+      var t=heads[i].textContent.replace(/\s+/g," ").trim();
+      if(t==="تحذير في إطار"||/^boxed warning$/i.test(t)){
+        var card=heads[i].closest(".card");
+        if(card) card.style.display="none";
+      }
+    }
+  }
   function head(s){
-    var t=String(s||"").replace(/\s+/g," ").trim();
+    /* drop bracketed cross-references first: cutting inside "[see Warnings and
+       Precautions ( 5." leaves a half-finished reference on the page */
+    var t=String(s||"").replace(/\[[^\]]*\]/g," ").replace(/\s+/g," ").replace(/\s+([.,;:])/g,"$1").trim();
     var m=t.match(/^(WARNING[S]?:?[^.]{0,150}\.)/);
     if(m) return m[1];
     m=t.match(/^[^.]{20,150}\./);
@@ -91,6 +103,7 @@
     if(!name||!anchorEl) return;
     var sf=document.querySelector(".sf");
     dedupe(document.querySelector(".dr-arabic"));
+    if(window.__pvBoxed) hideBoxedCard();
     var a=document.querySelector(".answer"); if(a) a.classList.add("pv-strip");
     var gh=document.querySelector(".dr-grouph");
     if(gh && !gh.getAttribute("data-pv")){ gh.textContent="أقسام النشرة"; gh.setAttribute("data-pv","1"); }
@@ -110,7 +123,7 @@
       var w=box.querySelector(".pv-w");
       if(!w||!box.parentNode) return;
       var L=ar();
-      if(res&&res.kind==="boxed"){
+      if(res&&res.kind==="boxed"){ window.__pvBoxed=1; hideBoxedCard(); var _n=0; var _iv=setInterval(function(){hideBoxedCard(); if(++_n>25) clearInterval(_iv);},160);
         w.innerHTML='<i class="pv-k">'+(L?"أقوى تحذير — تحذير في إطار من النشرة":"Strongest warning - the label's boxed warning")+'</i>'+
           '<span dir="ltr" style="display:block;font-weight:600;text-align:left">'+head(res.text).replace(/</g,"&lt;")+'</span>';
       }else if(res&&res.kind==="first"){

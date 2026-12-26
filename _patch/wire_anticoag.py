@@ -42,12 +42,12 @@ FUNCS = r"""
 var ANTICOAG=%s;
 function ACg(g){var k=String(g||"").toLowerCase().trim();return ANTICOAG.drugs[k]||null;}
 function ACRows(rows,label){if(!rows||!rows.length)return null;var out=[];
- for(var i=0;i<rows.length;i++){out.push((0,c.jsxs)("div",{className:"ac-row",key:label+i},[
+ for(var i=0;i<rows.length;i++){out.push((0,c.jsxs)("div",{className:"ac-row",key:label+i,children:[
   (0,c.jsx)("span",{className:"ac-k",children:label}),
   (0,c.jsx)("span",{className:"ac-v",dir:"ltr",children:ISOL(rows[i])})]));}
  return out;}
 function ACWarn(g){var a=ACg(g);if(!a||!a.strength_warning)return null;
- return (0,c.jsxs)("div",{className:"ac-warn"},[
+ return (0,c.jsxs)("div",{className:"ac-warn",children:[
   (0,c.jsx)("b",{children:"تحذير التركيزات قبل أي حاجة"}),
   (0,c.jsx)("span",{dir:"rtl",children:ISOL(a.strength_warning.text)}),
   (0,c.jsx)("i",{children:"المصدر: القائمة القومية للأدوية عالية الخطورة — هيئة الدواء المصرية، أكتوبر 2025"})]);}
@@ -55,12 +55,12 @@ function ACDose(g){var a=ACg(g);if(!a)return null;
  var ch=[];var k=0;
  var pres=a.presentations||[];
  if(pres.length){ch.push((0,c.jsx)("p",{className:"ac-h",key:"hp",children:"الأشكال والتركيزات في مصر"}));
-  for(k=0;k<pres.length;k++){ch.push((0,c.jsxs)("div",{className:"ac-row",key:"p"+k},[
+  for(k=0;k<pres.length;k++){ch.push((0,c.jsxs)("div",{className:"ac-row",key:"p"+k,children:[
    (0,c.jsx)("span",{className:"ac-k",children:"شكل مصري"}),
    (0,c.jsx)("span",{className:"ac-v",dir:"ltr",children:ISOL(pres[k].strength+" · "+pres[k].route)})]));}}
  var inds=a.indications||[];
  if(inds.length){ch.push((0,c.jsx)("p",{className:"ac-h",key:"hi",children:"الجرعة لكل دواعي الاستخدام لوحدها"}));
-  for(k=0;k<inds.length;k++){ch.push((0,c.jsxs)("div",{className:"ac-row",key:"i"+k},[
+  for(k=0;k<inds.length;k++){ch.push((0,c.jsxs)("div",{className:"ac-row",key:"i"+k,children:[
    (0,c.jsx)("span",{className:"ac-k",dir:"ltr",children:inds[k].name}),
    (0,c.jsx)("span",{className:"ac-v",dir:"ltr",children:ISOL(inds[k].dose)})]));}}
  var gaps=a.gaps||[];
@@ -75,14 +75,14 @@ function ACLab(g){var a=ACg(g);if(!a||!a.lab)return null;var L=a.lab;var ch=[];v
  for(k=0;k<before.length;k++)ch.push(before[k]);
  var during=ACRows(L.during,"اللي بيتابع العلاج")||[];
  for(k=0;k<during.length;k++)ch.push(during[k]);
- if(L.target){ch.push((0,c.jsxs)("div",{className:"ac-row ac-target",key:"t"},[
+ if(L.target){ch.push((0,c.jsxs)("div",{className:"ac-row ac-target",key:"t",children:[
   (0,c.jsx)("span",{className:"ac-k",children:"الهدف"}),
   (0,c.jsx)("span",{className:"ac-v",dir:"ltr",children:ISOL(L.target)})]));}
- if(L.stop_rule){ch.push((0,c.jsxs)("div",{className:"ac-row ac-stop",key:"x"},[
+ if(L.stop_rule){ch.push((0,c.jsxs)("div",{className:"ac-row ac-stop",key:"x",children:[
   (0,c.jsx)("span",{className:"ac-k",children:"امتى توقف"}),
   (0,c.jsx)("span",{className:"ac-v",dir:"ltr",children:ISOL(L.stop_rule)})]));}
  if(L.note){ch.push((0,c.jsx)("p",{className:"ac-gap",key:"n",dir:"ltr",children:ISOL(L.note)}));}
- if(a.reversal){ch.push((0,c.jsxs)("div",{className:"ac-row",key:"r"},[
+ if(a.reversal){ch.push((0,c.jsxs)("div",{className:"ac-row",key:"r",children:[
   (0,c.jsx)("span",{className:"ac-k",children:"عكس التأثير"}),
   (0,c.jsx)("span",{className:"ac-v",dir:"ltr",children:ISOL(a.reversal)})]));}
  if(!ch.length)return null;
