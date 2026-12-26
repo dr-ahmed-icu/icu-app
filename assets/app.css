@@ -5233,3 +5233,26 @@ button.cov-drug:active {
 .ivp-gaps{margin:6px 0 0;padding:6px 8px;border-radius:8px;background:#faf7f5;border:1px solid #efe6e0}
 .ivp-gaps>b{display:block;font-size:11px;color:#8a4b3a;margin-bottom:2px}
 .ivp-gap{font-size:11px;color:#5c4a45;line-height:1.5}
+
+/* Section screens, flat pass: the collapsible section cards stop being boxes and
+   become hairline rows on the page's own ground, the same rhythm as the home list.
+   One hairline above each row, nothing below the last one, no fill and no radius. */
+.abx-card,
+.sed-card,
+.rrt-row,
+.nut-product {
+    margin: 0;
+    padding: 14px 2px;
+    background: none;
+    border: 0;
+    border-top: 1px solid var(--line);
+    border-radius: 0;
+    box-shadow: none;
+}
+
+.abx-card:last-child,
+.sed-card:last-child,
+.rrt-row:last-child,
+.nut-product:last-child {
+    border-bottom: 1px solid var(--line);
+}
