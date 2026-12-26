@@ -106,7 +106,7 @@
     if(window.__pvBoxed) hideBoxedCard();
     var a=document.querySelector(".answer"); if(a) a.classList.add("pv-strip");
     var gh=document.querySelector(".dr-grouph");
-    if(gh && !gh.getAttribute("data-pv")){ gh.textContent="أقسام النشرة"; gh.setAttribute("data-pv","1"); }
+    if(gh){ gh.textContent=((document.documentElement.lang||"ar").slice(0,2)==="ar")?"أقسام النشرة":"Label sections"; if(!gh.getAttribute("data-pv")) gh.setAttribute("data-pv","1"); }
     var tag=name+"|"+txt(document.querySelector(".dr-routes .dr-route-on"));
     if(applied===tag && document.querySelector(".pv-oneline")) return;
     applied=tag;
