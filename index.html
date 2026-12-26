@@ -9,7 +9,7 @@
 <link rel="manifest" href="./manifest.webmanifest" />
 <link rel="apple-touch-icon" href="./icons/icon-192.png" />
 <link rel="icon" href="./icons/icon-192.png" />
-<link rel="stylesheet" href="./assets/app.css?v=ce05f431e559" />
+<link rel="stylesheet" href="./assets/app.css?v=3041c6774fad" />
 <script>
 /* The language choice is applied before the app paints, so an English reader never
    sees the Arabic layout first. The app rewrites the same attributes when it boots. */
@@ -25,7 +25,7 @@ try {
 </head>
 <body>
 <div id="root"></div>
-<script src="./app.ce05f431e559.js?v=ce05f431e559"></script>
+<script src="./app.29302f97d041.js?v=29302f97d041"></script>
 <script>
 /* install guidance now lives in the app's own install card */
 </script>
@@ -41,7 +41,7 @@ if ('serviceWorker' in navigator) {
     window.location.reload();
   });
   window.addEventListener('load', function () {
-    navigator.serviceWorker.register('./sw.js?v=ce05f431e559').then(function (reg) {
+    navigator.serviceWorker.register('./sw.js?v=3041c6774fad').then(function (reg) {
       var check = function () { reg.update().catch(function () {}); };
       check();
       setInterval(check, 60 * 60 * 1000);
@@ -49,6 +49,6 @@ if ('serviceWorker' in navigator) {
   });
 }
 </script>
-<script src="assets/preview.js?v=ce05f431e559"></script>
+<script src="assets/preview.js?v=3041c6774fad"></script>
 </body>
 </html>
