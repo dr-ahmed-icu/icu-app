@@ -667,7 +667,35 @@
      "concentration": {
       "value": null,
       "note": "من نص النشرة نفسه؛ null يعني لسه ما اتقراش"
-     }
+     },
+     "label_quotes": [
+      {
+       "section": "dosage_and_administration",
+       "sentences": [
+        "2 DOSAGE AND ADMINISTRATION Initial dose of 0.25 mL to 0.375 mL (from 8 mcg to 12 mcg of base) per minute, adjust the rate of flow to establish and maintain a low to normal blood pressure (usually 80 mm Hg to 100 mm Hg systolic) sufficient to maintain the circulation of vital organs.",
+        "( 2.2 ) The average maintenance dose ranges from 0.0625 mL to 0.125 mL per minute (from 2 mcg to 4 mcg of base).",
+        "( 2.2 ) 2.1 Important Dosage and Administration Instructions Correct Hypovolemia Address hypovolemia before initiation of norepinephrine bitartrate injection therapy.",
+        "Administration Dilute norepinephrine bitartrate injection prior to use [see Dosage and Administration (2.3) ] .",
+        "Infuse norepinephrine bitartrate injection into a large vein.",
+        "Avoid infusions into the veins of the leg in the elderly or in patients with occlusive vascular disease of the legs [see Warnings and Precautions (5.1) ]."
+       ]
+      },
+      {
+       "section": "dosage_forms_and_strengths",
+       "sentences": [
+        "3 DOSAGE FORMS AND STRENGTHS Injection: 4 mg/4 mL (1 mg/mL norepinephrine base) sterile, clear, colorless to slightly yellow solution in a single-dose amber glass vial.",
+        "Injection: 4 mg/4 mL (1 mg/mL) norepinephrine base in single-dose glass vial."
+       ]
+      },
+      {
+       "section": "how_supplied",
+       "sentences": [
+        "16 HOW SUPPLIED/STORAGE AND HANDLING Norepinephrine Bitartrate injection, USP, is a sterile, clear, colorless to slightly yellow solution for injection intended for intravenous use.",
+        "It contains the equivalent of 1 mg of norepinephrine base per 1 mL (4 mg/4 mL).",
+        "It is available as 4 mg/4 mL in single-dose amber glass vials Supplied as: Unit of Sale Concentration NDC 70377-121-12 10 vials in a Carton 4 mg/4 mL (1 mg/mL) Store at 20°C to 25°C (68°F to 77°F);"
+       ]
+      }
+     ]
     },
     {
      "key": "dopamine",
@@ -708,7 +736,35 @@
      "concentration": {
       "value": null,
       "note": "من نص النشرة نفسه؛ null يعني لسه ما اتقراش"
-     }
+     },
+     "label_quotes": [
+      {
+       "section": "dosage_and_administration",
+       "sentences": [
+        "( 2.1 ) • Administer in a large vein with an infusion pump preferably in an intensive care setting.",
+        "( 2.1 ) • Recommended starting dosage in adults and pediatric patients is 2 to 5 mcg/kg/minute as a continuous intravenous infusion.",
+        "Titrate in 5 to 10 mcg/kg/minute increments based on hemodynamic response and tolerability, up to not more than 50 mcg/kg/minute.",
+        "( 2.3 ) 2.1 Administration Instructions Correct Hypovolemia, Acidosis, and Hypoxia Address hypovolemia, acidosis, and hypoxia before initiating Dopamine HCl in Dextrose Injection.",
+        "Administration Dopamine HCl in Dextrose Injection is a premixed infusion solution that does not require dilution prior to intravenous administration.",
+        "Administer Dopamine HCl in Dextrose Injection into a large vein [see Warnings and Precautions (5.1) ] with the use of an infusion pump preferably in an intensive care setting."
+       ]
+      },
+      {
+       "section": "dosage_forms_and_strengths",
+       "sentences": [
+        "3 DOSAGE FORMS AND STRENGTHS The following strengths of Dopamine Hydrochloride in 5% Dextrose Injection, USP, are supplied in single-dose flexible plastic containers (the solutions are clear to slightly yellow in appearance): • 1,600 mcg/mL (250 or 500 mL) • 3,200 mcg/mL (250 mL) Each 100 mL contains 5 grams of hydrous dextrose in Water for Injection.",
+        "Following strengths of Dopamine Hydrochloride in 5% Dextrose Injection, USP, are supplied in single-dose flexible plastic containers (each 100 mL contains 5 grams of hydrous dextrose in Water for Injection): ( 3 ) • 1,600 mcg/mL (250 and 500 mL) • 3,200 mcg/mL (250 mL)"
+       ]
+      },
+      {
+       "section": "how_supplied",
+       "sentences": [
+        "16 HOW SUPPLIED/STORAGE AND HANDLING Dopamine Hydrochloride in 5% Dextrose Injection, USP, is supplied in 250 and 500 mL single-dose flexible plastic containers (the solutions are clear to slightly yellow in appearance) as follows.",
+        "Each 100 mL contains 5 grams of hydrous dextrose in Water for Injection.",
+        "Unit of Sale Total Strength/Total Volume (Concentration) NDC 0409-7809-22 Case of 12 single-dose flexible containers 400 mg/250 mL (1,600 mcg/mL) NDC 0409-0042-12 Case of 12 single-dose flexible containers 400 mg/250 mL (1,600 mcg/mL) NDC 0409-7809-24 Case of 12 single-dose flexible containers 800 mg/500 mL (1,600 mcg/mL) NDC 0409-7810-22 Case of 12 single-dose flexible containers 800 mg/250 mL (3,200 mcg/mL) NDC 0409-1858-12 Case of 12 single-dose flexible containers 800 mg/250 mL (3,200 mcg/mL) Store at 20°C to 25°C (68°F to 77°F)."
+       ]
+      }
+     ]
     },
     {
      "key": "dobutamine",
@@ -749,7 +805,26 @@
      "concentration": {
       "value": null,
       "note": "من نص النشرة نفسه؛ null يعني لسه ما اتقراش"
-     }
+     },
+     "label_quotes": [
+      {
+       "section": "dosage_and_administration",
+       "sentences": [
+        "Recommended Dosage Dobutamine in 5% Dextrose Injection, USP is administered intravenously through a suitable intravenous catheter or needle.",
+        "A calibrated electronic infusion device is recommended for controlling the rate of flow in mL/hour or drops/minute.",
+        "Infusion of dobutamine should be started at a low rate (0.5 to 1.0 µg/kg/min) and titrated at intervals of a few minutes, guided by the patient's response, including systemic blood pressure, urine flow, frequency of ectopic activity, heart rate, and (whenever possible) measurements of cardiac output, central venous pressure, and/or pulmonary capillary wedge pressure.",
+        "In reported trials, the optimal infusion rates have varied from patient to patient, usually 2 to 20 µg/kg/min but sometimes slightly outside of this range.",
+        "On rare occasions, infusion rates up to 40 µg/kg/min have been required to obtain the desired effect.",
+        "Rates of infusion in mL/hour for dobutamine hydrochloride concentrations of 500, 1,000, 2,000 and 4,000 mg/L may be calculated using the following formula: This container system may be inappropriate for the dosage requirements of pediatric patients under 30 kg."
+       ]
+      },
+      {
+       "section": "how_supplied",
+       "sentences": [
+        "DOBUTamine in 5% Dextrose Injection, USP is supplied in 250 LifeCare™ single-dose flexible containers as follows: NDC 51662-1664-2 250 mg/250 mL (1 mg/mL) Do not freeze."
+       ]
+      }
+     ]
     },
     {
      "key": "vasopressin",
@@ -790,7 +865,37 @@
      "concentration": {
       "value": null,
       "note": "من نص النشرة نفسه؛ null يعني لسه ما اتقراش"
-     }
+     },
+     "label_quotes": [
+      {
+       "section": "dosage_and_administration",
+       "sentences": [
+        "2 DOSAGE AND ADMINISTRATION • Dilute 20 units/mL single dose vial contents with normal saline (0.9% sodium chloride) or 5% dextrose in water (D5W) to either 0.1 units/mL or 1 unit/mL for intravenous administration.",
+        "Discard unused diluted solution after 18 hours at room temperature or 24 hours under refrigeration.",
+        "( 2.1 ) • Post-cardiotomy shock: 0.03 to 0.1 units/minute ( 2.2 ) • Septic shock: 0.01 to 0.07 units/minute ( 2.2 ) 2.1 Preparation of Solution Inspect parenteral drug products for particulate matter and discoloration prior to use, whenever solution and container permit.",
+        "Vasopressin Injection Solution for Dilution, 20 units/mL Dilute Vasopressin injection in normal saline (0.9% sodium chloride) or 5% dextrose in water (D5W) prior to use for intravenous administration.",
+        "Discard unused diluted solution after 18 hours at room temperature or 24 hours under refrigeration.",
+        "Table 1 Preparation of diluted solutions Fluid restriction? Final concentration Mix Vasopressin injection Diluent No 0.1 units/mL 2.5 mL (50 units) 500 mL Yes 1 unit/mL 5 mL (100 units) 100 mL 2.2 Administration In general, titrate to the lowest dose compatible with a clinically acceptable response."
+       ]
+      },
+      {
+       "section": "dosage_forms_and_strengths",
+       "sentences": [
+        "3 DOSAGE FORMS AND STRENGTHS Vasopressin injection, USP is a clear, practically colorless solution available as 20 units/mL in a single dose vial.",
+        "To be used after dilution.",
+        "• Injection: 20 units/mL in a single dose vial.",
+        "To be used after dilution."
+       ]
+      },
+      {
+       "section": "how_supplied",
+       "sentences": [
+        "16 HOW SUPPLIED/STORAGE AND HANDLING Vasopressin injection, USP is a clear, practically colorless solution for intravenous administration available as: Product Code Unit of Sale Strength Unit of Use 930101 NDC 63323-930-01 A tray of 25 Single Dose Vials 20 Units per 1 mL NDC 63323-930-00 1 mL Single Dose Vial Store between 2°C and 8°C (36°F and 46°F).",
+        "Do not use Vasopressin injection beyond the manufacturer's expiration date stamped on the vial.",
+        "Unopened Refrigerated 2°C to 8°C (36°F to 46°F) Unopened Room Temperature 20°C to 25°C (68°F to 77°F) Do not store above 25°C (77°F) 1 mL Vial Until manufacturer expiration date 12 months or until manufacturer expiration date, whichever is earlier 451491A Figure"
+       ]
+      }
+     ]
     },
     {
      "key": "phenylephrine",
@@ -831,7 +936,37 @@
      "concentration": {
       "value": null,
       "note": "من نص النشرة نفسه؛ null يعني لسه ما اتقراش"
-     }
+     },
+     "label_quotes": [
+      {
+       "section": "dosage_and_administration",
+       "sentences": [
+        "2 DOSAGE & ADMINISTRATION Phenylephrine hydrochloride Injection, 10 mg/mL, is injected intravenously either as a bolus or in a dilute solution as a continuous infusion.",
+        "Dilute before administration.",
+        "( 2 ) Dosing for treatment of hypotension during anesthesia Bolus intravenous injection: 40 mcg to 100 mcg every 1 to 2 minutes as needed, not to exceed 200 mcg.",
+        "(2) Intravenous infusion: 10 mcg/min to 35 mcg/min, titrating to effect, not to exceed 200 mcg/min.",
+        "(2) 2.1 General Dosage and Administration Instructions Phenylephrine hydrochloride Injection, 10 mg/mL must be diluted before administration as an intravenous bolus or continuous intravenous infusion to achieve the desired concentration: Bolus : Dilute with normal saline or 5% dextrose in water Continuous infusion : Dilute with normal saline or 5% dextrose in water.",
+        "The diluted solution should not be held for more than 4 hours at room temperature or for more than 24 hours under refrigerated conditions."
+       ]
+      },
+      {
+       "section": "dosage_forms_and_strengths",
+       "sentences": [
+        "3 DOSAGE FORMS & STRENGTHS Phenylephrine hydrochloride Injection, 10 mg/mL is available in three vial sizes: Injection: 10 mg/mL in a single dose 1 mL vial (10 mg of phenylephrine hydrochloride per vial) Injection: 10 mg/mL in Pharmacy Bulk Package 5 mL vial (50 mg of phenylephrine hydrochloride per vial) that will provide five 1 mL single doses Injection: 10 mg/mL in Pharmacy Bulk Package 10 mL vial (100 mg of phenylephrine hydrochloride per vial) that will provide ten 1 mL single doses Injection ( 3 ) 1 mL single use vials containing 10 mg phenylephrine hydrochloride (10 mg/mL) (3) 5 mL pharmacy bulk package vials containing 50 mg phenylephrine hydrochloride (10 mg/mL) (3) 10 mL pharmacy bulk package vials containing 100 mg phenylephrine hydrochloride (10 mg/mL) (3)"
+       ]
+      },
+      {
+       "section": "how_supplied",
+       "sentences": [
+        "16 HOW SUPPLIED/STORAGE AND HANDLING Phenylephrine hydrochloride Injection, 10 mg/mL is supplied as clear and colorless sterile solution for injection as follows: NDC No.",
+        "Strength How Supplied 81284-211-25 10 mg/mL 1 mL vial;",
+        "for single use (supplied in packages of 25) 81284-212-01 10 mg/mL 5 mL vial;",
+        "Pharmacy Bulk Package 81284-212-10 10 mg/mL Outer carton for 5mL carton (supplied in packages of 10) 81284-213-01 10 mg/mL 10 mL vial;",
+        "Store Phenylephrine hydrochloride Injection, 10 mg/mL at 20°C to 25°C (68°F to 77°F), excursions permitted to 15°C to 30°C (59°F to 86°F) [see USP Controlled Room Temperature].",
+        "The 1 mL vials are for single use only;"
+       ]
+      }
+     ]
     },
     {
      "key": "nitroglycerin",
@@ -872,7 +1007,24 @@
      "concentration": {
       "value": null,
       "note": "من نص النشرة نفسه؛ null يعني لسه ما اتقراش"
-     }
+     },
+     "label_quotes": [
+      {
+       "section": "dosage_and_administration",
+       "sentences": [
+        "In clinical trials, the initial regimen of nitroglycerin has been 2.5 to 6.5 mg three to four times a day, with subsequent upward dose adjustment guided by symptoms and side effects.",
+        "In one trial, 5 of the 18 subjects were titrated up to a dose of 26 mg four times a day."
+       ]
+      },
+      {
+       "section": "how_supplied",
+       "sentences": [
+        "HOW SUPPLIED: Nitroglycerin Extended-Release Capsules, 2.5 mg (Pink and Clear, imprinted TCL 1221) in 60 and 100 count bottles.",
+        "HOW SUPPLIED Nitroglycerin Extended- Release Capsules, 6.5 mg (Blue and Yellow, imprinted TCL 1222) in 60 and 100 count bottles.",
+        "HOW SUPPLIED Nitroglycerin Extended-Release Capsules, 9 mg (Green and Yellow, imprinted TCL 1223) in 60 and 100 count bottles."
+       ]
+      }
+     ]
     },
     {
      "key": "nitroprusside",
@@ -913,7 +1065,27 @@
      "concentration": {
       "value": null,
       "note": "من نص النشرة نفسه؛ null يعني لسه ما اتقراش"
-     }
+     },
+     "label_quotes": [
+      {
+       "section": "dosage_and_administration",
+       "sentences": [
+        "DOSAGE & ADMINISTRATION Dilution to proper strength for infusion: Depending on the desired concentration, the solution containing 50 mg of sodium nitroprusside injection must be further diluted in 250 to 1000 mL of sterile 5% dextrose injection.",
+        "The diluted solution should be protected from light, using the supplied opaque sleeve, aluminum foil, or other opaque material.",
+        "It is not necessary to cover the infusion drip chamber or the tubing.",
+        "The products of these reactions are often blue, green, or red, much brighter than the faint brownish color of unreacted sodium nitroprusside injection.",
+        "If properly protected from light, the freshly diluted solution is stable for 24 hours.",
+        "Avoidance of excessive hypotension: While the average effective rate in adult and pediatric patients is about 3 mcg/kg/min, some patients will become dangerously hypotensive when they receive sodium nitroprusside injection at this rate."
+       ]
+      },
+      {
+       "section": "how_supplied",
+       "sentences": [
+        "HOW SUPPLIED Sodium nitroprusside injection is supplied in amber-colored, single-dose 50 mg/2 mL Fliptop Vials (NDC 71839-120-01).",
+        "[See USP Controlled Room Temperature.] To protect Sodium nitroprusside injection from light, it should be stored in its carton until it is used."
+       ]
+      }
+     ]
     },
     {
      "key": "labetalol",
@@ -954,7 +1126,26 @@
      "concentration": {
       "value": null,
       "note": "من نص النشرة نفسه؛ null يعني لسه ما اتقراش"
-     }
+     },
+     "label_quotes": [
+      {
+       "section": "dosage_and_administration",
+       "sentences": [
+        "DOSAGE AND ADMINISTRATION Labetalol hydrochloride injection is intended for intravenous use in hospitalized patients.",
+        "Either of two methods of administration of labetalol hydrochloride injection may be used: a) repeated intravenous injections, b) slow continuous infusion.",
+        "Repeated Intravenous Injection Initially, labetalol hydrochloride injection should be given in a dose of 20 mg labetalol HCl (which corresponds to 0.25 mg/kg for an 80 kg patient) by slow intravenous injection over a 2-minute period.",
+        "Immediately before the injection and at 5 and 10 minutes after injection, supine blood pressure should be measured to evaluate response.",
+        "Additional injections of 40 mg or 80 mg can be given at 10 minute intervals until a desired supine blood pressure is achieved or a total of 300 mg labetalol HCl has been injected.",
+        "The maximum effect usually occurs within 5 minutes of each injection."
+       ]
+      },
+      {
+       "section": "how_supplied",
+       "sentences": [
+        "HOW SUPPLIED Labetalol hydrochloride injection, USP 5 mg/mL, is supplied in: Unit of Sale Concentration Overbagged with 5 x 4 mL (Single-dose Carpuject™ cartridge with Luer Lock for the Carpuject Syringe System) in each bag, NDC 55154-4747-5 20 mg/4 mL 5mg/mL WARNING: This Unit Dose package is not child resistant and is Intended for Institutional Use Only."
+       ]
+      }
+     ]
     },
     {
      "key": "hydralazine",
@@ -995,7 +1186,23 @@
      "concentration": {
       "value": null,
       "note": "من نص النشرة نفسه؛ null يعني لسه ما اتقراش"
-     }
+     },
+     "label_quotes": [
+      {
+       "section": "dosage_and_administration",
+       "sentences": [
+        "Start with 10 mg four times daily for the first 2 to 4 days, increase to 25 mg four times daily for the balance of the first week.",
+        "For the second and subsequent weeks, increase dosage to 50 mg four times daily.",
+        "In a few resistant patients, up to 300 mg of hydrALAZINE hydrochloride tablets daily may be required for a significant antihypertensive effect."
+       ]
+      },
+      {
+       "section": "how_supplied",
+       "sentences": [
+        "HOW SUPPLIED HydrALAZINE Hydrochloride Tablets, USP are available as: 25 mg – Round, peach, core tablet, debossed EP over 102 on one side and plain on the reverse side."
+       ]
+      }
+     ]
     },
     {
      "key": "esmolol",
@@ -1036,7 +1243,33 @@
      "concentration": {
       "value": null,
       "note": "من نص النشرة نفسه؛ null يعني لسه ما اتقراش"
-     }
+     },
+     "label_quotes": [
+      {
+       "section": "dosage_and_administration",
+       "sentences": [
+        "2 DOSAGE AND ADMINISTRATION • Administer intravenously ( 2.1 , 2.2 ) • Titrate using ventricular rate or blood pressure at ≥4-minute intervals.",
+        "( 2.1 , 2.2 ) • Supraventricular tachycardia (SVT) or noncompensatory sinus tachycardia ( 2.1 ) • Optional loading dose: 500 mcg per kg infused over one minute • Then 50 mcg per kg per minute for the next 4 minutes • Adjust dose as needed to a maximum of 200 mcg per kg per minute.",
+        "• Additional loading doses may be administered • Perioperative tachycardia and hypertension ( 2.2 ) • Loading dose: 500 mcg per kg over 1 minute for gradual control (1 mg per kg over 30 seconds for immediate control) • Then 50 mcg per kg per min for gradual control (150 mcg per kg per minute for immediate control) adjusted to a maximum of 200 (tachycardia) or 300 (hypertension) mcg per kg per min ( 2.2 ) 2.1 Dosing for the Treatment of Supraventricular Tachycardia or Noncompensatory Sinus Tachycardia Esmolol hydrochloride injection is administered by continuous intravenous infusion with or without a loading dose.",
+        "Additional loading doses and/or titration of the maintenance infusion (step-wise dosing) may be necessary based on desired ventricular response.",
+        "Table 1 Step-Wise Dosing Step Action 1 Optional loading dose (500 mcg per kg over 1 minute),then 50 mcg per kg per min for 4 min 2 Optional loading dose if necessary, then 100 mcg per kg per min for 4 min 3 Optional loading dose if necessary, then 150 mcg per kg per min for 4 min 4 If necessary, increase dose to 200 mcg per kg per min In the absence of loading doses, continuous infusion of a single concentration of esmolol reaches pharmacokinetic and pharmacodynamic steady-state in about 30 minutes.",
+        "The effective maintenance dose for continuous and step-wise dosing is 50 to 200 mcg per kg per minute, although doses as low as 25 mcg per kg per minute have been adequate."
+       ]
+      },
+      {
+       "section": "dosage_forms_and_strengths",
+       "sentences": [
+        "3 DOSAGE FORMS AND STRENGTHS Esmolol hydrochloride injection is an iso-osmotic solution of esmolol hydrochloride in sodium chloride.",
+        "Table 2 Esmolol Hydrochloride Injection Presentation Product Name Esmolol Hydrochloride Injection Total Dose 100 mg/10 mL Esmolol Hydrochloride Concentration 10 mg/mL Packaging 10 mL Vial Injection: 100 mg/10 mL (10 mg/mL) in 10 mL vial ( 3 )"
+       ]
+      },
+      {
+       "section": "how_supplied",
+       "sentences": [
+        "16 HOW SUPPLIED/STORAGE AND HANDLING 16.1 How Supplied Esmolol hydrochloride injection, Ready-to-use vials are supplied as: NDC 68083-211-25 Esmolol hydrochloride injection 100 mg/10 mL (10 mg/mL) 10 mL single dose vial Package Factor 25 vials per carton 16.2 Storage Store at 20° to 25°C (68° to 77°F) [see USP Controlled Room Temperature] ."
+       ]
+      }
+     ]
     },
     {
      "key": "nicardipine",
@@ -1077,7 +1310,33 @@
      "concentration": {
       "value": null,
       "note": "من نص النشرة نفسه؛ null يعني لسه ما اتقراش"
-     }
+     },
+     "label_quotes": [
+      {
+       "section": "dosage_and_administration",
+       "sentences": [
+        "Single dose vials must be diluted before use ( 2.2 ).",
+        "When substituting for oral nicardipine therapy, use the intravenous infusion rate as follows ( 2.3 ): Oral Nicardipine Dose Equivalent IV Infusion Rate 20 mg q8h 0.5 mg/hr 30 mg q8h 1.2 mg/hr 40 mg q8h 2.2 mg/hr In a drug-free patient, initiate therapy at 5 mg/hr.",
+        "Increase the infusion rate by 2.5 mg/hr to a maximum of 15 mg/hr until desired blood pressure reduction is achieved.",
+        "For a gradual blood pressure reduction the rate can be increased every 15 minutes, for a rapid reduction, every 5 minutes ( 2.4 ).",
+        "If hypotension or tachycardia ensues, discontinue the infusion.",
+        "After stabilized, patient can be restarted at low doses such as 3 to 5 mg/hr ( 2.5 )."
+       ]
+      },
+      {
+       "section": "dosage_forms_and_strengths",
+       "sentences": [
+        "3 DOSAGE FORMS AND STRENGTHS Nicardipine hydrochloride is available in the following presentations: 25 mg nicardipine hydrochloride in 10 mL injection (2.5 mg/mL) in a single dose vial 20 mg nicardipine hydrochloride in 200 mL 0.9% sodium chloride injection (0.1 mg/mL) in a flexible container 40 mg nicardipine hydrochloride in 200 mL 0.9% sodium chloride injection (0.2 mg/mL) in a flexible container 25 mg/10 mL (2.5 mg/mL) single-dose vial ( 3 ) 20 mg in 200 mL (0.1 mg/mL) flexible container ( 3 ) 40 mg in 200 mL (0.2 mg/mL) flexible container ( 3 )"
+       ]
+      },
+      {
+       "section": "how_supplied",
+       "sentences": [
+        "16 HOW SUPPLIED / STORAGE AND HANDLING 16.1 How Supplied Nicardipine Hydrochloride Injection is available in packages as follows: NDC Strength Packaged 0143-9593-10 25 mg/10 mL Single Dose Vial (2.5 mg/mL) 10 vials of 10 mL 16.2 Storage and Handling Store at 20° to 25°C (68° to 77°F) [See USP Controlled Room Temperature].",
+        "16.1 How Supplied Nicardipine Hydrochloride Injection is available in packages as follows: NDC Strength Packaged 0143-9593-10 25 mg/10 mL Single Dose Vial (2.5 mg/mL) 10 vials of 10 mL"
+       ]
+      }
+     ]
     },
     {
      "key": "isoproterenol",
@@ -1118,7 +1377,34 @@
      "concentration": {
       "value": null,
       "note": "من نص النشرة نفسه؛ null يعني لسه ما اتقراش"
-     }
+     },
+     "label_quotes": [
+      {
+       "section": "dosage_and_administration",
+       "sentences": [
+        "2 DOSAGE AND ADMINISTRATION DOSAGE AND ADMINISTRATION Initiate Isoproterenol hydrochloride injection at the lowest recommended dose and increase gradually based on patient response ( 2.2 ) Recommended initial dosage: •Shock: 0.5 mcg to 5 mcg per minute as an intravenous infusion ( 2.2 ) •Bronchospasm: 10 mcg to 20 mcg intravenous injection ( 2.2 ) 2.1 General Considerations Inspect visually for particulate matter and discoloration prior to administration, whenever solution and container permit.",
+        "Do not use if the injection is pinkish or darker than slightly yellow or contains a precipitate.",
+        "Diluted solution should be used immediately.",
+        "Recommended dosage for adults with shock and hypoperfusion states: Route of Administration Preparation of Dilution Concentrations up to 10 times greater have been used when limitation of volume is essential.",
+        "Infusion Rate Rates over 30 mcg per minute have been used in advanced stages of shock.",
+        "Adjust the rate of infusion based on heart rate, central venous pressure, systemic blood pressure, and urine flow."
+       ]
+      },
+      {
+       "section": "dosage_forms_and_strengths",
+       "sentences": [
+        "3 DOSAGE FORMS AND STRENGTHS • Injection solution: single dose, clear glass vial containing isoproterenol in a clear, colorless solution;",
+        "• 5 mL containing 1 mg/5 mL (0.2 mg/mL) DOSAGE FORMS AND STRENGTHS Injection: 1 mg/5 mL (0.2 mg/mL) single dose vial ( 3 )"
+       ]
+      },
+      {
+       "section": "how_supplied",
+       "sentences": [
+        "16 HOW SUPPLIED/STORAGE AND HANDLING NDC Number Container Concentration Fill Quantity 10702-364-05 Single-dose Vial 1 mg/5 mL (0.2 mg/mL) 5 mL 5 mL single-dose vial x 10 vials 10702-364-51 Carton of 10 vials 1 mg/5 mL (0.2 mg/mL) 5 mL 5 mL single-dose vial x 10 vials Protect from light.",
+        "[See USP Controlled Room Temperature.] Do not use if the injection is pinkish or darker than slightly yellow or contains a precipitate."
+       ]
+      }
+     ]
     }
    ]
   },
@@ -1165,7 +1451,33 @@
      "concentration": {
       "value": null,
       "note": "من نص النشرة نفسه؛ null يعني لسه ما اتقراش"
-     }
+     },
+     "label_quotes": [
+      {
+       "section": "dosage_and_administration",
+       "sentences": [
+        "2 DOSING AND ADMINISTRATION For intravenous injection only.",
+        "Avoid intra-arterial injection or extravasation.",
+        "( 2 ) 2.1 Important Dosage and Administration Instructions Midazolam in sodium chloride injection should only be administered intravenously.",
+        "Avoid intra-arterial injection or extravasation [see Warnings and Precautions (5.7) ] .",
+        "Only personnel trained in the administration of procedural sedation, and not involved in the conduct of the diagnostic or therapeutic procedure, should administer Midazolam in Sodium Chloride Injection.",
+        "Supplemental oxygen, resuscitative drugs, and age- and size-appropriate equipment for bag/valve/mask assisted ventilation must be immediately available during administration of midazolam in sodium chloride injection."
+       ]
+      },
+      {
+       "section": "dosage_forms_and_strengths",
+       "sentences": [
+        "3 DOSAGE FORMS AND STRENGTHS Midazolam in Sodium Chloride Injection, 50 mg per 50 mL (1 mg/mL) and 100 mg per 100 mL (1 mg/ mL), is a clear, colorless solution supplied in single-dose bags with an aluminum overwrap.",
+        "Injection: 50 mg per 50 mL (1mg/mL) and 100 mg per 100 mL (1 mg/mL) in single-dose bags."
+       ]
+      },
+      {
+       "section": "how_supplied",
+       "sentences": [
+        "16 HOW SUPPLIED/STORAGE AND HANDLING Midazolam in Sodium Chloride Injection is a clear, colorless solution supplied in single-dose bags with an aluminum overwrap available as: Total Strength per Total Volume Strength per mL 10 single-dose bags NDC Bag and Overwrap NDC 50 mg per 50 mL 1 mg/mL 0143-9379-10 0143-9379-01 100 mg per 100 mL 1 mg/mL 0143-9380-10 0143-9380-01 Store at 20°C to 25°C (68°F to 77°F) [see USP Controlled Room Temperature]."
+       ]
+      }
+     ]
     },
     {
      "key": "propofol",
@@ -1206,7 +1518,33 @@
      "concentration": {
       "value": null,
       "note": "من نص النشرة نفسه؛ null يعني لسه ما اتقراش"
-     }
+     },
+     "label_quotes": [
+      {
+       "section": "dosage_and_administration",
+       "sentences": [
+        "Propofol injectable emulsion with EDTA inhibits microbial growth for up to 12 hours, as demonstrated by test data for representative USP microorganisms.",
+        "For general anesthesia or monitored anesthesia care (MAC) sedation, propofol injectable emulsion should be administered only by persons trained in the administration of general anesthesia and not involved in the conduct of the surgical/diagnostic procedure.",
+        "These cardiorespiratory effects are more likely to occur following rapid bolus administration, especially in the elderly, debilitated, or ASA-PS III or IV patients.",
+        "For sedation of intubated, mechanically ventilated adult patients in the Intensive Care Unit, propofol injectable emulsion should be administered only by persons skilled in the management of critically ill patients and trained in cardiovascular resuscitation and airway management.",
+        "Guidelines for Aseptic Technique for General Anesthesia/MAC Sedation Propofol injectable emulsion must be prepared for use just prior to initiation of each individual anesthetic/sedative procedure.",
+        "Propofol injectable emulsion should be drawn into a sterile syringe immediately after a vial is opened."
+       ]
+      },
+      {
+       "section": "dosage_forms_and_strengths",
+       "sentences": [
+        "3 DOSAGE FORMS AND STRENGTHS Propofol injectable emulsion, USP is available in single-dose vials as follows: 200 mg of propofol per 20 mL of an oil-in-water emulsion (10 mg per mL), 20 mL vial 500 mg of propofol per 50 mL of an oil-in-water emulsion (10 mg per mL), 50 mL vial 1,000 mg of propofol per 100 mL of an oil-in-water emulsion (10 mg per mL), 100 mL vial Injectable emulsion: 200 mg per 20 mL (10 mg/mL), 500 mg per 50 mL (10 mg/mL), and 1,000 mg per 100 mL (10 mg/mL) single-dose vials ( 3 )"
+       ]
+      },
+      {
+       "section": "how_supplied",
+       "sentences": [
+        "16 HOW SUPPLIED/STORAGE AND HANDLING Propofol injectable emulsion, USP is available as follows: Strength Package Sizes and NDC No.",
+        "200 mg per 20 mL (10 mg/mL) 20 mL ready-to-use single-dose infusion vial in packages of 10 (NDC 23155-345-41) and in packages of 20 (NDC 23155-345-44) 500 mg per 50 mL (10 mg/mL) 50 mL ready-to-use single-dose infusion vial in packages of 20 (NDC 23155-345-42) 1,000 mg per 100 mL (10 mg/mL) 100 mL ready-to-use single-dose infusion vial in packages of 10 (NDC 23155-345-43) Store between 4° to 25°C (40° to 77°F)."
+       ]
+      }
+     ]
     },
     {
      "key": "dexmedetomidine",
@@ -1247,7 +1585,29 @@
      "concentration": {
       "value": null,
       "note": "من نص النشرة نفسه؛ null يعني لسه ما اتقراش"
-     }
+     },
+     "label_quotes": [
+      {
+       "section": "dosage_and_administration",
+       "sentences": [
+        "(2.1) • Administer intravenously using a controlled infusion device.",
+        "(2.1) • Dexmedetomidine Injection must be diluted prior to administration.",
+        "(2.1) • Dexmedetomidine Injection in 5% Dextrose 200 mcg/50 mL and 400 mcg/100 mL single-dose bags, do not require dilution prior to administration.",
+        "(2.1) • It is not necessary to discontinue Dexmedetomidine Injection and Dexmedetomidine in 5% Dextrose Injection prior to extubation.",
+        "• For Adult Intensive Care Unit Sedation : • Initiate at one mcg/kg over 10 minutes , followed by a maintenance infusion of 0.2 to 0.7 mcg/kg/ hour .",
+        "(2.2) • For Adult Procedural Sedation : Initiate at one mcg/kg over 10 minutes , followed by a maintenance infusion initiated at 0.6 mcg/kg/ hour and titrated to achieve desired clinical effect with doses ranging from 0.2 to 1 mcg/kg/ hour ."
+       ]
+      },
+      {
+       "section": "dosage_forms_and_strengths",
+       "sentences": [
+        "3 DOSAGE FORMS AND STRENGTHS Dexmedetomidine Injection is clear, colorless, sterile, and nonpyrogenic solution suitable for intravenous infusion following dilution and is available in 100 mcg/mL strength as follows: • 400 mcg/4 mL (100 mcg/mL) in a multiple-dose vial • 1000 mcg in 10 mL in a multiple-dose vial Dexmedetomidine in 5% Dextrose Injection is clear, colorless, sterile ready-to-use, and nonpyrogenic solution suitable for intravenous infusion and is available in 4 mcg/mL strength as follows: • 200 mcg/50 mL single-dose, single-port flexible plastic infusion bag • 400 mcg/100 mL single-dose, single-port flexible plastic infusion bag Injection: • 400 mcg/4 mL (100 mcg/mL) in a multiple-dose vial.",
+        "(3) • 1000 mcg/10 mL (100 mcg/mL) in a multiple-dose vial.",
+        "(3) • 200 mcg/50 mL (4 mcg/mL) in 5% Dextrose, single-dose, single-port flexible plastic ready-to-use infusion bag.",
+        "(3) • 400 mcg/100 mL (4 mcg/mL) in 5% Dextrose, single-dose, single-port flexible plastic ready-to-use infusion bag."
+       ]
+      }
+     ]
     },
     {
      "key": "fentanyl",
@@ -1288,7 +1648,34 @@
      "concentration": {
       "value": null,
       "note": "من نص النشرة نفسه؛ null يعني لسه ما اتقراش"
-     }
+     },
+     "label_quotes": [
+      {
+       "section": "dosage_and_administration",
+       "sentences": [
+        "2 DOSAGE AND ADMINISTRATION • Fentanyl Citrate Injection should be administered only by persons specifically trained in the use of intravenous anesthetics and management of the respiratory effects of potent opioids.",
+        "( 2.1 ) • Initiate treatment in adults with 50 mcg to 100 mcg.",
+        "( 2.2 ) • Initiate treatment in children 2 to 12 years of age, with a reduced dose as low as 2 mcg/kg to 3 mcg/kg.",
+        "( 2.2 ) 2.1 Important Dosage and Administration Instructions Fentanyl Citrate Injection should be administered only by persons specifically trained in the use of intravenous anesthetics and management of the respiratory effects of potent opioids.",
+        "If Fentanyl Citrate Injection is administered with a CNS depressant, become familiar with the properties of each drug, particularly each product's duration of action.",
+        "2.2 Dosage Premedication in Adults 50 mcg to 100 mcg may be administered intramuscularly 30 to 60 minutes prior to surgery."
+       ]
+      },
+      {
+       "section": "dosage_forms_and_strengths",
+       "sentences": [
+        "3 DOSAGE FORMS AND STRENGTHS Single-Dose Prefilled Syringes: Fentanyl Citrate Injection, USP, equivalent to 50 mcg fentanyl base per mL, is a preservative-free solution, available in 1 mL and 2 mL Single-Dose Prefilled Syringes.",
+        "Fentanyl Citrate Injection, USP, equivalent to 50 mcg fentanyl base per mL, is a preservative-free solution, available in 1 mL and 2 mL Single-Dose Prefilled Syringes."
+       ]
+      },
+      {
+       "section": "how_supplied",
+       "sentences": [
+        "16 HOW SUPPLIED/STORAGE AND HANDLING Fentanyl Citrate Injection, USP, is supplied as a sterile, clear, and colorless solution.",
+        "Fentanyl Citrate Injection, USP, equivalent to 50 mcg fentanyl base per mL, is a preservative-free solution, supplied as follows: Product Code Unit of Sale Strength Each 806711 NDC 63323-808-11 Unit of 10 (Micro Vault ® ) 50 mcg/mL NDC 63323-808-01 1 mL Single-Dose Prefilled Syringe 806722 NDC 63323-810-20 Unit of 20 100 mcg/2 mL (50 mcg/mL) NDC 63323-810-00 2 mL Single-Dose Prefilled Syringe PROTECT FROM LIGHT."
+       ]
+      }
+     ]
     },
     {
      "key": "morphine",
@@ -1329,7 +1716,37 @@
      "concentration": {
       "value": null,
       "note": "من نص النشرة نفسه؛ null يعني لسه ما اتقراش"
-     }
+     },
+     "label_quotes": [
+      {
+       "section": "dosage_and_administration",
+       "sentences": [
+        "( 2.1 ) Intravenous Adult Dosage: The usual dose for administration to adults, via a compatible Alaris ® infusion device, is a 1 mg bolus, with a range of 0.2 to 3 mg per incremental dose.",
+        "The recommended Lockout Interval is 6 minutes.",
+        "( 2.2 ) Do not stop Morphine Sulfate Injection abruptly in a physically dependent patient.",
+        "( 2.4 ) 2.1 Important Dosage and Administration Instructions Preservative-free Morphine Sulfate Injection is for intravenous administration.",
+        "It should be used with a compatible Alaris ® infusion device.",
+        "Morphine Sulfate Injection is for use with Patient Controlled Analgesia (PCA) infusion device."
+       ]
+      },
+      {
+       "section": "dosage_forms_and_strengths",
+       "sentences": [
+        "3 DOSAGE FORMS AND STRENGTHS Injection: 30 mg/30 mL (1 mg/mL) single-dose Preservative-free PCA vial.",
+        "Injection: 30 mg/30 mL (1 mg/mL) single-dose, Preservative-free PCA vial.( 3 )"
+       ]
+      },
+      {
+       "section": "how_supplied",
+       "sentences": [
+        "16 HOW SUPPLIED/STORAGE AND HANDLING How Supplied Preservative-free Morphine Sulfate Injection, USP, a clear, colorless to pale yellow solution, is supplied as 10 individual cartons shrink wrapped as a group of 10 cartons containing single-dose 30 mL PCA vials and injectors in each carton as follows: NDC Number Stock No.",
+        "System Concentration (mg/mL) Total Morphine (mg/30 mL) 76329-1912-1 1912 Pump-Jet ® 1 30 This vial is only for use with Alaris ® PCA Module, Model 8120 NOTE: PCA set is sold separately.",
+        "Preservative-free Morphine Sulfate Injection is supplied in sealed PCA vials.",
+        "Each vial of Preservative-free Morphine Sulfate Injection contains a potent narcotic which has been associated with abuse and dependence among health care providers.",
+        "Preservative-free Morphine Sulfate Injection should be subject to rigid accounting, rigorous control of wastage and restricted access."
+       ]
+      }
+     ]
     },
     {
      "key": "hydromorphone",
@@ -1370,7 +1787,36 @@
      "concentration": {
       "value": null,
       "note": "من نص النشرة نفسه؛ null يعني لسه ما اتقراش"
-     }
+     },
+     "label_quotes": [
+      {
+       "section": "dosage_and_administration",
+       "sentences": [
+        "2 DOSAGE AND ADMINISTRATION Hydromorphone hydrochloride injection should be prescribed only by healthcare professionals who are knowledgeable about the use of opioids and how to mitigate the associated risks.",
+        "Reserve titration to higher doses of hydromorphone hydrochloride injection for patients in whom lower doses are insufficiently effective and in whom the expected benefits of using a higher dose opioid clearly outweigh the substantial risks.",
+        "( 2.1 , 5.1 ) Respiratory depression can occur at any time during opioid therapy, especially when initiating and following dosage increases with hydromorphone hydrochloride injection.",
+        "( 2.1 , 5.2 ) Initial Dosage: Intramuscular or Subcutaneous Use : The usual starting dose is 1 mg to 2 mg every 2 to 3 hours as necessary.",
+        "( 2.2 ) Intravenous Use : The usual starting dose is 0.2 mg to 1 mg every 2 to 3 hours.",
+        "The injection should be given slowly , over at least 2 to 3 minutes."
+       ]
+      },
+      {
+       "section": "dosage_forms_and_strengths",
+       "sentences": [
+        "3 DOSAGE FORMS AND STRENGTHS Hydromorphone Hydrochloride Injection, USP: Each single-dose prefilled syringe contains 0.2 mg/mL, 0.5 mg/0.5 mL, 1 mg/mL or 2 mg/mL of hydromorphone hydrochloride in a sterile, aqueous solution.",
+        "Hydromorphone Hydrochloride Injection, USP, 0.2 mg/mL, 0.5 mg/0.5mL, 1 mg/mL or 2 mg/mL are available in single-dose prefilled syringes."
+       ]
+      },
+      {
+       "section": "how_supplied",
+       "sentences": [
+        "16 HOW SUPPLIED/STORAGE AND HANDLING Hydromorphone Hydrochloride Injection, USP is supplied in clear and colorless single-dose prefilled syringes.",
+        "Each single-dose prefilled syringe of sterile, aqueous solution contains 0.2 mg, 0.5 mg, 1 mg or 2 mg hydromorphone hydrochloride with 0.2% sodium citrate and 0.2% citric acid solution.",
+        "Hydromorphone Hydrochloride Injection, USP contains no added preservative and is supplied as follows: Unit of Sale Strength Each NDC 0641-6259-10 Unit of 10 0.2 mg/mL 1 mL single-dose prefilled syringe NDC 0641-6206-10 Unit of 10 0.5 mg/0.5 mL 0.5 mL single-dose prefilled syringe NDC 0641-6169-10 Unit of 10 1 mg/mL 1 mL single-dose prefilled syringe NDC 0641-6170-10 Unit of 10 2 mg/mL 1 mL single-dose prefilled syringe PROTECT FROM LIGHT.",
+        "Access to drugs with a potential for abuse such as Hydromorphone Hydrochloride Injection, USP presents an occupational hazard for addiction in the health care industry."
+       ]
+      }
+     ]
     },
     {
      "key": "ketamine",
@@ -1411,7 +1857,33 @@
      "concentration": {
       "value": null,
       "note": "من نص النشرة نفسه؛ null يعني لسه ما اتقراش"
-     }
+     },
+     "label_quotes": [
+      {
+       "section": "dosage_and_administration",
+       "sentences": [
+        "( 2 ) Induction of anesthesia: -- Intravenous route : Initially, 1 to 4.5 mg/kg administered slowly (over a period of 60 seconds).",
+        "Alternatively, administer a dose of 1 to 2 mg/kg at a rate of 0.5 mg/kg/min.",
+        "( 2.2 ) -- Intramuscular route : Initially, 6.5 to 13 mg/kg.",
+        "Do not administer the 100 mg/mL concentration of KETALAR intravenously without proper dilution [see Dosage and Administration ( 2.3 )] .",
+        "Must be used immediately after dilution.",
+        "Induction of Anesthesia Intravenous Route: The initial dose of KETALAR administered intravenously may range from 1 mg/kg to 4.5 mg/kg."
+       ]
+      },
+      {
+       "section": "dosage_forms_and_strengths",
+       "sentences": [
+        "3 DOSAGE FORMS AND STRENGTHS KETALAR injection is a clear, colorless, sterile solution available in multiple-dose vials containing either 10 mg ketamine base (equivalent to 11.53 mg ketamine hydrochloride), 50 mg ketamine base (equivalent to 57.67 mg ketamine hydrochloride) or 100 mg ketamine base (equivalent to 115.33 mg ketamine hydrochloride).",
+        "200 mg/20 mL (10 mg/mL) 500 mg/10 mL (50 mg/mL) 500 mg/5 mL (100 mg/mL) Injection: 200 mg/20 mL (10 mg/mL), 500 mg/10 mL (50 mg/mL), and 500 mg/5 mL (100 mg/mL) multiple-dose vials ( 3 )."
+       ]
+      },
+      {
+       "section": "how_supplied",
+       "sentences": [
+        "16 HOW SUPPLIED/STORAGE AND HANDLING How Supplied KETALAR injection is a clear, colorless solution supplied as the hydrochloride salt in concentrations equivalent to ketamine base, as follows: Unit of sale Strength NDC 42023-113-10 Unit of 10 200 mg in 20 mL multiple-dose vial (10 mg/mL) 10 mg ketamine base (equivalent to 11.53 mg ketamine hydrochloride) NDC 42023-114-10 Unit of 10 500 mg in 10 mL multiple-dose vial (50 mg/mL) 50 mg ketamine base (equivalent to 57.67 mg ketamine hydrochloride) NDC 42023-115-10 Unit of 10 500 mg in 5 mL multiple-dose vial (100 mg/mL) 100 mg ketamine base (equivalent to 115.33 mg ketamine hydrochloride) Storage and Handling KETALAR injection should be stored at 20°C to 25°C (68°F to 77°F);"
+       ]
+      }
+     ]
     },
     {
      "key": "rocuronium",
@@ -1452,7 +1924,42 @@
      "concentration": {
       "value": null,
       "note": "من نص النشرة نفسه؛ null يعني لسه ما اتقراش"
-     }
+     },
+     "label_quotes": [
+      {
+       "section": "dosage_and_administration",
+       "sentences": [
+        "( 2.1 ) Store rocuronium bromide injection with cap and ferrule intact and in a manner that minimizes the possibility of selecting the wrong product.",
+        "( 2.1 ) Tracheal intubation : Recommended initial dose is 0.6 mg/kg.",
+        "( 2.2 ) Rapid sequence intubation : 0.6 to 1.2 mg/kg.",
+        "( 2.4 ) Continuous infusion : Initial rate of 10 to 12 mcg/kg/min.",
+        "( 2.5 ) 2.1 Important Dosing and Administration Information Rocuronium bromide injection is for intravenous use only.",
+        "Doses of rocuronium bromide injection should be individualized and a peripheral nerve stimulator should be used to monitor drug effect, need for additional doses, adequacy of spontaneous recovery or antagonism, and to decrease the complications of overdosage if additional doses are administered."
+       ]
+      },
+      {
+       "section": "dosage_forms_and_strengths",
+       "sentences": [
+        "3 DOSAGE FORMS AND STRENGTHS Rocuronium bromide injection is available as: 5 mL Multi-Dose Vials containing 50 mg Rocuronium Bromide Injection (10 mg per mL) 10 mL Multi-Dose Vials containing 100 mg Rocuronium Bromide Injection (10 mg per mL) 5 mL Multi-Dose Vials containing 50 mg Rocuronium Bromide Injection (10 mg per mL) ( 3 ) 10 mL Multi-Dose Vials containing 100 mg Rocuronium Bromide Injection (10 mg per mL) ( 3 )"
+       ]
+      },
+      {
+       "section": "how_supplied",
+       "sentences": [
+        "16 HOW SUPPLIED/STORAGE AND HANDLING Rocuronium Bromide Injection is supplied as follows: NDC Rocuronium Bromide Injection (10 mg per mL) Package Factor 25021-687-05 50 mg per 5 mL Multi-Dose Vial 10 vials per carton 25021-687-10 100 mg per 10 mL Multi-Dose Vial 10 vials per carton Storage Conditions Rocuronium Bromide Injection should be stored in a refrigerator, 2° to 8°C (36° to 46°F).",
+        "Safety and Handling There is no specific work exposure limit for Rocuronium Bromide Injection.",
+        "In case of eye contact, flush with water for at least 10 minutes."
+       ]
+      },
+      {
+       "section": "storage_and_handling",
+       "sentences": [
+        "Storage Conditions Rocuronium Bromide Injection should be stored in a refrigerator, 2° to 8°C (36° to 46°F).",
+        "Safety and Handling There is no specific work exposure limit for Rocuronium Bromide Injection.",
+        "In case of eye contact, flush with water for at least 10 minutes."
+       ]
+      }
+     ]
     },
     {
      "key": "vecuronium",
@@ -1493,7 +2000,26 @@
      "concentration": {
       "value": null,
       "note": "من نص النشرة نفسه؛ null يعني لسه ما اتقراش"
-     }
+     },
+     "label_quotes": [
+      {
+       "section": "dosage_and_administration",
+       "sentences": [
+        "DOSAGE AND ADMINISTRATION Vecuronium bromide for injection is for intravenous use only.",
+        "The recommended initial dose of vecuronium bromide is 0.08 to 0.1 mg/kg (1.4 to 1.75 times the ED 90 ) given as an intravenous bolus injection.",
+        "This dose can be expected to produce good or excellent non-emergency intubation conditions in 2.5 to 3 minutes after injection.",
+        "Under balanced anesthesia, clinically required neuromuscular blockade lasts approximately 25 to 30 minutes, with recovery to 25% of control achieved approximately 25 to 40 minutes after injection and recovery to 95% of control achieved approximately 45 to 65 minutes after injection.",
+        "If vecuronium bromide is first administered more than 5 minutes after the start of inhalation agent or when steady-state has been achieved, the initial vecuronium bromide dose may be reduced by approximately 15%, i.e., 0.06 to 0.085 mg/kg.",
+        "If intubation is performed using succinylcholine, a reduction of initial dose of vecuronium bromide to 0.04 to 0.06 mg/kg with inhalation anesthesia and 0.05 to 0.06 mg/kg with balanced anesthesia may be required."
+       ]
+      },
+      {
+       "section": "how_supplied",
+       "sentences": [
+        "HOW SUPPLIED Vecuronium Bromide for Injection is a sterile, nonpyrogenic, white to off-white lyophilized cake or powder and is supplied as follows: 10 mg per vial 10 Vials in a Carton NDC 55150-235-11 20 mg per vial 10 Vials in a Carton NDC 55150-236-21 Store dry powder at 20° to 25°C (68° to 77°F) [see USP Controlled Room Temperature]."
+       ]
+      }
+     ]
     },
     {
      "key": "atracurium",
@@ -1534,7 +2060,27 @@
      "concentration": {
       "value": null,
       "note": "من نص النشرة نفسه؛ null يعني لسه ما اتقراش"
-     }
+     },
+     "label_quotes": [
+      {
+       "section": "dosage_and_administration",
+       "sentences": [
+        "Bolus Doses for Intubation and Maintenance of Neuromuscular Block Adults An atracurium besylate dose of 0.4 to 0.5 mg/kg (1.7 to 2.2 times the ED 95 ), given as an intravenous bolus injection, is the recommended initial dose for most patients.",
+        "With this dose, good or excellent conditions for nonemergency intubation can be expected in 2 to 2.5 minutes in most patients, with maximum neuromuscular block achieved approximately 3 to 5 minutes after injection.",
+        "Clinically required neuromuscular block generally lasts 20 to 35 minutes under balanced anesthesia.",
+        "Under balanced anesthesia, recovery to 25% of control is achieved approximately 35 to 45 minutes after injection, and recovery is usually 95% complete approximately 60 minutes after injection.",
+        "The same initial atracurium besylate dose of 0.4 to 0.5 mg/kg may be used for intubation prior to administration of these inhalation agents;",
+        "however, if atracurium is first administered under steady-state of isoflurane or enflurane, the initial atracurium besylate dose should be reduced by approximately one-third, i.e., to 0.25 to 0.35 mg/kg, to adjust for the potentiating effects of these anesthetic agents."
+       ]
+      },
+      {
+       "section": "how_supplied",
+       "sentences": [
+        "HOW SUPPLIED Atracurium Besylate Injection, USP is a sterile, non-pyrogenic, clear, colorless aqueous solution free from visible particles and is supplied as follows: 50 mg per 5 mL (10 mg/mL) 5 mL single-dose vials packaged in cartons of 10 vials NDC 55150-216-05 Storage Atracurium Besylate Injection should be refrigerated at 2° to 8°C (36° to 46°F) to preserve potency.",
+        "Upon removal from refrigeration to room temperature storage conditions (25°C/77°F), use Atracurium Besylate Injection within 14 days even if re-refrigerated."
+       ]
+      }
+     ]
     },
     {
      "key": "cisatracurium",
@@ -1575,7 +2121,37 @@
      "concentration": {
       "value": null,
       "note": "من نص النشرة نفسه؛ null يعني لسه ما اتقراش"
-     }
+     },
+     "label_quotes": [
+      {
+       "section": "dosage_and_administration",
+       "sentences": [
+        "2 DOSAGE AND ADMINISTRATION Store cisatracurium besylate injection with the cap and ferrule intact and in a manner that minimizes the possibility of selecting the wrong product (2.1) Administer intravenously only by or under the supervision of experienced clinicians familiar with drug’s actions and possible complications (2.1) Use only if personnel and facilities for resuscitation and life support, and a cisatracurium besylate injection antagonist are immediately available (2.1) Use a peripheral nerve stimulator to determine adequacy of blockade (e.g., need for additional doses), minimize risk of overdosage or underdosage, assess extent of recovery from blockade, potentially limit exposure to toxic metabolites through dose titration, and facilitate more rapid reversal of cisatracurium besylate injection-induced paralysis (2.1) See the Full Prescribing Information for: o Dosage and administration instructions in adults, pediatric patients, geriatric patients, patients with neuromuscular disease, burns, end-stage renal disease, and patients undergoing coronary artery bypass graft surgery with induced hypothermia (2.2, 2.3, 2.4, 2.5) o Continuous infusion rates (2.6) o Preparation instructions (2.7) o Drug compatibility (2.8) 2.1 Important Dosage and Administration Instructions Risk of Medication Errors Accidental administration of neuromuscular blocking agents may be fatal.",
+        "Store cisatracurium besylate injection with the cap and ferrule intact and in a manner that minimizes the possibility of selecting the wrong product [see Warnings and Precautions (5.5)] .",
+        "Important Administration Instructions : Cisatracurium besylate injection is for intravenous use only.",
+        "Administer cisatracurium besylate injection in carefully adjusted dosage by or under the supervision of experienced clinicians who are familiar with the drug’s actions and the possible complications.",
+        "Use cisatracurium besylate injection only if the following are immediately available: personnel and facilities for resuscitation and life support (tracheal intubation, artificial ventilation, oxygen therapy);",
+        "and an antagonist of cisatracurium besylate injection [see Overdosage (10)] ."
+       ]
+      },
+      {
+       "section": "dosage_forms_and_strengths",
+       "sentences": [
+        "3 DOSAGE FORMS AND STRENGTHS Cisatracurium besylate injection, USP is available as a clear colorless to slightly yellow or greenish-yellow color solution in the following strengths: • 10 mg of cisatracurium per 5 mL (2 mg/mL) in single-dose vials (equivalent to 2.68 mg/mL cisatracurium besylate).",
+        "• 20 mg of cisatracurium per 10 mL (2 mg/mL) in multiple-dose vials (equivalent to 2.68 mg/mL cisatracurium besylate) with benzyl alcohol as a preservative.",
+        "• 200 mg of cisatracurium per 20 mL (10 mg/mL) in single-dose vials.",
+        "Injection: • 10 mg/5 mL (2 mg/mL) in single-dose vials (3) • 20 mg/10 mL (2 mg/mL) and benzyl alcohol as a preservative in multiple-dose vials (3) • 200 mg/20 mL (10 mg/mL) in single-dose vials"
+       ]
+      },
+      {
+       "section": "how_supplied",
+       "sentences": [
+        "16 HOW SUPPLIED/STORAGE AND HANDLING Cisatracurium besylate injection, USP is a clear solution supplied as follows: Strength (mg of cisatracurium) Containers NDC# Preservative 10 mg/5 mL (2 mg/mL) Single-dose vials 68083-486-01 Does not contain benzyl alcohol 20 mg/10 mL (2 mg/mL) Multiple-dose vials 68083-488-01 Contains 0.9% w/v benzyl alcohol [see Warnings and Precautions (5.2)] 200 mg/20 mL (10 mg/mL) Single-dose vials 68083-487-01 Does not contain benzyl alcohol Discard unused portion of the 5 mL and 20 mL single-dose vials.",
+        "Storage Refrigerate cisatracurium besylate injection, USP at 2° to 8°C (36° to 46°F) in the carton to preserve potency.",
+        "Upon removal of the unused vial from refrigeration to room temperature storage conditions (25°C/77°F), use cisatracurium besylate injection, USP within 21 days, even if re-refrigerated."
+       ]
+      }
+     ]
     },
     {
      "key": "succinylcholine",
@@ -1616,7 +2192,33 @@
      "concentration": {
       "value": null,
       "note": "من نص النشرة نفسه؛ null يعني لسه ما اتقراش"
-     }
+     },
+     "label_quotes": [
+      {
+       "section": "dosage_and_administration",
+       "sentences": [
+        "Store succinylcholine chloride injection with the cap and ferrule intact and in a manner that minimizes the possibility of selecting the wrong product.",
+        "( 2.1 ) See full prescribing information for succinylcholine chloride injection dosage recommendations, preparation instructions, and administration information.",
+        "( 2.2 , 2.3 , 2.4 , 2.5 , 2.6 ) 2.1 Important Dosage and Administration Information Succinylcholine chloride injection is for intravenous or intramuscular use only.",
+        "Succinylcholine chloride injection must be titrated to effect by or under supervision of experienced clinicians who are familiar with its actions and with appropriate neuromuscular monitoring techniques.",
+        "Succinylcholine chloride injection should be administered only by those skilled in the management of artificial respiration and only when facilities are instantly available for tracheal intubation and for providing adequate ventilation of the patient, including the administration of oxygen under positive pressure and the elimination of CO 2 .",
+        "The dosage of succinylcholine chloride injection should be individualized and should always be determined by the clinician after careful assessment of the patient."
+       ]
+      },
+      {
+       "section": "dosage_forms_and_strengths",
+       "sentences": [
+        "3 DOSAGE FORMS AND STRENGTHS Succinylcholine chloride injection, USP is supplied as a clear, colorless solution as follows: 200 mg/10 mL (20 mg/mL) in multiple-dose fliptop vials contains: 20 mg of succinylcholine anhydrous (equivalent to 22.65 mg of Succinylcholine Chloride, USP).",
+        "Injection : 200 mg/10 mL (20 mg/mL) in multiple-dose fliptop vials ( 3 )"
+       ]
+      },
+      {
+       "section": "how_supplied",
+       "sentences": [
+        "16 HOW SUPPLIED/STORAGE AND HANDLING Succinylcholine chloride injection, USP is supplied as a clear, colorless solution in the following concentrations and packages: Unit of Sale Concentration NDC 70710-1377-2 A box containing 25 Multiple-dose Fliptop Vials 200 mg/10 mL (20 mg/mL) Refrigeration of undiluted succinylcholine chloride injection will assure full potency until expiration date."
+       ]
+      }
+     ]
     },
     {
      "key": "pancuronium",
@@ -1657,7 +2259,33 @@
      "concentration": {
       "value": null,
       "note": "من نص النشرة نفسه؛ null يعني لسه ما اتقراش"
-     }
+     },
+     "label_quotes": [
+      {
+       "section": "dosage_and_administration",
+       "sentences": [
+        "OBESITY: In obese patients, doses of pancuronium bromide based on a mg/kg basis, may lead to overdose.",
+        "The duration of action depends upon the clinical condition of the patient and the dose administered but in normal subjects receiving perioperative muscle relaxant doses, the duration of action is usually 45-60 minutes.",
+        "Pancuronium bromide should not be mixed with other agents in the same syringe or with solutions for intravenous infusions, as a change in pH may cause precipitation.",
+        "Method of administration Pancuronium Bromide Solution for Injection is administered intravenously.",
+        "It is not recommended to be given by infusion."
+       ]
+      },
+      {
+       "section": "dosage_forms_and_strengths",
+       "sentences": [
+        "Each 1 ml contains 2 mg of pancuronium bromide.",
+        "Each 2 ml ampoule contains 4 mg of pancuronium bromide.",
+        "Solution for injection."
+       ]
+      },
+      {
+       "section": "how_supplied",
+       "sentences": [
+        "2 ml Type I clear glass ampoules."
+       ]
+      }
+     ]
     }
    ]
   },
@@ -1704,7 +2332,26 @@
      "concentration": {
       "value": null,
       "note": "من نص النشرة نفسه؛ null يعني لسه ما اتقراش"
-     }
+     },
+     "label_quotes": [
+      {
+       "section": "dosage_and_administration",
+       "sentences": [
+        "Intravenous Infusion Naloxone may be diluted for intravenous infusion in normal saline or 5% dextrose solutions.",
+        "The addition of 2 mg of Naloxone in 500 mL of either solution provides a concentration of 0.004 mg/mL.",
+        "Usage in Adults Opioid Overdose–Known or Suspected: An initial dose of 0.4 mg to 2 mg of Naloxone may be administered intravenously.",
+        "If the desired degree of counteraction and improvement in respiratory functions are not obtained, it may be repeated at two- to three-minute intervals.",
+        "If no response is observed after 10 mg of Naloxone have been administered, the diagnosis of opioid-induced or partial opioid-induced toxicity should be questioned.",
+        "For the initial reversal of respiratory depression, Naloxone should be injected in increments of 0.1 to 0.2 mg intravenously at two- to three-minute intervals to the desired degree of reversal, i.e., adequate ventilation and alertness without significant pain or discomfort."
+       ]
+      },
+      {
+       "section": "how_supplied",
+       "sentences": [
+        "HOW SUPPLIED Naloxone Hydrochloride Injection, USP for intravenous, intramuscular and subcutaneous administration is available as: Product Code Unit of Sale Strength Each 761120 NDC 76045-112-20 Unit of 24 2 mg/2 mL (1 mg/mL) NDC 76045-112-01 2 mL Single-Dose prefilled syringe (Needle not included) 761410 NDC 76045-114-10 Unit of 24 0.4 mg/mL NDC 76045-114-01 1 mL Single-Dose prefilled syringe (Needle not included) Store at 20º to 25ºC (68º to 77ºF) [See USP Controlled Room Temperature]."
+       ]
+      }
+     ]
     },
     {
      "key": "flumazenil",
@@ -1745,7 +2392,28 @@
      "concentration": {
       "value": null,
       "note": "من نص النشرة نفسه؛ null يعني لسه ما اتقراش"
-     }
+     },
+     "label_quotes": [
+      {
+       "section": "dosage_and_administration",
+       "sentences": [
+        "DOSAGE AND ADMINISTRATION Flumazenil injection is recommended for intravenous use only.",
+        "If flumazenil injection is drawn into a syringe or mixed with any of these solutions, it should be discarded after 24 hours.",
+        "For optimum sterility, flumazenil injection should remain in the vial until just before use.",
+        "As with all parenteral drug products, flumazenil injection should be inspected visually for particulate matter and discoloration prior to administration, whenever solution and container permit.",
+        "To minimize the likelihood of pain at the injection site, flumazenil injection should be administered through a freely running intravenous infusion into a large vein.",
+        "Reversal of Conscious Sedation Adult Patients For the reversal of the sedative effects of benzodiazepines administered for conscious sedation, the recommended initial dose of flumazenil injection is 0.2 mg (2 mL) administered intravenously over 15 seconds."
+       ]
+      },
+      {
+       "section": "how_supplied",
+       "sentences": [
+        "HOW SUPPLIED 5 mL multiple dose vials containing 0.1 mg/mL flumazenil - boxes of 10 (NDC 0143-9784-10).",
+        "10 mL multiple dose vials containing 0.1 mg/mL flumazenil - boxes of 10 (NDC 0143-9783-10).",
+        "Product repackaged by: Henry Schein, Inc., Bastian, VA 24314 From Original Manufacturer/Distributor's NDC and Unit of Sale To Henry Schein Repackaged Product NDC and Unit of Sale Total Strength/Total Volume (Concentration) per unit NDC 0143-9784-10 5 mL multiple dose vials - boxes of 10 NDC 0404-9793-05 1 5 mL Vial in a bag (Vial bears NDC 0143-9784-01) 0.1 mg/mL NDC 0143-9783-10 10 mL multiple dose vials - boxes of 10 NDC 0404-9794-10 1 10 mL Vial in a bag (Vial bears NDC 0143-9783-01) 0.1 mg/mL"
+       ]
+      }
+     ]
     },
     {
      "key": "glucagon",
@@ -1786,7 +2454,32 @@
      "concentration": {
       "value": null,
       "note": "من نص النشرة نفسه؛ null يعني لسه ما اتقراش"
-     }
+     },
+     "label_quotes": [
+      {
+       "section": "dosage_and_administration",
+       "sentences": [
+        "If there has been no response after 15 minutes, may administer an additional dose from a new HypoPen, GVOKE PFS, or GVOKE Kit while waiting for emergency assistance.",
+        "Recommended Dosage Recommended dose for adult and pediatric patients aged 12 years of age and older is 1 mg.",
+        "Recommended dose for adult and pediatric patients aged 12 years of age and older is 1 mg.",
+        "The recommended dose for pediatric patients aged 2 to less than 12 years of age who weigh: Less than 45 kg, is 0.5 mg 45 kg or greater, is 1 mg Dosage and Administration of GVOKE VialDx for Intravenous Use as a Diagnostic Aid in Adults ( 2.2 ) GVOKE VialDx is only for intravenous use under medical supervision.",
+        "The recommended diagnostic dose for relaxation of the stomach, duodenal bulb, duodenum, and small bulb is 0.2 mg to 0.5 mg;",
+        "the recommended dose to relax the colon is 0.5 mg to 0.75 mg."
+       ]
+      },
+      {
+       "section": "dosage_forms_and_strengths",
+       "sentences": [
+        "Subcutaneous Injection Injection: 0.5 mg/0.1 mL single-dose prefilled autoinjector (GVOKE HypoPen) Injection: 1 mg/0.2 mL single-dose prefilled autoinjector (GVOKE HypoPen) Injection: 1 mg/0.2 mL single-dose prefilled syringe (GVOKE PFS) Injection: 1 mg/0.2 mL single-dose vial and syringe kit (GVOKE Kit) Intravenous Injection: Injection: 1 mg/0.2 mL single-dose vial (GVOKE VialDx) Subcutaneous Injection: 0.5 mg/0.1 mL single-dose prefilled autoinjector (GVOKE HypoPen) ( 3 ) 1 mg/0.2 mL single-dose prefilled autoinjector (GVOKE HypoPen) ( 3 ) 1 mg/0.2 mL single-dose prefilled syringe (GVOKE PFS) ( 3 ) 1 mg/0.2 mL single-dose vial and syringe kit (GVOKE Kit)( 3 ) Intravenous Injection 1 mg/0.2 mL single-dose vial (GVOKE VialDx)( 3 )"
+       ]
+      },
+      {
+       "section": "how_supplied",
+       "sentences": [
+        "16 HOW SUPPLIED/STORAGE AND HANDLING GVOKE glucagon injection is supplied as a clear, colorless to pale yellow solution in the following configurations: Strength Package Size NDC number For Subcutaneous Use 0.5 mg per 0.1 mL 1 single-dose Gvoke HypoPen auto-injector 72065-120-11 0.5 mg per 0.1 mL 2 single-dose Gvoke HypoPen auto-injectors 72065-120-12 1 mg per 0.2 mL 1 single-dose Gvoke HypoPen auto-injector 72065-121-11 1 mg per 0.2 mL 2 single-dose Gvoke HypoPen auto-injectors (HypoPen) 72065-121-12 1 mg per 0.2 mL 1 single-dose GVOKE PFS pre-filled syringe 72065-131-11 1 mg per 0.2 mL 2 single-dose GVOKE PFS pre-filled syringes 72065-131-12 1 mg per 0.2 mL 1 single-dose GVOKE Kit vial and syringe kit 72065-140-11 For Intravaneous Use 1 mg per 0.2 mL 1 single-dose GVOKE VialDx vial 0517-2901-01 1 mg per 0.2 mL 10 single-dose GVOKE VialDx vials 0517-2901-10 Store GVOKE HypoPen, GVOKE PFS, and GVOKE Kit (these three presentations are referred to as GVOKE in this labeling), and GVOKE VialDx at 20°C to 25°C (68°F to 77°F);"
+       ]
+      }
+     ]
     },
     {
      "key": "potassium chloride",
@@ -1827,7 +2520,22 @@
      "concentration": {
       "value": null,
       "note": "من نص النشرة نفسه؛ null يعني لسه ما اتقراش"
-     }
+     },
+     "label_quotes": [
+      {
+       "section": "dosage_and_administration",
+       "sentences": [
+        "Administer intravenously only with a calibrated infusion device at a slow, controlled rate.",
+        "Whenever possible, administration via a central route is recommended for all concentrations of Potassium Chloride Injection for thorough dilution by the blood stream and decreasing the risk of extravasation and to avoid pain and phlebitis associated with peripheral infusion (see WARNINGS )."
+       ]
+      },
+      {
+       "section": "how_supplied",
+       "sentences": [
+        "HOW SUPPLIED Potassium Chloride Injection in Viaflex Plus plastic containers is available as follows: 10 mEq/100 mL NDC 0338-0709-48 10 mEq/50 mL NDC 0338-0705-41 20 mEq/100 mL NDC 0338-0705-48 20 mEq/50 mL NDC 0338-0703-41 40 mEq/100 mL NDC 0338-0703-48 Exposure of pharmaceutical products to heat should be minimized."
+       ]
+      }
+     ]
     },
     {
      "key": "sodium chloride",
@@ -1868,7 +2576,24 @@
      "concentration": {
       "value": null,
       "note": "من نص النشرة نفسه؛ null يعني لسه ما اتقراش"
-     }
+     },
+     "label_quotes": [
+      {
+       "section": "dosage_and_administration",
+       "sentences": [
+        "In the average adult, daily requirements of sodium and chloride are met by the infusion of one liter of 0.9% sodium chloride (154 mEq each of sodium and chloride).",
+        "0.9% Sodium Chloride Injection USP may also be administered intravascularly as a priming fluid in hemodialysis procedures.",
+        "When Sodium Chloride Injections USP are used as diluents for infusion of compatible drug additives, refer to dosage and administration information accompanying additive drugs."
+       ]
+      },
+      {
+       "section": "how_supplied",
+       "sentences": [
+        "HOW SUPPLIED 0.9% Sodium Chloride Injection USP is supplied sterile and nonpyrogenic in glass ampoule container.",
+        "NDC Size 0264-9375-88 10 mL Exposure of pharmaceutical products to heat should be minimized."
+       ]
+      }
+     ]
     },
     {
      "key": "dextrose",
@@ -1909,7 +2634,35 @@
      "concentration": {
       "value": null,
       "note": "من نص النشرة نفسه؛ null يعني لسه ما اتقراش"
-     }
+     },
+     "label_quotes": [
+      {
+       "section": "dosage_and_administration",
+       "sentences": [
+        "2 DOSAGE AND ADMINISTRATION Only for intravenous infusion.",
+        "( 2.1 ) Infusion rate depends on the age, weight, clinical and metabolic conditions of the patient and concomitant therapy.",
+        "( 2.1 , 2.2 , 2.3 ) 2.1 Important Administration Instructions Dextrose Injection (5% and 10%) is intended for intravenous use.",
+        "Avoid administering Dextrose Injection (5% and 10%) simultaneously with blood products through the same administration set because of the possibility of pseudoagglutination or hemolysis.",
+        "2.2 Important Preparation Information Visually inspect the Dextrose Injection (5% and 10%) for particulate matter and discoloration.",
+        "Do not administer Dextrose Injection (5% and 10%) if the solution is cloudy, there are precipitates, or the container is damaged."
+       ]
+      },
+      {
+       "section": "dosage_forms_and_strengths",
+       "sentences": [
+        "3 DOSAGE FORMS AND STRENGTHS Injection: 5% (5 g/100 mL) (50 mg/mL) of dextrose hydrous in a clear, sterile, and nonpyrogenic solution in single-dose EXCEL ® containers: 250 mL, 500 mL, and 1000 mL 10% (10 g/100 mL) (100 mg/mL) of dextrose hydrous in a clear, sterile, and nonpyrogenic solution in single-dose EXCEL ® containers: 250 mL, 500 mL, and 1000 mL Injection: 5% (5 g/100 mL) (50 mg/mL) of dextrose hydrous in EXCEL ® containers: 250 mL, 500 mL, and 1000 mL.",
+        "( 3 ) 10% (10 g/100 mL) (100 mg/mL) of dextrose hydrous in EXCEL ® containers: 250 mL, 500 mL, and 1000 mL."
+       ]
+      },
+      {
+       "section": "how_supplied",
+       "sentences": [
+        "16 HOW SUPPLIED/STORAGE AND HANDLING How Supplied Dextrose Injection USP (5% and 10%) are clear, sterile, and nonpyrogenic solutions supplied in single-dose EXCEL ® Containers as shown in table below.",
+        "It is available in the following presentations: NDC REF Size Package Configuration 5% Dextrose Injection USP (Canada DIN 01924281) 0264-7510-00 L5100 1000 mL Case of 12 0264-7510-10 L5101 500 mL Case of 24 0264-7510-20 L5102 250 mL Case of 24 10% Dextrose Injection USP (Canada DIN 01924427) 0264-7520-00 L5200 1000 mL Case of 12 0264-7520-10 L5201 500 mL Case of 24 0264-7520-20 L5202 250 mL Case of 24 Storage and Handling Store at 20°C to 25°C (68°F to 77°F);",
+        "Minimize Exposure of Dextrose Injection USP (5% and 10%) to heat."
+       ]
+      }
+     ]
     },
     {
      "key": "insulin human",
@@ -1950,7 +2703,23 @@
      "concentration": {
       "value": null,
       "note": "من نص النشرة نفسه؛ null يعني لسه ما اتقراش"
-     }
+     },
+     "label_quotes": [
+      {
+       "section": "dosage_forms_and_strengths",
+       "sentences": [
+        "3 DOSAGE FORMS AND STRENGTHS Injection: 100 units insulin human in 100 mL of 0.9% sodium chloride (1 unit per mL) as a clear, colorless solution in a single-dose container.",
+        "Injection: 100 units insulin human in 100 mL of 0.9% sodium chloride (1 unit/mL) in a single-dose container ( 3 )"
+       ]
+      },
+      {
+       "section": "how_supplied",
+       "sentences": [
+        "16 HOW SUPPLIED/STORAGE AND HANDLING 16.1 How Supplied MYXREDLIN (insulin human) in 0.9% sodium chloride injection contains 100 units/100 mL (1 unit/mL) of insulin human in 0.9% sodium chloride and is a clear, colorless solution available as: 100 mL single-dose GALAXY container, package of 12, NDC 0338-0126-12 16.2 Storage and Handling Store MYXREDLIN in the refrigerator (36°F to 46°F [2°C to 8°C]) in the original carton to protect from light.",
+        "16.1 How Supplied MYXREDLIN (insulin human) in 0.9% sodium chloride injection contains 100 units/100 mL (1 unit/mL) of insulin human in 0.9% sodium chloride and is a clear, colorless solution available as: 100 mL single-dose GALAXY container, package of 12, NDC 0338-0126-12"
+       ]
+      }
+     ]
     },
     {
      "key": "acetylcysteine",
@@ -1991,7 +2760,34 @@
      "concentration": {
       "value": null,
       "note": "من نص النشرة نفسه؛ null يعني لسه ما اتقراش"
-     }
+     },
+     "label_quotes": [
+      {
+       "section": "dosage_and_administration",
+       "sentences": [
+        "If the time of acetaminophen ingestion is unknown: Administer a loading dose of acetylcysteine injection immediately.",
+        "If the acetaminophen concentration cannot be obtained (or is unavailable or uninterpretable) within the 8-hour time interval after acetaminophen ingestion or there is clinical evidence of acetaminophen toxicity: Administer a loading dose of acetylcysteine injection immediately and continue treatment for a total of three doses over 21 hours.",
+        "If the patient presents more than 8 hours after ingestion and the time of acute acetaminophen ingestion is known: Administer a loading dose of acetylcysteine injection immediately.",
+        "If the patient presents less than 8 hours after ingestion and the time of acute acetaminophen ingestion is known and the acetaminophen concentration is known: Use the Rumack-Matthew nomogram ( Figure 1 ) to determine whether or not to initiate treatment with acetylcysteine injection ( 2.2 ).",
+        "Preparation and Storage of Diluted Solution Prior to Administration ( 2.3 ) : Acetylcysteine injection is hyperosmolar (2600 mOsmol/L), therefore acetylcysteine injection must be diluted in sterile water for injection, 0.45% sodium chloride injection, or 5% dextrose in water injection prior to intravenous administration.",
+        "See Full Prescribing Information for examples of osmolarity depending on the type of solution and acetylcysteine injection concentration."
+       ]
+      },
+      {
+       "section": "dosage_forms_and_strengths",
+       "sentences": [
+        "3 DOSAGE FORMS AND STRENGTHS Acetylcysteine Injection: 200 mg per mL (6 grams of acetylcysteine in 30 mL) in a single-dose vial.",
+        "Acetylcysteine Injection: 6 grams per 30 mL (200 mg per mL) in a single-dose vial ( 3 )."
+       ]
+      },
+      {
+       "section": "how_supplied",
+       "sentences": [
+        "16 HOW SUPPLIED/STORAGE AND HANDLING Acetylcysteine Injection is supplied as a 20% solution (200 mg per mL) as follows: NDC Acetylcysteine Injection (200 mg per mL) Package Factor 25021-812-66 6 grams per 30 mL Single-Dose Vial 4 vials per carton Do not use previously opened vials for intravenous administration.",
+        "Note: The color of Acetylcysteine Injection may turn from essentially colorless to a slight pink or purple once the stopper is punctured."
+       ]
+      }
+     ]
     },
     {
      "key": "phytonadione",
@@ -2032,7 +2828,31 @@
      "concentration": {
       "value": null,
       "note": "من نص النشرة نفسه؛ null يعني لسه ما اتقراش"
-     }
+     },
+     "label_quotes": [
+      {
+       "section": "dosage_and_administration",
+       "sentences": [
+        "2 DOSAGE AND ADMINISTRATION Anticoagulant-Induced Prothrombin Deficiency: 2.5 mg to 10 mg or up to 25 mg ( 2.2 ) Hypoprothrombinemia Due to Other Causes: 2.5 mg to 25 mg or more ( 2.2 ) Must be given with bile salts when endogenous supply of bile to gastrointestinal track is deficient.",
+        "2.2 Recommended Dosage Anticoagulant-Induced Prothrombin Deficiency in Adults The recommended dose to correct excessively prolonged prothrombin times caused by oral anticoagulant therapy is, 2.5 to 10 mg or up to 25 mg initially.",
+        "In some instances 50 mg may be required.",
+        "The recommended dose is 2.5 mg to 25 mg or more (sometimes up to 50 mg)."
+       ]
+      },
+      {
+       "section": "dosage_forms_and_strengths",
+       "sentences": [
+        "3 DOSAGE FORMS AND STRENGTHS Tablets: 5 mg, light yellow to yellow colored, round-shaped, uncoated tablets engraved with \"10 14\" on one side and break line on other side.",
+        "Tablets: 5 mg ( 3 )"
+       ]
+      },
+      {
+       "section": "how_supplied",
+       "sentences": [
+        "16 HOW SUPPLIED/STORAGE AND HANDLING Phytonadione Tablets USP, 5 mg are light yellow to yellow colored, round shaped, uncoated tablets engraved with \"10 14\" on one side and break line on other side and are supplied as follows: NDC 70710-1014-1 in bottle of 100 tablets NDC 70710-1014-3 in bottle of 30 tablets NDC 70710-1014-4 in carton of 100 tablets (10 x 10 unit-dose) Storage Store at 20°C to 25°C (68°F to 77°F);"
+       ]
+      }
+     ]
     },
     {
      "key": "protamine",
@@ -2073,7 +2893,29 @@
      "concentration": {
       "value": null,
       "note": "من نص النشرة نفسه؛ null يعني لسه ما اتقراش"
-     }
+     },
+     "label_quotes": [
+      {
+       "section": "dosage_and_administration",
+       "sentences": [
+        "DOSAGE AND ADMINISTRATION: Each mg of protamine sulfate, calculated on the dried basis, neutralizes not less than 100 USP Heparin Units.",
+        "Protamine sulfate injection should be given by very slow intravenous injection over a 10-minute period in doses not to exceed 50 mg (see WARNINGS ).",
+        "Protamine sulfate is intended for injection without further dilution;",
+        "however, if further dilution is desired, D5-W or normal saline may be used.",
+        "Diluted solutions should not be stored since they contain no preservative.",
+        "Because heparin disappears rapidly from the circulation, the dose of protamine sulfate required also decreases rapidly with the time elapsed following intravenous injection of heparin."
+       ]
+      },
+      {
+       "section": "how_supplied",
+       "sentences": [
+        "HOW SUPPLIED: Product Code Unit of Sale Strength Each NP22905 NDC 63323-229-15 Unit of 25 50 mg per 5 mL (10 mg per mL) NDC 63323-229-21 5 mL Single Dose Flip-top Vial NP22930 NDC 63323-229-35 Individually Packaged 250 mg per 25 mL (10 mg per mL) NDC 63323-229-35 25 mL Single Dose Flip-top Vial Store at 20° to 25°C (68° to 77°F) [see USP Controlled Room Temperature].",
+        "NP22930 (250 mg in 25 mL) is 5 times greater than in product No.",
+        "NP22905 (50 mg in 5 mL).",
+        "The large size 25 mL Vial is designed for antiheparin treatment only when large doses of heparin have been given during surgery and are to be neutralized by large doses of protamine sulfate after surgical procedures."
+       ]
+      }
+     ]
     },
     {
      "key": "tranexamic acid",
@@ -2114,7 +2956,33 @@
      "concentration": {
       "value": null,
       "note": "من نص النشرة نفسه؛ null يعني لسه ما اتقراش"
-     }
+     },
+     "label_quotes": [
+      {
+       "section": "dosage_and_administration",
+       "sentences": [
+        "2 DOSAGE AND ADMINISTRATION Before Extraction: Administer 10 mg/kg actual body weight of tranexamic acid injection intravenously with replacement therapy.",
+        "( 2.1 ) After Extraction: Administer 10 mg/kg actual body weight 3 to 4 times daily for 2 to 8 days.",
+        "Infuse no more than 1 mL/minute to avoid hypotension.",
+        "( 2.2 , 8.6 ) 2.1 Recommended Dosage The recommended dose of tranexamic acid injection is 10 mg/kg actual body weight intravenously administered as a single-dose, immediately before tooth extractions.",
+        "Infuse no more than 1 mL/minute to avoid hypotension [see Warnings and Precautions ( 5.1 )].",
+        "Following tooth extraction, tranexamic acid injection may be administered for 2 to 8 days at a dose of 10 mg/kg actual body weight 3 to 4 times daily, intravenously."
+       ]
+      },
+      {
+       "section": "dosage_forms_and_strengths",
+       "sentences": [
+        "3 DOSAGE FORMS AND STRENGTHS Injection: 1,000 mg tranexamic acid (100 mg per mL) clear and colorless solution in 10 mL single-dose vials.",
+        "Injection: 1,000 mg tranexamic acid (100 mg per mL) in 10 mL single-dose vials."
+       ]
+      },
+      {
+       "section": "how_supplied",
+       "sentences": [
+        "16 HOW SUPPLIED/STORAGE AND HANDLING Tranexamic Acid Injection, USP is supplied as follows: Tranexamic Acid Injection, USP NDC (100 mg per mL) Package Factor 83634-401-10 1,000 mg per 10 mL Single-Dose Vial 10 vials per carton Storage Conditions Store at 20º to 25°C (68º to 77°F);"
+       ]
+      }
+     ]
     }
    ]
   },
@@ -2161,7 +3029,33 @@
      "concentration": {
       "value": null,
       "note": "من نص النشرة نفسه؛ null يعني لسه ما اتقراش"
-     }
+     },
+     "label_quotes": [
+      {
+       "section": "dosage_and_administration",
+       "sentences": [
+        "2 DOSAGE AND ADMINISTRATION Recommended Adult Dosages: • Therapeutic Anticoagulant Effect with Full-Dose Heparin* ( 2.3 ) Intermittent Intravenous Injection Initial Dose 10,000 Units Every 4 to 6 hours 5,000 Units to 10,000 Units Continuous Intravenous Infusion Initial Dose 5,000 Units Continuous 20,000 Units to 40,000 Units/24 hours *Based on 150 lb (68 kg) patient.",
+        "Do not use HEPARIN SODIUM IN SODIUM CHLORIDE INJECTION as a \"catheter lock flush\" product.",
+        "Administer this product by intravenous infusion.",
+        "This product should not be infused under pressure.",
+        "Insert piercing pin of administration set into port with a twisting motion until the set is firmly seated.",
+        "When heparin is given by continuous intravenous infusion, the coagulation time should be determined approximately every 4 hours in the early stages of treatment."
+       ]
+      },
+      {
+       "section": "dosage_forms_and_strengths",
+       "sentences": [
+        "3 DOSAGE FORMS AND STRENGTHS HEPARIN SODIUM IN 0.45% SODIUM CHLORIDE INJECTION is available as: • Injection: 25,000 USP Units/250 mL (100 USP Units/mL) in clear solution in single-dose flexible plastic container • Injection: 12,500 USP Units/250 mL (50 USP Units/mL) in clear solution in single-dose flexible plastic container • Injection: 25,000 USP Units/500 mL (50 USP Units/mL) in clear solution in single-dose flexible plastic container HEPARIN SODIUM in 0.45% Sodium Chloride Injection is available as: ( 3 ) • Injection: 25,000 USP Units/250 mL (100 USP Units/mL) in clear solution in single-dose flexible plastic container • Injection: 12,500 USP Units/250 mL (50 USP Units/mL) in clear solution in single-dose flexible plastic container • Injection: 25,000 USP Units/500 mL (50 USP Units/mL) in clear solution in single-dose flexible plastic container"
+       ]
+      },
+      {
+       "section": "how_supplied",
+       "sentences": [
+        "16 HOW SUPPLIED/STORAGE AND HANDLING HEPARIN SODIUM IN 0.45% SODIUM CHLORIDE INJECTION is a clear solution and is supplied in single-dose flexible plastic containers in varied sizes and concentrations as shown in the accompanying Table.",
+        "Unit of Sale Concentration NDC 0409-7650-62 Case of 24 Single-dose flexible plastic containers 25,000 USP Units/250 mL (100 USP Units/mL) NDC 0409-7650-30 Case of 30 Single-dose flexible plastic containers 25,000 USP Units/250 mL (100 USP Units/mL) NDC 0409-7651-62 Case of 24 Single-dose flexible plastic containers 12,500 USP Units/250 mL (50 USP Units/mL) NDC 0409-0012-30 Case of 30 Single-dose flexible plastic containers 12,500 USP Units/250 mL (50 USP Units/mL) NDC 0409-7651-03 Case of 24 Single-dose flexible plastic containers 25,000 USP Units/500 mL (50 USP Units/mL) NDC 0409-3150-20 Case of 20 Single-dose flexible plastic containers 25,000 USP Units/500 mL (50 USP Units/mL) Store at 20°C to 25°C (68°F to 77°F)."
+       ]
+      }
+     ]
     },
     {
      "key": "octreotide",
@@ -2202,7 +3096,34 @@
      "concentration": {
       "value": null,
       "note": "من نص النشرة نفسه؛ null يعني لسه ما اتقراش"
-     }
+     },
+     "label_quotes": [
+      {
+       "section": "dosage_and_administration",
+       "sentences": [
+        "2 DOSAGE AND ADMINISTRATION Sandostatin Injection may be administered subcutaneously or intravenously.",
+        "( 2.1 ) Acromegaly : Recommended initial Sandostatin dosage is 50 mcg three times daily during the initial 2 weeks of therapy.",
+        "Maintenance dose 100 mcg to 500 mcg three times daily.",
+        "( 2.2 ) Carcinoid Tumors : Recommended dosage range of 100 mcg to 600 mcg daily in two to four divided doses during the initial 2 weeks of therapy.",
+        "( 2.3 ) VIPomas : Recommended dosage range of 200 mcg to 300 mcg daily in two to four divided doses during the initial 2 weeks of therapy.",
+        "( 2.4 ) 2.1 Dosage and Administration Overview Sandostatin Injection may be administered subcutaneously or intravenously."
+       ]
+      },
+      {
+       "section": "dosage_forms_and_strengths",
+       "sentences": [
+        "3 DOSAGE FORMS AND STRENGTHS Injection: 50 mcg/mL, 100 mcg/mL, or 500 mcg/mL of octreotide (as acetate) as a clear solution in a single-dose ampul.",
+        "Injection: 50 mcg/mL, 100 mcg/mL, or 500 mcg/mL of octreotide (as acetate) in a single-dose ampul."
+       ]
+      },
+      {
+       "section": "how_supplied",
+       "sentences": [
+        "16 HOW SUPPLIED/STORAGE AND HANDLING How Supplied Sandostatin (octreotide acetate) Injection is available in 1 mL ampuls as follows: Ampuls 50 mcg/mL octreotide (as acetate) Package of 10 ampuls ...........................................................................................................................................NDC 0078-0180-01 100 mcg/mL octreotide (as acetate) Package of 10 ampuls ...........................................................................................................................................NDC 0078-0181-01 500 mcg/mL octreotide (as acetate) Package of 10 ampuls ...........................................................................................................................................NDC 0078-0182-01 Storage and Handling For prolonged storage, Sandostatin ampuls should be stored at refrigerated temperatures 2°C to 8°C (36°F to 46°F) and store in outer carton in order to protect from light.",
+        "Sandostatin Injection is stable in sterile isotonic saline solutions or sterile solutions of dextrose 5% in water for 24 hours."
+       ]
+      }
+     ]
     },
     {
      "key": "pantoprazole",
@@ -2243,7 +3164,33 @@
      "concentration": {
       "value": null,
       "note": "من نص النشرة نفسه؛ null يعني لسه ما اتقراش"
-     }
+     },
+     "label_quotes": [
+      {
+       "section": "dosage_and_administration",
+       "sentences": [
+        "2 DOSAGE AND ADMINISTRATION GERD and a History of EE Adults: The recommended dosage is 40 mg once daily by intravenous injection (over at least 2 minutes) or intravenous infusion (for 15 minutes) for up to 10 days.",
+        "Switch to an appropriate oral medication within 10 days of starting pantoprazole sodium for injection.",
+        "( 2.1 ) Pathological Hypersecretion Conditions, Including ZE Syndrome The recommended adult dosage is 80 mg every 12 hours by intravenous injection (over at least 2 minutes) or intravenous infusion (for 15 minutes).",
+        "( 2.3 , 2.4 ) 2.1 Recommended Dosage for GERD Associated with a History of EE Adult Patients The recommended adult dosage of pantoprazole sodium for injection is 40 mg once daily by intravenous injection (over at least 2 minutes) or intravenous infusion (for 15 minutes) for up to 10 days.",
+        "Discontinue pantoprazole sodium for injection as soon as the patient is able to tolerate oral treatment.",
+        "Switch to an appropriate oral medication within 10 days of starting pantoprazole sodium for injection."
+       ]
+      },
+      {
+       "section": "dosage_forms_and_strengths",
+       "sentences": [
+        "3 DOSAGE FORMS AND STRENGTHS For Injection: 40 mg of pantoprazole white to off-white freeze-dried powder in a single-dose vial for reconstitution or dilution.",
+        "For Injection: 40 mg pantoprazole freeze-dried powder in a single-dose vial for reconstitution or dilution."
+       ]
+      },
+      {
+       "section": "how_supplied",
+       "sentences": [
+        "16 HOW SUPPLIED/STORAGE AND HANDLING Pantoprazole Sodium for Injection is a white to off-white freeze-dried powder for reconstitution and dilution is supplied as follows: NDC Pantoprazole Sodium for Injection Package Factor 71288- 600 -92 40 mg of pantoprazole in a Single-Dose Vial 10 vials per carton Storage and Handling Store Pantoprazole Sodium for Injection at 20° to 25°C (68° to 77°F);"
+       ]
+      }
+     ]
     },
     {
      "key": "furosemide",
@@ -2284,7 +3231,31 @@
      "concentration": {
       "value": null,
       "note": "من نص النشرة نفسه؛ null يعني لسه ما اتقراش"
-     }
+     },
+     "label_quotes": [
+      {
+       "section": "dosage_and_administration",
+       "sentences": [
+        "DOSAGE AND ADMINISTRATION Adults Parenteral therapy with Furosemide Injection should be used only in patients unable to take oral medication or in emergency situations and should be replaced with oral therapy as soon as practical.",
+        "Edema The usual initial dose of furosemide is 20 to 40 mg given as a single dose, injected intramuscularly or intravenously.",
+        "The intravenous dose should be given slowly (1 to 2 minutes).",
+        "The dose may be raised by 20 mg and given not sooner than 2 hours after the previous dose until the desired diuretic effect has been obtained.",
+        "(See PRECAUTIONS: Laboratory Tests .) If the physician elects to use high dose parenteral therapy, add the furosemide to either Sodium Chloride Injection USP, Lactated Ringer's Injection USP, or Dextrose (5%) Injection USP after pH has been adjusted to above 5.5, and administer as a controlled intravenous infusion at a rate not greater than 4 mg/min Furosemide Injection is a buffered alkaline solution with a pH of about 9 and drug may precipitate at pH values below 7.",
+        "Care must be taken to ensure that the pH of the prepared infusion solution is in the weakly alkaline to neutral range."
+       ]
+      },
+      {
+       "section": "how_supplied",
+       "sentences": [
+        "HOW SUPPLIED Furosemide Injection, USP is clear, colorless to slightly yellow solution.",
+        "Furosemide Injection, USP (10 mg/mL) NDC 23155-473-41 2 mL single dose amber colored vial (23155-473-31) packaged in boxes of 25.",
+        "NDC 23155-473-42 4 mL single dose amber colored vial (23155-473-32) packaged in boxes of 25.",
+        "NDC 23155-473-43 4 mL single dose amber colored vial (23155-473-32) packaged in boxes of 50.",
+        "NDC 23155-473-44 10 mL single dose amber colored vial (23155-473-33) packaged in boxes of 25.",
+        "NDC 23155-473-45 10 mL single dose amber colored vial (23155-473-33) packaged in boxes of 50."
+       ]
+      }
+     ]
     },
     {
      "key": "tranexamic acid",
@@ -2325,7 +3296,33 @@
      "concentration": {
       "value": null,
       "note": "من نص النشرة نفسه؛ null يعني لسه ما اتقراش"
-     }
+     },
+     "label_quotes": [
+      {
+       "section": "dosage_and_administration",
+       "sentences": [
+        "2 DOSAGE AND ADMINISTRATION Before Extraction: Administer 10 mg/kg actual body weight of tranexamic acid injection intravenously with replacement therapy.",
+        "( 2.1 ) After Extraction: Administer 10 mg/kg actual body weight 3 to 4 times daily for 2 to 8 days.",
+        "Infuse no more than 1 mL/minute to avoid hypotension.",
+        "( 2.2 , 8.6 ) 2.1 Recommended Dosage The recommended dose of tranexamic acid injection is 10 mg/kg actual body weight intravenously administered as a single-dose, immediately before tooth extractions.",
+        "Infuse no more than 1 mL/minute to avoid hypotension [see Warnings and Precautions ( 5.1 )].",
+        "Following tooth extraction, tranexamic acid injection may be administered for 2 to 8 days at a dose of 10 mg/kg actual body weight 3 to 4 times daily, intravenously."
+       ]
+      },
+      {
+       "section": "dosage_forms_and_strengths",
+       "sentences": [
+        "3 DOSAGE FORMS AND STRENGTHS Injection: 1,000 mg tranexamic acid (100 mg per mL) clear and colorless solution in 10 mL single-dose vials.",
+        "Injection: 1,000 mg tranexamic acid (100 mg per mL) in 10 mL single-dose vials."
+       ]
+      },
+      {
+       "section": "how_supplied",
+       "sentences": [
+        "16 HOW SUPPLIED/STORAGE AND HANDLING Tranexamic Acid Injection, USP is supplied as follows: Tranexamic Acid Injection, USP NDC (100 mg per mL) Package Factor 83634-401-10 1,000 mg per 10 mL Single-Dose Vial 10 vials per carton Storage Conditions Store at 20º to 25°C (68º to 77°F);"
+       ]
+      }
+     ]
     },
     {
      "key": "insulin human",
@@ -2366,7 +3363,23 @@
      "concentration": {
       "value": null,
       "note": "من نص النشرة نفسه؛ null يعني لسه ما اتقراش"
-     }
+     },
+     "label_quotes": [
+      {
+       "section": "dosage_forms_and_strengths",
+       "sentences": [
+        "3 DOSAGE FORMS AND STRENGTHS Injection: 100 units insulin human in 100 mL of 0.9% sodium chloride (1 unit per mL) as a clear, colorless solution in a single-dose container.",
+        "Injection: 100 units insulin human in 100 mL of 0.9% sodium chloride (1 unit/mL) in a single-dose container ( 3 )"
+       ]
+      },
+      {
+       "section": "how_supplied",
+       "sentences": [
+        "16 HOW SUPPLIED/STORAGE AND HANDLING 16.1 How Supplied MYXREDLIN (insulin human) in 0.9% sodium chloride injection contains 100 units/100 mL (1 unit/mL) of insulin human in 0.9% sodium chloride and is a clear, colorless solution available as: 100 mL single-dose GALAXY container, package of 12, NDC 0338-0126-12 16.2 Storage and Handling Store MYXREDLIN in the refrigerator (36°F to 46°F [2°C to 8°C]) in the original carton to protect from light.",
+        "16.1 How Supplied MYXREDLIN (insulin human) in 0.9% sodium chloride injection contains 100 units/100 mL (1 unit/mL) of insulin human in 0.9% sodium chloride and is a clear, colorless solution available as: 100 mL single-dose GALAXY container, package of 12, NDC 0338-0126-12"
+       ]
+      }
+     ]
     }
    ]
   }
