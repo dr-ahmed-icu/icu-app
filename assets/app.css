@@ -5148,3 +5148,6 @@ button.cov-drug:active {
 .eu-fn{margin-inline-end:5px;font-weight:700;color:#8a4b3a}
 .eu-fig figcaption{display:flex;flex-wrap:wrap;align-items:baseline}
 .eu-cr{display:block;text-decoration:underline;text-underline-offset:2px}
+/* the caption number stays on the caption's first line, not on a line of its own */
+.eu-fig figcaption{display:block}
+.eu-fn{display:inline-block}
