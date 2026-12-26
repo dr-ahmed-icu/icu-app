@@ -73,6 +73,33 @@ public class MainActivity extends Activity {
         web.setWebViewClient(new WebViewClientCompat() {
             @Override
             public WebResourceResponse shouldInterceptRequest(WebView view, WebResourceRequest request) {
+                String url = request.getUrl().toString();
+                // this is already an installed app: the site's "install it on the home
+                // screen" row has nothing to do here, so the flag it checks is set before
+                // the app boots. Anything unexpected falls back to the plain asset.
+                if (url.endsWith("/assets/www/index.html") || url.endsWith("/assets/www/")) {
+                    try {
+                        java.io.InputStream in = getAssets().open("www/index.html");
+                        java.io.ByteArrayOutputStream bo = new java.io.ByteArrayOutputStream();
+                        byte[] buf = new byte[8192];
+                        int n;
+                        while ((n = in.read(buf)) > 0) bo.write(buf, 0, n);
+                        in.close();
+                        String html = bo.toString("UTF-8");
+                        int head = html.indexOf("<head>");
+                        if (head >= 0) {
+                            String inject = "<script>try{document.documentElement.setAttribute"
+                                    + "('data-installed','1');}catch(e){}</script>";
+                            html = html.substring(0, head + 6) + inject + html.substring(head + 6);
+                            WebResourceResponse r = new WebResourceResponse("text/html", "utf-8",
+                                    new java.io.ByteArrayInputStream(html.getBytes("UTF-8")));
+                            r.setStatusCodeAndReasonPhrase(200, "OK");
+                            return r;
+                        }
+                    } catch (Exception ignored) {
+                        // fall through to the asset itself
+                    }
+                }
                 return loader.shouldInterceptRequest(request.getUrl());
             }
 
