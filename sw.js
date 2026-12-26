@@ -1,4 +1,4 @@
-const VERSION = '12ff6aa0b814';
+const VERSION = '0c20a44a88e7';
 const DATA_V = '3d099a34c700';
 const CACHE = 'drug-ref-' + VERSION;
 /* Drug data lives in its own cache keyed on the DATA version, not the build: a new build
