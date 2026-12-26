@@ -5061,3 +5061,7 @@ button.cov-drug:active {
 .sf-shown .sf-note{padding:0 14px 8px;margin:0}
 .sf-shown .sf-rows{padding:0 14px}
 .sf-shown .sf-foot{padding:8px 14px 12px}
+
+/* emergency strip: protocol dose above the label sentence */
+.crash-fixed{font-weight:700;display:block;line-height:1.45}
+.crash-src{grid-column:1 / -1;font-size:11px;line-height:1.4;color:var(--ink-3, #6b5b57);opacity:.85;text-align:right;margin-top:1px}
