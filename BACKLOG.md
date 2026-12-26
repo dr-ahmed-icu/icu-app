@@ -60,3 +60,26 @@ Settled and shipped 2026-12-24: organophosphate poisoning and tetanus are pages 
    concentration with a dose as though they were the same thing. Not run yet.
 5. The EDA list has no 2025 edition at the two published URLs; both serve the identical
    1/2024 document. Say إصدار 1/2024 everywhere.
+
+## 26 Dec — the drug page reorder (settled order from the user)
+
+Settled order, superseding every earlier one:
+1. Egyptian trade names  2. Indications  3. Dose  4. Critical warnings
+5. Renal and hepatic adjustment  6. Interactions  7. Pregnancy and lactation
+Plus: the English name beside every Arabic section title.
+
+Where the blocks sit today in the built bundle (offsets in app.60fa46014522.js, page
+region from 4010750). Each is a `(0,c.jsxs)(ae,{icon:"…",title:"…"…})` expression:
+
+  4014662 boxed warning      4014819 dose by indication   4015363 full dose
+  4016017 reconstitution     4016588 administration       4016973 dose adjustment
+  4017214 RRT                4018546 contraindications     4018716 interactions
+  4019065 indications        4019306 dosage forms         4019606 + 4020190 pregnancy (two blocks)
+  4020424 G6PD               4020846 Egyptian trade names  4021873 specific populations
+  4022321 warnings           4022471 precautions         4022630 overdose
+  4022881 storage            4023139 description          4024355 + 4024930 source
+
+The blocks are nested JSX, so they cannot be moved with a string replace safely. The
+reliable route is to render the page children from an ordered array of block renderers,
+keyed by section id, so the order becomes one list at the top of the component. Do that
+once, and every future order change is a one-line edit.
