@@ -5,17 +5,22 @@
   function txt(e){return e?e.textContent.replace(/\s+/g," ").trim():"";}
   function head(s){
     var t=String(s||"").replace(/\s+/g," ").trim();
-    var m=t.match(/^(WARNING[S]?:?[^.]{0,180}\.)/);
+    var m=t.match(/^(WARNING[S]?:?[^.]{0,150}\.)/);
     if(m) return m[1];
-    m=t.match(/^[^.]{20,180}\./);
-    return m?m[0]:t.slice(0,170);
+    m=t.match(/^[^.]{20,150}\./);
+    if(m) return m[0];
+    if(t.length<=150) return t;
+    var cut=t.slice(0,150);
+    cut=cut.slice(0,cut.lastIndexOf(" "));
+    return cut+"…";
   }
   var applied=null, warnCache={};
   function dedupe(el){
     if(!el||el.getAttribute("data-dd")) return;
     var parts=txt(el).split("·").map(function(x){return x.trim();}).filter(Boolean);
     var seen={}, out=[];
-    parts.forEach(function(p){var k=p.replace(/\s+/g," ");if(!seen[k]){seen[k]=1;out.push(p);}});
+    function norm(x){return x.replace(/[\u064B-\u0652\u0640]/g,"").replace(/[\u0623\u0625\u0622]/g,"\u0627").replace(/\u0649/g,"\u064A").replace(/\u0629/g,"\u0647").replace(/\s+/g," ").trim();}
+    parts.forEach(function(p){var k=norm(p);if(!seen[k]){seen[k]=1;out.push(p);}});
     el.textContent=out.join(" · ");
     el.setAttribute("data-dd","1");
   }
@@ -41,6 +46,8 @@
     var sf=document.querySelector(".sf");
     dedupe(document.querySelector(".dr-arabic"));
     var a=document.querySelector(".answer"); if(a) a.classList.add("pv-strip");
+    var gh=document.querySelector(".dr-grouph");
+    if(gh && !gh.getAttribute("data-pv")){ gh.textContent="أقسام النشرة"; gh.setAttribute("data-pv","1"); }
     var tag=name+"|"+txt(document.querySelector(".dr-routes .dr-route-on"));
     if(applied===tag && document.querySelector(".pv-oneline")) return;
     applied=tag;
