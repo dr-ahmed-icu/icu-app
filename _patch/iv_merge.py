@@ -13,6 +13,11 @@ WARN = {
     "en": "Same concentration (10 mg/mL), two vial sizes: 50 mg/5 mL and 250 mg/25 mL — the second is five times the first. Check which vial is in your hand before any arithmetic.",
     "source": "label"
   },
+  "epoprostenol": {
+    "ar": "النشرة بتمنع أي تخفيف أو خلط بعد إذابة الـ 5 مل: ممنوع يتضاف لأي محلول أو دوا تاني. ده حظر من النشرة، مش تفضيل.",
+    "en": "The label forbids any dilution or mixing after the 5 mL reconstitution: it must not be added to any other solution or drug. A hard stop from the label, not a preference.",
+    "source": "label"
+  },
   "fosphenytoin": {
     "ar": "الجرعة دايمًا بالـ mg PE — والـ 50 mg PE/مل ده تركيز الفيال، مش محتواه الكلي. الفيال 500 مجم PE فيه 10 مل، والفيال 100 مجم PE فيه 2 مل. قراية التركيز على إنه المحتوى بتدي جرعة أكبر مرتين أو عشرة.",
     "en": "The dose is always in mg PE. 50 mg PE/mL is the vial's concentration, not its total content: the 500 mg PE vial holds 10 mL and the 100 mg PE vial holds 2 mL. Reading the concentration as the content has produced two- and ten-fold overdoses.",
