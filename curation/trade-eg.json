@@ -3281,6 +3281,126 @@
      "url": "https://pharonline.com/dawa/fungibacid-6836"
     }
    ]
+  },
+  "colistin": {
+   "names": [
+    {
+     "ar": "كوليستيميثات صوديوم 1 مليون وحدة دولية",
+     "en": "Colistimethate Sodium 1 MIU",
+     "strength": "1 m.i.u vial",
+     "form": "مسحوق لـ محلول للحقن / تسريب",
+     "maker": "يو جي بي فارما",
+     "url": "https://pharonline.com/dawa/colistimethate-sodium-1-miu-2966"
+    },
+    {
+     "ar": "كوليستيميثات صوديوم 3 مليون وحدة",
+     "en": "Colistimethate Sodium 3 MIU",
+     "strength": "3 m.i.u vial",
+     "form": "مسحوق لـ محلول للتسريب الوريدي",
+     "maker": "يو جي بي فارما",
+     "url": "https://pharonline.com/dawa/colistimethate-sodium-3-miu-1890"
+    },
+    {
+     "ar": "يانكوليستين",
+     "en": "Yancolistine",
+     "strength": "150 مجم",
+     "form": "مسحوق لإعادة الحل لـ وريدي / عضلي حقن و تسريب",
+     "maker": "Yanax pharm",
+     "url": "https://pharonline.com/dawa/yancolistine-188"
+    },
+    {
+     "ar": "روتاكوليوبيوتيك 1 مليون وحدة دولية",
+     "en": "Rotacolibiotic 1MIU",
+     "strength": "1000000 i.u.",
+     "form": "مسحوق لـ محلول للحقن / تسريب / استنشاق",
+     "maker": "الشركة المصرية للرعاية الصحية وتجارة الأدوية (إيجيفارما)",
+     "url": "https://pharonline.com/dawa/rotacolibiotic-1miu-3122"
+    },
+    {
+     "ar": "كولوميساني",
+     "en": "Colomysunny",
+     "strength": "1000000 i.u vial",
+     "form": "مسحوق لـ محلول للحقن / تسريب / استنشاق",
+     "maker": "شركة ساني للأدوية - مصر",
+     "url": "https://pharonline.com/dawa/colomysunny-2222"
+    },
+    {
+     "ar": "كلوستاميكسين 1 مليون وحدة دولية",
+     "en": "Clostamixin 1 M.I.U",
+     "strength": "1000000 i.u vial",
+     "form": "مسحوق لـ محلول للحقن / تسريب / استنشاق",
+     "maker": "شركة آفاق المصرية للتصدير والمستلزمات الطبية",
+     "url": "https://pharonline.com/dawa/clostamixin-1-m-i-u-2013"
+    },
+    {
+     "ar": "كوليكسين",
+     "en": "Colixin",
+     "strength": "1000000 i.u.",
+     "form": "مسحوق لـ محلول للحقن أو لـ رذاذ محلول",
+     "maker": "Onco pharm Egypt LLC",
+     "url": "https://pharonline.com/dawa/colixin-4438"
+    }
+   ]
+  },
+  "teicoplanin": {
+   "names": [
+    {
+     "ar": "تارجوسيد",
+     "en": "Targocid® 200mg",
+     "strength": "200 مجم",
+     "form": "مسحوق و Solvent لـ محلول لـ وريدي حقن",
+     "maker": "سانوفي",
+     "url": "https://pharonline.com/dawa/targocid-r-200mg-11159"
+    },
+    {
+     "ar": "تيجلوتيك 400 مجم",
+     "en": "Teglutic 400 mg",
+     "strength": "400 مجم",
+     "form": "مسحوق مجفف بالتجميد لـ محلول لـ عضلي حقن، بطيء وريدي حقن / تسريب أو محلول فموي",
+     "maker": "سيجما للصناعات الدوائية",
+     "url": "https://pharonline.com/dawa/teglutic-400-mg-3855"
+    },
+    {
+     "ar": "روتابلانين",
+     "en": "Rotaplanin 100mg",
+     "strength": "100 مجم",
+     "form": "مسحوق مجفف بالتجميد لـ إعادة الحل لـ عضلي / وريدي حقن أو وريدي تسريب",
+     "maker": "بيوكابيتال للصناعات الدوائية والكيميائية",
+     "url": "https://pharonline.com/dawa/rotaplanin-100mg-3219"
+    },
+    {
+     "ar": "تيجلوتيك 200 مجم",
+     "en": "Teglutic 200 mg",
+     "strength": "200 مجم",
+     "form": "مسحوق مجفف بالتجميد لـ محلول لـ عضلي حقن، بطيء وريدي حقن / تسريب أو محلول فموي",
+     "maker": "سيجما للصناعات الدوائية",
+     "url": "https://pharonline.com/dawa/teglutic-200-mg-3856"
+    },
+    {
+     "ar": "تارغوسيد 400 مجم",
+     "en": "Targocid® 400mg",
+     "strength": "400 مجم",
+     "form": "مسحوق لـ محلول للحقن / تسريب / فموي use",
+     "maker": "سانوفي",
+     "url": "https://pharonline.com/dawa/targocid-r-400mg-7810"
+    },
+    {
+     "ar": "روتابلانين",
+     "en": "Rotaplanin 400 mg",
+     "strength": "400 مجم",
+     "form": "مسحوق مجفف بالتجميد لـ إعادة الحل لـ عضلي / وريدي حقن أو وريدي تسريب",
+     "maker": "بيوكابيتال للصناعات الدوائية والكيميائية",
+     "url": "https://pharonline.com/dawa/rotaplanin-400-mg-930"
+    },
+    {
+     "ar": "روتابلانين",
+     "en": "Rotaplanin",
+     "strength": "200 مجم",
+     "form": "معقم مسحوق مجفف بالتجميد لـ إعادة الحل لـ وريدي حقن أو تسريب أو عضلي حقن",
+     "maker": "بيوكابيتال للصناعات الدوائية والكيميائية",
+     "url": "https://pharonline.com/dawa/rotaplanin-6175"
+    }
+   ]
   }
  }
 }
