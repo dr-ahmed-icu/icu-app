@@ -18,6 +18,76 @@ WARN = {
     "en": "The label forbids any dilution or mixing after the 5 mL reconstitution: it must not be added to any other solution or drug. A hard stop from the label, not a preference.",
     "source": "label"
   },
+  "oxaliplatin": {
+    "ar": "يتخفف بمحلول دكستروز 5% بس. ممنوع أي محلول فيه كلوريد (ملح 0.9%) — الكلوريد بيكسّر الدوا.",
+    "en": "Dilute in 5% dextrose only. No chloride-containing solution (0.9% saline): chloride degrades the drug.",
+    "source": "label"
+  },
+  "carboplatin": {
+    "ar": "ممنوع يلمس الألومنيوم: الأبر والإبر المرشحة والكانيولات اللي فيها ألومنيوم بتفاعل مع الدوا وتضعفه. استخدم أدوات من غير ألومنيوم.",
+    "en": "Must not come into contact with aluminium: aluminium-containing needles, filter needles and cannulae react with the drug and inactivate it. Use aluminium-free equipment.",
+    "source": "label"
+  },
+  "doxorubicin": {
+    "ar": "الدوكسوروبيسين العادي والليبوسومال مش بديلين لبعض ومينفعش يتبدلوا. الليبوسومال يتخفف بدكستروز 5% بس — الملح بيكسّره.",
+    "en": "Conventional and liposomal doxorubicin are not interchangeable and must not be substituted for each other. The liposomal product is diluted in 5% dextrose only; saline degrades it.",
+    "source": "label"
+  },
+  "idarucizumab": {
+    "ar": "اشطف الخط بمحلول ملح قبل الحقن، وممنوع أي تسريب تاني على نفس الخط في نفس الوقت.",
+    "en": "Flush the line with saline before the dose, and give no other infusion through the same line at the same time.",
+    "source": "label"
+  },
+  "andexanet alfa": {
+    "ar": "معدل البولس ومعدل التسريب 120 دقيقة بيختلفوا بين جرعة الوخز المنخفضة والعالية — اقرأ الجدول للجرعة اللي في إيدك، مش معدل واحد للكل.",
+    "en": "The bolus rate and the 120-minute infusion rate differ between the low and the high dose regimen. Read the rate for the regimen you are giving; there is no single rate.",
+    "source": "label"
+  },
+  "oritavancin": {
+    "ar": "يتخفف بدكستروز 5% بس. الملح بيترسّب الدوا — ممنوع.",
+    "en": "Dilute in 5% dextrose only. Saline precipitates the drug and must not be used.",
+    "source": "label"
+  },
+  "pentamidine": {
+    "ar": "ممنوع يتحل في محلول ملح — بيتحل في دكستروز 5% أو ماء للحقن.",
+    "en": "Must not be reconstituted or diluted in saline; use 5% dextrose or sterile water for injection.",
+    "source": "label"
+  },
+  "cidofovir": {
+    "ar": "لازم بروبينسيد قبل الجرعة، ولتر محلول ملح وريد قبلها — من غيرهم السمية الكلوية عالية.",
+    "en": "Requires probenecid and one litre of intravenous saline before the dose; without both, nephrotoxicity is high.",
+    "source": "label"
+  },
+  "fosfomycin": {
+    "ar": "حمل صوديوم عالي: كل جرعة فيها صوديوم كتير، وده مهم في مريض على تقييد سوائل أو قصور قلب.",
+    "en": "High sodium load: each dose carries a large amount of sodium, which matters in a patient on fluid restriction or with heart failure.",
+    "source": "label"
+  },
+  "methadone": {
+    "ar": "مدى علاجي ضيق: فرق بسيط في الجرعة بيعمل فرق كبير. النشرة مش بتدي تخفيف ولا معدل تسريب ولا أقصى تركيز للوريد.",
+    "en": "Narrow therapeutic index: a small difference in dose makes a large difference. The label gives no dilution, no infusion rate and no maximum concentration for the IV route.",
+    "source": "label"
+  },
+  "desmopressin": {
+    "ar": "نفس النشرة بتقول حاجتين متعاكسين: الجرعة حسب الوزن بتتخفف، وجرعة السكر الكاذب (diabetes insipidus) ممنوع تتخفف. اقرأ الصف اللي بتديه.",
+    "en": "The same label says two opposite things: the weight-based dose is diluted, and the diabetes insipidus dose must not be diluted. Read the row for the dose you are giving.",
+    "source": "label"
+  },
+  "prochlorperazine": {
+    "ar": "وريدي بطيء بمعدل لا يزيد عن 5 مجم في الدقيقة، ممنوع بولس، والجرعة الواحدة بحد أقصى 10 مجم. المعدل ده حماية من الضرر مش تفضيل.",
+    "en": "Slow IV at no more than 5 mg per minute, never as a bolus, single dose maximum 10 mg. That rate limit prevents harm; it is not a preference.",
+    "source": "label"
+  },
+  "fomepizole": {
+    "ar": "ممنوع يلمس سرنجات أو إبر مرشحة من البولي كربونات — بيذيبها.",
+    "en": "Must not come into contact with polycarbonate syringes or filter needles: it dissolves them.",
+    "source": "label"
+  },
+  "hydroxocobalamin": {
+    "ar": "لازم خط وريد خاص بيه لوحده، وممنوع يتخلط أو يتسرب مع أي دوا تاني على نفس الخط.",
+    "en": "Needs its own intravenous line, and must not be mixed or infused with any other drug through the same line.",
+    "source": "label"
+  },
   "fosphenytoin": {
     "ar": "الجرعة دايمًا بالـ mg PE — والـ 50 mg PE/مل ده تركيز الفيال، مش محتواه الكلي. الفيال 500 مجم PE فيه 10 مل، والفيال 100 مجم PE فيه 2 مل. قراية التركيز على إنه المحتوى بتدي جرعة أكبر مرتين أو عشرة.",
     "en": "The dose is always in mg PE. 50 mg PE/mL is the vial's concentration, not its total content: the 500 mg PE vial holds 10 mL and the 100 mg PE vial holds 2 mL. Reading the concentration as the content has produced two- and ten-fold overdoses.",
