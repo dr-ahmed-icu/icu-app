@@ -63,7 +63,7 @@
       if(!w||!box.parentNode) return;
       if(bw){
         w.innerHTML='<i class="pv-k">أقوى تحذير — تحذير في إطار من النشرة</i>'+
-          '<span dir="rtl" style="display:block;font-weight:600">'+head(bw).replace(/</g,"&lt;")+'</span>';
+          '<span dir="ltr" style="display:block;font-weight:600;text-align:left">'+head(bw).replace(/</g,"&lt;")+'</span>';
       }else{
         w.innerHTML='<i class="pv-k">النشرة المحفوظة مش فيها تحذير في إطار للدوا ده</i>';
       }
