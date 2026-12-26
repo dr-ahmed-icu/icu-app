@@ -1,14 +1,13 @@
-import java.util.Properties
-
 plugins { id("com.android.application") }
 
-// the web app is the source of truth: its build id is the APK's version name
+// the web app is the source of truth: its build id is the APK's version name.
+// version.json is JSON, so it is read as JSON; Properties.load on it silently
+// returned nothing and shipped every earlier APK with versionName "0".
 val webVersion: String = run {
     val f = rootProject.projectDir.parentFile.resolve("version.json")
     if (f.exists()) {
-        val p = Properties()
-        f.inputStream().use { p.load(it) }
-        p.getProperty("version", "0").trim()
+        Regex("\"version\"\\s*:\\s*\"([^\"]+)\"")
+            .find(f.readText())?.groupValues?.get(1)?.trim() ?: "0"
     } else "0"
 }
 val gitCount: Int = try {
