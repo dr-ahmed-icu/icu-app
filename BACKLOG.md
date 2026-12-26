@@ -4,6 +4,10 @@ Kept by the standing update task. A cycle fixes defects first, then adds one thi
 
 ## Shipped
 
+- **Build 4d9c316f5adb** (2026-12-26) — a blank drug page, found and fixed. Every drug whose label carried truncation data rendered a white page, warfarin among them: the render threw `return__I18N is not defined` because a previous edit had glued a return statement to an identifier — one missing space, and React unmounted the whole page. Verified on the live site after the fix on warfarin, enoxaparin and amiodarone. A scan of the bundle for other glued returns found none.
+
+  **Held, not live:** the curated anticoagulant cards (`curation/anticoag.json`, render in `_patch/wire_anticoag.py`). They render with titles and the right place in the settled order, but the row bodies come out empty — the `.ac-row` elements reach the page with no text inside them. Pulled from the page array rather than shipping empty boxes. Next: find why the row children do not reach the DOM.
+
 - **Build 4ec4cd08d7c3** (2026-12-26) — the top line carries a warning for every drug. Boxed warning where the label record has one (173 drugs, labelled «أقوى تحذير — تحذير في إطار من النشرة»); otherwise the first warning from the leaflet's own warning section (283 drugs, labelled «أول تحذير في النشرة»); otherwise an honest line that the stored label carries no warning (18 drugs, the same ones with no label page). Counts measured over all 474 records, not sampled. English mode gets English labels.
 
   Three traps, all worth remembering: a label's warnings can live under `warnings_and_cautions`, `warnings` or `precautions`, and reading only the first key put 114 drugs in the wrong bucket; a sentence cut must not land inside «e.g.»; and a first-warning string must not be trimmed twice by two different formatters. The heparin case that started this: its records have no `boxed_warning` field, and openFDA returns none for those set ids either, yet the warning section leads with the fatal-medication-error warning, so the fallback is what tells the doctor the truth.
