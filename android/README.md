@@ -32,3 +32,5 @@ deploy token does not have). So a content push should carry a one-line touch her
 That produces a release tagged `apk-<web build id>`, and the app itself offers the update
 when it next launches (at most once a week) by comparing its own versionName with the
 newest release tag.
+
+<!-- rebuilt for web build {"version":"2c7dee572673","builtAt":"2026-12-26T15:18:13Z"} -->
