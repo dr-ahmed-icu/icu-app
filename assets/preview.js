@@ -15,12 +15,42 @@
     return cut+"…";
   }
   var applied=null, warnCache={};
+  function tidyRoutes(){
+    var box=document.querySelector(".dr-routes");
+    if(!box) return;
+    var btns=[].slice.call(box.querySelectorAll("button"));
+    if(!btns.length) return;
+    var texts=btns.map(function(b){return b.textContent.replace(/\s+/g," ").trim();});
+    var uniq={}; texts.forEach(function(t){uniq[t]=(uniq[t]||0)+1;});
+    var keys=Object.keys(uniq);
+    if(keys.length===1 && btns.length===1){
+      /* a single route is not a choice: show it as a label */
+      var lab=document.createElement("span");
+      lab.className="dr-route-label";
+      lab.textContent=texts[0];
+      box.parentNode.replaceChild(lab,box);
+      return;
+    }
+    if(keys.length===1 && btns.length>1){
+      /* several label records share one route: number them instead of repeating the word */
+      var n=0;
+      btns.forEach(function(b){ n++; b.textContent=texts[0]+" · "+n; b.setAttribute("aria-label",texts[0]+" "+n); });
+    }
+  }
   function dedupe(el){
     if(!el||el.getAttribute("data-dd")) return;
     var parts=txt(el).split("·").map(function(x){return x.trim();}).filter(Boolean);
     var seen={}, out=[];
-    function norm(x){return x.replace(/[\u064B-\u0652\u0640]/g,"").replace(/[\u0623\u0625\u0622]/g,"\u0627").replace(/\u0649/g,"\u064A").replace(/\u0629/g,"\u0647").replace(/\s+/g," ").trim();}
-    parts.forEach(function(p){var k=norm(p);if(!seen[k]){seen[k]=1;out.push(p);}});
+    function norm(x){return x.replace(/[\u064B-\u0652\u0640\u200B-\u200F\u061C]/g,"").replace(/[\u0623\u0625\u0622]/g,"\u0627").replace(/\u0649/g,"\u064A").replace(/\u0629/g,"\u0647").replace(/\s+/g," ").trim();}
+    function skeleton(x){return norm(x).replace(/[\u0627\u064A\u0648\u0647]/g,"");}
+    parts.forEach(function(p){
+      var k=norm(p), sk=skeleton(p);
+      if(seen[k]) return;
+      /* a spelling that differs only by a weak letter (هيبارين / هبارين) is the same name:
+         keep the fuller spelling, drop the shorter one */
+      if(seen[sk]){ var j=seen[sk].i; if(norm(out[j]).length<norm(p).length) out[j]=p; return; }
+      seen[k]={i:out.length}; seen[sk]={i:out.length}; out.push(p);
+    });
     el.textContent=out.join(" · ");
     el.setAttribute("data-dd","1");
   }
@@ -69,6 +99,7 @@
     applied=tag;
     var old=document.querySelector(".pv-oneline"); if(old) old.parentNode.removeChild(old);
     var route=txt(document.querySelector(".dr-routes .dr-route-on"));
+    tidyRoutes();
     var box=document.createElement("div");
     box.className="pv-oneline";
     box.innerHTML="<b>"+name+"</b>"+(route?" · "+route:"")+'<span class="pv-w">…</span>';

@@ -5100,3 +5100,4 @@ button.cov-drug:active {
 .refs-block{display:none}
 .honest-note{display:none}
 .pg{display:none}
+.dr-route-label{display:inline-block;padding:5px 12px;border-radius:999px;background:#f6ece5;color:#5c3a30;font-size:12.5px;font-weight:600}
