@@ -5071,3 +5071,8 @@ button.cov-drug:active {
 .crash-row .crash-src{grid-column:1 / -1;text-align:right;font-size:11px;color:#8a4b3a;opacity:.85}
 
 .crash-dose2{grid-column:1 / -1;text-align:right;direction:ltr;font-size:12.5px;line-height:1.5;color:#2b2321;font-weight:600}
+
+/* bidi: mixed Arabic/Latin lines keep rtl flow; each Latin run is wrapped in a
+   left-to-right isolate by ISOL() in the bundle, so numbers and units never reverse. */
+.crash-dose2{direction:rtl;text-align:right}
+.crash-fixed{direction:rtl;text-align:right}
