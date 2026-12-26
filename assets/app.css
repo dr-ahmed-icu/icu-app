@@ -5229,3 +5229,7 @@ button.cov-drug:active {
 .sc-wrap .sc-use{grid-column:1;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;
   font-size:11px;color:#6b5b57;opacity:.85;line-height:1.5;margin:0}
 .sc-wrap .sc-go{grid-column:2;grid-row:1/span 2;align-self:center;color:#b9a9a3;font-size:16px}
+/* IV preparation: a field the source document does not state, with its reason, at the field */
+.ivp-gaps{margin:6px 0 0;padding:6px 8px;border-radius:8px;background:#faf7f5;border:1px solid #efe6e0}
+.ivp-gaps>b{display:block;font-size:11px;color:#8a4b3a;margin-bottom:2px}
+.ivp-gap{font-size:11px;color:#5c4a45;line-height:1.5}

@@ -1,13 +1,13 @@
-const VERSION = '360def61135f';
-const DATA_V = '7ad02510c2d1';
+const VERSION = '8e39363ac7e3';
+const DATA_V = 'd143cdd0e0a4';
 const CACHE = 'drug-ref-' + VERSION;
 /* Drug data lives in its own cache keyed on the DATA version, not the build: a new build
    keeps every label the doctor already downloaded, and only a data change replaces them. */
 const DATA_CACHE = 'drug-data-' + DATA_V;
 const EU_IMGS = ["./img/a2c-diagram.png","./img/a4c-diagram.png","./img/a4c-real.jpg","./img/body_a2c.svg","./img/body_a4c.svg","./img/body_airway.svg","./img/body_dvt.svg","./img/body_eye.svg","./img/body_fast.svg","./img/body_gastric.svg","./img/body_ij.svg","./img/body_ivc.svg","./img/body_lung_front.svg","./img/body_nerve.svg","./img/body_plax.svg","./img/body_psax.svg","./img/body_renal.svg","./img/body_shock.svg","./img/body_subcostal.svg","./img/body_suprasternal.svg","./img/effusion.jpg","./img/grip-cardiac.jpg","./img/grip-real.jpg","./img/grip_convex.svg","./img/grip_linear.svg","./img/grip_phased.svg","./img/lus-blines.jpg","./img/lus-seashore.jpg","./img/map_echo_ar.svg","./img/map_echo_en.svg","./img/plasx-diagram.jpg","./img/plasx-mmode.jpg","./img/plasx-real.jpg","./img/probe_types.svg","./img/psax-real.jpg","./img/screen_a3c.svg","./img/screen_airway.svg","./img/screen_artefacts.svg","./img/screen_dshape.svg","./img/screen_dvt.svg","./img/screen_effusion.svg","./img/screen_fast.svg","./img/screen_gastric.svg","./img/screen_ivc.svg","./img/screen_lvfn.svg","./img/screen_needle.svg","./img/screen_nerve.svg","./img/screen_onsd.svg","./img/screen_pneumo.svg","./img/screen_probe_beam.svg","./img/screen_probe_marker.svg","./img/screen_renal.svg","./img/screen_subcostal.svg","./img/screen_suprasternal.svg","./img/screen_tamponade.svg","./img/screen_valves.svg","./img/screen_valves_veg.svg","./img/still-a4c.svg","./img/still-plax.svg","./img/still-psax.svg","./img/tapse-mmode.jpg","./img/tte-views.jpg"];
 const ASSETS = [
-  './', './index.html', './app.360def61135f.js?v=360def61135f', './assets/app.css?v=360def61135f',
-  './assets/preview.js?v=360def61135f', ...EU_IMGS, './manifest.webmanifest', './icons/icon-192.png', './icons/icon-512.png', './icons/icon-maskable-512.png',
+  './', './index.html', './app.8e39363ac7e3.js?v=8e39363ac7e3', './assets/app.css?v=8e39363ac7e3',
+  './assets/preview.js?v=8e39363ac7e3', ...EU_IMGS, './manifest.webmanifest', './icons/icon-192.png', './icons/icon-512.png', './icons/icon-maskable-512.png',
 ];
 
 self.addEventListener('install', (event) => {
