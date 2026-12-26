@@ -177,18 +177,21 @@
    ]
   },
   "phenylephrine": {
-   "names": [],
-   "empty_note": {
-    "ar": "مفيش منتج وريدي فردي في الكتالوج؛ اللي موجود منتجات برد وأنفلونزا مركّبة وقطرات عين، ومش هنحطهم على كارت دوا وريدي.",
-    "en": "No single-agent intravenous product on the catalogue; what exists is cold-and-flu combinations and eye drops, and neither belongs on an intravenous drug card."
-   }
+   "names": []
   },
   "vasopressin": {
-   "names": [],
-   "empty_note": {
-    "ar": "مفيش منتج مصري في الكتالوجات، ومفيش مونوجراف للدوا في فصول سجل الدواء المصري؛ وبحث سجل الهيئة نفسه مش بيرد (رجّع «No Data Found» حتى لدوا مسجل زي إينوكسابارين). فمفيش عندنا دليل إن الدوا مسجل في مصر، ومش هنقول إنه مش موجود.",
-    "en": "No Egyptian product on the catalogues, and no monograph for this drug in the EDA registry chapters; the authority's own register search does not answer (it returned No Data Found even for a registered control drug, enoxaparin). So there is no evidence here that it is registered in Egypt, and we will not claim it is unavailable."
-   }
+   "names": [
+    {
+     "ar": "فازوبريسين 5امبول",
+     "en": "vasopressin. 5amp",
+     "strength": "",
+     "form": "",
+     "maker": "",
+     "url": "https://egyptdwa.com/m/12104",
+     "src": "egyptdwa"
+    }
+   ],
+   "second_source": "egyptdwa.com"
   },
   "isoprenaline": {
    "names": [],
@@ -618,7 +621,27 @@
    ]
   },
   "remifentanil": {
-   "names": []
+   "names": [
+    {
+     "ar": "التيفا 5مجم فيال",
+     "en": "ultiva 5mg i.v. vial",
+     "strength": "",
+     "form": "",
+     "maker": "",
+     "url": "https://egyptdwa.com/m/28658",
+     "src": "egyptdwa"
+    },
+    {
+     "ar": "التيفا 1مجم فيال وريد",
+     "en": "ultiva 1mg i.v. vial",
+     "strength": "",
+     "form": "",
+     "maker": "",
+     "url": "https://egyptdwa.com/m/28656",
+     "src": "egyptdwa"
+    }
+   ],
+   "second_source": "egyptdwa.com"
   },
   "sufentanil": {
    "names": [],
@@ -4928,7 +4951,18 @@
    ]
   },
   "adenosine": {
-   "names": []
+   "names": [
+    {
+     "ar": "ادينوكور 2 مل 6فيال",
+     "en": "adenocor 6 vial 2 ml",
+     "strength": "",
+     "form": "",
+     "maker": "",
+     "url": "https://egyptdwa.com/m/162",
+     "src": "egyptdwa"
+    }
+   ],
+   "second_source": "egyptdwa.com"
   },
   "albumin human": {
    "names": [
@@ -6356,7 +6390,18 @@
    ]
   },
   "dalteparin": {
-   "names": []
+   "names": [
+    {
+     "ar": "فارجمين 5000 وحدة 1 سرنجة 2 مل",
+     "en": "fragmin 5000 iu 1 syring .2 ml",
+     "strength": "",
+     "form": "",
+     "maker": "",
+     "url": "https://egyptdwa.com/m/5130",
+     "src": "egyptdwa"
+    }
+   ],
+   "second_source": "egyptdwa.com"
   },
   "dantrolene": {
    "names": [
@@ -9795,7 +9840,108 @@
    ]
   },
   "lovastatin": {
-   "names": []
+   "names": [
+    {
+     "ar": "لوفاستان10 مجم10قرص",
+     "en": "lovastan 10 mg tab",
+     "strength": "",
+     "form": "",
+     "maker": "",
+     "url": "https://egyptdwa.com/m/7569",
+     "src": "egyptdwa"
+    },
+    {
+     "ar": "كولي ليسيس 20 مجم 10 اقراص",
+     "en": "cholilysis 20 mg 10 tab",
+     "strength": "",
+     "form": "",
+     "maker": "",
+     "url": "https://egyptdwa.com/m/2524",
+     "src": "egyptdwa"
+    },
+    {
+     "ar": "كولي ليسيس 40 مجم 10 اقراص",
+     "en": "cholilysis 40 mg 10 tab",
+     "strength": "",
+     "form": "",
+     "maker": "",
+     "url": "https://egyptdwa.com/m/2525",
+     "src": "egyptdwa"
+    },
+    {
+     "ar": "لواكول 20 جم 10 اقراص",
+     "en": "lowchol- 20mg-10 tab",
+     "strength": "",
+     "form": "",
+     "maker": "",
+     "url": "https://egyptdwa.com/m/7578",
+     "src": "egyptdwa"
+    },
+    {
+     "ar": "ساباستاتين اكس ار 40مجم 10 اقراص",
+     "en": "sabastatin xr 40mg 10 ext. rel. f.c. tabs.",
+     "strength": "",
+     "form": "",
+     "maker": "",
+     "url": "https://egyptdwa.com/m/26425",
+     "src": "egyptdwa"
+    },
+    {
+     "ar": "ليب ديب 20 مجم 10 اقراص",
+     "en": "lipdip 20 mg 10 tab",
+     "strength": "",
+     "form": "",
+     "maker": "",
+     "url": "https://egyptdwa.com/m/21862",
+     "src": "egyptdwa"
+    },
+    {
+     "ar": "سباستاتين اكس ار 40 مجم 10 اقراص",
+     "en": "sabastatine xr 40 mg 10 tab",
+     "strength": "",
+     "form": "",
+     "maker": "",
+     "url": "https://egyptdwa.com/m/10128",
+     "src": "egyptdwa"
+    },
+    {
+     "ar": "ليب ديب 10 مجم 30 قرص",
+     "en": "lipdip 10mg 30 tab.",
+     "strength": "",
+     "form": "",
+     "maker": "",
+     "url": "https://egyptdwa.com/m/21861",
+     "src": "egyptdwa"
+    },
+    {
+     "ar": "لوفاستون 20 مج 10 اقراص",
+     "en": "lovastan- 20 mg- 10 tab",
+     "strength": "",
+     "form": "",
+     "maker": "",
+     "url": "https://egyptdwa.com/m/7570",
+     "src": "egyptdwa"
+    },
+    {
+     "ar": "لوفاستميد 40مجم /30قرص",
+     "en": "lovastamed 40 mg 30tab",
+     "strength": "",
+     "form": "",
+     "maker": "",
+     "url": "https://egyptdwa.com/m/7568",
+     "src": "egyptdwa"
+    },
+    {
+     "ar": "كولي ليسيس 10 مجم 10 اقراص",
+     "en": "cholilysis 10 mg 10 tab",
+     "strength": "",
+     "form": "",
+     "maker": "",
+     "url": "https://egyptdwa.com/m/2523",
+     "src": "egyptdwa"
+    }
+   ],
+   "second_source": "egyptdwa.com"
   },
   "mannitol": {
    "names": [
@@ -10232,10 +10378,140 @@
    "names": []
   },
   "nebivolol hydrochloride": {
-   "names": []
+   "names": [
+    {
+     "ar": "نيفيلوب 2.5 مجم 14قرص",
+     "en": "nevilob 2.5mg 14tab",
+     "strength": "",
+     "form": "",
+     "maker": "",
+     "url": "https://egyptdwa.com/m/8781",
+     "src": "egyptdwa"
+    },
+    {
+     "ar": "نيفلوب 5مجم 14قرص",
+     "en": "nevilob 5mg 14tab",
+     "strength": "",
+     "form": "",
+     "maker": "",
+     "url": "https://egyptdwa.com/m/8782",
+     "src": "egyptdwa"
+    },
+    {
+     "ar": "نيباسكو 5مجم 30 قرص",
+     "en": "nebasco 5 mg 30 tablets",
+     "strength": "",
+     "form": "",
+     "maker": "",
+     "url": "https://egyptdwa.com/m/23332",
+     "src": "egyptdwa"
+    },
+    {
+     "ar": "سيمبيان 5مجم 30 اقراص",
+     "en": "symbian 5mg 30 tab.",
+     "strength": "",
+     "form": "",
+     "maker": "",
+     "url": "https://egyptdwa.com/m/27798",
+     "src": "egyptdwa"
+    },
+    {
+     "ar": "نبيمون 2.5مجم 10 قرص",
+     "en": "nebimoun 2.5mg 10 f.c. tab.",
+     "strength": "",
+     "form": "",
+     "maker": "",
+     "url": "https://egyptdwa.com/m/23341",
+     "src": "egyptdwa"
+    },
+    {
+     "ar": "موديولول 5مجم 14 قرص",
+     "en": "modulol 5 mg 14 tab.",
+     "strength": "",
+     "form": "",
+     "maker": "",
+     "url": "https://egyptdwa.com/m/22888",
+     "src": "egyptdwa"
+    },
+    {
+     "ar": "نبيمون 10مجم 10 اقراص",
+     "en": "nebimoun 10mg 10 f.c. tab.",
+     "strength": "",
+     "form": "",
+     "maker": "",
+     "url": "https://egyptdwa.com/m/23340",
+     "src": "egyptdwa"
+    },
+    {
+     "ar": "نبيمون 5مجم 10 اقراص",
+     "en": "nebimoun 5mg 10 f.c. tab.",
+     "strength": "",
+     "form": "",
+     "maker": "",
+     "url": "https://egyptdwa.com/m/23342",
+     "src": "egyptdwa"
+    },
+    {
+     "ar": "نبيكارد 5مجم 14 اقراص",
+     "en": "nebicard 5mg 14 tab.",
+     "strength": "",
+     "form": "",
+     "maker": "",
+     "url": "https://egyptdwa.com/m/23337",
+     "src": "egyptdwa"
+    },
+    {
+     "ar": "نيبيليت 5مجم 14 قرص",
+     "en": "nebilet 5mg 14 tab.",
+     "strength": "",
+     "form": "",
+     "maker": "",
+     "url": "https://egyptdwa.com/m/23339",
+     "src": "egyptdwa"
+    }
+   ],
+   "second_source": "egyptdwa.com"
   },
   "nicardipine": {
-   "names": []
+   "names": [
+    {
+     "ar": "بيلكارد اس ار 50مجم 20 كبسول",
+     "en": "pelcard sr 50 mg 20 caps.",
+     "strength": "",
+     "form": "",
+     "maker": "",
+     "url": "https://egyptdwa.com/m/24646",
+     "src": "egyptdwa"
+    },
+    {
+     "ar": "ميكارد 30مجم 30كبسول",
+     "en": "micard 30 mg 30 cap",
+     "strength": "",
+     "form": "",
+     "maker": "",
+     "url": "https://egyptdwa.com/m/8121",
+     "src": "egyptdwa"
+    },
+    {
+     "ar": "ميكارد 20مجم 30كبسول",
+     "en": "micard 20 mg 30 cap",
+     "strength": "",
+     "form": "",
+     "maker": "",
+     "url": "https://egyptdwa.com/m/8120",
+     "src": "egyptdwa"
+    },
+    {
+     "ar": "بيلكارد 50مجم 20كبسول",
+     "en": "pelcard 50 mg 20 cap",
+     "strength": "",
+     "form": "",
+     "maker": "",
+     "url": "https://egyptdwa.com/m/9707",
+     "src": "egyptdwa"
+    }
+   ],
+   "second_source": "egyptdwa.com"
   },
   "nifedipine": {
    "names": [
@@ -10793,7 +11069,18 @@
    ]
   },
   "prednisone": {
-   "names": []
+   "names": [
+    {
+     "ar": "هوستاكورتين 5مجم 30 قرص",
+     "en": "hostacortin 5mg 30 tab.",
+     "strength": "",
+     "form": "",
+     "maker": "",
+     "url": "https://egyptdwa.com/m/20545",
+     "src": "egyptdwa"
+    }
+   ],
+   "second_source": "egyptdwa.com"
   },
   "pregabalin": {
    "names": [
@@ -12390,11 +12677,7 @@
    }
   },
   "aminoleban": {
-   "names": [],
-   "pointer": {
-    "ar": "منتج تغذية — محلول أو باك مش مستحضر دوا بمادة واحدة، فالكتالوج الدوائي مش بيحمله كمنتج منفصل.",
-    "en": "A nutrition product - a feed or a pack rather than a single-drug presentation, so the drug catalogue does not carry it as a separate product."
-   }
+   "names": []
   },
   "ammonium chloride": {
    "names": []
@@ -14991,11 +15274,7 @@
    ]
   },
   "fresubin 2 kcal hp": {
-   "names": [],
-   "pointer": {
-    "ar": "منتج تغذية — محلول أو باك مش مستحضر دوا بمادة واحدة، فالكتالوج الدوائي مش بيحمله كمنتج منفصل.",
-    "en": "A nutrition product - a feed or a pack rather than a single-drug presentation, so the drug catalogue does not carry it as a separate product."
-   }
+   "names": []
   },
   "glimepiride": {
    "names": [
@@ -15679,7 +15958,18 @@
    ]
   },
   "isoproterenol": {
-   "names": []
+   "names": [
+    {
+     "ar": "ايزوبروتيرينول هيدروكلوريد 0.2 مجم / مل امبول",
+     "en": "isoproternol hydrochloride 0.2mg/ml amp. usp24",
+     "strength": "",
+     "form": "",
+     "maker": "",
+     "url": "https://egyptdwa.com/m/21016",
+     "src": "egyptdwa"
+    }
+   ],
+   "second_source": "egyptdwa.com"
   },
   "isosorbide dinitrate": {
    "names": [
@@ -16467,11 +16757,7 @@
    "names": []
   },
   "lipid emulsion": {
-   "names": [],
-   "pointer": {
-    "ar": "منتج تغذية — محلول أو باك مش مستحضر دوا بمادة واحدة، فالكتالوج الدوائي مش بيحمله كمنتج منفصل.",
-    "en": "A nutrition product - a feed or a pack rather than a single-drug presentation, so the drug catalogue does not carry it as a separate product."
-   }
+   "names": []
   },
   "liraglutide": {
    "names": [
@@ -16892,7 +17178,18 @@
    ]
   },
   "minocycline": {
-   "names": []
+   "names": [
+    {
+     "ar": "مينوسين 50 مجم 20 اقراص",
+     "en": "minocin 50 mg 20 tab",
+     "strength": "",
+     "form": "",
+     "maker": "",
+     "url": "https://egyptdwa.com/m/8206",
+     "src": "egyptdwa"
+    }
+   ],
+   "second_source": "egyptdwa.com"
   },
   "minoxidil": {
    "names": [
@@ -19444,18 +19741,10 @@
    ]
   },
   "smofkabiven": {
-   "names": [],
-   "pointer": {
-    "ar": "منتج تغذية — محلول أو باك مش مستحضر دوا بمادة واحدة، فالكتالوج الدوائي مش بيحمله كمنتج منفصل.",
-    "en": "A nutrition product - a feed or a pack rather than a single-drug presentation, so the drug catalogue does not carry it as a separate product."
-   }
+   "names": []
   },
   "smoflipid": {
-   "names": [],
-   "pointer": {
-    "ar": "منتج تغذية — محلول أو باك مش مستحضر دوا بمادة واحدة، فالكتالوج الدوائي مش بيحمله كمنتج منفصل.",
-    "en": "A nutrition product - a feed or a pack rather than a single-drug presentation, so the drug catalogue does not carry it as a separate product."
-   }
+   "names": []
   },
   "sodium bicarbonate": {
    "names": [
@@ -19596,7 +19885,18 @@
    "names": []
   },
   "sodium phosphate": {
-   "names": []
+   "names": [
+    {
+     "ar": "انماكس 120 مل حقنة شرجية",
+     "en": "enemax 120ml enema",
+     "strength": "",
+     "form": "",
+     "maker": "",
+     "url": "https://egyptdwa.com/m/4184",
+     "src": "egyptdwa"
+    }
+   ],
+   "second_source": "egyptdwa.com"
   },
   "sodium polystyrene sulfonate": {
    "names": [
@@ -21493,7 +21793,90 @@
    ]
   },
   "ziprasidone": {
-   "names": []
+   "names": [
+    {
+     "ar": "زلدوكس 60 مجم 30 كبسول",
+     "en": "zeldox 60 mg 30 cap",
+     "strength": "",
+     "form": "",
+     "maker": "",
+     "url": "https://egyptdwa.com/m/12801",
+     "src": "egyptdwa"
+    },
+    {
+     "ar": "زيبراسيدل 40مجم 14 كبسولة",
+     "en": "ziprasidel 40mg 14 caps.",
+     "strength": "",
+     "form": "",
+     "maker": "",
+     "url": "https://egyptdwa.com/m/29963",
+     "src": "egyptdwa"
+    },
+    {
+     "ar": "زيلدوكس 60مجم 7 كبسولات",
+     "en": "zeldox 60mg 7caps.",
+     "strength": "",
+     "form": "",
+     "maker": "",
+     "url": "https://egyptdwa.com/m/29866",
+     "src": "egyptdwa"
+    },
+    {
+     "ar": "زلدوكس 40 مجم 7 كبسول",
+     "en": "zeldox 40 mg-7 caps",
+     "strength": "",
+     "form": "",
+     "maker": "",
+     "url": "https://egyptdwa.com/m/12799",
+     "src": "egyptdwa"
+    },
+    {
+     "ar": "زلدوكس 60 مجم 14 كبسول",
+     "en": "zeldox 60 mg 14 cap",
+     "strength": "",
+     "form": "",
+     "maker": "",
+     "url": "https://egyptdwa.com/m/12800",
+     "src": "egyptdwa"
+    },
+    {
+     "ar": "زيلدوكس 40مجم 7 كبسولات",
+     "en": "zeldox 40mg 7caps.",
+     "strength": "",
+     "form": "",
+     "maker": "",
+     "url": "https://egyptdwa.com/m/29865",
+     "src": "egyptdwa"
+    },
+    {
+     "ar": "زلدوكس 60 مجم 7 كبسول",
+     "en": "zeldox 60 mg- 7 cap",
+     "strength": "",
+     "form": "",
+     "maker": "",
+     "url": "https://egyptdwa.com/m/12802",
+     "src": "egyptdwa"
+    },
+    {
+     "ar": "زلدوكس 40 مجم 14 كبسول",
+     "en": "zeldox 40 mg-14 caps",
+     "strength": "",
+     "form": "",
+     "maker": "",
+     "url": "https://egyptdwa.com/m/12798",
+     "src": "egyptdwa"
+    },
+    {
+     "ar": "زيبراسديل 40 مجم 14 كبسولا",
+     "en": "ziprasidel 40 mg 14 cap",
+     "strength": "",
+     "form": "",
+     "maker": "",
+     "url": "https://egyptdwa.com/m/12880",
+     "src": "egyptdwa"
+    }
+   ],
+   "second_source": "egyptdwa.com"
   }
  }
 }
