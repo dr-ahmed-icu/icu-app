@@ -2,7 +2,7 @@
  "schema_version": 1,
  "built": "2026-12-26",
  "note": "قسم الكراش كار. كل خانة null لحد ما تتقرأ من نشرة الدوا نفسه؛ مفيش رقم من عندنا. الحقول: الشكل اللي على الترولي المصري، التركيز، التحضير (نيء ولا مخفف وفي كام مل)، طريقة الإعطاء (بولس ولا تسريب وبأي معدل)، الجرعة في توقف القلب منفصلة عن باقي الاستخدامات، أقصى جرعة، والمصدر بتاريخه.",
- "rule": "null means not yet read from the label. It is never a blank to fill with a plausible number.",
+ "rule": "null means not yet read from the label. It is never a blank to fill with a plausible number. الشكل المصري بيتكتب بس لو بيانات السوق في التطبيق بتديه، ومصدره مكتوب؛ غير كده الخانة بتقول «الشكل المصري مش متأكد منه» ومش أكتر.",
  "rhythm_block": {
   "note": "من بروتوكول ERC 2025 اللي في التطبيق نفسه، مقسوم قابل للصدمة / غير قابل للصدمة.",
   "source": [
@@ -38,7 +38,8 @@
     "check": null,
     "source": null
    }
-  ]
+  ],
+  "status": "unchecked"
  },
  "groups": [
   {
@@ -53,8 +54,6 @@
       "set_id": "0172280c-f7d6-4613-9dbd-f94d3ae5825a",
       "effective_time": "20260608"
      },
-     "presentation_eg": null,
-     "concentration": null,
      "prep": {
       "neat_or_diluted": null,
       "diluent": null,
@@ -69,7 +68,51 @@
       "other_uses": null
      },
      "max_dose": null,
-     "source": null
+     "source": null,
+     "label_quotes": [
+      {
+       "section": "dosage_and_administration",
+       "sentences": [
+        "2 DOSAGE AND ADMINISTRATION • Hypotension associated with septic shock ( 2.2 ) : o Dilute epinephrine in dextrose solution prior to infusion.",
+        "o Infuse epinephrine into a large vein.",
+        "o Titrate 0.05 mcg/kg/min to 2 mcg/kg/min to achieve desired blood pressure.",
+        "2.2 Hypotension associated with Septic Shock Dilute epinephrine in 5% Dextrose Injection, USP or 5% Dextrose and Sodium Chloride solution.",
+        "Add the entire contents of epinephrine prefilled syringe to 1000 mL of a 5% Dextrose containing solution.",
+        "Each mL of this dilution contains 1 mcg of epinephrine."
+       ]
+      },
+      {
+       "section": "dosage_forms_and_strengths",
+       "sentences": [
+        "3 DOSAGE FORMS AND STRENGTHS Injection: 10 mL single-dose prefilled syringe containing 1 mg/10 mL (0.1 mg/mL) epinephrine as the hydrochloride in a sterile, clear and colorless solution.",
+        "Injection: 1 mg/10 mL (0.1 mg/mL) single-dose prefilled syringe."
+       ]
+      },
+      {
+       "section": "how_supplied",
+       "sentences": [
+        "16 HOW SUPPLIED/STORAGE AND HANDLING Epinephrine Injection USP, 1 mg/10 mL (0.1 mg/mL) is a clear colorless solution available in a single-dose Luer-Jet™ Luer-Lock prefilled syringe packaged in a carton.",
+        "NDC: 70518-3816-00 PACKAGING: 10 in 1 PACKAGE, 1 in 1 CARTON, 10 mL in 1 SYRINGE TYPE 2 Epinephrine is light sensitive."
+       ]
+      }
+     ],
+     "presentation_label": "Injection: 10 mL single-dose prefilled syringe containing 1 mg/10 mL (0.1 mg/mL) epinephrine as the hydrochloride in a sterile, clear and colorless solution. Injection: 1 mg/10 mL (0.1 mg/mL) single-dose prefilled syringe.",
+     "presentation_label_source": {
+      "route": "INTRAVENOUS",
+      "brand": "Epinephrine",
+      "set_id": "0172280c-f7d6-4613-9dbd-f94d3ae5825a",
+      "effective_time": "20260608"
+     },
+     "presentation_eg": {
+      "value": null,
+      "source": null,
+      "display": "الشكل المصري مش متأكد منه",
+      "note": "يتحط بس لو تطبيق التطبيق عنده بيانات السوق المصري للدوا ده، ومصدرها مكتوب. مش متأكد = مش متأكد."
+     },
+     "concentration": {
+      "value": null,
+      "note": "من نص النشرة نفسه؛ null يعني لسه ما اتقراش"
+     }
     },
     {
      "key": "amiodarone",
@@ -79,8 +122,6 @@
       "set_id": "0a28ae25-7cc4-4ac0-a2ba-7820fb93e25c",
       "effective_time": "20261111"
      },
-     "presentation_eg": null,
-     "concentration": null,
      "prep": {
       "neat_or_diluted": null,
       "diluent": null,
@@ -95,7 +136,51 @@
       "other_uses": null
      },
      "max_dose": null,
-     "source": null
+     "source": null,
+     "label_quotes": [
+      {
+       "section": "dosage_and_administration",
+       "sentences": [
+        "The recommended starting dose of amiodarone is about 1000 mg over the first 24 hours of therapy, delivered by the following infusion regimen: Table 1: AMIODARONE DOSE RECOMMENDATIONS: FIRST 24 HOURS Loading Infusions First Rapid: 150 mg over the FIRST 10 minutes (15 mg/min).",
+        "Add 3 mL of amiodarone (150 mg) to 100 mL D 5 W (concentration = 1.5 mg/mL).",
+        "Infuse 100 mL over 10 minutes.",
+        "Followed by Slow: 360 mg over the NEXT 6 hours (1 mg/min).",
+        "Add 18 mL of amiodarone (900 mg) to 500 mL D 5 W (concentration = 1.8 mg/mL).",
+        "Infuse 200 mL at a rate of 0.556 mL/min."
+       ]
+      },
+      {
+       "section": "dosage_forms_and_strengths",
+       "sentences": [
+        "3 DOSAGE FORMS AND STRENGTHS Injection, 50 mg/mL Injection, 50 mg/mL ( 3 )"
+       ]
+      },
+      {
+       "section": "how_supplied",
+       "sentences": [
+        "16 HOW SUPPLIED/STORAGE AND HANDLING Amiodarone Hydrochloride Injection USP, 50 mg/mL, is available in single-use glass vials packaged in individual cartons as follows: 150 mg/3 mL - single-dose vial - NDC 72673-071-10, packages of 10.",
+        "450 mg/9 mL - single-dose vial - NDC 72673-072-10, packages of 10.",
+        "900 mg/18 mL - single-dose vial - NDC 72673-073-01, packages of 1."
+       ]
+      }
+     ],
+     "presentation_label": "Injection, 50 mg/mL Injection, 50 mg/mL ( 3 )",
+     "presentation_label_source": {
+      "route": "INTRAVENOUS",
+      "brand": "Amiodarone Hydrochloride",
+      "set_id": "0a28ae25-7cc4-4ac0-a2ba-7820fb93e25c",
+      "effective_time": "20261111"
+     },
+     "presentation_eg": {
+      "value": null,
+      "source": null,
+      "display": "الشكل المصري مش متأكد منه",
+      "note": "يتحط بس لو تطبيق التطبيق عنده بيانات السوق المصري للدوا ده، ومصدرها مكتوب. مش متأكد = مش متأكد."
+     },
+     "concentration": {
+      "value": null,
+      "note": "من نص النشرة نفسه؛ null يعني لسه ما اتقراش"
+     }
     },
     {
      "key": "lidocaine",
@@ -105,8 +190,6 @@
       "set_id": "2177b6fe-aa37-6f6b-e063-6294a90af09a",
       "effective_time": "20260710"
      },
-     "presentation_eg": null,
-     "concentration": null,
      "prep": {
       "neat_or_diluted": null,
       "diluent": null,
@@ -121,7 +204,43 @@
       "other_uses": null
      },
      "max_dose": null,
-     "source": null
+     "source": null,
+     "label_quotes": [
+      {
+       "section": "dosage_and_administration",
+       "sentences": [
+        "Adults: Single Direct Intravenous Injection (bolus): ONLY THE 5 mL, 50 MG or 100 MG DOSAGE SIZES should be used for direct intravenous injection.",
+        "The usual dose is 50 to 100 mg of lidocaine hydrochloride (0.70 to 1.4 mg/kg;",
+        "0.32 to 0.63 mg/lb) administered intravenously under ECG monitoring.",
+        "This dose may be administered at the rate of approximately 25 to 50 mg/min (0.35 to 0.70 mg/kg/min;",
+        "0.16 to 0.32 mg/lb/min).",
+        "If the initial injection of 50 to 100 mg does not produce a desired response, a second dose may be injected after five minutes."
+       ]
+      },
+      {
+       "section": "how_supplied",
+       "sentences": [
+        "Lidocaine Hydrochloride Injection, USP is supplied as follows: NDC 51662-1454-1 5mL in 1 SYRINGE Distributed by: HF Acquisition Co LLC, DBA HealthFirst 11629 49th Pl W, Mukilteo, WA 98275"
+       ]
+      }
+     ],
+     "presentation_label": null,
+     "presentation_label_source": {
+      "route": "INTRAVENOUS",
+      "brand": "LIDOCAINE HYDROCHLORIDE",
+      "set_id": "2177b6fe-aa37-6f6b-e063-6294a90af09a",
+      "effective_time": "20260710"
+     },
+     "presentation_eg": {
+      "value": null,
+      "source": null,
+      "display": "الشكل المصري مش متأكد منه",
+      "note": "يتحط بس لو تطبيق التطبيق عنده بيانات السوق المصري للدوا ده، ومصدرها مكتوب. مش متأكد = مش متأكد."
+     },
+     "concentration": {
+      "value": null,
+      "note": "من نص النشرة نفسه؛ null يعني لسه ما اتقراش"
+     }
     },
     {
      "key": "atropine",
@@ -131,8 +250,6 @@
       "set_id": "0060b971-19bd-2849-e063-6294a90afca8",
       "effective_time": "20240128"
      },
-     "presentation_eg": null,
-     "concentration": null,
      "prep": {
       "neat_or_diluted": null,
       "diluent": null,
@@ -147,7 +264,47 @@
       "other_uses": null
      },
      "max_dose": null,
-     "source": null
+     "source": null,
+     "label_quotes": [
+      {
+       "section": "dosage_and_administration",
+       "sentences": [
+        "Usual initial dose is 0.01 to 0.03 mg/kg.",
+        "2.4 Dosing in Patients with Coronary Artery Disease Limit the total dose of atropine sulfate to 0.03 to 0.04 mg/kg [see WARNINGS AND PRECAUTIONS (5.1 )]."
+       ]
+      },
+      {
+       "section": "dosage_forms_and_strengths",
+       "sentences": [
+        "3 DOSAGE FORM & STRENGTH Injection: supplied as a clear, colorless solution in a 1 mL glass vial in the following concentrations: 0.4 mg/mL: containing 0.4 mg of atropine sulfate monohydrate equivalent to 0.332 mg of atropine.",
+        "1 mg/mL: containing 1 mg atropine sulfate monohydrate equivalent to 0.83 mg of atropine."
+       ]
+      },
+      {
+       "section": "how_supplied",
+       "sentences": [
+        "16 HOW SUPPLIED/STORAGE AND HANDLING Atropine Sulfate Injection, USP 1 mg/mL is supplied in 1 mL, single-dose glass vial.",
+        "NDC 51662-1626-1 ATROPINE SULFATE INJECTION, USP 1mg/mL 1mL VIAL Store at 20°C to 25°C (68°F to 77°F);"
+       ]
+      }
+     ],
+     "presentation_label": "3 DOSAGE FORM & STRENGTH Injection: supplied as a clear, colorless solution in a 1 mL glass vial in the following concentrations: 0.4 mg/mL: containing 0.4 mg of atropine sulfate monohydrate equivalent to 0.332 mg of atropine. 1 mg/mL: containing 1 mg atropine sulfate monohydrate equivalent to 0.83 mg of atropine.",
+     "presentation_label_source": {
+      "route": "INTRAVENOUS",
+      "brand": "ATROPINE SULFATE",
+      "set_id": "0060b971-19bd-2849-e063-6294a90afca8",
+      "effective_time": "20240128"
+     },
+     "presentation_eg": {
+      "value": null,
+      "source": null,
+      "display": "الشكل المصري مش متأكد منه",
+      "note": "يتحط بس لو تطبيق التطبيق عنده بيانات السوق المصري للدوا ده، ومصدرها مكتوب. مش متأكد = مش متأكد."
+     },
+     "concentration": {
+      "value": null,
+      "note": "من نص النشرة نفسه؛ null يعني لسه ما اتقراش"
+     }
     },
     {
      "key": "calcium chloride",
@@ -157,8 +314,6 @@
       "set_id": "0a3b8e0e-efb0-465b-84cb-d120b3096ebd",
       "effective_time": "20261208"
      },
-     "presentation_eg": null,
-     "concentration": null,
      "prep": {
       "neat_or_diluted": null,
       "diluent": null,
@@ -173,7 +328,51 @@
       "other_uses": null
      },
      "max_dose": null,
-     "source": null
+     "source": null,
+     "label_quotes": [
+      {
+       "section": "dosage_and_administration",
+       "sentences": [
+        "2 DOSAGE AND ADMINISTRATION 2.1 Important Administration Instructions Administer Calcium Chloride Injection by slow intravenous infusion in a central or deep vein in adults and pediatric patients (with or without renal impairment);",
+        "do not administer by bolus [see Warnings and Precautions (5.2, 5.4)].",
+        "The maximum recommended infusion rate is 1 mL/minute (100 mg/minute).",
+        "Additional important administration instructions regarding Calcium Chloride Injection are as follows: • Do not use intramuscularly or subcutaneously to avoid tissue necrosis calcinosis cutis [see Warnings and Precautions (5.4)].",
+        "2.2 Recommended Dosage and Administration The recommended dose range of Calcium Chloride Injection in: • Adults is from 200 mg to 1,000 mg.",
+        "• Pediatric patients is from 2.7 to 5 mg/kg of calcium chloride."
+       ]
+      },
+      {
+       "section": "dosage_forms_and_strengths",
+       "sentences": [
+        "3 DOSAGE FORMS AND STRENGTHS Calcium Chloride Injection, USP (single-dose) supplied as: • 10% (1,000 mg/10 mL) (100 mg/mL) in an Ansyr® Plastic Syringe • 10% (1,000 mg/10 mL) (100 mg/mL) in a LifeShield® Abboject® Glass Syringe The 100 mg/mL concentration represents 27 mg or 1.4 mEq of elemental calcium per mL of solution.",
+        "Calcium Chloride Injection, USP (single-dose) is supplied as: (3) • 10% (1,000 mg/10 mL) (100 mg/mL) in an Ansyr® Plastic Syringe • 10% (1,000 mg/10 mL) (100 mg/mL) in a LifeShield® Abboject® Glass Syringe The 100 mg/mL concentration represents 27 mg or 1.4 mEq of elemental calcium per mL of solution."
+       ]
+      },
+      {
+       "section": "how_supplied",
+       "sentences": [
+        "16 HOW SUPPLIED/STORAGE AND HANDLING Calcium Chloride Injection, USP (clear solution) is supplied in single-dose syringes as follows: The 100 mg/mL concentration represents 27 mg or 1.4 mEq of elemental calcium per mL of solution.",
+        "[See USP Controlled Room Temperature.] Product repackaged by: Henry Schein, Inc., Bastian, VA 24314 From Original Manufacturer/Distributor's NDC and Unit of Sale To Henry Schein Repackaged Product NDC and Unit of Sale Total Strength/Total Volume (Concentration) per unit NDC 0409-1631-10 Ansyr™ Plastic Syringe NDC 0404-9830-10 1 Ansyr™ Plastic Syringe in 1 bag (Syringe bears NDC 0409-1631-40) 10 mL 1,000 mg/10 mL (100 mg/mL) Image1.jpg"
+       ]
+      }
+     ],
+     "presentation_label": "Calcium Chloride Injection, USP (single-dose) supplied as: • 10% (1,000 mg/10 mL) (100 mg/mL) in an Ansyr® Plastic Syringe • 10% (1,000 mg/10 mL) (100 mg/mL) in a LifeShield® Abboject® Glass Syringe The 100 mg/mL concentration represents 27 mg or 1.4 mEq of elemental calcium per mL of solution. Calcium Chloride Injecti",
+     "presentation_label_source": {
+      "route": "INTRAVENOUS",
+      "brand": "Calcium Chloride",
+      "set_id": "0a3b8e0e-efb0-465b-84cb-d120b3096ebd",
+      "effective_time": "20261208"
+     },
+     "presentation_eg": {
+      "value": null,
+      "source": null,
+      "display": "الشكل المصري مش متأكد منه",
+      "note": "يتحط بس لو تطبيق التطبيق عنده بيانات السوق المصري للدوا ده، ومصدرها مكتوب. مش متأكد = مش متأكد."
+     },
+     "concentration": {
+      "value": null,
+      "note": "من نص النشرة نفسه؛ null يعني لسه ما اتقراش"
+     }
     },
     {
      "key": "calcium gluconate",
@@ -183,8 +382,6 @@
       "set_id": "0deed071-d89d-420e-b4b4-797dce0ad8f0",
       "effective_time": "20260731"
      },
-     "presentation_eg": null,
-     "concentration": null,
      "prep": {
       "neat_or_diluted": null,
       "diluent": null,
@@ -199,7 +396,49 @@
       "other_uses": null
      },
      "max_dose": null,
-     "source": null
+     "source": null,
+     "label_quotes": [
+      {
+       "section": "dosage_and_administration",
+       "sentences": [
+        "2 DOSAGE AND ADMINISTRATION • Administer intravenously (bolus or continuous infusion) via a secure intravenous line (2.1) • See Full Prescribing Information (FPI) for administration rates, and appropriate monitoring (2.1) • Do not dilute Calcium Gluconate in Sodium Chloride Injection prior to use.",
+        "See Table 1 in the FPI for dosing recommendations in mg of calcium gluconate for neonates, pediatric and adult patients.",
+        "(2.2) • Measure serum calcium during intermittent infusions every 4 to 6 hours and during continuous infusion every 1 to 4 hours.",
+        "(2.3) • Calcium Gluconate Injection is not physically compatible with fluids containing phosphate or bicarbonate.",
+        "(2.5) 2.1 Important Administration Instructions See Table 1 for amounts of elemental calcium in Calcium Gluconate in Sodium Chloride Injection.",
+        "Amounts of Calcium Gluconate and Elemental Calcium Total Strength per Total Volume Strength per mL Elemental Calcium (mg) per mL Elemental Calcium (mEq) per mL Total Amount of Elemental Calcium (mg) per Total Volume Total Amount of Elemental Calcium (mEq) per Total Volume 1,000 mg per 50 mL 20 mg/mL 1.86 mg 0.093 mEq 93 mg per 50 mL 4.65 mEq per 50 mL 1,000 mg per 100 mL 10 mg/mL 0.93 mg 0.0465 mEq 93 mg per 100 mL 4.65 mEq per 100 mL 2,000 mg per 100 mL 20 mg/mL 1.86 mg 0.093 mEq 186 mg per 100 mL 9.3 mEq per 100 mL • Do not dilute Calcium Gluconate in Sodium Chloride Injection prior to use."
+       ]
+      },
+      {
+       "section": "dosage_forms_and_strengths",
+       "sentences": [
+        "3 DOSAGE FORMS AND STRENGTHS Calcium Gluconate in Sodium Chloride Injection is a clear, colorless solution available as: Injection: • Calcium gluconate 1,000 mg per 50 mL (20 mg/mL) single-dose bags • Calcium gluconate 2,000 mg per 100 mL (20 mg/mL) single-dose bags Injection: • Calcium gluconate 1,000 mg per 50 mL (20 mg/mL) single-dose bags (3) • Calcium gluconate 2,000 mg per 100 mL (20 mg/mL) single-dose bags (3)"
+       ]
+      },
+      {
+       "section": "how_supplied",
+       "sentences": [
+        "16 HOW SUPPLIED/STORAGE AND HANDLING Calcium Gluconate in Sodium Chloride Injection is a clear, colorless solution supplied in single-dose bags with an aluminum overwrap available as: Total Strength per Total Volume Strength per mL 24 single-dose bags NDC Bag and Overwrap NDC 1,000 mg per 50 mL 20 mg/mL 44567-620-84 44567-620-02 2,000 mg per 100 mL 20 mg/mL 44567-621-84 44567-621-02 Store at 20° to 25°C (68° to 77°F) [see USP Controlled Room Temperature]."
+       ]
+      }
+     ],
+     "presentation_label": "Calcium Gluconate in Sodium Chloride Injection is a clear, colorless solution available as: Injection: • Calcium gluconate 1,000 mg per 50 mL (20 mg/mL) single-dose bags • Calcium gluconate 2,000 mg per 100 mL (20 mg/mL) single-dose bags Injection: • Calcium gluconate 1,000 mg per 50 mL (20 mg/mL) single-dose bags (3) ",
+     "presentation_label_source": {
+      "route": "INTRAVENOUS",
+      "brand": "Calcium Gluconate in Sodium Chloride",
+      "set_id": "0deed071-d89d-420e-b4b4-797dce0ad8f0",
+      "effective_time": "20260731"
+     },
+     "presentation_eg": {
+      "value": null,
+      "source": null,
+      "display": "الشكل المصري مش متأكد منه",
+      "note": "يتحط بس لو تطبيق التطبيق عنده بيانات السوق المصري للدوا ده، ومصدرها مكتوب. مش متأكد = مش متأكد."
+     },
+     "concentration": {
+      "value": null,
+      "note": "من نص النشرة نفسه؛ null يعني لسه ما اتقراش"
+     }
     },
     {
      "key": "sodium bicarbonate",
@@ -209,8 +448,6 @@
       "set_id": "084f5572-8c1f-4802-b179-ca0cc838fc68",
       "effective_time": "20260309"
      },
-     "presentation_eg": null,
-     "concentration": null,
      "prep": {
       "neat_or_diluted": null,
       "diluent": null,
@@ -225,7 +462,43 @@
       "other_uses": null
      },
      "max_dose": null,
-     "source": null
+     "source": null,
+     "label_quotes": [
+      {
+       "section": "dosage_and_administration",
+       "sentences": [
+        "DOSAGE AND ADMINISTRATION Sodium Bicarbonate Injection is administered by the intravenous route.",
+        "In cardiac arrest , a rapid intravenous dose of one to two 50 mL vials (44.6 to 100 mEq) may be given initially and continued at a rate of 50 mL (44.6 to 50 mEq) every 5 to 10 minutes if necessary (as indicated by arterial pH and blood gas monitoring) to reverse the acidosis.",
+        "Caution should be observed in emergencies where very rapid infusion of large quantities of bicarbonate is indicated.",
+        "In less urgent forms of metabolic acidosis , Sodium Bicarbonate Injection may be added to other intravenous fluids.",
+        "Initially an infusion of 2 to 5 mEq/kg body weight over a period of 4 to 8 hours will produce a measurable improvement in the abnormal acid-base status of the blood."
+       ]
+      },
+      {
+       "section": "how_supplied",
+       "sentences": [
+        "HOW SUPPLIED Sodium Bicarbonate Injection USP, 8.4% is supplied as 25 vials per tray in the following dosage form.",
+        "% 8.4 mg/mL (NaHCO 3 ) 84 mEq/mL (Na + ) 1 mEq/mL (HCO 3 ¯) 1 mEq/Container Size (mL) 50/50 mOsmol/mL 1.56 Exposure of pharmaceutical products to heat should be minimized."
+       ]
+      }
+     ],
+     "presentation_label": null,
+     "presentation_label_source": {
+      "route": "INTRAVENOUS",
+      "brand": "SODIUM BICARBONATE",
+      "set_id": "084f5572-8c1f-4802-b179-ca0cc838fc68",
+      "effective_time": "20260309"
+     },
+     "presentation_eg": {
+      "value": null,
+      "source": null,
+      "display": "الشكل المصري مش متأكد منه",
+      "note": "يتحط بس لو تطبيق التطبيق عنده بيانات السوق المصري للدوا ده، ومصدرها مكتوب. مش متأكد = مش متأكد."
+     },
+     "concentration": {
+      "value": null,
+      "note": "من نص النشرة نفسه؛ null يعني لسه ما اتقراش"
+     }
     },
     {
      "key": "magnesium sulfate",
@@ -235,8 +508,6 @@
       "set_id": "22ca78b4-f5a3-4144-cf89-5f633acf1e6d",
       "effective_time": "20260824"
      },
-     "presentation_eg": null,
-     "concentration": null,
      "prep": {
       "neat_or_diluted": null,
       "diluent": null,
@@ -251,7 +522,45 @@
       "other_uses": null
      },
      "max_dose": null,
-     "source": null
+     "source": null,
+     "label_quotes": [
+      {
+       "section": "dosage_and_administration",
+       "sentences": [
+        "DOSAGE AND ADMINISTRATION Magnesium Sulfate in Water for Injection is intended for intravenous use only.",
+        "For the management of pre-eclampsia or eclampsia, intravenous infusions of dilute solutions of magnesium (1% to 8%) are often given in combination with intramuscular injections of 50% Magnesium Sulfate Injection, USP.",
+        "To initiate therapy, 4 g of Magnesium Sulfate in Water for Injection may be administered intravenously.",
+        "infusion should generally not exceed 150 mg/minute, or 3.75 mL of a 4% concentration (or its equivalent) per minute, except in severe eclampsia with seizures.",
+        "Simultaneously, 4 to 5 g (32.5 to 40.6 mEq) of magnesium sulfate may be administered intramuscularly into each buttock using undiluted 50% Magnesium Sulfate Injection, USP.",
+        "infusion."
+       ]
+      },
+      {
+       "section": "how_supplied",
+       "sentences": [
+        "HOW SUPPLIED Magnesium Sulfate in Water for Injection is supplied in single-dose flexible plastic containers as follows: NDC Number (Unit of Sale) Concentration Total Magnesium Sulfate As the heptahydrate.",
+        "Total Magnesium Ion Magnesium Sulfate Concentration Magnesium Ion Concentration Osmolarity (calc.) NDC 0409-6729-23 Case of 24 single-dose flexible plastic containers 4 g/100 mL (40 mg/mL) 4 g 32.5 mEq 4% (40 mg/mL) 32.5 mEq/100 mL 325 mOsmol/liter NDC 0409-4121-24 Case of 24 single-dose flexible plastic containers 4 g/100 mL (40 mg/mL) 4 g 32.5 mEq 4% (40 mg/mL) 32.5 mEq/100 mL 325 mOsmol/liter NDC 0409-2050-20 Case of 20 single-dose flexible plastic containers 20 g/500 mL (40 mg/mL) 20 g 162.3 mEq 4% (40 mg/mL) 32.5 mEq/100 mL 325 mOsmol/liter NDC 0409-3164-12 Case of 12 single-dose flexible plastic containers 40 g/1000 mL (40 mg/mL) 40 g 325 mEq 4% (40 mg/mL) 32.5 mEq/100 mL 325 mOsmol/liter NDC 0409-6729-24 Case of 24 single-dose flexible plastic containers 2 g/50 mL Partial fill container 50 mL volume in 100 mL container.",
+        "(40 mg/mL) 2 g 16.25 mEq 4% (40 mg/mL) 16.25 mEq/50 mL 325 mOsmol/liter NDC 0409-5239-24 Case of 24 single-dose flexible plastic containers 2 g/50 mL (40 mg/mL) 2 g 16.25 mEq 4% (40 mg/mL) 16.25 mEq/50 mL 325 mOsmol/liter WARNING: DO NOT USE FLEXIBLE CONTAINER IN SERIES CONNECTIONS."
+       ]
+      }
+     ],
+     "presentation_label": null,
+     "presentation_label_source": {
+      "route": "INTRAVENOUS",
+      "brand": "Magnesium Sulfate in Water",
+      "set_id": "22ca78b4-f5a3-4144-cf89-5f633acf1e6d",
+      "effective_time": "20260824"
+     },
+     "presentation_eg": {
+      "value": null,
+      "source": null,
+      "display": "الشكل المصري مش متأكد منه",
+      "note": "يتحط بس لو تطبيق التطبيق عنده بيانات السوق المصري للدوا ده، ومصدرها مكتوب. مش متأكد = مش متأكد."
+     },
+     "concentration": {
+      "value": null,
+      "note": "من نص النشرة نفسه؛ null يعني لسه ما اتقراش"
+     }
     },
     {
      "key": "adenosine",
@@ -261,8 +570,6 @@
       "set_id": "1809fc7e-f5d8-18d8-e063-6394a90a7713",
       "effective_time": "20240509"
      },
-     "presentation_eg": null,
-     "concentration": null,
      "prep": {
       "neat_or_diluted": null,
       "diluent": null,
@@ -277,7 +584,43 @@
       "other_uses": null
      },
      "max_dose": null,
-     "source": null
+     "source": null,
+     "label_quotes": [
+      {
+       "section": "dosage_and_administration",
+       "sentences": [
+        "For rapid bolus intravenous use only.",
+        "Adenosine injection, USP should be given as a rapid bolus by the peripheral intravenous route.",
+        "Adult Patients The dose recommendation is based on clinical studies with peripheral venous bolus dosing.",
+        "Central venous (CVP or other) administration of adenosine injection, USP has not been systematically studied.",
+        "The recommended intravenous doses for adults are as follows: Initial dose: 6 mg given as a rapid intravenous bolus (administered over a 1 to 2 second period).",
+        "Repeat administration: If the first dose does not result in elimination of the supraventricular tachycardia within 1 to 2 minutes, 12 mg should be given as a rapid intravenous bolus."
+       ]
+      },
+      {
+       "section": "how_supplied",
+       "sentences": [
+        "Adenosine injection, USP is supplied as a sterile nonpyrogenic solution in normal saline, as follows: Store at 20° to 25°C (68° to 77°F) [see USP Controlled Room Temperature]."
+       ]
+      }
+     ],
+     "presentation_label": null,
+     "presentation_label_source": {
+      "route": "INTRAVENOUS",
+      "brand": "ADENOSINE",
+      "set_id": "1809fc7e-f5d8-18d8-e063-6394a90a7713",
+      "effective_time": "20240509"
+     },
+     "presentation_eg": {
+      "value": null,
+      "source": null,
+      "display": "الشكل المصري مش متأكد منه",
+      "note": "يتحط بس لو تطبيق التطبيق عنده بيانات السوق المصري للدوا ده، ومصدرها مكتوب. مش متأكد = مش متأكد."
+     },
+     "concentration": {
+      "value": null,
+      "note": "من نص النشرة نفسه؛ null يعني لسه ما اتقراش"
+     }
     }
    ]
   },
@@ -293,8 +636,6 @@
       "set_id": "0ea48ab6-e166-df31-b132-70ef982a2d02",
       "effective_time": "20250617"
      },
-     "presentation_eg": null,
-     "concentration": null,
      "prep": {
       "neat_or_diluted": null,
       "diluent": null,
@@ -309,7 +650,24 @@
       "other_uses": null
      },
      "max_dose": null,
-     "source": null
+     "source": null,
+     "presentation_label": "Injection: 4 mg/4 mL (1 mg/mL norepinephrine base) sterile, clear, colorless to slightly yellow solution in a single-dose amber glass vial. Injection: 4 mg/4 mL (1 mg/mL) norepinephrine base in single-dose glass vial.",
+     "presentation_label_source": {
+      "route": "INTRAVENOUS",
+      "brand": "NOREPINEPHRINE BITARTRATE",
+      "set_id": "0ea48ab6-e166-df31-b132-70ef982a2d02",
+      "effective_time": "20250617"
+     },
+     "presentation_eg": {
+      "value": null,
+      "source": null,
+      "display": "الشكل المصري مش متأكد منه",
+      "note": "يتحط بس لو تطبيق التطبيق عنده بيانات السوق المصري للدوا ده، ومصدرها مكتوب. مش متأكد = مش متأكد."
+     },
+     "concentration": {
+      "value": null,
+      "note": "من نص النشرة نفسه؛ null يعني لسه ما اتقراش"
+     }
     },
     {
      "key": "dopamine",
@@ -319,8 +677,6 @@
       "set_id": "08f23f6e-150d-45ea-098e-f2edf64c21a1",
       "effective_time": "20261021"
      },
-     "presentation_eg": null,
-     "concentration": null,
      "prep": {
       "neat_or_diluted": null,
       "diluent": null,
@@ -335,7 +691,24 @@
       "other_uses": null
      },
      "max_dose": null,
-     "source": null
+     "source": null,
+     "presentation_label": "The following strengths of Dopamine Hydrochloride in 5% Dextrose Injection, USP, are supplied in single-dose flexible plastic containers (the solutions are clear to slightly yellow in appearance): • 1,600 mcg/mL (250 or 500 mL) • 3,200 mcg/mL (250 mL) Each 100 mL contains 5 grams of hydrous dextrose in Water for Inject",
+     "presentation_label_source": {
+      "route": "INTRAVENOUS",
+      "brand": "Dopamine Hydrochloride in Dextrose",
+      "set_id": "08f23f6e-150d-45ea-098e-f2edf64c21a1",
+      "effective_time": "20261021"
+     },
+     "presentation_eg": {
+      "value": null,
+      "source": null,
+      "display": "الشكل المصري مش متأكد منه",
+      "note": "يتحط بس لو تطبيق التطبيق عنده بيانات السوق المصري للدوا ده، ومصدرها مكتوب. مش متأكد = مش متأكد."
+     },
+     "concentration": {
+      "value": null,
+      "note": "من نص النشرة نفسه؛ null يعني لسه ما اتقراش"
+     }
     },
     {
      "key": "dobutamine",
@@ -345,8 +718,6 @@
       "set_id": "3418aa46-2d9a-39f3-e063-6294a90a2961",
       "effective_time": "20260106"
      },
-     "presentation_eg": null,
-     "concentration": null,
      "prep": {
       "neat_or_diluted": null,
       "diluent": null,
@@ -361,7 +732,24 @@
       "other_uses": null
      },
      "max_dose": null,
-     "source": null
+     "source": null,
+     "presentation_label": null,
+     "presentation_label_source": {
+      "route": "INTRAVENOUS",
+      "brand": "DOBUTAMINE IN DEXTROSE",
+      "set_id": "3418aa46-2d9a-39f3-e063-6294a90a2961",
+      "effective_time": "20260106"
+     },
+     "presentation_eg": {
+      "value": null,
+      "source": null,
+      "display": "الشكل المصري مش متأكد منه",
+      "note": "يتحط بس لو تطبيق التطبيق عنده بيانات السوق المصري للدوا ده، ومصدرها مكتوب. مش متأكد = مش متأكد."
+     },
+     "concentration": {
+      "value": null,
+      "note": "من نص النشرة نفسه؛ null يعني لسه ما اتقراش"
+     }
     },
     {
      "key": "vasopressin",
@@ -371,8 +759,6 @@
       "set_id": "04e0c406-6b49-4c0b-abc5-9a1a75532485",
       "effective_time": "20250215"
      },
-     "presentation_eg": null,
-     "concentration": null,
      "prep": {
       "neat_or_diluted": null,
       "diluent": null,
@@ -387,7 +773,24 @@
       "other_uses": null
      },
      "max_dose": null,
-     "source": null
+     "source": null,
+     "presentation_label": "Vasopressin injection, USP is a clear, practically colorless solution available as 20 units/mL in a single dose vial. To be used after dilution.",
+     "presentation_label_source": {
+      "route": "INTRAVENOUS",
+      "brand": "VASOPRESSIN",
+      "set_id": "04e0c406-6b49-4c0b-abc5-9a1a75532485",
+      "effective_time": "20250215"
+     },
+     "presentation_eg": {
+      "value": null,
+      "source": null,
+      "display": "الشكل المصري مش متأكد منه",
+      "note": "يتحط بس لو تطبيق التطبيق عنده بيانات السوق المصري للدوا ده، ومصدرها مكتوب. مش متأكد = مش متأكد."
+     },
+     "concentration": {
+      "value": null,
+      "note": "من نص النشرة نفسه؛ null يعني لسه ما اتقراش"
+     }
     },
     {
      "key": "phenylephrine",
@@ -397,8 +800,6 @@
       "set_id": "0930ec92-5654-078f-e063-6294a90aad02",
       "effective_time": "20231102"
      },
-     "presentation_eg": null,
-     "concentration": null,
      "prep": {
       "neat_or_diluted": null,
       "diluent": null,
@@ -413,7 +814,24 @@
       "other_uses": null
      },
      "max_dose": null,
-     "source": null
+     "source": null,
+     "presentation_label": "3 DOSAGE FORMS & STRENGTHS Phenylephrine hydrochloride Injection, 10 mg/mL is available in three vial sizes: Injection: 10 mg/mL in a single dose 1 mL vial (10 mg of phenylephrine hydrochloride per vial) Injection: 10 mg/mL in Pharmacy Bulk Package 5 mL vial (50 mg of phenylephrine hydrochloride per vial) that will pro",
+     "presentation_label_source": {
+      "route": "INTRAVENOUS",
+      "brand": "Phenylephrine hydrochloride",
+      "set_id": "0930ec92-5654-078f-e063-6294a90aad02",
+      "effective_time": "20231102"
+     },
+     "presentation_eg": {
+      "value": null,
+      "source": null,
+      "display": "الشكل المصري مش متأكد منه",
+      "note": "يتحط بس لو تطبيق التطبيق عنده بيانات السوق المصري للدوا ده، ومصدرها مكتوب. مش متأكد = مش متأكد."
+     },
+     "concentration": {
+      "value": null,
+      "note": "من نص النشرة نفسه؛ null يعني لسه ما اتقراش"
+     }
     },
     {
      "key": "nitroglycerin",
@@ -423,8 +841,6 @@
       "set_id": "3c11c1c2-8e62-4f63-8293-2f8b8d845f7e",
       "effective_time": "20260518"
      },
-     "presentation_eg": null,
-     "concentration": null,
      "prep": {
       "neat_or_diluted": null,
       "diluent": null,
@@ -439,7 +855,24 @@
       "other_uses": null
      },
      "max_dose": null,
-     "source": null
+     "source": null,
+     "presentation_label": null,
+     "presentation_label_source": {
+      "route": "ORAL",
+      "brand": "NITRO-TIME",
+      "set_id": "3c11c1c2-8e62-4f63-8293-2f8b8d845f7e",
+      "effective_time": "20260518"
+     },
+     "presentation_eg": {
+      "value": null,
+      "source": null,
+      "display": "الشكل المصري مش متأكد منه",
+      "note": "يتحط بس لو تطبيق التطبيق عنده بيانات السوق المصري للدوا ده، ومصدرها مكتوب. مش متأكد = مش متأكد."
+     },
+     "concentration": {
+      "value": null,
+      "note": "من نص النشرة نفسه؛ null يعني لسه ما اتقراش"
+     }
     },
     {
      "key": "nitroprusside",
@@ -449,8 +882,6 @@
       "set_id": "01841345-bed3-458f-8e99-911fbd286512",
       "effective_time": "20210722"
      },
-     "presentation_eg": null,
-     "concentration": null,
      "prep": {
       "neat_or_diluted": null,
       "diluent": null,
@@ -465,7 +896,24 @@
       "other_uses": null
      },
      "max_dose": null,
-     "source": null
+     "source": null,
+     "presentation_label": null,
+     "presentation_label_source": {
+      "route": "INTRAVENOUS",
+      "brand": "Sodium Nitroprusside",
+      "set_id": "01841345-bed3-458f-8e99-911fbd286512",
+      "effective_time": "20210722"
+     },
+     "presentation_eg": {
+      "value": null,
+      "source": null,
+      "display": "الشكل المصري مش متأكد منه",
+      "note": "يتحط بس لو تطبيق التطبيق عنده بيانات السوق المصري للدوا ده، ومصدرها مكتوب. مش متأكد = مش متأكد."
+     },
+     "concentration": {
+      "value": null,
+      "note": "من نص النشرة نفسه؛ null يعني لسه ما اتقراش"
+     }
     },
     {
      "key": "labetalol",
@@ -475,8 +923,6 @@
       "set_id": "1b96ddc9-d0c3-488a-a113-66491fd3d899",
       "effective_time": "20260603"
      },
-     "presentation_eg": null,
-     "concentration": null,
      "prep": {
       "neat_or_diluted": null,
       "diluent": null,
@@ -491,7 +937,24 @@
       "other_uses": null
      },
      "max_dose": null,
-     "source": null
+     "source": null,
+     "presentation_label": null,
+     "presentation_label_source": {
+      "route": "INTRAVENOUS",
+      "brand": "Labetalol Hydrochloride",
+      "set_id": "1b96ddc9-d0c3-488a-a113-66491fd3d899",
+      "effective_time": "20260603"
+     },
+     "presentation_eg": {
+      "value": null,
+      "source": null,
+      "display": "الشكل المصري مش متأكد منه",
+      "note": "يتحط بس لو تطبيق التطبيق عنده بيانات السوق المصري للدوا ده، ومصدرها مكتوب. مش متأكد = مش متأكد."
+     },
+     "concentration": {
+      "value": null,
+      "note": "من نص النشرة نفسه؛ null يعني لسه ما اتقراش"
+     }
     },
     {
      "key": "hydralazine",
@@ -501,8 +964,6 @@
       "set_id": "024ac6b8-5ce0-4435-9b11-b1806c511d7b",
       "effective_time": "20250701"
      },
-     "presentation_eg": null,
-     "concentration": null,
      "prep": {
       "neat_or_diluted": null,
       "diluent": null,
@@ -517,7 +978,24 @@
       "other_uses": null
      },
      "max_dose": null,
-     "source": null
+     "source": null,
+     "presentation_label": null,
+     "presentation_label_source": {
+      "route": "ORAL",
+      "brand": "Hydralazine Hydrochloride",
+      "set_id": "024ac6b8-5ce0-4435-9b11-b1806c511d7b",
+      "effective_time": "20250701"
+     },
+     "presentation_eg": {
+      "value": null,
+      "source": null,
+      "display": "الشكل المصري مش متأكد منه",
+      "note": "يتحط بس لو تطبيق التطبيق عنده بيانات السوق المصري للدوا ده، ومصدرها مكتوب. مش متأكد = مش متأكد."
+     },
+     "concentration": {
+      "value": null,
+      "note": "من نص النشرة نفسه؛ null يعني لسه ما اتقراش"
+     }
     },
     {
      "key": "esmolol",
@@ -527,8 +1005,6 @@
       "set_id": "017023a9-00f0-4284-861f-a3634d4fdb17",
       "effective_time": "20230623"
      },
-     "presentation_eg": null,
-     "concentration": null,
      "prep": {
       "neat_or_diluted": null,
       "diluent": null,
@@ -543,7 +1019,24 @@
       "other_uses": null
      },
      "max_dose": null,
-     "source": null
+     "source": null,
+     "presentation_label": "Esmolol hydrochloride injection is an iso-osmotic solution of esmolol hydrochloride in sodium chloride. Table 2 Esmolol Hydrochloride Injection Presentation Product Name Esmolol Hydrochloride Injection Total Dose 100 mg/10 mL Esmolol Hydrochloride Concentration 10 mg/mL Packaging 10 mL Vial Injection: 100 mg/10 mL (10 ",
+     "presentation_label_source": {
+      "route": "INTRAVENOUS",
+      "brand": "Esmolol Hydrochloride",
+      "set_id": "017023a9-00f0-4284-861f-a3634d4fdb17",
+      "effective_time": "20230623"
+     },
+     "presentation_eg": {
+      "value": null,
+      "source": null,
+      "display": "الشكل المصري مش متأكد منه",
+      "note": "يتحط بس لو تطبيق التطبيق عنده بيانات السوق المصري للدوا ده، ومصدرها مكتوب. مش متأكد = مش متأكد."
+     },
+     "concentration": {
+      "value": null,
+      "note": "من نص النشرة نفسه؛ null يعني لسه ما اتقراش"
+     }
     },
     {
      "key": "nicardipine",
@@ -553,8 +1046,6 @@
       "set_id": "0eb7d839-63d9-4b51-bf7b-4a8fde6339b5",
       "effective_time": "20181212"
      },
-     "presentation_eg": null,
-     "concentration": null,
      "prep": {
       "neat_or_diluted": null,
       "diluent": null,
@@ -569,7 +1060,24 @@
       "other_uses": null
      },
      "max_dose": null,
-     "source": null
+     "source": null,
+     "presentation_label": "Nicardipine hydrochloride is available in the following presentations: 25 mg nicardipine hydrochloride in 10 mL injection (2.5 mg/mL) in a single dose vial 20 mg nicardipine hydrochloride in 200 mL 0.9% sodium chloride injection (0.1 mg/mL) in a flexible container 40 mg nicardipine hydrochloride in 200 mL 0.9% sodium c",
+     "presentation_label_source": {
+      "route": "INTRAVENOUS",
+      "brand": "Nicardipine Hydrochloride",
+      "set_id": "0eb7d839-63d9-4b51-bf7b-4a8fde6339b5",
+      "effective_time": "20181212"
+     },
+     "presentation_eg": {
+      "value": null,
+      "source": null,
+      "display": "الشكل المصري مش متأكد منه",
+      "note": "يتحط بس لو تطبيق التطبيق عنده بيانات السوق المصري للدوا ده، ومصدرها مكتوب. مش متأكد = مش متأكد."
+     },
+     "concentration": {
+      "value": null,
+      "note": "من نص النشرة نفسه؛ null يعني لسه ما اتقراش"
+     }
     },
     {
      "key": "isoproterenol",
@@ -579,8 +1087,6 @@
       "set_id": "051acbc2-7bf8-4059-e063-6394a90a115b",
       "effective_time": "20261112"
      },
-     "presentation_eg": null,
-     "concentration": null,
      "prep": {
       "neat_or_diluted": null,
       "diluent": null,
@@ -595,7 +1101,24 @@
       "other_uses": null
      },
      "max_dose": null,
-     "source": null
+     "source": null,
+     "presentation_label": "• Injection solution: single dose, clear glass vial containing isoproterenol in a clear, colorless solution; • 5 mL containing 1 mg/5 mL (0.2 mg/mL) DOSAGE FORMS AND STRENGTHS Injection: 1 mg/5 mL (0.2 mg/mL) single dose vial ( 3 )",
+     "presentation_label_source": {
+      "route": "INTRAVENOUS",
+      "brand": "Isoproterenol hydrochloride",
+      "set_id": "051acbc2-7bf8-4059-e063-6394a90a115b",
+      "effective_time": "20261112"
+     },
+     "presentation_eg": {
+      "value": null,
+      "source": null,
+      "display": "الشكل المصري مش متأكد منه",
+      "note": "يتحط بس لو تطبيق التطبيق عنده بيانات السوق المصري للدوا ده، ومصدرها مكتوب. مش متأكد = مش متأكد."
+     },
+     "concentration": {
+      "value": null,
+      "note": "من نص النشرة نفسه؛ null يعني لسه ما اتقراش"
+     }
     }
    ]
   },
@@ -611,8 +1134,6 @@
       "set_id": "4155a60a-b023-4f4a-acae-7bb8fe9dc0c1",
       "effective_time": "20230207"
      },
-     "presentation_eg": null,
-     "concentration": null,
      "prep": {
       "neat_or_diluted": null,
       "diluent": null,
@@ -627,7 +1148,24 @@
       "other_uses": null
      },
      "max_dose": null,
-     "source": null
+     "source": null,
+     "presentation_label": "Midazolam in Sodium Chloride Injection, 50 mg per 50 mL (1 mg/mL) and 100 mg per 100 mL (1 mg/ mL), is a clear, colorless solution supplied in single-dose bags with an aluminum overwrap. Injection: 50 mg per 50 mL (1mg/mL) and 100 mg per 100 mL (1 mg/mL) in single-dose bags.",
+     "presentation_label_source": {
+      "route": "INTRAVENOUS",
+      "brand": "Midazolam in Sodium Chloride",
+      "set_id": "4155a60a-b023-4f4a-acae-7bb8fe9dc0c1",
+      "effective_time": "20230207"
+     },
+     "presentation_eg": {
+      "value": null,
+      "source": null,
+      "display": "الشكل المصري مش متأكد منه",
+      "note": "يتحط بس لو تطبيق التطبيق عنده بيانات السوق المصري للدوا ده، ومصدرها مكتوب. مش متأكد = مش متأكد."
+     },
+     "concentration": {
+      "value": null,
+      "note": "من نص النشرة نفسه؛ null يعني لسه ما اتقراش"
+     }
     },
     {
      "key": "propofol",
@@ -637,8 +1175,6 @@
       "set_id": "10272dc1-657d-4798-a34a-b6341b92e560",
       "effective_time": "20260925"
      },
-     "presentation_eg": null,
-     "concentration": null,
      "prep": {
       "neat_or_diluted": null,
       "diluent": null,
@@ -653,7 +1189,24 @@
       "other_uses": null
      },
      "max_dose": null,
-     "source": null
+     "source": null,
+     "presentation_label": "Propofol injectable emulsion, USP is available in single-dose vials as follows: 200 mg of propofol per 20 mL of an oil-in-water emulsion (10 mg per mL), 20 mL vial 500 mg of propofol per 50 mL of an oil-in-water emulsion (10 mg per mL), 50 mL vial 1,000 mg of propofol per 100 mL of an oil-in-water emulsion (10 mg per m",
+     "presentation_label_source": {
+      "route": "INTRAVENOUS",
+      "brand": "propofol",
+      "set_id": "10272dc1-657d-4798-a34a-b6341b92e560",
+      "effective_time": "20260925"
+     },
+     "presentation_eg": {
+      "value": null,
+      "source": null,
+      "display": "الشكل المصري مش متأكد منه",
+      "note": "يتحط بس لو تطبيق التطبيق عنده بيانات السوق المصري للدوا ده، ومصدرها مكتوب. مش متأكد = مش متأكد."
+     },
+     "concentration": {
+      "value": null,
+      "note": "من نص النشرة نفسه؛ null يعني لسه ما اتقراش"
+     }
     },
     {
      "key": "dexmedetomidine",
@@ -663,8 +1216,6 @@
       "set_id": "0d2710f2-ee47-4114-ab5c-8dca74cdcb8d",
       "effective_time": "20260602"
      },
-     "presentation_eg": null,
-     "concentration": null,
      "prep": {
       "neat_or_diluted": null,
       "diluent": null,
@@ -679,7 +1230,24 @@
       "other_uses": null
      },
      "max_dose": null,
-     "source": null
+     "source": null,
+     "presentation_label": "Dexmedetomidine Injection is clear, colorless, sterile, and nonpyrogenic solution suitable for intravenous infusion following dilution and is available in 100 mcg/mL strength as follows: • 400 mcg/4 mL (100 mcg/mL) in a multiple-dose vial • 1000 mcg in 10 mL in a multiple-dose vial Dexmedetomidine in 5% Dextrose Inject",
+     "presentation_label_source": {
+      "route": "INTRAVENOUS",
+      "brand": "Dexmedetomidine",
+      "set_id": "0d2710f2-ee47-4114-ab5c-8dca74cdcb8d",
+      "effective_time": "20260602"
+     },
+     "presentation_eg": {
+      "value": null,
+      "source": null,
+      "display": "الشكل المصري مش متأكد منه",
+      "note": "يتحط بس لو تطبيق التطبيق عنده بيانات السوق المصري للدوا ده، ومصدرها مكتوب. مش متأكد = مش متأكد."
+     },
+     "concentration": {
+      "value": null,
+      "note": "من نص النشرة نفسه؛ null يعني لسه ما اتقراش"
+     }
     },
     {
      "key": "fentanyl",
@@ -689,8 +1257,6 @@
       "set_id": "0c10e465-4117-48ba-a454-23ccb7a3fcc7",
       "effective_time": "20250924"
      },
-     "presentation_eg": null,
-     "concentration": null,
      "prep": {
       "neat_or_diluted": null,
       "diluent": null,
@@ -705,7 +1271,24 @@
       "other_uses": null
      },
      "max_dose": null,
-     "source": null
+     "source": null,
+     "presentation_label": "Single-Dose Prefilled Syringes: Fentanyl Citrate Injection, USP, equivalent to 50 mcg fentanyl base per mL, is a preservative-free solution, available in 1 mL and 2 mL Single-Dose Prefilled Syringes. Fentanyl Citrate Injection, USP, equivalent to 50 mcg fentanyl base per mL, is a preservative-free solution, available i",
+     "presentation_label_source": {
+      "route": "INTRAMUSCULAR,INTRAVENOUS",
+      "brand": "Fentanyl Citrate",
+      "set_id": "0c10e465-4117-48ba-a454-23ccb7a3fcc7",
+      "effective_time": "20250924"
+     },
+     "presentation_eg": {
+      "value": null,
+      "source": null,
+      "display": "الشكل المصري مش متأكد منه",
+      "note": "يتحط بس لو تطبيق التطبيق عنده بيانات السوق المصري للدوا ده، ومصدرها مكتوب. مش متأكد = مش متأكد."
+     },
+     "concentration": {
+      "value": null,
+      "note": "من نص النشرة نفسه؛ null يعني لسه ما اتقراش"
+     }
     },
     {
      "key": "morphine",
@@ -715,8 +1298,6 @@
       "set_id": "1034467f-d436-4b87-a902-c7e8885daa8a",
       "effective_time": "20241230"
      },
-     "presentation_eg": null,
-     "concentration": null,
      "prep": {
       "neat_or_diluted": null,
       "diluent": null,
@@ -731,7 +1312,24 @@
       "other_uses": null
      },
      "max_dose": null,
-     "source": null
+     "source": null,
+     "presentation_label": "Injection: 30 mg/30 mL (1 mg/mL) single-dose Preservative-free PCA vial. Injection: 30 mg/30 mL (1 mg/mL) single-dose, Preservative-free PCA vial.( 3 )",
+     "presentation_label_source": {
+      "route": "INTRAVENOUS",
+      "brand": "Morphine Sulfate",
+      "set_id": "1034467f-d436-4b87-a902-c7e8885daa8a",
+      "effective_time": "20241230"
+     },
+     "presentation_eg": {
+      "value": null,
+      "source": null,
+      "display": "الشكل المصري مش متأكد منه",
+      "note": "يتحط بس لو تطبيق التطبيق عنده بيانات السوق المصري للدوا ده، ومصدرها مكتوب. مش متأكد = مش متأكد."
+     },
+     "concentration": {
+      "value": null,
+      "note": "من نص النشرة نفسه؛ null يعني لسه ما اتقراش"
+     }
     },
     {
      "key": "hydromorphone",
@@ -741,8 +1339,6 @@
       "set_id": "31d5a37a-0e90-4e88-be14-75c877be9de2",
       "effective_time": "20260724"
      },
-     "presentation_eg": null,
-     "concentration": null,
      "prep": {
       "neat_or_diluted": null,
       "diluent": null,
@@ -757,7 +1353,24 @@
       "other_uses": null
      },
      "max_dose": null,
-     "source": null
+     "source": null,
+     "presentation_label": "Hydromorphone Hydrochloride Injection, USP: Each single-dose prefilled syringe contains 0.2 mg/mL, 0.5 mg/0.5 mL, 1 mg/mL or 2 mg/mL of hydromorphone hydrochloride in a sterile, aqueous solution. Hydromorphone Hydrochloride Injection, USP, 0.2 mg/mL, 0.5 mg/0.5mL, 1 mg/mL or 2 mg/mL are available in single-dose prefill",
+     "presentation_label_source": {
+      "route": "INTRAVENOUS",
+      "brand": "Hydromorphone Hydrochloride",
+      "set_id": "31d5a37a-0e90-4e88-be14-75c877be9de2",
+      "effective_time": "20260724"
+     },
+     "presentation_eg": {
+      "value": null,
+      "source": null,
+      "display": "الشكل المصري مش متأكد منه",
+      "note": "يتحط بس لو تطبيق التطبيق عنده بيانات السوق المصري للدوا ده، ومصدرها مكتوب. مش متأكد = مش متأكد."
+     },
+     "concentration": {
+      "value": null,
+      "note": "من نص النشرة نفسه؛ null يعني لسه ما اتقراش"
+     }
     },
     {
      "key": "ketamine",
@@ -767,8 +1380,6 @@
       "set_id": "14e8f864-8b8a-4e7e-8439-e510d3107063",
       "effective_time": "20260327"
      },
-     "presentation_eg": null,
-     "concentration": null,
      "prep": {
       "neat_or_diluted": null,
       "diluent": null,
@@ -783,7 +1394,24 @@
       "other_uses": null
      },
      "max_dose": null,
-     "source": null
+     "source": null,
+     "presentation_label": "KETALAR injection is a clear, colorless, sterile solution available in multiple-dose vials containing either 10 mg ketamine base (equivalent to 11.53 mg ketamine hydrochloride), 50 mg ketamine base (equivalent to 57.67 mg ketamine hydrochloride) or 100 mg ketamine base (equivalent to 115.33 mg ketamine hydrochloride). ",
+     "presentation_label_source": {
+      "route": "INTRAMUSCULAR,INTRAVENOUS",
+      "brand": "Ketalar",
+      "set_id": "14e8f864-8b8a-4e7e-8439-e510d3107063",
+      "effective_time": "20260327"
+     },
+     "presentation_eg": {
+      "value": null,
+      "source": null,
+      "display": "الشكل المصري مش متأكد منه",
+      "note": "يتحط بس لو تطبيق التطبيق عنده بيانات السوق المصري للدوا ده، ومصدرها مكتوب. مش متأكد = مش متأكد."
+     },
+     "concentration": {
+      "value": null,
+      "note": "من نص النشرة نفسه؛ null يعني لسه ما اتقراش"
+     }
     },
     {
      "key": "rocuronium",
@@ -793,8 +1421,6 @@
       "set_id": "01825411-be08-4402-b101-cb546291c972",
       "effective_time": "20260922"
      },
-     "presentation_eg": null,
-     "concentration": null,
      "prep": {
       "neat_or_diluted": null,
       "diluent": null,
@@ -809,7 +1435,24 @@
       "other_uses": null
      },
      "max_dose": null,
-     "source": null
+     "source": null,
+     "presentation_label": "Rocuronium bromide injection is available as: 5 mL Multi-Dose Vials containing 50 mg Rocuronium Bromide Injection (10 mg per mL) 10 mL Multi-Dose Vials containing 100 mg Rocuronium Bromide Injection (10 mg per mL) 5 mL Multi-Dose Vials containing 50 mg Rocuronium Bromide Injection (10 mg per mL) ( 3 ) 10 mL Multi-Dose ",
+     "presentation_label_source": {
+      "route": "INTRAVENOUS",
+      "brand": "Rocuronium Bromide",
+      "set_id": "01825411-be08-4402-b101-cb546291c972",
+      "effective_time": "20260922"
+     },
+     "presentation_eg": {
+      "value": null,
+      "source": null,
+      "display": "الشكل المصري مش متأكد منه",
+      "note": "يتحط بس لو تطبيق التطبيق عنده بيانات السوق المصري للدوا ده، ومصدرها مكتوب. مش متأكد = مش متأكد."
+     },
+     "concentration": {
+      "value": null,
+      "note": "من نص النشرة نفسه؛ null يعني لسه ما اتقراش"
+     }
     },
     {
      "key": "vecuronium",
@@ -819,8 +1462,6 @@
       "set_id": "387b57ce-e50e-4e03-86d9-12638242bd36",
       "effective_time": "20250117"
      },
-     "presentation_eg": null,
-     "concentration": null,
      "prep": {
       "neat_or_diluted": null,
       "diluent": null,
@@ -835,7 +1476,24 @@
       "other_uses": null
      },
      "max_dose": null,
-     "source": null
+     "source": null,
+     "presentation_label": null,
+     "presentation_label_source": {
+      "route": "INTRAVENOUS",
+      "brand": "VECURONIUM BROMIDE",
+      "set_id": "387b57ce-e50e-4e03-86d9-12638242bd36",
+      "effective_time": "20250117"
+     },
+     "presentation_eg": {
+      "value": null,
+      "source": null,
+      "display": "الشكل المصري مش متأكد منه",
+      "note": "يتحط بس لو تطبيق التطبيق عنده بيانات السوق المصري للدوا ده، ومصدرها مكتوب. مش متأكد = مش متأكد."
+     },
+     "concentration": {
+      "value": null,
+      "note": "من نص النشرة نفسه؛ null يعني لسه ما اتقراش"
+     }
     },
     {
      "key": "atracurium",
@@ -845,8 +1503,6 @@
       "set_id": "71d4bc78-57df-474b-8b19-811a959f1fce",
       "effective_time": "20220530"
      },
-     "presentation_eg": null,
-     "concentration": null,
      "prep": {
       "neat_or_diluted": null,
       "diluent": null,
@@ -861,7 +1517,24 @@
       "other_uses": null
      },
      "max_dose": null,
-     "source": null
+     "source": null,
+     "presentation_label": null,
+     "presentation_label_source": {
+      "route": "INTRAVENOUS",
+      "brand": "Atracurium Besylate",
+      "set_id": "71d4bc78-57df-474b-8b19-811a959f1fce",
+      "effective_time": "20220530"
+     },
+     "presentation_eg": {
+      "value": null,
+      "source": null,
+      "display": "الشكل المصري مش متأكد منه",
+      "note": "يتحط بس لو تطبيق التطبيق عنده بيانات السوق المصري للدوا ده، ومصدرها مكتوب. مش متأكد = مش متأكد."
+     },
+     "concentration": {
+      "value": null,
+      "note": "من نص النشرة نفسه؛ null يعني لسه ما اتقراش"
+     }
     },
     {
      "key": "cisatracurium",
@@ -871,8 +1544,6 @@
       "set_id": "0bacc37a-5e7f-4f05-9206-56fc8041c1ad",
       "effective_time": "20250404"
      },
-     "presentation_eg": null,
-     "concentration": null,
      "prep": {
       "neat_or_diluted": null,
       "diluent": null,
@@ -887,7 +1558,24 @@
       "other_uses": null
      },
      "max_dose": null,
-     "source": null
+     "source": null,
+     "presentation_label": "Cisatracurium besylate injection, USP is available as a clear colorless to slightly yellow or greenish-yellow color solution in the following strengths: • 10 mg of cisatracurium per 5 mL (2 mg/mL) in single-dose vials (equivalent to 2.68 mg/mL cisatracurium besylate). • 20 mg of cisatracurium per 10 mL (2 mg/mL) in mul",
+     "presentation_label_source": {
+      "route": "INTRAVENOUS",
+      "brand": "Cisatracurium besylate",
+      "set_id": "0bacc37a-5e7f-4f05-9206-56fc8041c1ad",
+      "effective_time": "20250404"
+     },
+     "presentation_eg": {
+      "value": null,
+      "source": null,
+      "display": "الشكل المصري مش متأكد منه",
+      "note": "يتحط بس لو تطبيق التطبيق عنده بيانات السوق المصري للدوا ده، ومصدرها مكتوب. مش متأكد = مش متأكد."
+     },
+     "concentration": {
+      "value": null,
+      "note": "من نص النشرة نفسه؛ null يعني لسه ما اتقراش"
+     }
     },
     {
      "key": "succinylcholine",
@@ -897,8 +1585,6 @@
       "set_id": "017e5ad4-028e-4e34-ac09-d0c8d64c880a",
       "effective_time": "20221223"
      },
-     "presentation_eg": null,
-     "concentration": null,
      "prep": {
       "neat_or_diluted": null,
       "diluent": null,
@@ -913,7 +1599,24 @@
       "other_uses": null
      },
      "max_dose": null,
-     "source": null
+     "source": null,
+     "presentation_label": "Succinylcholine chloride injection, USP is supplied as a clear, colorless solution as follows: 200 mg/10 mL (20 mg/mL) in multiple-dose fliptop vials contains: 20 mg of succinylcholine anhydrous (equivalent to 22.65 mg of Succinylcholine Chloride, USP). Injection : 200 mg/10 mL (20 mg/mL) in multiple-dose fliptop vials",
+     "presentation_label_source": {
+      "route": "INTRAMUSCULAR,INTRAVENOUS",
+      "brand": "Succinylcholine Chloride",
+      "set_id": "017e5ad4-028e-4e34-ac09-d0c8d64c880a",
+      "effective_time": "20221223"
+     },
+     "presentation_eg": {
+      "value": null,
+      "source": null,
+      "display": "الشكل المصري مش متأكد منه",
+      "note": "يتحط بس لو تطبيق التطبيق عنده بيانات السوق المصري للدوا ده، ومصدرها مكتوب. مش متأكد = مش متأكد."
+     },
+     "concentration": {
+      "value": null,
+      "note": "من نص النشرة نفسه؛ null يعني لسه ما اتقراش"
+     }
     },
     {
      "key": "pancuronium",
@@ -923,8 +1626,6 @@
       "set_id": "",
       "effective_time": "20201218"
      },
-     "presentation_eg": null,
-     "concentration": null,
      "prep": {
       "neat_or_diluted": null,
       "diluent": null,
@@ -939,7 +1640,24 @@
       "other_uses": null
      },
      "max_dose": null,
-     "source": null
+     "source": null,
+     "presentation_label": "Each 1 ml contains 2 mg of pancuronium bromide. Each 2 ml ampoule contains 4 mg of pancuronium bromide.",
+     "presentation_label_source": {
+      "route": "INTRAVENOUS",
+      "brand": "Pancuronium Bromide",
+      "set_id": "",
+      "effective_time": "20201218"
+     },
+     "presentation_eg": {
+      "value": null,
+      "source": null,
+      "display": "الشكل المصري مش متأكد منه",
+      "note": "يتحط بس لو تطبيق التطبيق عنده بيانات السوق المصري للدوا ده، ومصدرها مكتوب. مش متأكد = مش متأكد."
+     },
+     "concentration": {
+      "value": null,
+      "note": "من نص النشرة نفسه؛ null يعني لسه ما اتقراش"
+     }
     }
    ]
   },
@@ -955,8 +1673,6 @@
       "set_id": "201fdedf-1736-4e52-9d7d-de14292547fd",
       "effective_time": "20250731"
      },
-     "presentation_eg": null,
-     "concentration": null,
      "prep": {
       "neat_or_diluted": null,
       "diluent": null,
@@ -971,7 +1687,24 @@
       "other_uses": null
      },
      "max_dose": null,
-     "source": null
+     "source": null,
+     "presentation_label": null,
+     "presentation_label_source": {
+      "route": "INTRAVENOUS",
+      "brand": "Naloxone Hydrochloride",
+      "set_id": "201fdedf-1736-4e52-9d7d-de14292547fd",
+      "effective_time": "20250731"
+     },
+     "presentation_eg": {
+      "value": null,
+      "source": null,
+      "display": "الشكل المصري مش متأكد منه",
+      "note": "يتحط بس لو تطبيق التطبيق عنده بيانات السوق المصري للدوا ده، ومصدرها مكتوب. مش متأكد = مش متأكد."
+     },
+     "concentration": {
+      "value": null,
+      "note": "من نص النشرة نفسه؛ null يعني لسه ما اتقراش"
+     }
     },
     {
      "key": "flumazenil",
@@ -981,8 +1714,6 @@
       "set_id": "1855bb03-392f-4a0d-8361-24fc2a0e635e",
       "effective_time": "20261030"
      },
-     "presentation_eg": null,
-     "concentration": null,
      "prep": {
       "neat_or_diluted": null,
       "diluent": null,
@@ -997,7 +1728,24 @@
       "other_uses": null
      },
      "max_dose": null,
-     "source": null
+     "source": null,
+     "presentation_label": null,
+     "presentation_label_source": {
+      "route": "INTRAVENOUS",
+      "brand": "FLUMAZENIL",
+      "set_id": "1855bb03-392f-4a0d-8361-24fc2a0e635e",
+      "effective_time": "20261030"
+     },
+     "presentation_eg": {
+      "value": null,
+      "source": null,
+      "display": "الشكل المصري مش متأكد منه",
+      "note": "يتحط بس لو تطبيق التطبيق عنده بيانات السوق المصري للدوا ده، ومصدرها مكتوب. مش متأكد = مش متأكد."
+     },
+     "concentration": {
+      "value": null,
+      "note": "من نص النشرة نفسه؛ null يعني لسه ما اتقراش"
+     }
     },
     {
      "key": "glucagon",
@@ -1007,8 +1755,6 @@
       "set_id": "359982a8-ec5c-4927-8c0f-89771e0f942b",
       "effective_time": "20260707"
      },
-     "presentation_eg": null,
-     "concentration": null,
      "prep": {
       "neat_or_diluted": null,
       "diluent": null,
@@ -1023,7 +1769,24 @@
       "other_uses": null
      },
      "max_dose": null,
-     "source": null
+     "source": null,
+     "presentation_label": "GVOKE HypoPen, GVOKE PFS, GVOKE Kit (these three presentations are also referred to as GVOKE in this labeling) , and GVOKE VialDx are clear, colorless to pale yellow solutions. Subcutaneous Injection Injection: 0.5 mg/0.1 mL single-dose prefilled autoinjector (GVOKE HypoPen) Injection: 1 mg/0.2 mL single-dose prefilled",
+     "presentation_label_source": {
+      "route": "INTRAVENOUS",
+      "brand": "Gvoke VialDx",
+      "set_id": "359982a8-ec5c-4927-8c0f-89771e0f942b",
+      "effective_time": "20260707"
+     },
+     "presentation_eg": {
+      "value": null,
+      "source": null,
+      "display": "الشكل المصري مش متأكد منه",
+      "note": "يتحط بس لو تطبيق التطبيق عنده بيانات السوق المصري للدوا ده، ومصدرها مكتوب. مش متأكد = مش متأكد."
+     },
+     "concentration": {
+      "value": null,
+      "note": "من نص النشرة نفسه؛ null يعني لسه ما اتقراش"
+     }
     },
     {
      "key": "potassium chloride",
@@ -1033,8 +1796,6 @@
       "set_id": "092ddee4-572d-4771-8d95-880cea01097e",
       "effective_time": "20260109"
      },
-     "presentation_eg": null,
-     "concentration": null,
      "prep": {
       "neat_or_diluted": null,
       "diluent": null,
@@ -1049,7 +1810,24 @@
       "other_uses": null
      },
      "max_dose": null,
-     "source": null
+     "source": null,
+     "presentation_label": null,
+     "presentation_label_source": {
+      "route": "INTRAVENOUS",
+      "brand": "Potassium Chloride",
+      "set_id": "092ddee4-572d-4771-8d95-880cea01097e",
+      "effective_time": "20260109"
+     },
+     "presentation_eg": {
+      "value": null,
+      "source": null,
+      "display": "الشكل المصري مش متأكد منه",
+      "note": "يتحط بس لو تطبيق التطبيق عنده بيانات السوق المصري للدوا ده، ومصدرها مكتوب. مش متأكد = مش متأكد."
+     },
+     "concentration": {
+      "value": null,
+      "note": "من نص النشرة نفسه؛ null يعني لسه ما اتقراش"
+     }
     },
     {
      "key": "sodium chloride",
@@ -1059,8 +1837,6 @@
       "set_id": "24a08a93-df23-474b-873e-c59ec8855f9f",
       "effective_time": "20220314"
      },
-     "presentation_eg": null,
-     "concentration": null,
      "prep": {
       "neat_or_diluted": null,
       "diluent": null,
@@ -1075,7 +1851,24 @@
       "other_uses": null
      },
      "max_dose": null,
-     "source": null
+     "source": null,
+     "presentation_label": null,
+     "presentation_label_source": {
+      "route": "INTRAVENOUS",
+      "brand": "Sodium Chloride",
+      "set_id": "24a08a93-df23-474b-873e-c59ec8855f9f",
+      "effective_time": "20220314"
+     },
+     "presentation_eg": {
+      "value": null,
+      "source": null,
+      "display": "الشكل المصري مش متأكد منه",
+      "note": "يتحط بس لو تطبيق التطبيق عنده بيانات السوق المصري للدوا ده، ومصدرها مكتوب. مش متأكد = مش متأكد."
+     },
+     "concentration": {
+      "value": null,
+      "note": "من نص النشرة نفسه؛ null يعني لسه ما اتقراش"
+     }
     },
     {
      "key": "dextrose",
@@ -1085,8 +1878,6 @@
       "set_id": "085614c7-ada4-4e2c-87c0-c9bc2f18365a",
       "effective_time": "20261021"
      },
-     "presentation_eg": null,
-     "concentration": null,
      "prep": {
       "neat_or_diluted": null,
       "diluent": null,
@@ -1101,7 +1892,24 @@
       "other_uses": null
      },
      "max_dose": null,
-     "source": null
+     "source": null,
+     "presentation_label": "Injection: 5% (5 g/100 mL) (50 mg/mL) of dextrose hydrous in a clear, sterile, and nonpyrogenic solution in single-dose EXCEL ® containers: 250 mL, 500 mL, and 1000 mL 10% (10 g/100 mL) (100 mg/mL) of dextrose hydrous in a clear, sterile, and nonpyrogenic solution in single-dose EXCEL ® containers: 250 mL, 500 mL, and ",
+     "presentation_label_source": {
+      "route": "INTRAVENOUS",
+      "brand": "DEXTROSE",
+      "set_id": "085614c7-ada4-4e2c-87c0-c9bc2f18365a",
+      "effective_time": "20261021"
+     },
+     "presentation_eg": {
+      "value": null,
+      "source": null,
+      "display": "الشكل المصري مش متأكد منه",
+      "note": "يتحط بس لو تطبيق التطبيق عنده بيانات السوق المصري للدوا ده، ومصدرها مكتوب. مش متأكد = مش متأكد."
+     },
+     "concentration": {
+      "value": null,
+      "note": "من نص النشرة نفسه؛ null يعني لسه ما اتقراش"
+     }
     },
     {
      "key": "insulin human",
@@ -1111,8 +1919,6 @@
       "set_id": "afca6e80-a802-49fb-a978-5fe28a173001",
       "effective_time": "20250307"
      },
-     "presentation_eg": null,
-     "concentration": null,
      "prep": {
       "neat_or_diluted": null,
       "diluent": null,
@@ -1127,7 +1933,24 @@
       "other_uses": null
      },
      "max_dose": null,
-     "source": null
+     "source": null,
+     "presentation_label": "Injection: 100 units insulin human in 100 mL of 0.9% sodium chloride (1 unit per mL) as a clear, colorless solution in a single-dose container. Injection: 100 units insulin human in 100 mL of 0.9% sodium chloride (1 unit/mL) in a single-dose container ( 3 )",
+     "presentation_label_source": {
+      "route": "INTRAVENOUS",
+      "brand": "MYXREDLIN",
+      "set_id": "afca6e80-a802-49fb-a978-5fe28a173001",
+      "effective_time": "20250307"
+     },
+     "presentation_eg": {
+      "value": null,
+      "source": null,
+      "display": "الشكل المصري مش متأكد منه",
+      "note": "يتحط بس لو تطبيق التطبيق عنده بيانات السوق المصري للدوا ده، ومصدرها مكتوب. مش متأكد = مش متأكد."
+     },
+     "concentration": {
+      "value": null,
+      "note": "من نص النشرة نفسه؛ null يعني لسه ما اتقراش"
+     }
     },
     {
      "key": "acetylcysteine",
@@ -1137,8 +1960,6 @@
       "set_id": "2324d60b-4f49-4759-a46e-a06bfce7e8aa",
       "effective_time": "20220405"
      },
-     "presentation_eg": null,
-     "concentration": null,
      "prep": {
       "neat_or_diluted": null,
       "diluent": null,
@@ -1153,7 +1974,24 @@
       "other_uses": null
      },
      "max_dose": null,
-     "source": null
+     "source": null,
+     "presentation_label": "Acetylcysteine Injection: 200 mg per mL (6 grams of acetylcysteine in 30 mL) in a single-dose vial. Acetylcysteine Injection: 6 grams per 30 mL (200 mg per mL) in a single-dose vial ( 3 ).",
+     "presentation_label_source": {
+      "route": "INTRAVENOUS",
+      "brand": "Acetylcysteine",
+      "set_id": "2324d60b-4f49-4759-a46e-a06bfce7e8aa",
+      "effective_time": "20220405"
+     },
+     "presentation_eg": {
+      "value": null,
+      "source": null,
+      "display": "الشكل المصري مش متأكد منه",
+      "note": "يتحط بس لو تطبيق التطبيق عنده بيانات السوق المصري للدوا ده، ومصدرها مكتوب. مش متأكد = مش متأكد."
+     },
+     "concentration": {
+      "value": null,
+      "note": "من نص النشرة نفسه؛ null يعني لسه ما اتقراش"
+     }
     },
     {
      "key": "phytonadione",
@@ -1163,8 +2001,6 @@
       "set_id": "3e4f86c4-7e89-c864-e063-6394a90a59af",
       "effective_time": "20250908"
      },
-     "presentation_eg": null,
-     "concentration": null,
      "prep": {
       "neat_or_diluted": null,
       "diluent": null,
@@ -1179,7 +2015,24 @@
       "other_uses": null
      },
      "max_dose": null,
-     "source": null
+     "source": null,
+     "presentation_label": "Tablets: 5 mg, light yellow to yellow colored, round-shaped, uncoated tablets engraved with \"10 14\" on one side and break line on other side. Tablets: 5 mg ( 3 )",
+     "presentation_label_source": {
+      "route": "ORAL",
+      "brand": "Phytonadione",
+      "set_id": "3e4f86c4-7e89-c864-e063-6394a90a59af",
+      "effective_time": "20250908"
+     },
+     "presentation_eg": {
+      "value": null,
+      "source": null,
+      "display": "الشكل المصري مش متأكد منه",
+      "note": "يتحط بس لو تطبيق التطبيق عنده بيانات السوق المصري للدوا ده، ومصدرها مكتوب. مش متأكد = مش متأكد."
+     },
+     "concentration": {
+      "value": null,
+      "note": "من نص النشرة نفسه؛ null يعني لسه ما اتقراش"
+     }
     },
     {
      "key": "protamine",
@@ -1189,8 +2042,6 @@
       "set_id": "7a31fc4c-579f-45cc-9559-39cfad9a57b3",
       "effective_time": "20240318"
      },
-     "presentation_eg": null,
-     "concentration": null,
      "prep": {
       "neat_or_diluted": null,
       "diluent": null,
@@ -1205,7 +2056,24 @@
       "other_uses": null
      },
      "max_dose": null,
-     "source": null
+     "source": null,
+     "presentation_label": null,
+     "presentation_label_source": {
+      "route": "INTRAVENOUS",
+      "brand": "Protamine Sulfate",
+      "set_id": "7a31fc4c-579f-45cc-9559-39cfad9a57b3",
+      "effective_time": "20240318"
+     },
+     "presentation_eg": {
+      "value": null,
+      "source": null,
+      "display": "الشكل المصري مش متأكد منه",
+      "note": "يتحط بس لو تطبيق التطبيق عنده بيانات السوق المصري للدوا ده، ومصدرها مكتوب. مش متأكد = مش متأكد."
+     },
+     "concentration": {
+      "value": null,
+      "note": "من نص النشرة نفسه؛ null يعني لسه ما اتقراش"
+     }
     },
     {
      "key": "tranexamic acid",
@@ -1215,8 +2083,6 @@
       "set_id": "00630e54-0e84-465d-96a5-63486c87dcd9",
       "effective_time": "20240315"
      },
-     "presentation_eg": null,
-     "concentration": null,
      "prep": {
       "neat_or_diluted": null,
       "diluent": null,
@@ -1231,7 +2097,24 @@
       "other_uses": null
      },
      "max_dose": null,
-     "source": null
+     "source": null,
+     "presentation_label": "Injection: 1,000 mg tranexamic acid (100 mg per mL) clear and colorless solution in 10 mL single-dose vials. Injection: 1,000 mg tranexamic acid (100 mg per mL) in 10 mL single-dose vials.",
+     "presentation_label_source": {
+      "route": "INTRAVENOUS",
+      "brand": "tranexamic acid",
+      "set_id": "00630e54-0e84-465d-96a5-63486c87dcd9",
+      "effective_time": "20240315"
+     },
+     "presentation_eg": {
+      "value": null,
+      "source": null,
+      "display": "الشكل المصري مش متأكد منه",
+      "note": "يتحط بس لو تطبيق التطبيق عنده بيانات السوق المصري للدوا ده، ومصدرها مكتوب. مش متأكد = مش متأكد."
+     },
+     "concentration": {
+      "value": null,
+      "note": "من نص النشرة نفسه؛ null يعني لسه ما اتقراش"
+     }
     }
    ]
   },
@@ -1247,8 +2130,6 @@
       "set_id": "0413f511-6b34-4c15-e48b-3fad08baacbe",
       "effective_time": "20261124"
      },
-     "presentation_eg": null,
-     "concentration": null,
      "prep": {
       "neat_or_diluted": null,
       "diluent": null,
@@ -1263,7 +2144,24 @@
       "other_uses": null
      },
      "max_dose": null,
-     "source": null
+     "source": null,
+     "presentation_label": "HEPARIN SODIUM IN 0.45% SODIUM CHLORIDE INJECTION is available as: • Injection: 25,000 USP Units/250 mL (100 USP Units/mL) in clear solution in single-dose flexible plastic container • Injection: 12,500 USP Units/250 mL (50 USP Units/mL) in clear solution in single-dose flexible plastic container • Injection: 25,000 US",
+     "presentation_label_source": {
+      "route": "INTRAVENOUS",
+      "brand": "Heparin Sodium",
+      "set_id": "0413f511-6b34-4c15-e48b-3fad08baacbe",
+      "effective_time": "20261124"
+     },
+     "presentation_eg": {
+      "value": null,
+      "source": null,
+      "display": "الشكل المصري مش متأكد منه",
+      "note": "يتحط بس لو تطبيق التطبيق عنده بيانات السوق المصري للدوا ده، ومصدرها مكتوب. مش متأكد = مش متأكد."
+     },
+     "concentration": {
+      "value": null,
+      "note": "من نص النشرة نفسه؛ null يعني لسه ما اتقراش"
+     }
     },
     {
      "key": "octreotide",
@@ -1273,8 +2171,6 @@
       "set_id": "4e2c9856-1836-49f0-9472-4dbeeb408f39",
       "effective_time": "20260722"
      },
-     "presentation_eg": null,
-     "concentration": null,
      "prep": {
       "neat_or_diluted": null,
       "diluent": null,
@@ -1289,7 +2185,24 @@
       "other_uses": null
      },
      "max_dose": null,
-     "source": null
+     "source": null,
+     "presentation_label": "Injection: 50 mcg/mL, 100 mcg/mL, or 500 mcg/mL of octreotide (as acetate) as a clear solution in a single-dose ampul. Injection: 50 mcg/mL, 100 mcg/mL, or 500 mcg/mL of octreotide (as acetate) in a single-dose ampul.",
+     "presentation_label_source": {
+      "route": "INTRAVENOUS",
+      "brand": "Sandostatin",
+      "set_id": "4e2c9856-1836-49f0-9472-4dbeeb408f39",
+      "effective_time": "20260722"
+     },
+     "presentation_eg": {
+      "value": null,
+      "source": null,
+      "display": "الشكل المصري مش متأكد منه",
+      "note": "يتحط بس لو تطبيق التطبيق عنده بيانات السوق المصري للدوا ده، ومصدرها مكتوب. مش متأكد = مش متأكد."
+     },
+     "concentration": {
+      "value": null,
+      "note": "من نص النشرة نفسه؛ null يعني لسه ما اتقراش"
+     }
     },
     {
      "key": "pantoprazole",
@@ -1299,8 +2212,6 @@
       "set_id": "014f9762-6948-46b7-8659-5c89f35ad8bf",
       "effective_time": "20250627"
      },
-     "presentation_eg": null,
-     "concentration": null,
      "prep": {
       "neat_or_diluted": null,
       "diluent": null,
@@ -1315,7 +2226,24 @@
       "other_uses": null
      },
      "max_dose": null,
-     "source": null
+     "source": null,
+     "presentation_label": "For Injection: 40 mg of pantoprazole white to off-white freeze-dried powder in a single-dose vial for reconstitution or dilution. For Injection: 40 mg pantoprazole freeze-dried powder in a single-dose vial for reconstitution or dilution.",
+     "presentation_label_source": {
+      "route": "INTRAVENOUS",
+      "brand": "Pantoprazole Sodium",
+      "set_id": "014f9762-6948-46b7-8659-5c89f35ad8bf",
+      "effective_time": "20250627"
+     },
+     "presentation_eg": {
+      "value": null,
+      "source": null,
+      "display": "الشكل المصري مش متأكد منه",
+      "note": "يتحط بس لو تطبيق التطبيق عنده بيانات السوق المصري للدوا ده، ومصدرها مكتوب. مش متأكد = مش متأكد."
+     },
+     "concentration": {
+      "value": null,
+      "note": "من نص النشرة نفسه؛ null يعني لسه ما اتقراش"
+     }
     },
     {
      "key": "furosemide",
@@ -1325,8 +2253,6 @@
       "set_id": "0a105e0b-b5cc-d929-e063-6294a90a80af",
       "effective_time": "20231113"
      },
-     "presentation_eg": null,
-     "concentration": null,
      "prep": {
       "neat_or_diluted": null,
       "diluent": null,
@@ -1341,7 +2267,24 @@
       "other_uses": null
      },
      "max_dose": null,
-     "source": null
+     "source": null,
+     "presentation_label": null,
+     "presentation_label_source": {
+      "route": "INTRAVENOUS",
+      "brand": "Furosemide",
+      "set_id": "0a105e0b-b5cc-d929-e063-6294a90a80af",
+      "effective_time": "20231113"
+     },
+     "presentation_eg": {
+      "value": null,
+      "source": null,
+      "display": "الشكل المصري مش متأكد منه",
+      "note": "يتحط بس لو تطبيق التطبيق عنده بيانات السوق المصري للدوا ده، ومصدرها مكتوب. مش متأكد = مش متأكد."
+     },
+     "concentration": {
+      "value": null,
+      "note": "من نص النشرة نفسه؛ null يعني لسه ما اتقراش"
+     }
     },
     {
      "key": "tranexamic acid",
@@ -1351,8 +2294,6 @@
       "set_id": "00630e54-0e84-465d-96a5-63486c87dcd9",
       "effective_time": "20240315"
      },
-     "presentation_eg": null,
-     "concentration": null,
      "prep": {
       "neat_or_diluted": null,
       "diluent": null,
@@ -1367,7 +2308,24 @@
       "other_uses": null
      },
      "max_dose": null,
-     "source": null
+     "source": null,
+     "presentation_label": "Injection: 1,000 mg tranexamic acid (100 mg per mL) clear and colorless solution in 10 mL single-dose vials. Injection: 1,000 mg tranexamic acid (100 mg per mL) in 10 mL single-dose vials.",
+     "presentation_label_source": {
+      "route": "INTRAVENOUS",
+      "brand": "tranexamic acid",
+      "set_id": "00630e54-0e84-465d-96a5-63486c87dcd9",
+      "effective_time": "20240315"
+     },
+     "presentation_eg": {
+      "value": null,
+      "source": null,
+      "display": "الشكل المصري مش متأكد منه",
+      "note": "يتحط بس لو تطبيق التطبيق عنده بيانات السوق المصري للدوا ده، ومصدرها مكتوب. مش متأكد = مش متأكد."
+     },
+     "concentration": {
+      "value": null,
+      "note": "من نص النشرة نفسه؛ null يعني لسه ما اتقراش"
+     }
     },
     {
      "key": "insulin human",
@@ -1377,8 +2335,6 @@
       "set_id": "afca6e80-a802-49fb-a978-5fe28a173001",
       "effective_time": "20250307"
      },
-     "presentation_eg": null,
-     "concentration": null,
      "prep": {
       "neat_or_diluted": null,
       "diluent": null,
@@ -1393,7 +2349,24 @@
       "other_uses": null
      },
      "max_dose": null,
-     "source": null
+     "source": null,
+     "presentation_label": "Injection: 100 units insulin human in 100 mL of 0.9% sodium chloride (1 unit per mL) as a clear, colorless solution in a single-dose container. Injection: 100 units insulin human in 100 mL of 0.9% sodium chloride (1 unit/mL) in a single-dose container ( 3 )",
+     "presentation_label_source": {
+      "route": "INTRAVENOUS",
+      "brand": "MYXREDLIN",
+      "set_id": "afca6e80-a802-49fb-a978-5fe28a173001",
+      "effective_time": "20250307"
+     },
+     "presentation_eg": {
+      "value": null,
+      "source": null,
+      "display": "الشكل المصري مش متأكد منه",
+      "note": "يتحط بس لو تطبيق التطبيق عنده بيانات السوق المصري للدوا ده، ومصدرها مكتوب. مش متأكد = مش متأكد."
+     },
+     "concentration": {
+      "value": null,
+      "note": "من نص النشرة نفسه؛ null يعني لسه ما اتقراش"
+     }
     }
    ]
   }
