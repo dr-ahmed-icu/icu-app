@@ -5256,3 +5256,46 @@ button.cov-drug:active {
 .nut-product:last-child {
     border-bottom: 1px solid var(--line);
 }
+
+/* Coverage chart, by-organism view: the boxes go, the rows carry the grouping.
+   One hairline between organism groups, a very light band on alternating groups so
+   the eye can follow one organism down its classes, and drug names as plain text.
+   The only shapes left are the organism jump buttons (navigation) and the dashed
+   mark on a drug the hospital does not stock, which is a state and must stay. */
+.cov-note {
+    background: none;
+    border: 0;
+    border-bottom: 1px solid var(--line);
+    border-radius: 0;
+    padding: 0 2px var(--s3);
+}
+
+.cov-org {
+    padding: var(--s3) 2px;
+    background: none;
+    border: 0;
+    border-top: 1px solid var(--line-2);
+    border-radius: 0;
+}
+
+.cov-group .cov-org:nth-child(even) {
+    background: var(--surface-2);
+}
+
+.cov-drug {
+    padding: 2px 0;
+    background: none;
+    border: 0;
+    border-radius: 0;
+}
+
+button.cov-drug:active {
+    color: var(--accent-ink);
+}
+
+.cov-drug--off {
+    padding: 1px 7px;
+    background: none;
+    border: 1px dashed var(--line-2);
+    border-radius: 2px;
+}
