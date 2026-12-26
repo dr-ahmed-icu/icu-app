@@ -5338,3 +5338,22 @@ button.cov-drug:active {
     border-top: 1px solid var(--line);
     border-radius: 0;
 }
+
+/* A drug name inside a section is a name, not a control: it reads as text and still
+   opens the drug page when tapped. The route selector on the drug page keeps its
+   chip, because that one is a control he taps to switch route. */
+.dr-chip-link {
+    height: auto;
+    padding: 0;
+    font-size: inherit;
+    font-weight: 600;
+    color: var(--ink);
+    background: none;
+    border: 0;
+    border-radius: 0;
+    text-decoration: none;
+}
+
+.dr-chip-link:active {
+    color: var(--accent-ink);
+}

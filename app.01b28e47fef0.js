@@ -233,7 +233,7 @@ function da({name:a,size:e=22}){return(0,I.jsx)("svg",{viewBox:"0 0 24 24",width
         S("المتابعة",L(n.monitor,"mo"),"mo"),
         SRC(n.src,"src"),
         SRC(n.src2,"src2"),
-        n.link?(0,la.jsx)("div",{className:"dr-chips",style:{marginTop:"12px"},children:(0,la.jsxs)("button",{type:"button",className:"dr-chip",onClick:function(){e(n.link)},children:[n.name]})}):null
+        n.link?(0,la.jsx)("div",{className:"dr-chips",style:{marginTop:"12px"},children:(0,la.jsxs)("button",{type:"button",className:"dr-chip dr-chip-link",onClick:function(){e(n.link)},children:[n.name]})}):null
       ]}):null
     ]},n.id)}),
 
@@ -1436,7 +1436,7 @@ function da({name:a,size:e=22}){return(0,I.jsx)("svg",{viewBox:"0 0 24 24",width
                 style: { marginTop: "8px" },
                 children: (0, ca.jsx)("button", {
                   type: "button",
-                  className: "dr-chip",
+                  className: "dr-chip dr-chip-link",
                   onClick: function () {
                     e(it.link);
                   },
@@ -1566,7 +1566,7 @@ function da({name:a,size:e=22}){return(0,I.jsx)("svg",{viewBox:"0 0 24 24",width
                             style: { marginTop: "12px" },
                             children: (0, ca.jsxs)("button", {
                               type: "button",
-                              className: "dr-chip",
+                              className: "dr-chip dr-chip-link",
                               onClick: function () {
                                 e(n.link);
                               },
