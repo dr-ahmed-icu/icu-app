@@ -5318,3 +5318,23 @@ button.cov-drug:active {
 .eu-list > .eu-item:first-child {
     border-top: 0;
 }
+
+/* Anticoagulants (and the other section screens that share these blocks): the group
+   container stops being a box and becomes a hairline section on the page's ground.
+   The source note keeps its place but loses the fill and the frame. Warning and
+   danger callouts are untouched: their colour is the warning. */
+.sh-group {
+    padding: var(--s3) 2px;
+    background: none;
+    border: 0;
+    border-top: 1px solid var(--line);
+    border-radius: 0;
+}
+
+.sh-callout-note {
+    padding: var(--s2) 2px;
+    background: none;
+    border: 0;
+    border-top: 1px solid var(--line);
+    border-radius: 0;
+}
