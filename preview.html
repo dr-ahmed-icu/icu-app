@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<title>معاينة — دليل الدوا</title>
+<meta name="description" content="مرجع سريع للأدوية من نشرات FDA المفتوحة، بالعربي، مع الأسماء المصرية." />
+<meta name="theme-color" content="#4a2e2a" />
+<link rel="manifest" href="./manifest.webmanifest" />
+<link rel="apple-touch-icon" href="./icons/icon-192.png" />
+<link rel="icon" href="./icons/icon-192.png" />
+<link rel="stylesheet" href="./assets/app.css?v=bb252c618b6f" />
+<script>
+/* The language choice is applied before the app paints, so an English reader never
+   sees the Arabic layout first. The app rewrites the same attributes when it boots. */
+try {
+  var p = JSON.parse(localStorage.getItem('drug-ref-prefs-v1') || '{}');
+  if (p && p.lang === 'en') {
+    document.documentElement.lang = 'en';
+    document.documentElement.dir = 'ltr';
+    document.title = 'Drug Guide';
+  }
+} catch (e) {}
+</script>
+</head>
+<body>
+<div id="root"></div>
+<script src="./app.bb252c618b6f.js?v=bb252c618b6f"></script>
+<script>
+/* install guidance now lives in the app's own install card */
+</script>
+<script>
+if ('serviceWorker' in navigator) {
+  /* A new build takes over as soon as it installs: the old worker does not get to keep answering with
+     yesterday's screen. When that swap needs the page reloaded, the page reloads itself once. */
+  var hadController = !!navigator.serviceWorker.controller;
+  navigator.serviceWorker.addEventListener('controllerchange', function () {
+    if (!hadController) return;
+    if (sessionStorage.getItem('dr-reloaded') === '1') return;
+    sessionStorage.setItem('dr-reloaded', '1');
+    window.location.reload();
+  });
+  window.addEventListener('load', function () {
+     };
+      check();
+      setInterval(check, 60 * 60 * 1000);
+    }).catch(function () {});
+  });
+}
+</script>
+</body>
+</html>
