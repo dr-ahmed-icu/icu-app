@@ -88,6 +88,61 @@ WARN = {
     "en": "Needs its own intravenous line, and must not be mixed or infused with any other drug through the same line.",
     "source": "label"
   },
+  "methylene blue": {
+    "ar": "ممنوع يتخفف بمحلول ملح: الكلوريد بيقلل ذوبانه. استخدم دكستروز 5%.",
+    "en": "Must not be diluted in saline: chloride reduces its solubility. Use 5% dextrose.",
+    "source": "label"
+  },
+  "sodium nitrite": {
+    "ar": "متعارض مع هيدروكسوكوبالامين، وهو النص التاني من نفس تسلسل الترياق. كل واحد على خطه، واقرأ كارت هيدروكسوكوبالامين معاه.",
+    "en": "Incompatible with hydroxocobalamin, the other half of the same antidote sequence. Give each on its own line and read the hydroxocobalamin card alongside this one.",
+    "source": "label"
+  },
+  "leucovorin": {
+    "ar": "ممنوع يُعطى داخل النخاع (intrathecal) في أي حال.",
+    "en": "Never given intrathecally, in any circumstance.",
+    "source": "label"
+  },
+  "digoxin immune fab": {
+    "ar": "البولس السريع للحالة اللي فيها توقف قلب وشيك بس؛ غير كده يتسرب على 30 دقيقة.",
+    "en": "The rapid bolus is only for imminent cardiac arrest; otherwise infuse over 30 minutes.",
+    "source": "label"
+  },
+  "dantrolene": {
+    "ar": "يتحل بماء للحقن بس: دكستروز 5% والملح والمحاليل الحمضية التانية غير متوافقة. يُستخدم خلال 6 ساعات، يتغطى من الضوء، وممنوع في زجاجات كبيرة. في أزمة الحرارة الخبيثة: دفعة 1 مجم/كجم، والحد التراكمي 10 مجم/كجم.",
+    "en": "Reconstitute with Sterile Water only: 5% dextrose, saline and other acidic solutions are incompatible. Use within 6 hours, protect from light, and do not put it in large glass bottles. In malignant hyperthermia: push 1 mg/kg, cumulative ceiling 10 mg/kg.",
+    "source": "label"
+  },
+  "cangrelor": {
+    "ar": "خط وريد خاص بيه لوحده. التحضير كله بولس ثم تسريب مستمر — مفيش جرعة واحدة.",
+    "en": "Needs a dedicated line. The preparation is a bolus followed by a continuous infusion; there is no single dose.",
+    "source": "label"
+  },
+  "prothrombin complex concentrate": {
+    "ar": "يُستخدم خلال 8 ساعات من الحل.",
+    "en": "Use within 8 hours of reconstitution.",
+    "source": "label"
+  },
+  "lefamulin": {
+    "ar": "يتخفف بكيس محلول ملح منظم بالسترات من الشركة المصنعة بس — أي دايلونت تاني مش بديل.",
+    "en": "Dilutes only in the manufacturer's own citrate-buffered saline bag; another diluent is not interchangeable.",
+    "source": "label"
+  },
+  "immune globulin": {
+    "ar": "المنتجين اللي في الكارت لهم سقوف معدل مختلفة (GAMMAGARD وYIMMUGO). اقرأ جدول المعدل بتاع المنتج اللي في إيدك — خلطهم بيسبب تفاعل تسريب.",
+    "en": "The two products on this card have different rate ceilings (GAMMAGARD and YIMMUGO). Read the ramp for the product in your hand; confusing them causes infusion reactions.",
+    "source": "label"
+  },
+  "amino acids": {
+    "ar": "للخلط في التغذية الوريدية بس — ممنوع يتسرب لوحده مباشرة.",
+    "en": "For admixing into parenteral nutrition only; never infused directly on its own.",
+    "source": "label"
+  },
+  "trace elements injection": {
+    "ar": "للخلط في التغذية الوريدية بس — ممنوع يتسرب لوحده مباشرة.",
+    "en": "For admixing into parenteral nutrition only; never infused directly on its own.",
+    "source": "label"
+  },
   "fosphenytoin": {
     "ar": "الجرعة دايمًا بالـ mg PE — والـ 50 mg PE/مل ده تركيز الفيال، مش محتواه الكلي. الفيال 500 مجم PE فيه 10 مل، والفيال 100 مجم PE فيه 2 مل. قراية التركيز على إنه المحتوى بتدي جرعة أكبر مرتين أو عشرة.",
     "en": "The dose is always in mg PE. 50 mg PE/mL is the vial's concentration, not its total content: the 500 mg PE vial holds 10 mL and the 100 mg PE vial holds 2 mL. Reading the concentration as the content has produced two- and ten-fold overdoses.",
@@ -135,7 +190,7 @@ for k, (n, d, p) in sorted(best.items()):
     said = ' '.join([str(x) for x in rec['notes']] + [str(g.get('reason','')) for g in rec['gaps']])
     # Named by the label as given as supplied, not diluted: only these three are marked so.
     # A blank diluent on any other drug means the label does not state it, which is a gap, not a rule.
-    NODILUTE = {'hydralazine', 'tirofiban', 'protamine'}
+    NODILUTE = {'hydralazine', 'tirofiban', 'protamine', 'epoetin alfa'}
     if k in NODILUTE:
         rec['nodilute'] = True
     if k in WARN: rec['warnings'] = [WARN[k]]
