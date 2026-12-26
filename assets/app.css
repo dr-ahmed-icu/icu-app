@@ -5196,3 +5196,7 @@ button.cov-drug:active {
 .strip p{font-size:10.5px;line-height:1.5}
 .installbar{padding:7px 10px;border-radius:8px}
 .install-txt{font-size:11.5px}
+/* trade card: combination ingredient line and the pointer line on an empty card */
+.trd-ing{font-size:var(--fs-tiny);color:var(--ink-2);margin-top:2px;line-height:1.45}
+.trd-combo{font-size:var(--fs-small);color:var(--ink-2);margin:4px 0 6px}
+.trd-ptr{font-size:var(--fs-small);color:var(--ink-2);margin:2px 0 6px;line-height:1.5}

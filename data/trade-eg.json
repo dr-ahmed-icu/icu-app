@@ -45,7 +45,7 @@
     {
      "ar": "ليفوفيرين 8 مجم/8 مل",
      "en": "Levophrine 8mg/8ml",
-     "strength": "0.000 UnDefined",
+     "strength": "",
      "form": "مركز لـ محلول للتسريب الوريدي",
      "maker": "روتابيوجين للاستثمارات الدوائية والكيماويات",
      "url": "https://pharonline.com/dawa/levophrine-8mg-8ml-1207"
@@ -81,7 +81,7 @@
     {
      "ar": "أرتينيبسا 40 مجم / 0.01 مجم / مل",
      "en": "Artinibsa 40 mg /0.01 mg/ml",
-     "strength": "0.000 comb",
+     "strength": "",
      "form": "محلول لـ عضلي أو تحت الجلد حقن",
      "maker": "كايرو دنت",
      "url": "https://pharonline.com/dawa/artinibsa-40-mg-0-01-mg-ml-8338"
@@ -89,7 +89,7 @@
     {
      "ar": "أرتفارمادنت 1:200000",
      "en": "Artpharmadent 1:200000",
-     "strength": "0.000 comb",
+     "strength": "",
      "form": "محلول لـ سني حقن",
      "maker": "آرت فارما للصناعات الدوائية",
      "url": "https://pharonline.com/dawa/artpharmadent-1-200000-5017"
@@ -97,7 +97,7 @@
     {
      "ar": "أرتفارمادنت 1:100000",
      "en": "Artpharmadent 1:100000",
-     "strength": "0.000 comb",
+     "strength": "",
      "form": "محلول لـ سني حقن",
      "maker": "آرت فارما للصناعات الدوائية",
      "url": "https://pharonline.com/dawa/artpharmadent-1-100000-5018"
@@ -105,7 +105,7 @@
     {
      "ar": "أرتينيبسا 40 مجم /0.005 مجم/مل",
      "en": "Artinibsa 40 mg /0.005 mg/ml",
-     "strength": "0.000 comb",
+     "strength": "",
      "form": "محلول لـ عضلي أو تحت الجلد حقن",
      "maker": "كايرو دنت",
      "url": "https://pharonline.com/dawa/artinibsa-40-mg-0-005-mg-ml-8339"
@@ -113,7 +113,7 @@
     {
      "ar": "سيبتانيست إس بي",
      "en": "SEPTANEST SP",
-     "strength": "0.000 comb",
+     "strength": "",
      "form": "محلول لـ سني حقن",
      "maker": "أكروستون للتصنيع والاستيراد والوكالات التجارية",
      "url": "https://pharonline.com/dawa/septanest-sp-10434"
@@ -912,7 +912,7 @@
     {
      "ar": "بيبيراسيللين-تازوباكتام ساندوز 4.5 جم",
      "en": "Piperacillin-Tazobactam Sandoz 4.5gm",
-     "strength": "0.000 comb",
+     "strength": "",
      "form": "مسحوق لـ محلول للتسريب الوريدي",
      "maker": "ساندوز مصر فارما",
      "url": "https://pharonline.com/dawa/piperacillin-tazobactam-sandoz-4-5gm-3436"
@@ -920,7 +920,7 @@
     {
      "ar": "بايبيراسيللين/تازوباكتام كابي",
      "en": "Piperacillin/Tazobactam Kabi",
-     "strength": "0.000 gm",
+     "strength": "",
      "form": "مسحوق لـ محلول للتسريب الوريدي",
      "maker": "فريزينيوس كابي",
      "url": "https://pharonline.com/dawa/piperacillin-tazobactam-kabi-3850"
@@ -928,7 +928,7 @@
     {
      "ar": "بيبيراسيللين تازوباكتام ساندوز",
      "en": "Piperacillin-Tazobactam Sandoz 2.25gm",
-     "strength": "0.000 comb",
+     "strength": "",
      "form": "مسحوق لـ محلول للتسريب الوريدي",
      "maker": "ساندوز مصر فارما",
      "url": "https://pharonline.com/dawa/piperacillin-tazobactam-sandoz-2-25gm-3437"
@@ -952,7 +952,7 @@
     {
      "ar": "بيبراز",
      "en": "PIPRATAZ",
-     "strength": "0.000 comb",
+     "strength": "",
      "form": "مسحوق لـ محلول للتسريب الوريدي",
      "maker": "شركة حكمة للاستيراد",
      "url": "https://pharonline.com/dawa/piprataz-6818"
@@ -960,7 +960,7 @@
     {
      "ar": "زوكسيلين 2 جم/0.25 جم",
      "en": "Zocillin 2gm/0.25gm",
-     "strength": "0.000 comb",
+     "strength": "",
      "form": "مسحوق لـ محلول للتسريب الوريدي",
      "maker": "إيفا فارما",
      "url": "https://pharonline.com/dawa/zocillin-2gm-0-25gm-3816"
@@ -968,7 +968,7 @@
     {
      "ar": "زوسيلين 4 جم/0.5 جم",
      "en": "Zocillin 4gm/0.5gm",
-     "strength": "0.000 comb",
+     "strength": "",
      "form": "مسحوق لـ محلول للتسريب الوريدي",
      "maker": "إيفا فارما",
      "url": "https://pharonline.com/dawa/zocillin-4gm-0-5gm-3815"
@@ -976,7 +976,7 @@
     {
      "ar": "زكتاريب",
      "en": "Zectarip",
-     "strength": "0.000 comb",
+     "strength": "",
      "form": "مسحوق لـ محلول للتسريب الوريدي",
      "maker": "دي بي كي للصناعات الدوائية",
      "url": "https://pharonline.com/dawa/zectarip-1956"
@@ -989,7 +989,8 @@
      "maker": "فايزر بيوبارما مصر",
      "url": "https://pharonline.com/dawa/tazocin-10906"
     }
-   ]
+   ],
+   "combo_mixed": true
   },
   "ceftriaxone": {
    "names": [
@@ -1312,7 +1313,7 @@
     {
      "ar": "إيميبينيم/سيلاستاتين كابي",
      "en": "Imipenem/Cilastatin Kabi",
-     "strength": "0.000 comb",
+     "strength": "",
      "form": "مسحوق لـ محلول للتسريب الوريدي",
      "maker": "فريزينيوس كابي",
      "url": "https://pharonline.com/dawa/imipenem-cilastatin-kabi-5586"
@@ -1320,7 +1321,7 @@
     {
      "ar": "إيميبينيم/سيلاستاتين - إيفا فارما 250/250 مجم",
      "en": "Imipenem/Cilastatin – EVA PHARMA 250/250 mg",
-     "strength": "0.000 comb",
+     "strength": "",
      "form": "مسحوق لـ محلول للتسريب الوريدي",
      "maker": "إيفا فارما",
      "url": "https://pharonline.com/dawa/imipenem-cilastatin-eva-pharma-250-250-mg-2408"
@@ -1328,7 +1329,7 @@
     {
      "ar": "إيميبينيم/سيلاستاتين - إيفا فارما 500/500 مجم",
      "en": "Imipenem/Cilastatin – EVA PHARMA 500/500 mg",
-     "strength": "0.000 comb",
+     "strength": "",
      "form": "مسحوق لـ محلول للتسريب الوريدي",
      "maker": "إيفا فارما",
      "url": "https://pharonline.com/dawa/imipenem-cilastatin-eva-pharma-500-500-mg-2409"
@@ -1336,7 +1337,7 @@
     {
      "ar": "سبكتوبينيم",
      "en": "Spectopenem",
-     "strength": "0.000 comb",
+     "strength": "",
      "form": "مسحوق لـ محلول للتسريب الوريدي",
      "maker": "الشركة المصرية الدولية للصناعات الدوائية (إيبيكو)",
      "url": "https://pharonline.com/dawa/spectopenem-2125"
@@ -1344,7 +1345,7 @@
     {
      "ar": "أيابينام حقن وريدية",
      "en": "Ayapenam I.V INFUSION",
-     "strength": "0.000 comb",
+     "strength": "",
      "form": "مسحوق لـ حقن",
      "maker": "شركة أراكس للصناعات الدوائية",
      "url": "https://pharonline.com/dawa/ayapenam-i-v-infusion-7736"
@@ -1352,7 +1353,7 @@
     {
      "ar": "باكيور",
      "en": "Bacqure",
-     "strength": "0.000 comb",
+     "strength": "",
      "form": "مسحوق لـ محلول للتسريب الوريدي",
      "maker": "صن فارما",
      "url": "https://pharonline.com/dawa/bacqure-3939"
@@ -1360,7 +1361,7 @@
     {
      "ar": "إمبلاتينز 500/500 مجم",
      "en": "Implatinze500/500 mg",
-     "strength": "0.000 comb",
+     "strength": "",
      "form": "مسحوق لـ محلول للتسريب الوريدي",
      "maker": "فاركو بي إنترناشيونال",
      "url": "https://pharonline.com/dawa/implatinze500-500-mg-3665"
@@ -1368,7 +1369,7 @@
     {
      "ar": "تيينام",
      "en": "Tienam",
-     "strength": "0.000 comb",
+     "strength": "",
      "form": "مسحوق لـ محلول للتسريب الوريدي",
      "maker": "MERCK SHARP and DOHME SCIENTIFIC OFFICE",
      "url": "https://pharonline.com/dawa/tienam-9351"
@@ -1376,7 +1377,7 @@
     {
      "ar": "تايساني",
      "en": "Tiesunny",
-     "strength": "0.000 comb",
+     "strength": "",
      "form": "مسحوق لـ محلول للتسريب الوريدي",
      "maker": "شركة ساني للأدوية - مصر",
      "url": "https://pharonline.com/dawa/tiesunny-1659"
@@ -1384,7 +1385,7 @@
     {
      "ar": "سوبرانيم",
      "en": "Supranem",
-     "strength": "0.000 comb",
+     "strength": "",
      "form": "مسحوق لـ معلق لـ عضلي حقن",
      "maker": "راميدا",
      "url": "https://pharonline.com/dawa/supranem-12105"
@@ -2044,7 +2045,7 @@
     {
      "ar": "لينزوليد كابي",
      "en": "Linezolid Kabi",
-     "strength": "0.000 mg/ml",
+     "strength": "",
      "form": "محلول للتسريب الوريدي",
      "maker": "فريزينيوس كابي",
      "url": "https://pharonline.com/dawa/linezolid-kabi-3378"
@@ -2136,7 +2137,7 @@
     {
      "ar": "أمبرودوكسي",
      "en": "AMBRODOXY",
-     "strength": "0.000 comb",
+     "strength": "",
      "form": "كبسولات جيلاتينية صلبة تحتوي على معدّل الإطلاق حبيبات",
      "maker": "شركة أدوية",
      "url": "https://pharonline.com/dawa/ambrodoxy-10383"
@@ -2164,7 +2165,7 @@
     {
      "ar": "أمبيسيلين/سالباكتام-إيفا فارما 1500 مجم",
      "en": "Ampicillin/Sulbactam-Eva Pharma1500 mg",
-     "strength": "0.000 comb",
+     "strength": "",
      "form": "مسحوق لإعادة الحل لـ عضلي أو بطيء وريدي حقن أو وريدي تسريب",
      "maker": "إيفا فارما",
      "url": "https://pharonline.com/dawa/ampicillin-sulbactam-eva-pharma1500-mg-2451"
@@ -2220,7 +2221,7 @@
     {
      "ar": "أمبيسيلين/سالباكتام-إيفا فارما 750 مجم",
      "en": "Ampicillin/Sulbactam-Eva Pharma 750 mg",
-     "strength": "0.000 comb",
+     "strength": "",
      "form": "مسحوق لإعادة الحل لـ عضلي أو بطيء وريدي حقن أو وريدي تسريب",
      "maker": "إيفا فارما",
      "url": "https://pharonline.com/dawa/ampicillin-sulbactam-eva-pharma-750-mg-2452"
@@ -3139,7 +3140,7 @@
     {
      "ar": "إليكا-م",
      "en": "ELICA-M",
-     "strength": "0.000 comb",
+     "strength": "",
      "form": "كريم موضعي",
      "maker": "شركة الجمجوم للصناعات الدوائية",
      "url": "https://pharonline.com/dawa/elica-m-9362"
@@ -3147,7 +3148,7 @@
     {
      "ar": "مومنتا",
      "en": "Momenta",
-     "strength": "0.000 comb",
+     "strength": "",
      "form": "كريم موضعي",
      "maker": "شركة الجمجوم للصناعات الدوائية",
      "url": "https://pharonline.com/dawa/momenta-9361"
@@ -3155,7 +3156,7 @@
     {
      "ar": "بوليديرم",
      "en": "Polyderm",
-     "strength": "0.000 comb",
+     "strength": "",
      "form": "كريم موضعي",
      "maker": "شركة العامرية للصناعات الدوائية",
      "url": "https://pharonline.com/dawa/polyderm-11084"
@@ -3171,7 +3172,7 @@
     {
      "ar": "مونيكورت",
      "en": "Monicort",
-     "strength": "0.000 comb",
+     "strength": "",
      "form": "كريم موضعي",
      "maker": "فارو فارما",
      "url": "https://pharonline.com/dawa/monicort-10713"
@@ -3383,7 +3384,7 @@
     {
      "ar": "ميجورا",
      "en": "MIGAURA",
-     "strength": "0.000 comb",
+     "strength": "",
      "form": "أقراص",
      "maker": "ممفيس للأدوية والصناعات الكيماوية",
      "url": "https://pharonline.com/dawa/migaura-10572"
@@ -3391,7 +3392,7 @@
     {
      "ar": "باراجيسيك مايجراين",
      "en": "Paragesic Migraine",
-     "strength": "0.000 comb",
+     "strength": "",
      "form": "حبيبات فوارة for محلول فموي",
      "maker": "شركة العامرية للصناعات الدوائية",
      "url": "https://pharonline.com/dawa/paragesic-migraine-5672"
@@ -3543,7 +3544,7 @@
     {
      "ar": "فيو ديرم هيدروكورتيزون",
      "en": "VIODERM HYDROCORTISONE",
-     "strength": "0.000 comb",
+     "strength": "",
      "form": "كريم موضعي",
      "maker": "شركة القاهرة للأدوية والصناعات الكيماوية",
      "url": "https://pharonline.com/dawa/vioderm-hydrocortisone-12557"
@@ -3551,7 +3552,7 @@
     {
      "ar": "سيديبركت",
      "en": "Sediproct",
-     "strength": "0.000 comb",
+     "strength": "",
      "form": "تحاميل شرجية",
      "maker": "شركة ميديكال يونيون فارما - إم يو بي",
      "url": "https://pharonline.com/dawa/sediproct-10688"
@@ -3559,7 +3560,7 @@
     {
      "ar": "هايدروفيوسيديك",
      "en": "Hydrofusidic",
-     "strength": "0.000 comb",
+     "strength": "",
      "form": "كريم موضعي",
      "maker": "ميلانو فارما",
      "url": "https://pharonline.com/dawa/hydrofusidic-7187"
@@ -3575,7 +3576,7 @@
     {
      "ar": "ريبيكونازول",
      "en": "RIPICONAZOLE",
-     "strength": "0.000 comb",
+     "strength": "",
      "form": "كريم موضعي",
      "maker": "الشركة الغربية للصناعات الدوائية",
      "url": "https://pharonline.com/dawa/ripiconazole-8806"
@@ -3791,7 +3792,7 @@
     {
      "ar": "كالسيونات",
      "en": "CALCIONATE",
-     "strength": "0.000 comb",
+     "strength": "",
      "form": "محلول لـ بطيء وريدي حقن أو تسريب",
      "maker": "ممفيس للأدوية والصناعات الكيماوية",
      "url": "https://pharonline.com/dawa/calcionate-10070"
@@ -3799,7 +3800,7 @@
     {
      "ar": "فيتيفيكت",
      "en": "Vitifect",
-     "strength": "0.000 comb",
+     "strength": "",
      "form": "شراب",
      "maker": "شركة سجا للأدوية مصر",
      "url": "https://pharonline.com/dawa/vitifect-5353"
@@ -3807,7 +3808,7 @@
     {
      "ar": "مولتيفيتول فورت",
      "en": "MULTIVITOL FORTE",
-     "strength": "0.000 comb",
+     "strength": "",
      "form": "شراب",
      "maker": "أكتوبر فارما",
      "url": "https://pharonline.com/dawa/multivitol-forte-12385"
@@ -3815,7 +3816,7 @@
     {
      "ar": "إلبافيت",
      "en": "ELBAVIT",
-     "strength": "0.000 comb",
+     "strength": "",
      "form": "شراب",
      "maker": "أبيكس فارما",
      "url": "https://pharonline.com/dawa/elbavit-9085"
@@ -3823,7 +3824,7 @@
     {
      "ar": "ديكال ب12 إن شراب",
      "en": "DECAL B12 N Syrup",
-     "strength": "0.000 comb",
+     "strength": "",
      "form": "شراب فموي",
      "maker": "شركة العامرية للصناعات الدوائية",
      "url": "https://pharonline.com/dawa/decal-b12-n-syrup-10734"
@@ -3831,7 +3832,7 @@
     {
      "ar": "مارفيت",
      "en": "Marvit",
-     "strength": "0.000 comb",
+     "strength": "",
      "form": "شراب فموي",
      "maker": "ماركيرل للصناعات الدوائية",
      "url": "https://pharonline.com/dawa/marvit-8487"
@@ -3867,7 +3868,7 @@
     {
      "ar": "سي أيه بي دي/دي بي سي أيه 17",
      "en": "CAPD/DPCA 17",
-     "strength": "0.000 UnDefined",
+     "strength": "",
      "form": "محلول للغسيل البريتوني",
      "maker": "المجموعة المصرية للاستيراد والتصدير",
      "url": "https://pharonline.com/dawa/capd-dpca-17-88"
@@ -3875,7 +3876,7 @@
     {
      "ar": "سمافكابيفين",
      "en": "SmofKabiven",
-     "strength": "0.000 comb",
+     "strength": "",
      "form": "مستحلب لـ تسريب",
      "maker": "فريزينيوس كابي",
      "url": "https://pharonline.com/dawa/smofkabiven-1844"
@@ -3883,7 +3884,7 @@
     {
      "ar": "سي ايه بي دي/دي بي سي ايه 18",
      "en": "CAPD/DPCA 18",
-     "strength": "0.000 UnDefined",
+     "strength": "",
      "form": "محلول للغسيل البريتوني",
      "maker": "المجموعة المصرية للاستيراد والتصدير",
      "url": "https://pharonline.com/dawa/capd-dpca-18-87"
@@ -3891,7 +3892,7 @@
     {
      "ar": "سي أي بي دي/دي بي سي أي 19",
      "en": "CAPD/DPCA 19",
-     "strength": "0.000 UnDefined",
+     "strength": "",
      "form": "محلول للغسيل البريتوني",
      "maker": "المجموعة المصرية للاستيراد والتصدير",
      "url": "https://pharonline.com/dawa/capd-dpca-19-86"
@@ -3899,7 +3900,7 @@
     {
      "ar": "رينجرز إنجيكشن يو إس بي 2021",
      "en": "Ringer's Injection USP 2021",
-     "strength": "0.000 comb",
+     "strength": "",
      "form": "محلول للتسريب الوريدي",
      "maker": "أتكو فارما إيجيبت للأدوية",
      "url": "https://pharonline.com/dawa/ringer-s-injection-usp-2021-3543"
@@ -3907,7 +3908,7 @@
     {
      "ar": "مولتيبيك 2 مليمول/لتر بوتاسيوم",
      "en": "Multibic 2 mmol/l potassium",
-     "strength": "0.000 comb",
+     "strength": "",
      "form": "محلول للغسيل الكلوي الدموي والترشيح الدموي",
      "maker": "المجموعة المصرية للاستيراد والتصدير",
      "url": "https://pharonline.com/dawa/multibic-2-mmol-l-potassium-3291"
@@ -3915,7 +3916,7 @@
     {
      "ar": "رينجرز سوليوشن-أفيروز فارما للصناعات الدوائية",
      "en": "Ringer's solution-Averroes pharma for pharmaceutical industries",
-     "strength": "0.000 comb",
+     "strength": "",
      "form": "محلول للتسريب الوريدي",
      "maker": "أفيروس فارما",
      "url": "https://pharonline.com/dawa/ringer-s-solution-averroes-pharma-for-pharmaceutical-industries-3423"
@@ -4059,7 +4060,7 @@
     {
      "ar": "تراماسيت",
      "en": "Tramacet",
-     "strength": "0.000 comb",
+     "strength": "",
      "form": "أقراص مغلفة بفيلم",
      "maker": "أدفوكير فارماسيوتيكالز",
      "url": "https://pharonline.com/dawa/tramacet-9157"
@@ -4135,7 +4136,7 @@
     {
      "ar": "فينيلجيزيك",
      "en": "Phenylgesic",
-     "strength": "0.000 comb",
+     "strength": "",
      "form": "معقم مركز محلول لـ ري العين في للاستخدام مرة واحدة فيالs",
      "maker": "شركة أوركيديا للصناعات الدوائية - مصر",
      "url": "https://pharonline.com/dawa/phenylgesic-1464"
@@ -4143,7 +4144,7 @@
     {
      "ar": "إفري نوجو",
      "en": "Ephrinojo",
-     "strength": "0.000 comb",
+     "strength": "",
      "form": "معقم مركز محلول لـ ري العين في للاستخدام مرة واحدة فيالs",
      "maker": "جلوبال أدفانسد فارماسيوتيكالز",
      "url": "https://pharonline.com/dawa/ephrinojo-950"
@@ -4347,7 +4348,7 @@
     {
      "ar": "داونوبرازول",
      "en": "DOWNOPRAZOL 20 mg/1100 mg",
-     "strength": "0.000 comb",
+     "strength": "",
      "form": "كبسولات جيلاتينية صلبة",
      "maker": "يوتوبيا فارما",
      "url": "https://pharonline.com/dawa/downoprazol-20-mg-1100-mg-7987"
@@ -4355,7 +4356,7 @@
     {
      "ar": "داونوبرازول 40 مجم/1100 مجم",
      "en": "DOWNOPRAZOL 40mg/1100mg",
-     "strength": "0.000 comb",
+     "strength": "",
      "form": "كبسولات جيلاتينية صلبة",
      "maker": "يوتوبيا فارما",
      "url": "https://pharonline.com/dawa/downoprazol-40mg-1100mg-8192"
@@ -4363,7 +4364,7 @@
     {
      "ar": "داونوبرازول 20 مجم",
      "en": "DOWNOPRAZOL 20mg",
-     "strength": "0.000 comb",
+     "strength": "",
      "form": "مسحوق لـ معلق فموي",
      "maker": "يوتوبيا فارما",
      "url": "https://pharonline.com/dawa/downoprazol-20mg-7986"
@@ -4615,7 +4616,7 @@
     {
      "ar": "سوليكوا 100/50",
      "en": "Soliqua 100/50",
-     "strength": "0.000 mg",
+     "strength": "",
      "form": "محلول لـ تحت الجلد حقن",
      "maker": "سانوفي",
      "url": "https://pharonline.com/dawa/soliqua-100-50-13073"
@@ -4671,7 +4672,11 @@
    ]
   },
   "insulin detemir": {
-   "names": []
+   "names": [],
+   "pointer": {
+    "ar": "الكتالوج بيسجّل الأنسولين على كارت الأنسولين البشري، والـdetemir مش مدخل فيه بشكل منفصل.",
+    "en": "The catalogue files insulin under the insulin human card, and detemir is not listed there as a separate entry."
+   }
   },
   "insulin degludec": {
    "names": [
@@ -4879,7 +4884,7 @@
     {
      "ar": "إيه سي سي 200 مجم",
      "en": "ACC®200mg",
-     "strength": "0.000 UnDefined",
+     "strength": "",
      "form": "قرص فوار",
      "maker": "ساندوز مصر فارما",
      "url": "https://pharonline.com/dawa/acc-r-200mg-441"
@@ -5191,18 +5196,124 @@
    ]
   },
   "amoxicillin clavulanate": {
-   "names": [],
-   "empty_note": {
-    "ar": "مفيش منتج فردي بالاسم ده في الكتالوج؛ المنتجات المصرية كلها أموكسيسيلين + حمض كلافولانيك مع بعض، وبتتباع بأسماء تجارية زي أوجمنتين. مش هنحط منتج مركّب على كارت دوا فردي.",
-    "en": "No single-agent product under this name on the catalogue; the Egyptian products are amoxicillin with clavulanic acid together, sold under brand names. A combination product is not put on a single-agent card."
-   }
+   "names": [
+    {
+     "ar": "أوجمنتين 457 مجم/5 مل",
+     "en": "Augmentin 457 mg/5 ml",
+     "strength": "",
+     "form": "مسحوق لـ معلق فموي",
+     "maker": "جلاكسو سميث كلاين",
+     "url": "https://pharonline.com/dawa/augmentin-457-mg-5-ml-9281",
+     "ing": "أموكسيسيلين 40 ; حمض الكلافولانيك 57",
+     "via_ar": null
+    },
+    {
+     "ar": "أوجمنتين ES-600",
+     "en": "AUGMENTIN ES-600",
+     "strength": "600 مجم",
+     "form": "مسحوق لـ معلق فموي",
+     "maker": "جلاكسو سميث كلاين",
+     "url": "https://pharonline.com/dawa/augmentin-es-600-8544",
+     "ing": "أموكسيسيلين 652.78 ; حمض الكلافولانيك 50.41",
+     "via_ar": null
+    },
+    {
+     "ar": "أوجمنتين 1 جم",
+     "en": "Augmentin 1 gm",
+     "strength": "",
+     "form": "أقراص مغلفة بفيلم",
+     "maker": "جلاكسو سميث كلاين",
+     "url": "https://pharonline.com/dawa/augmentin-1-gm-10791",
+     "ing": "أموكسيسيلين 875 ; حمض الكلافولانيك 125",
+     "via_ar": null
+    },
+    {
+     "ar": "أوجمنتين ديو",
+     "en": "Augmentin Duo",
+     "strength": "",
+     "form": "مسحوق لـ معلق فموي",
+     "maker": "جلاكسو سميث كلاين",
+     "url": "https://pharonline.com/dawa/augmentin-duo-6451",
+     "ing": "أموكسيسيلين 2000 ; حمض الكلافولانيك 28.5",
+     "via_ar": null
+    },
+    {
+     "ar": "أوجمنتين 625",
+     "en": "AUGMENTIN 625",
+     "strength": "",
+     "form": "أقراص مغلفة بفيلم",
+     "maker": "جلاكسو سميث كلاين",
+     "url": "https://pharonline.com/dawa/augmentin-625-9101",
+     "ing": "أموكسيسيلين 500 ; حمض الكلافولانيك 125",
+     "via_ar": null
+    },
+    {
+     "ar": "أوجمنتين",
+     "en": "AUGMENTIN",
+     "strength": "",
+     "form": "مسحوق لـ معلق فموي",
+     "maker": "جلاكسو سميث كلاين",
+     "url": "https://pharonline.com/dawa/augmentin-11530",
+     "ing": "أموكسيسيلين 125 ; حمض الكلافولانيك 31.25",
+     "via_ar": null
+    },
+    {
+     "ar": "أوجمنتين 1 جم/125 مجم للبالغين",
+     "en": "AUGMENTIN 1g/125mg adults",
+     "strength": "1 جم / 125 مجم",
+     "form": "مسحوق لـ معلق فموي",
+     "maker": "جلاكسو سميث كلاين",
+     "url": "https://pharonline.com/dawa/augmentin-1g-125mg-adults-5300",
+     "ing": "أموكسيسيلين ترايهيدرات 10000 ; حمض الكلافولانيك 1250",
+     "via_ar": null
+    },
+    {
+     "ar": "أوجمنتين 312 مجم/5 مل معلق",
+     "en": "AUGMENTIN 312 mg/5ml suspension",
+     "strength": "312.5 مجم/5 مل",
+     "form": "مسحوق لـ معلق فموي",
+     "maker": "جلاكسو سميث كلاين",
+     "url": "https://pharonline.com/dawa/augmentin-312-mg-5ml-suspension-11436",
+     "ing": "أموكسيسيلين 250 ; حمض الكلافولانيك 62.5",
+     "via_ar": null
+    },
+    {
+     "ar": "أوجمنتين نقط للأطفال",
+     "en": "Augmentin Infant Drops",
+     "strength": "",
+     "form": "مسحوق لـ معلق فموي",
+     "maker": "جلاكسو سميث كلاين",
+     "url": "https://pharonline.com/dawa/augmentin-infant-drops-8745",
+     "ing": "أموكسيسيلين ترايهيدرات 57.4 ; حمض الكلافولانيك 12.5",
+     "via_ar": null
+    }
+   ],
+   "combo": true
   },
   "ampicillin sulbactam": {
-   "names": [],
-   "empty_note": {
-    "ar": "مفيش منتج فردي بالاسم ده في الكتالوج؛ المنتجات المصرية أمبيسيلين + سولباكتام مع بعض. الأمبيسيلين لوحده على كارت الأمبيسيلين.",
-    "en": "No single-agent product under this name on the catalogue; the Egyptian products are ampicillin with sulbactam. Plain ampicillin is on the ampicillin card."
-   }
+   "names": [
+    {
+     "ar": "أمبيسيلين/سالباكتام-إيفا فارما 1500 مجم",
+     "en": "Ampicillin/Sulbactam-Eva Pharma1500 mg",
+     "strength": "",
+     "form": "مسحوق لإعادة الحل لـ عضلي أو بطيء وريدي حقن أو وريدي تسريب",
+     "maker": "إيفا فارما",
+     "url": "https://pharonline.com/dawa/ampicillin-sulbactam-eva-pharma1500-mg-2451",
+     "ing": "أمبيسيلين 1 ; سالباكتام 0.5",
+     "via_ar": "أمبيسيلين"
+    },
+    {
+     "ar": "أمبيسيلين/سالباكتام-إيفا فارما 750 مجم",
+     "en": "Ampicillin/Sulbactam-Eva Pharma 750 mg",
+     "strength": "",
+     "form": "مسحوق لإعادة الحل لـ عضلي أو بطيء وريدي حقن أو وريدي تسريب",
+     "maker": "إيفا فارما",
+     "url": "https://pharonline.com/dawa/ampicillin-sulbactam-eva-pharma-750-mg-2452",
+     "ing": "أمبيسيلين 500 ; سالباكتام 250",
+     "via_ar": "أمبيسيلين"
+    }
+   ],
+   "combo": true
   },
   "argatroban": {
    "names": [
@@ -5713,7 +5824,7 @@
     {
      "ar": "روتانيرفوكين هيفي",
      "en": "Rotanervocaine Heavy",
-     "strength": "0.000 comb",
+     "strength": "",
      "form": "محلول لـ داخل القراب حقن",
      "maker": "روتابيوجين للاستثمارات الدوائية والكيماويات",
      "url": "https://pharonline.com/dawa/rotanervocaine-heavy-984"
@@ -5891,11 +6002,19 @@
    }
   },
   "ceftolozane": {
-   "names": [],
-   "empty_note": {
-    "ar": "الدوا ده أصلاً مركّب (سيفتولوزان + تازوباكتام) وبيتباع باسم زيرباكسا؛ مفيش منتج بالاسم ده في الكتالوج اللي اتفحص.",
-    "en": "This is itself a combination (ceftolozane with tazobactam), sold as Zerbaxa; no product under this name on the catalogue searched."
-   }
+   "names": [
+    {
+     "ar": "زيرباكسا",
+     "en": "zerbaxa",
+     "strength": "",
+     "form": "مسحوق لمركز لـ محلول للتسريب",
+     "maker": "MERCK SHARP and DOHME SCIENTIFIC OFFICE",
+     "url": "https://pharonline.com/dawa/zerbaxa-4724",
+     "ing": "سيفتولوزان 10 ; تازوباكتام 0.5",
+     "via_ar": null
+    }
+   ],
+   "combo": true
   },
   "cisatracurium": {
    "names": [
@@ -8181,7 +8300,7 @@
     {
      "ar": "ليكسيانا 60 مجم",
      "en": "Lixiana®60mg",
-     "strength": "0.000 UnDefined",
+     "strength": "",
      "form": "أقراص مغلفة بفيلم",
      "maker": "ميدسايتس للتجارة الدوائية",
      "url": "https://pharonline.com/dawa/lixiana-r-60mg-113"
@@ -8189,7 +8308,7 @@
     {
      "ar": "ليكسيانا 30 مجم",
      "en": "Lixiana®30mg",
-     "strength": "0.000 UnDefined",
+     "strength": "",
      "form": "أقراص مغلفة بفيلم",
      "maker": "ميدسايتس للتجارة الدوائية",
      "url": "https://pharonline.com/dawa/lixiana-r-30mg-114"
@@ -8197,7 +8316,7 @@
     {
      "ar": "ليكسيانا 15 مجم",
      "en": "Lixiana®15mg",
-     "strength": "0.000 UnDefined",
+     "strength": "",
      "form": "أقراص مغلفة بفيلم",
      "maker": "ميدسايتس للتجارة الدوائية",
      "url": "https://pharonline.com/dawa/lixiana-r-15mg-115"
@@ -9451,7 +9570,7 @@
     {
      "ar": "إيكويثيرا 100 مكجم",
      "en": "Equithera 100 mcg",
-     "strength": "0.000 UnDefined",
+     "strength": "",
      "form": "أقراص",
      "maker": "ماركيرل للصناعات الدوائية",
      "url": "https://pharonline.com/dawa/equithera-100-mcg-238"
@@ -9475,7 +9594,7 @@
     {
      "ar": "إيكويثيرا 50 مكجم",
      "en": "Equithera 50 mcg",
-     "strength": "0.000 UnDefined",
+     "strength": "",
      "form": "أقراص",
      "maker": "ماركيرل للصناعات الدوائية",
      "url": "https://pharonline.com/dawa/equithera-50-mcg-240"
@@ -9691,7 +9810,7 @@
     {
      "ar": "مانيتول إنفيوجن 10% بي بي 2022",
      "en": "Mannitol infusion 10%  BP 2022",
-     "strength": "0.000 % W/V",
+     "strength": "",
      "form": "محلول للتسريب الوريدي",
      "maker": "المتحدون للصناعات الدوائية والأجهزة الطبية ومستحضرات التجميل - يو فارما",
      "url": "https://pharonline.com/dawa/mannitol-infusion-10-bp-2022-11765"
@@ -9755,7 +9874,7 @@
     {
      "ar": "مانيتول إنفيوجن 20% بي بي 2022",
      "en": "Mannitol infusion 20%  BP 2022",
-     "strength": "0.000 % W/V",
+     "strength": "",
      "form": "محلول للتسريب الوريدي",
      "maker": "المتحدون للصناعات الدوائية والأجهزة الطبية ومستحضرات التجميل - يو فارما",
      "url": "https://pharonline.com/dawa/mannitol-infusion-20-bp-2022-11760"
@@ -11732,7 +11851,29 @@
    "names": []
   },
   "sulfamethoxazole trimethoprim": {
-   "names": []
+   "names": [
+    {
+     "ar": "سبترين",
+     "en": "SEPTRIN paediatric suspension",
+     "strength": "",
+     "form": "معلق فموي",
+     "maker": "فارماسين",
+     "url": "https://pharonline.com/dawa/septrin-paediatric-suspension-10412",
+     "ing": "سلفاميثوكسازول 200 ; تريميثوبريم 40",
+     "via_ar": null
+    },
+    {
+     "ar": "سيبترين د.س",
+     "en": "SEPTRIN D.S",
+     "strength": "",
+     "form": "أقراص",
+     "maker": "فارماسين",
+     "url": "https://pharonline.com/dawa/septrin-d-s-10318",
+     "ing": "سلفاميثوكسازول 800 ; تريميثوبريم 160",
+     "via_ar": null
+    }
+   ],
+   "combo": true
   },
   "tacrolimus": {
    "names": [
@@ -12226,7 +12367,7 @@
     {
      "ar": "بيريوليميل N4E",
      "en": "Periolimel N4E",
-     "strength": "0.000 comb",
+     "strength": "",
      "form": "مستحلب لـ تسريب",
      "maker": "باكستر",
      "url": "https://pharonline.com/dawa/periolimel-n4e-12163"
@@ -12234,7 +12375,7 @@
     {
      "ar": "أوليميل N7E",
      "en": "Olimel N7E",
-     "strength": "0.000 comb",
+     "strength": "",
      "form": "مستحلب لـ حقن",
      "maker": "باكستر",
      "url": "https://pharonline.com/dawa/olimel-n7e-12166"
@@ -12242,10 +12383,18 @@
    ]
   },
   "amino acids dextrose": {
-   "names": []
+   "names": [],
+   "pointer": {
+    "ar": "منتج تغذية — محلول أو باك مش مستحضر دوا بمادة واحدة، فالكتالوج الدوائي مش بيحمله كمنتج منفصل.",
+    "en": "A nutrition product - a feed or a pack rather than a single-drug presentation, so the drug catalogue does not carry it as a separate product."
+   }
   },
   "aminoleban": {
-   "names": []
+   "names": [],
+   "pointer": {
+    "ar": "منتج تغذية — محلول أو باك مش مستحضر دوا بمادة واحدة، فالكتالوج الدوائي مش بيحمله كمنتج منفصل.",
+    "en": "A nutrition product - a feed or a pack rather than a single-drug presentation, so the drug catalogue does not carry it as a separate product."
+   }
   },
   "ammonium chloride": {
    "names": []
@@ -12466,7 +12615,7 @@
     {
      "ar": "بونسيفوتال",
      "en": "Bonsefutal",
-     "strength": "0.000 mg",
+     "strength": "",
      "form": "أقراص",
      "maker": "شركة المستقبل للصناعات الدوائية - مصر",
      "url": "https://pharonline.com/dawa/bonsefutal-2544"
@@ -12901,7 +13050,7 @@
     {
      "ar": "سيليبركس 400 مجم",
      "en": "Celebrex* 400 mg",
-     "strength": "0.000 UnDefined",
+     "strength": "",
      "form": "كبسولات جيلاتينية صلبة",
      "maker": "فياتريس مصر",
      "url": "https://pharonline.com/dawa/celebrex-400-mg-140"
@@ -12981,7 +13130,7 @@
     {
      "ar": "سيتريزين - أكتوبر فارما",
      "en": "Cetirizine – October pharma",
-     "strength": "0.000 mg",
+     "strength": "",
      "form": "أقراص مغلفة بفيلم",
      "maker": "أكتوبر فارما",
      "url": "https://pharonline.com/dawa/cetirizine-october-pharma-2456"
@@ -13859,7 +14008,7 @@
     {
      "ar": "دوكسوروبيسين 2 مجم/مل",
      "en": "Doxorubicin 2mg/ml",
-     "strength": "0.000 UnDefined",
+     "strength": "",
      "form": "مركز لـ محلول للتسريب",
      "maker": "ميديكال لايت",
      "url": "https://pharonline.com/dawa/doxorubicin-2mg-ml-1058"
@@ -14623,7 +14772,7 @@
     {
      "ar": "ريزموليكيتا",
      "en": "Ryzmolecta",
-     "strength": "0.000 mg",
+     "strength": "",
      "form": "محلول للحقن / تسريب",
      "maker": "جلوبال أدفانسد فارماسيوتيكالز",
      "url": "https://pharonline.com/dawa/ryzmolecta-2950"
@@ -14842,7 +14991,11 @@
    ]
   },
   "fresubin 2 kcal hp": {
-   "names": []
+   "names": [],
+   "pointer": {
+    "ar": "منتج تغذية — محلول أو باك مش مستحضر دوا بمادة واحدة، فالكتالوج الدوائي مش بيحمله كمنتج منفصل.",
+    "en": "A nutrition product - a feed or a pack rather than a single-drug presentation, so the drug catalogue does not carry it as a separate product."
+   }
   },
   "glimepiride": {
    "names": [
@@ -14973,7 +15126,7 @@
     {
      "ar": "جرانيسيترون كابي 3 مجم/3 مل",
      "en": "Granisetron Kabi 3mg/3ml",
-     "strength": "0.000 mg",
+     "strength": "",
      "form": "محلول للحقن الوريدي / مركز لـ محلول للتسريب الوريدي",
      "maker": "فريزينيوس كابي",
      "url": "https://pharonline.com/dawa/granisetron-kabi-3mg-3ml-1539"
@@ -15148,7 +15301,7 @@
     {
      "ar": "كيوراميل",
      "en": "Cureaml",
-     "strength": "0.000 UnDefined",
+     "strength": "",
      "form": "كبسولات جيلاتينية صلبة",
      "maker": "شركة حكمة للاستيراد",
      "url": "https://pharonline.com/dawa/cureaml-116"
@@ -16314,7 +16467,11 @@
    "names": []
   },
   "lipid emulsion": {
-   "names": []
+   "names": [],
+   "pointer": {
+    "ar": "منتج تغذية — محلول أو باك مش مستحضر دوا بمادة واحدة، فالكتالوج الدوائي مش بيحمله كمنتج منفصل.",
+    "en": "A nutrition product - a feed or a pack rather than a single-drug presentation, so the drug catalogue does not carry it as a separate product."
+   }
   },
   "liraglutide": {
    "names": [
@@ -16962,7 +17119,11 @@
    ]
   },
   "multiple vitamins injection": {
-   "names": []
+   "names": [],
+   "pointer": {
+    "ar": "منتج تغذية — محلول أو باك مش مستحضر دوا بمادة واحدة، فالكتالوج الدوائي مش بيحمله كمنتج منفصل.",
+    "en": "A nutrition product - a feed or a pack rather than a single-drug presentation, so the drug catalogue does not carry it as a separate product."
+   }
   },
   "nalbuphine": {
    "names": [
@@ -17153,7 +17314,11 @@
    ]
   },
   "nephromed advance": {
-   "names": []
+   "names": [],
+   "pointer": {
+    "ar": "منتج تغذية — محلول أو باك مش مستحضر دوا بمادة واحدة، فالكتالوج الدوائي مش بيحمله كمنتج منفصل.",
+    "en": "A nutrition product - a feed or a pack rather than a single-drug presentation, so the drug catalogue does not carry it as a separate product."
+   }
   },
   "nitazoxanide": {
    "names": [
@@ -17303,7 +17468,11 @@
    ]
   },
   "olive oil soybean oil emulsion": {
-   "names": []
+   "names": [],
+   "pointer": {
+    "ar": "منتج تغذية — محلول أو باك مش مستحضر دوا بمادة واحدة، فالكتالوج الدوائي مش بيحمله كمنتج منفصل.",
+    "en": "A nutrition product - a feed or a pack rather than a single-drug presentation, so the drug catalogue does not carry it as a separate product."
+   }
   },
   "olopatadine": {
    "names": [
@@ -17318,7 +17487,7 @@
     {
      "ar": "كونجيكلير 0.7%",
      "en": "Conjyclear 0.7%",
-     "strength": "0.000 mg/ml",
+     "strength": "",
      "form": "محلول عيني جرعة واحدة unit",
      "maker": "شركة أوركيديا للصناعات الدوائية - مصر",
      "url": "https://pharonline.com/dawa/conjyclear-0-7-3176"
@@ -19275,10 +19444,18 @@
    ]
   },
   "smofkabiven": {
-   "names": []
+   "names": [],
+   "pointer": {
+    "ar": "منتج تغذية — محلول أو باك مش مستحضر دوا بمادة واحدة، فالكتالوج الدوائي مش بيحمله كمنتج منفصل.",
+    "en": "A nutrition product - a feed or a pack rather than a single-drug presentation, so the drug catalogue does not carry it as a separate product."
+   }
   },
   "smoflipid": {
-   "names": []
+   "names": [],
+   "pointer": {
+    "ar": "منتج تغذية — محلول أو باك مش مستحضر دوا بمادة واحدة، فالكتالوج الدوائي مش بيحمله كمنتج منفصل.",
+    "en": "A nutrition product - a feed or a pack rather than a single-drug presentation, so the drug catalogue does not carry it as a separate product."
+   }
   },
   "sodium bicarbonate": {
    "names": [
@@ -19409,7 +19586,11 @@
    ]
   },
   "sodium chloride 3%": {
-   "names": []
+   "names": [],
+   "pointer": {
+    "ar": "الكتالوج بيسجّل محاليل كلوريد الصوديوم على كارت كلوريد الصوديوم نفسه، والتركيز ده مش مدخل منفصل.",
+    "en": "The catalogue lists sodium chloride solutions on the sodium chloride card itself; this strength is not a separate entry."
+   }
   },
   "sodium nitrite": {
    "names": []
@@ -20660,7 +20841,11 @@
    ]
   },
   "trace elements injection": {
-   "names": []
+   "names": [],
+   "pointer": {
+    "ar": "منتج تغذية — محلول أو باك مش مستحضر دوا بمادة واحدة، فالكتالوج الدوائي مش بيحمله كمنتج منفصل.",
+    "en": "A nutrition product - a feed or a pack rather than a single-drug presentation, so the drug catalogue does not carry it as a separate product."
+   }
   },
   "tranexamic acid": {
    "names": [
