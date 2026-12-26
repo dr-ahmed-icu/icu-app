@@ -9591,7 +9591,29 @@
    ]
   },
   "lorazepam": {
-   "names": []
+   "names": [
+    {
+     "ar": "نيرفوزيبات",
+     "en": "Nervozepate",
+     "strength": "15 مجم",
+     "form": "كبسولات جيلاتينية صلبة",
+     "maker": "شركة الإيمان فارما",
+     "url": "https://pharonline.com/dawa/nervozepate-675",
+     "via_ar": "لورازيبام"
+    },
+    {
+     "ar": "كلورامانديز",
+     "en": "Cloramandyz",
+     "strength": "15 مجم",
+     "form": "كبسولات جيلاتينية صلبة",
+     "maker": "إس إس للأدوية والكيماويات",
+     "url": "https://pharonline.com/dawa/cloramandyz-347",
+     "via_ar": "لورازيبام"
+    }
+   ],
+   "arabic_pass": [
+    "لورازيبام"
+   ]
   },
   "losartan": {
    "names": [
