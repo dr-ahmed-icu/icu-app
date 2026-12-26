@@ -5,6 +5,11 @@
    "name": "Pharonline (صيدلية أون لاين) — product catalogue",
    "search": "https://pharonline.com/search?q=",
    "retrieved": "2026-12-26"
+  },
+  "vademecum-eg": {
+   "name": "Vademecum — fichas de medicamentos de Egipto (Egypt section)",
+   "url": "https://www.vademecum.es/egipto/",
+   "retrieved": "2026-12-26"
   }
  },
  "drugs": {
@@ -646,7 +651,26 @@
    ]
   },
   "remifentanil": {
-   "names": []
+   "names": [
+    {
+     "ar": "",
+     "en": "ULTIVA 1 mg powder for solution for injection",
+     "strength": "1 mg",
+     "form": "Polvo para solución inyectable — powder for solution for injection, intravenous",
+     "maker": "Glaxo SmithKline UK",
+     "url": "https://www.vademecum.es/egipto/medicamento/24004525/ultiva-powder-for-solution-for-injection-1-mg",
+     "source": "vademecum-eg"
+    },
+    {
+     "ar": "",
+     "en": "ULTIVA 2 mg powder for solution for injection",
+     "strength": "2 mg",
+     "form": "Polvo para solución inyectable — powder for solution for injection, intravenous",
+     "maker": "Glaxo SmithKline UK",
+     "url": "https://www.vademecum.es/egipto/medicamento/24004526/ultiva-powder-for-solution-for-injection-2-mg",
+     "source": "vademecum-eg"
+    }
+   ]
   },
   "sufentanil": {
    "names": []
