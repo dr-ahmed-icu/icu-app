@@ -1,1 +1,9 @@
-{"v":1,"note":"Drugs whose label is not linked to a source document. The page must say so rather than look complete.","drugs":["aminoleban","smofkabiven","levosimendan","pancuronium"],"leads":{"aminoleban":["https://www.otsuka.co.id/storage/app/media/PI%20Pdf/210831%20PI%20Aminoleban.pdf","https://www.pmda.go.jp/PmdaSearch/rdDetail/iyaku/3253404A3055_1?user=1"],"smofkabiven":["https://assets.hpra.ie/products/Human/18447/Licence_PA2059-058-002_25082026152446.pdf","https://www.medsafe.govt.nz/profs/datasheet/s/smofkabiveninf.pdf"]}}
+{
+ "v": 1,
+ "note": "Drugs whose label is not linked to a source document. The page must say so rather than look complete.",
+ "drugs": [
+  "levosimendan",
+  "pancuronium"
+ ],
+ "leads": {}
+}
