@@ -4,6 +4,12 @@ Kept by the standing update task. A cycle fixes defects first, then adds one thi
 
 ## Shipped
 
+- **Build f4d3c046edc0** (2026-12-26) — the anticoagulant family complete on the drug page. Two curated cards per drug, placed by the settled order: «الجرعات المصرية» after the dose card and «التحاليل المطلوبة» after the renal adjustment. Content from `curation/anticoag.json`, embedded in the bundle and rendered by `ACDose`/`ACLab`; both languages, titles and labels follow the page language.
+
+  Sources per drug, named on the page with the reason: enoxaparin, the two heparins and fondaparinux from the EDF blood disorders volume 2025 with page numbers, and each of those pages says no public Egyptian e-label was found; apixaban from the Eliquis e-label sections; edoxaban (Lixiana) and bivalirudin (Angiox) from the EU product information because they are EMA-authorised; argatroban from the US prescribing information because no EMA authorisation or Egyptian source was found. Dalteparin shows its source gap only — the EDA registration search returned nothing for dalteparin, Fragmin, and for the controls Clexane and enoxaparin alike, so the gap is the source, not the drug.
+
+  Two traps recorded: this bundle's jsx shim reads `props.children`, so elements built with a positional children argument render empty; and the Latin-token isolator must treat a string with no Arabic as one unit, or brackets and commas inside a strength get reordered.
+
 - **Build 4d9c316f5adb** (2026-12-26) — a blank drug page, found and fixed. Every drug whose label carried truncation data rendered a white page, warfarin among them: the render threw `return__I18N is not defined` because a previous edit had glued a return statement to an identifier — one missing space, and React unmounted the whole page. Verified on the live site after the fix on warfarin, enoxaparin and amiodarone. A scan of the bundle for other glued returns found none.
 
   **Held, not live:** the curated anticoagulant cards (`curation/anticoag.json`, render in `_patch/wire_anticoag.py`). They render with titles and the right place in the settled order, but the row bodies come out empty — the `.ac-row` elements reach the page with no text inside them. Pulled from the page array rather than shipping empty boxes. Next: find why the row children do not reach the DOM.
