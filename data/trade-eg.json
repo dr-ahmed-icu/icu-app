@@ -184,10 +184,18 @@
    }
   },
   "vasopressin": {
-   "names": []
+   "names": [],
+   "empty_note": {
+    "ar": "مفيش منتج مصري في الكتالوجات، ومفيش مونوجراف للدوا في فصول سجل الدواء المصري؛ وبحث سجل الهيئة نفسه مش بيرد (رجّع «No Data Found» حتى لدوا مسجل زي إينوكسابارين). فمفيش عندنا دليل إن الدوا مسجل في مصر، ومش هنقول إنه مش موجود.",
+    "en": "No Egyptian product on the catalogues, and no monograph for this drug in the EDA registry chapters; the authority's own register search does not answer (it returned No Data Found even for a registered control drug, enoxaparin). So there is no evidence here that it is registered in Egypt, and we will not claim it is unavailable."
+   }
   },
   "isoprenaline": {
-   "names": []
+   "names": [],
+   "empty_note": {
+    "ar": "مفيش منتج مصري في الكتالوجات، ومفيش مونوجراف للدوا في فصول سجل الدواء المصري؛ وبحث سجل الهيئة نفسه مش بيرد (رجّع «No Data Found» حتى لدوا مسجل زي إينوكسابارين). فمفيش عندنا دليل إن الدوا مسجل في مصر، ومش هنقول إنه مش موجود.",
+    "en": "No Egyptian product on the catalogues, and no monograph for this drug in the EDA registry chapters; the authority's own register search does not answer (it returned No Data Found even for a registered control drug, enoxaparin). So there is no evidence here that it is registered in Egypt, and we will not claim it is unavailable."
+   }
   },
   "ephedrine": {
    "names": [
@@ -613,7 +621,11 @@
    "names": []
   },
   "sufentanil": {
-   "names": []
+   "names": [],
+   "empty_note": {
+    "ar": "مفيش منتج مصري في الكتالوجات، ومفيش مونوجراف للدوا في فصول سجل الدواء المصري؛ وبحث سجل الهيئة نفسه مش بيرد (رجّع «No Data Found» حتى لدوا مسجل زي إينوكسابارين). فمفيش عندنا دليل إن الدوا مسجل في مصر، ومش هنقول إنه مش موجود.",
+    "en": "No Egyptian product on the catalogues, and no monograph for this drug in the EDA registry chapters; the authority's own register search does not answer (it returned No Data Found even for a registered control drug, enoxaparin). So there is no evidence here that it is registered in Egypt, and we will not claim it is unavailable."
+   }
   },
   "pethidine": {
    "names": [
@@ -3092,7 +3104,11 @@
    ]
   },
   "foscarnet": {
-   "names": []
+   "names": [],
+   "empty_note": {
+    "ar": "مفيش منتج مصري في الكتالوجات، ومفيش مونوجراف للدوا في فصول سجل الدواء المصري؛ وبحث سجل الهيئة نفسه مش بيرد (رجّع «No Data Found» حتى لدوا مسجل زي إينوكسابارين). فمفيش عندنا دليل إن الدوا مسجل في مصر، ومش هنقول إنه مش موجود.",
+    "en": "No Egyptian product on the catalogues, and no monograph for this drug in the EDA registry chapters; the authority's own register search does not answer (it returned No Data Found even for a registered control drug, enoxaparin). So there is no evidence here that it is registered in Egypt, and we will not claim it is unavailable."
+   }
   },
   "miconazole": {
    "names": [
