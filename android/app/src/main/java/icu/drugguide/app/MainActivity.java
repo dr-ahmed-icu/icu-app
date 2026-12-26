@@ -73,6 +73,36 @@ public class MainActivity extends Activity {
         web.setWebViewClient(new WebViewClientCompat() {
             @Override
             public WebResourceResponse shouldInterceptRequest(WebView view, WebResourceRequest request) {
+                String url = request.getUrl().toString();
+                // This is already an installed app, so the site's two "install it" prompts have
+                // nothing to do here and would only offer a button that does nothing: the home
+                // banner (shown when the browser offers an install prompt) and the drawer row
+                // (which the site hides itself once data-installed is set). Both are turned off
+                // before the app boots. Anything unexpected falls back to the plain asset.
+                if (url.endsWith("/assets/www/index.html") || url.endsWith("/assets/www/")) {
+                    try {
+                        java.io.InputStream in = getAssets().open("www/index.html");
+                        java.io.ByteArrayOutputStream bo = new java.io.ByteArrayOutputStream();
+                        byte[] buf = new byte[8192];
+                        int n;
+                        while ((n = in.read(buf)) > 0) bo.write(buf, 0, n);
+                        in.close();
+                        String html = bo.toString("UTF-8");
+                        int head = html.indexOf("<head>");
+                        if (head >= 0) {
+                            String inject = "<style>.installbar{display:none!important}</style>"
+                                    + "<script>try{document.documentElement.setAttribute"
+                                    + "('data-installed','1');}catch(e){}</script>";
+                            html = html.substring(0, head + 6) + inject + html.substring(head + 6);
+                            WebResourceResponse r = new WebResourceResponse("text/html", "utf-8",
+                                    new java.io.ByteArrayInputStream(html.getBytes("UTF-8")));
+                            r.setStatusCodeAndReasonPhrase(200, "OK");
+                            return r;
+                        }
+                    } catch (Exception ignored) {
+                        // fall through to the asset itself
+                    }
+                }
                 return loader.shouldInterceptRequest(request.getUrl());
             }
 
