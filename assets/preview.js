@@ -13,18 +13,41 @@
       }
     }
   }
+  /* A full stop only ends the sentence when it is really a full stop: not the dot
+     inside "e.g." or "i.e.", not a dot inside brackets, not "Dr." or "approx.".
+     Cutting on any dot left the boxed warning ending mid-abbreviation, "(e.". */
+  function sentenceEnd(t,min,max){
+    var depth=0,i,ch,next,prev;
+    for(i=0;i<t.length&&i<max;i++){
+      ch=t.charAt(i);
+      if(ch==="(")depth++;
+      else if(ch===")"){ if(depth>0) depth--; }
+      else if(ch==="."&&depth===0){
+        next=t.charAt(i+1);
+        if(next!==""&&next!==" ")continue;
+        /* the next sentence has to start like one: a capital, a digit or a bullet */
+        var after=t.slice(i+1).replace(/^\s+/,"").charAt(0);
+        if(after!==""&&!/[A-Z0-9\u2022\u00b7(\u0600-\u06ff]/.test(after))continue;
+        prev=(t.slice(0,i).match(/([A-Za-z][A-Za-z.]*)$/)||[""])[0].toLowerCase();
+        /* one letter before the dot is an initial or an abbreviation: "C. difficile", "e.g." */
+        if(prev.length<2)continue;
+        if(/^(e\.g|i\.e|etc|vs|approx|no|dr|mr|mrs|max|min|hr|hrs|sec|s|st|ca|cf|fig|ref)$/.test(prev))continue;
+        if(i+1>=min)return t.slice(0,i+1);
+      }
+    }
+    return null;
+  }
   function head(s){
     /* drop bracketed cross-references first: cutting inside "[see Warnings and
        Precautions ( 5." leaves a half-finished reference on the page */
     var t=String(s||"").replace(/\[[^\]]*\]/g," ").replace(/\s+/g," ").replace(/\s+([.,;:])/g,"$1").trim();
-    var m=t.match(/^(WARNING[S]?:?[^.]{0,150}\.)/);
-    if(m) return m[1];
-    m=t.match(/^[^.]{20,150}\./);
-    if(m) return m[0];
+    var pre=t.match(/^(WARNING[S]?:?\s*)/), lead=pre?pre[0]:"", body=pre?t.slice(pre[0].length):t;
+    var cut=sentenceEnd(body,20,150);
+    if(cut) return lead+cut;
     if(t.length<=150) return t;
-    var cut=t.slice(0,150);
-    cut=cut.slice(0,cut.lastIndexOf(" "));
-    return cut+"…";
+    var c=t.slice(0,150);
+    c=c.slice(0,c.lastIndexOf(" "));
+    return c+"…";
   }
   var applied=null, warnCache={};
   function tidyRoutes(){
