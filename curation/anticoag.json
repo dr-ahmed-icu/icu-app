@@ -17,6 +17,21 @@
    "name": "ELIQUIS (apixaban) 2.5 mg film-coated tablets — Summary of Product Characteristics, EDA e-labelling",
    "authority": "EDA (Egyptian Drug Authority) e-labelling; reference market EU; Egypt listed as using this LPD",
    "url": "https://www.edaegypt.gov.eg/ar/إصدارات-وتقارير-الهيئة-في-أرقام/نشرات-إلكترونية-elabelling/2-eliquis-2-5-mg-film-coated-tablets/"
+  },
+  "lixiana-epar": {
+   "name": "Lixiana (edoxaban) — EU Summary of Product Characteristics (EPAR product information)",
+   "authority": "European Medicines Agency",
+   "url": "https://www.ema.europa.eu/en/documents/product-information/lixiana-epar-product-information_en.pdf"
+  },
+  "angiox-epar": {
+   "name": "Angiox (bivalirudin) — EU Summary of Product Characteristics (EPAR product information)",
+   "authority": "European Medicines Agency",
+   "url": "https://www.ema.europa.eu/en/documents/product-information/angiox-epar-product-information_en.pdf"
+  },
+  "argatroban-fda": {
+   "name": "Argatroban Injection — US prescribing information",
+   "authority": "US FDA (label the app already carries)",
+   "version": "set id 0cdf3f67-5bf3-4d58-b330-03febdc652bf, effective 3 May 2026"
   }
  },
  "drugs": {
@@ -403,6 +418,139 @@
     "sections": "24-27",
     "note": "No public Egyptian e-label was found for this product; the EDF 2025 blood disorders volume is the highest official Egyptian source available."
    }
+  },
+  "edoxaban": {
+   "family": "anticoagulant",
+   "presentations": [],
+   "citation": {
+    "kind": "ema",
+    "source": "lixiana-epar",
+    "sections": "4.1, 4.2, 4.4, 4.9",
+    "note": "No Egyptian e-label or EDF monograph for edoxaban; the EU product information is used because edoxaban is EMA-authorised as Lixiana."
+   },
+   "indications": [
+    {
+     "name": "Stroke prevention in non-valvular atrial fibrillation",
+     "dose": "60 mg once daily, long term"
+    },
+    {
+     "name": "Treatment of DVT and PE, and prevention of recurrence",
+     "dose": "60 mg once daily, after at least 5 days of a parenteral anticoagulant; not simultaneously with it"
+    },
+    {
+     "name": "Reduced dose, any indication",
+     "dose": "30 mg once daily if any of: CrCl 15–50 mL/min; body weight 60 kg or less; concomitant ciclosporin, dronedarone, erythromycin or ketoconazole"
+    }
+   ],
+   "lab": {
+    "before": [
+     "Kidney function (CrCl)",
+     "Body weight",
+     "Concomitant P-gp inhibitors"
+    ],
+    "during": [
+     "Haemoglobin/haematocrit where occult bleeding is a concern",
+     "Signs and symptoms of bleeding"
+    ],
+    "target": "No routine monitoring is required",
+    "note": "The anticoagulant effect cannot be reliably monitored with standard laboratory testing; if a level is wanted it is estimated with a calibrated quantitative anti-factor Xa assay (SPC 4.4)"
+   },
+   "reversal": "No specific anticoagulant reversal agent for edoxaban is available (SPC 4.4 and 4.9); haemodialysis does not significantly contribute to its clearance",
+   "gaps": [
+    "No Egyptian presentation source found; strengths are therefore not shown"
+   ]
+  },
+  "bivalirudin": {
+   "family": "anticoagulant",
+   "presentations": [
+    {
+     "strength": "250 mg powder for concentrate",
+     "route": "IV (after reconstitution 50 mg/mL; after dilution 5 mg/mL)"
+    }
+   ],
+   "citation": {
+    "kind": "ema",
+    "source": "angiox-epar",
+    "sections": "4.1, 4.2, 4.4, 4.9",
+    "note": "No Egyptian e-label or EDF monograph for bivalirudin; the EU product information is used because bivalirudin is EMA-authorised as Angiox."
+   },
+   "indications": [
+    {
+     "name": "PCI, including primary PCI for STEMI",
+     "dose": "IV bolus 0.75 mg/kg immediately followed by 1.75 mg/kg/hour for at least the procedure; may continue up to 4 hours after PCI, then 0.25 mg/kg/hour for a further 4–12 hours"
+    },
+    {
+     "name": "Unstable angina / NSTEMI, medically managed",
+     "dose": "IV bolus 0.1 mg/kg then 0.25 mg/kg/hour, up to 72 hours; if the patient goes to PCI, an extra 0.5 mg/kg bolus before the procedure and the infusion raised to 1.75 mg/kg/hour"
+    },
+    {
+     "name": "CABG off pump",
+     "dose": "Continue the infusion until surgery; just before surgery a 0.5 mg/kg bolus and 1.75 mg/kg/hour for the duration"
+    },
+    {
+     "name": "CABG on pump",
+     "dose": "Stop the infusion 1 hour before surgery and use unfractionated heparin instead"
+    },
+    {
+     "name": "Renal impairment",
+     "dose": "Mild or moderate: the ACS dose is not adjusted. GFR 30–59 mL/min undergoing PCI: infusion reduced to 1.4 mg/kg/hour, bolus unchanged"
+    }
+   ],
+   "lab": {
+    "before": [
+     "Baseline coagulation status as clinically indicated"
+    ],
+    "during": [
+     "Activated clotting time (ACT): values 5 minutes after the bolus average 365 ± 100 seconds; if the 5-minute ACT is under 225 seconds, a second bolus of 0.3 mg/kg and re-check at 5 minutes",
+     "Once the ACT is above 225 seconds no further monitoring is required provided the 1.75 mg/kg/hour infusion is given correctly",
+     "Clinical signs of bleeding, particularly in renal impairment"
+    ],
+    "target": "ACT above 225 seconds at 5 minutes"
+   },
+   "reversal": "No antidote is stated in the product information; on overdose, stop the infusion and monitor closely for bleeding (SPC 4.9)",
+   "gaps": []
+  },
+  "argatroban": {
+   "family": "anticoagulant",
+   "presentations": [
+    {
+     "strength": "250 mg/2.5 mL (100 mg/mL) single-dose vial",
+     "route": "IV — must be diluted 100-fold to 1 mg/mL before infusion"
+    },
+    {
+     "strength": "50 mg/50 mL (1 mg/mL) ready-to-use vial",
+     "route": "IV — no dilution required"
+    }
+   ],
+   "citation": {
+    "kind": "fda",
+    "source": "argatroban-fda",
+    "sections": "2, 3, 5",
+    "note": "No Egyptian e-label, EDF monograph or EMA authorisation found for argatroban; the US prescribing information is used because that is the authority that authorises the product."
+   },
+   "indications": [
+    {
+     "name": "Heparin-induced thrombocytopenia",
+     "dose": "2 micrograms/kg/min as a continuous infusion, in patients without hepatic impairment"
+    },
+    {
+     "name": "PCI in patients with or at risk of HIT",
+     "dose": "Bolus 350 micrograms/kg over 3–5 minutes, then 25 micrograms/kg/min"
+    }
+   ],
+   "lab": {
+    "before": [
+     "Baseline aPTT",
+     "Liver function (hepatic impairment changes the starting dose and the titration)"
+    ],
+    "during": [
+     "aPTT 2 hours after starting and after any dose change",
+     "Steady state is reached in 1–3 hours"
+    ],
+    "target": "aPTT 1.5–3 times the baseline value, not exceeding 100 seconds",
+    "stop_rule": "Reduce or stop for bleeding; titrate carefully in hepatic impairment"
+   },
+   "gaps": []
   }
  }
 }
