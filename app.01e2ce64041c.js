@@ -2072,13 +2072,13 @@ function TradeCard(props){
     return (0,c.jsxs)("div",{className:"trd-row",children:[
       (0,c.jsx)("div",{className:"trd-n",children:(0,c.jsx)("bdi",{dir:"rtl",children:ar?(n.ar||n.en):(n.en||n.ar)})}),
       n.ing?(0,c.jsx)("div",{className:"trd-ing",dir:"rtl",children:(0,c.jsx)("bdi",{dir:"rtl",children:n.ing})}):null,(0,c.jsx)("div",{className:"trd-m",dir:"ltr",children:(0,c.jsx)("bdi",{dir:"ltr",children:bits})}),
-      n.url?(0,c.jsx)("a",{className:"trd-src",href:n.url,target:"_blank",rel:"noopener",children:T("صفحة المنتج في الكتالوج","Catalogue page")}):null]},k);
+      n.url?(0,c.jsx)("a",{className:"trd-src",href:n.url,target:"_blank",rel:"noopener",children:(String(n.url||"").indexOf("egyptdwa")>=0?"egyptdwa.com":"pharonline.com")}):null]},k);
   });
   return (0,c.jsxs)("section",{className:"card trd-card",children:[
     (0,c.jsxs)("div",{className:"card-title",children:[(0,c.jsx)(da,{name:"store",size:16}),
       (0,c.jsx)("span",{children:T("أسماء في السوق المصري","Egyptian trade names")})]}),
     rec.alias_of?(0,c.jsxs)("p",{className:"trd-alias",children:[T("الدوا ده في الكتالوج باسم ","In the catalogue this drug is listed as "),(0,c.jsx)("bdi",{dir:"ltr",children:rec.alias_of}),T(" — والمنتجات تحت بالاسم ده."," — the products below are under that name.")]}):null,
-    (0,c.jsx)("p",{className:"trd-tag",children:T("من كتالوجات صيدليات عامة (Pharonline، وVademecum قسم مصر) — دي بيانات عرض في كتالوج، مش تسجيل في هيئة الدواء. الاسم والتركيز والشكل والشركة بس، ومفيش أسعار.","From public pharmacy catalogues (Pharonline, and Vademecum's Egypt section) — a catalogue listing, not an EDA registration. Name, strength, form and maker only. No prices.")}),
+    (0,c.jsx)("p",{className:"trd-tag",children:T("من كتالوجات صيدليات عامة (Pharonline، وVademecum قسم مصر، وegyptdwa.com) — دي بيانات عرض في كتالوج، مش تسجيل في هيئة الدواء. الاسم والتركيز والشكل والشركة بس، ومفيش أسعار. الرابط جنب كل اسم بيقول الكتالوج اللي جاء منه.","From public pharmacy catalogues (Pharonline, Vademecum's Egypt section, and egyptdwa.com) — a catalogue listing, not an EDA registration. Name, strength, form and maker only. No prices. The link beside each name names the catalogue it came from.")}),
     rec.combo?(0,c.jsx)("p",{className:"trd-combo",children:T("منتج مركّب — كل صف تحت هو التركيبة نفسها، ومكتوب جنبه سطر المكونات زي ما الكتالوج بيسجّله.","Combination product - every row below is the combination itself, with the catalogue's own ingredient line beside it.")}):null,(0,c.jsx)("div",{className:"trd-list",children:rows}),
     (0,c.jsxs)("p",{className:"trd-foot",children:[T("الكتالوج اتقرأ في ","Catalogue read on "),"2026-12-26"]})]});
 }
