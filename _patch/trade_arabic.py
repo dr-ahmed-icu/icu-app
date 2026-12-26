@@ -39,6 +39,7 @@ empties = [k for k, v in doc['drugs'].items() if not v['names']]
 print("empty before:", len(empties))
 filled, unresolved = [], []
 for k in empties:
+    print(" ..", k, flush=True)
     hits = get(k)
     cand = []
     for x in hits:
@@ -57,7 +58,9 @@ for k in empties:
     if names:
         doc['drugs'][k] = {"names": names, "arabic_pass": cand[:2]}
         filled.append((k, len(names), cand[:2]))
-        print("  filled", k, len(names), "via", cand[:2])
+        print("  filled", k, len(names), "via", cand[:2], flush=True)
+        json.dump(doc, open('data/trade-eg.json','w',encoding='utf-8'), ensure_ascii=False, indent=1)
+        json.dump(doc, open('curation/trade-eg.json','w',encoding='utf-8'), ensure_ascii=False, indent=1)
     else:
         unresolved.append(k)
 json.dump(doc, open('data/trade-eg.json','w',encoding='utf-8'), ensure_ascii=False, indent=1)
