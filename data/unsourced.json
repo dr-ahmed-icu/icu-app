@@ -1,9 +1,1 @@
-{
- "v": 1,
- "note": "Drugs whose label is not linked to a source document. The page must say so rather than look complete.",
- "drugs": [
-  "levosimendan",
-  "pancuronium"
- ],
- "leads": {}
-}
+{"v":1,"note":"Drugs whose label is not linked to a source document. The page must say so rather than look complete. Empty on 26 Dec 2026: the last two, levosimendan and pancuronium, were checked section by section against their own SmPC PDFs.","drugs":[],"leads":{}}
