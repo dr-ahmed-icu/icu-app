@@ -5214,3 +5214,10 @@ button.cov-drug:active {
 .pr-list .pr-card-w{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;
   margin:3px 0 0;font-size:11px;color:#6b5b57;opacity:.85;line-height:1.5}
 .pr-list .pr-card-alt{margin-top:10px}
+/* antibiotics: same row pattern as the home list */
+.dr-results .abx-card{display:block;padding:11px 2px;border:0;border-bottom:1px solid var(--line);
+  border-radius:0;background:transparent;box-shadow:none}
+.abx-card .abx-title{display:block;width:100%;text-align:start;font-size:14.5px;font-weight:600;
+  padding:0;border:0;background:transparent;color:inherit}
+.abx-card .abx-sub{display:block;font-size:11px;color:#6b5b57;opacity:.85;margin-top:2px}
+.abx-card .dr-hint{font-size:10.5px;margin:3px 0 0;opacity:.8}
