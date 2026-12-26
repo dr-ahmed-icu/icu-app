@@ -17219,6 +17219,1910 @@
   },
   "nitric oxide": {
    "names": []
+  },
+  "octreotide": {
+   "names": [
+    {
+     "ar": "أوكتريوتيد - ساني فارما",
+     "en": "Octreotide – Sunny Pharmaceutical",
+     "strength": "100 ميكروجرام",
+     "form": "محلول لـ تحت الجلد حقن و وريدي تسريب",
+     "maker": "شركة ساني للأدوية - مصر",
+     "url": "https://pharonline.com/dawa/octreotide-sunny-pharmaceutical-1939"
+    },
+    {
+     "ar": "تريوجكت 0.1 مجم/1 مل",
+     "en": "Treoject 0.1mg/1ml",
+     "strength": "0.1 مجم/مل",
+     "form": "سرنجة معبأة مسبقاً",
+     "maker": "شركة أبو قير للتجارة الدولية",
+     "url": "https://pharonline.com/dawa/treoject-0-1mg-1ml-5853"
+    },
+    {
+     "ar": "بنداتريوتيد",
+     "en": "Bendatreotid",
+     "strength": "0.1 مجم/مل",
+     "form": "محلول لـ تحت الجلد حقن و وريدي تسريب",
+     "maker": "فارماكون للاستيراد",
+     "url": "https://pharonline.com/dawa/bendatreotid-8084"
+    },
+    {
+     "ar": "أوكتراجيت",
+     "en": "Octrajet",
+     "strength": "100 ميكروجرام",
+     "form": "محلول لـ تحت الجلد أو وريدي حقن / تسريب",
+     "maker": "أكديما انترناشيونال تريدينج",
+     "url": "https://pharonline.com/dawa/octrajet-995"
+    },
+    {
+     "ar": "ساندوستاتين لار",
+     "en": "Sandostatin LAR",
+     "strength": "30 مجم",
+     "form": "مسحوق و Solvent لـ معلق للحقن",
+     "maker": "نوفارتس فارما",
+     "url": "https://pharonline.com/dawa/sandostatin-lar-4901"
+    },
+    {
+     "ar": "أوكتريوستات",
+     "en": "Octreostat 50 mcg / ml",
+     "strength": "50 ميكروجرام",
+     "form": "محلول لـ تحت الجلد حقن و وريدي تسريب",
+     "maker": "ماركيرل للصناعات الدوائية",
+     "url": "https://pharonline.com/dawa/octreostat-50-mcg-ml-3693"
+    },
+    {
+     "ar": "أوكتريوستات",
+     "en": "Octreostat 100 mcg / ml",
+     "strength": "100 ميكروجرام",
+     "form": "محلول لـ تحت الجلد حقن و وريدي تسريب",
+     "maker": "ماركيرل للصناعات الدوائية",
+     "url": "https://pharonline.com/dawa/octreostat-100-mcg-ml-3692"
+    }
+   ]
+  },
+  "olive oil soybean oil emulsion": {
+   "names": []
+  },
+  "olopatadine": {
+   "names": [
+    {
+     "ar": "باتادولين",
+     "en": "Patadoline 0.2%",
+     "strength": "0.2",
+     "form": "محلول عيني",
+     "maker": "فارما ميكس",
+     "url": "https://pharonline.com/dawa/patadoline-0-2-507"
+    },
+    {
+     "ar": "كونجيكلير 0.7%",
+     "en": "Conjyclear 0.7%",
+     "strength": "0.000 mg/ml",
+     "form": "محلول عيني جرعة واحدة unit",
+     "maker": "شركة أوركيديا للصناعات الدوائية - مصر",
+     "url": "https://pharonline.com/dawa/conjyclear-0-7-3176"
+    },
+    {
+     "ar": "أولوهستين فورت",
+     "en": "Olohistine forte®",
+     "strength": "0.2",
+     "form": "محلول عيني جرعة واحدة unit",
+     "maker": "الشركة المصرية الدولية للصناعات الدوائية (إيبيكو)",
+     "url": "https://pharonline.com/dawa/olohistine-forte-r-1335"
+    },
+    {
+     "ar": "باتانيرجيك",
+     "en": "Patanergic",
+     "strength": "2 مجم/مل",
+     "form": "معقم محلول عيني",
+     "maker": "فارو فارما",
+     "url": "https://pharonline.com/dawa/patanergic-3048"
+    },
+    {
+     "ar": "أولوهستين فورت 0.2%",
+     "en": "Olohistine forte 0.2%®",
+     "strength": "0.2",
+     "form": "محلول عيني",
+     "maker": "الشركة المصرية الدولية للصناعات الدوائية (إيبيكو)",
+     "url": "https://pharonline.com/dawa/olohistine-forte-0-2-r-1925"
+    },
+    {
+     "ar": "أولوباتانول",
+     "en": "Olopatanol 0.7%",
+     "strength": "7 مجم/مل",
+     "form": "محلول عيني",
+     "maker": "ماركيرل للصناعات الدوائية",
+     "url": "https://pharonline.com/dawa/olopatanol-0-7-4056"
+    },
+    {
+     "ar": "كونجيكلير 1 ملجم/مل",
+     "en": "Conjyclear 1mg/ml",
+     "strength": "1 مجم/مل",
+     "form": "معقم محلول عيني",
+     "maker": "شركة أوركيديا للصناعات الدوائية - مصر",
+     "url": "https://pharonline.com/dawa/conjyclear-1mg-ml-8065"
+    },
+    {
+     "ar": "أولوهستين",
+     "en": "Olohistine®",
+     "strength": "1 مجم/مل",
+     "form": "معقم محلول عيني",
+     "maker": "الشركة المصرية الدولية للصناعات الدوائية (إيبيكو)",
+     "url": "https://pharonline.com/dawa/olohistine-r-7699"
+    }
+   ]
+  },
+  "oritavancin": {
+   "names": []
+  },
+  "orlistat": {
+   "names": [
+    {
+     "ar": "أورليستات",
+     "en": "Orlistat",
+     "strength": "120 مجم",
+     "form": "كبسولات جيلاتينية صلبة",
+     "maker": "أكتوبر فارما",
+     "url": "https://pharonline.com/dawa/orlistat-8847"
+    },
+    {
+     "ar": "أورليستات - آرت فارما للصناعات الدوائية",
+     "en": "Orlistat - Art Pharma For Pharmaceutical Industries",
+     "strength": "120 مجم",
+     "form": "كبسولات جيلاتينية صلبة",
+     "maker": "آرت فارما للصناعات الدوائية",
+     "url": "https://pharonline.com/dawa/orlistat-art-pharma-for-pharmaceutical-industries-6932"
+    },
+    {
+     "ar": "أورجانو أورليستات",
+     "en": "ORGANO-ORLISTAT",
+     "strength": "120 مجم",
+     "form": "كبسولات جيلاتينية صلبة تحتوي على حبيبات",
+     "maker": "أورجانو فارما للصناعات الدوائية والكيميائية",
+     "url": "https://pharonline.com/dawa/organo-orlistat-8235"
+    },
+    {
+     "ar": "أورلي 60 مجم",
+     "en": "Orly 60 mg",
+     "strength": "60 مجم",
+     "form": "كبسولات جيلاتينية صلبة تحتوي على حبيبات",
+     "maker": "إيفا فارما",
+     "url": "https://pharonline.com/dawa/orly-60-mg-4097"
+    },
+    {
+     "ar": "أورليسمارت",
+     "en": "Orlismart",
+     "strength": "120 مجم",
+     "form": "كبسولات جيلاتينية صلبة",
+     "maker": "فارو فارما",
+     "url": "https://pharonline.com/dawa/orlismart-8825"
+    },
+    {
+     "ar": "ليجوفات 120 مجم",
+     "en": "LIGOFAT 120 mg",
+     "strength": "120 مجم",
+     "form": "كبسولات جيلاتينية صلبة",
+     "maker": "كير إيرا للأدوية والكيماويات",
+     "url": "https://pharonline.com/dawa/ligofat-120-mg-7580"
+    },
+    {
+     "ar": "كويك-سليم",
+     "en": "Quick-Slim",
+     "strength": "120 مجم",
+     "form": "كبسولات جيلاتينية صلبة تحتوي على حبيبات",
+     "maker": "ماركيرل للصناعات الدوائية",
+     "url": "https://pharonline.com/dawa/quick-slim-8758"
+    },
+    {
+     "ar": "أورلي 120 مجم",
+     "en": "Orly 120mg",
+     "strength": "120 مجم",
+     "form": "كبسولات جيلاتينية صلبة",
+     "maker": "إيفا فارما",
+     "url": "https://pharonline.com/dawa/orly-120mg-9126"
+    },
+    {
+     "ar": "ريجيماكس",
+     "en": "REGIMAX",
+     "strength": "120 مجم",
+     "form": "كبسولات جيلاتينية صلبة تحتوي على حبيبات",
+     "maker": "بنتا فارما إيجيبت",
+     "url": "https://pharonline.com/dawa/regimax-7907"
+    },
+    {
+     "ar": "سليم سيف",
+     "en": "Slim Safe",
+     "strength": "120 مجم",
+     "form": "كبسولات جيلاتينية صلبة تحتوي على حبيبات",
+     "maker": "شركة آمون للأدوية",
+     "url": "https://pharonline.com/dawa/slim-safe-9843"
+    }
+   ]
+  },
+  "oxaliplatin": {
+   "names": [
+    {
+     "ar": "أوكزالبلاتين إبيوي 50 ملغ/10 مل",
+     "en": "Oxaliplatin Ebewe 50mg/10ml",
+     "strength": "50 مجم",
+     "form": "مركز لـ محلول للتسريب الوريدي",
+     "maker": "ساندوز مصر فارما",
+     "url": "https://pharonline.com/dawa/oxaliplatin-ebewe-50mg-10ml-4239"
+    },
+    {
+     "ar": "أوكزالبلاتين إبيوي 100 مجم/20 مل",
+     "en": "Oxaliplatin Ebewe 100 mg/20 ml",
+     "strength": "100 مجم",
+     "form": "مركز لـ محلول للتسريب الوريدي",
+     "maker": "ساندوز مصر فارما",
+     "url": "https://pharonline.com/dawa/oxaliplatin-ebewe-100-mg-20-ml-4238"
+    },
+    {
+     "ar": "أوكزالبلاتين",
+     "en": "oxaliplatin",
+     "strength": "50 مجم/10 مل",
+     "form": "محلول للتسريب الوريدي",
+     "maker": "يونايتد فارما",
+     "url": "https://pharonline.com/dawa/oxaliplatin-3988"
+    },
+    {
+     "ar": "أوكزالبلاتين فياتريس",
+     "en": "Oxaliplatine Viatris",
+     "strength": "100 مجم",
+     "form": "مسحوق لـ محلول للتسريب الوريدي",
+     "maker": "شركة ميان",
+     "url": "https://pharonline.com/dawa/oxaliplatine-viatris-6706"
+    },
+    {
+     "ar": "أوكزالبلاتين فياتريس",
+     "en": "Oxaliplatine Viatris",
+     "strength": "50 مجم",
+     "form": "مسحوق لـ محلول للتسريب الوريدي",
+     "maker": "شركة ميان",
+     "url": "https://pharonline.com/dawa/oxaliplatine-viatris-6705"
+    },
+    {
+     "ar": "أوكزالبلاتين هوسبيرا",
+     "en": "Oxaliplatin Hospira",
+     "strength": "5 مجم/مل",
+     "form": "مركز لـ محلول للتسريب الوريدي",
+     "maker": "فايزر بيوبارما مصر",
+     "url": "https://pharonline.com/dawa/oxaliplatin-hospira-6142"
+    },
+    {
+     "ar": "أوكزالبلاتين أكفيدا 200 مجم/40 مل",
+     "en": "Oxaliplatin Aqvida 200 mg /40 ml",
+     "strength": "200 مجم/40 مل",
+     "form": "مركز محلول للتسريب",
+     "maker": "لايف ميد فارما",
+     "url": "https://pharonline.com/dawa/oxaliplatin-aqvida-200-mg-40-ml-2245"
+    },
+    {
+     "ar": "أوكزالبلاتين ويكان 100 مجم/20 مل",
+     "en": "Oxaliplatin WECAN 100mg/20ml",
+     "strength": "100 مجم/20 مل",
+     "form": "مركز لـ محلول للتسريب الوريدي",
+     "maker": "وي كان فارما",
+     "url": "https://pharonline.com/dawa/oxaliplatin-wecan-100mg-20ml-11663"
+    },
+    {
+     "ar": "أوكزالبلاتين ويكان 50 ملجم/10 مل",
+     "en": "Oxaliplatin WECAN 50mg/10ml",
+     "strength": "50 مجم/10 مل",
+     "form": "مركز لـ محلول للتسريب الوريدي",
+     "maker": "وي كان فارما",
+     "url": "https://pharonline.com/dawa/oxaliplatin-wecan-50mg-10ml-11664"
+    },
+    {
+     "ar": "Oxaliplatin Aqvida 50 mg /10 ml",
+     "en": "Oxaliplatin Aqvida 50 mg /10 ml",
+     "strength": "50 مجم/10 مل",
+     "form": "مركز محلول للتسريب",
+     "maker": "لايف ميد فارما",
+     "url": "https://pharonline.com/dawa/oxaliplatin-aqvida-50-mg-10-ml-2247"
+    }
+   ]
+  },
+  "oxybutynin": {
+   "names": [
+    {
+     "ar": "يوريبان",
+     "en": "Uripan",
+     "strength": "5 مجم/5 مل",
+     "form": "شراب فموي",
+     "maker": "شركة أدوية",
+     "url": "https://pharonline.com/dawa/uripan-10959"
+    },
+    {
+     "ar": "يوريبان 5 مجم",
+     "en": "Uripan 5mg",
+     "strength": "5 مجم",
+     "form": "أقراص",
+     "maker": "شركة أدوية",
+     "url": "https://pharonline.com/dawa/uripan-5mg-10769"
+    },
+    {
+     "ar": "يوريبان إكس آر",
+     "en": "Uripan XR",
+     "strength": "10 مجم",
+     "form": "ممتد المفعول أقراص مغلفة بفيلم",
+     "maker": "شركة أدوية",
+     "url": "https://pharonline.com/dawa/uripan-xr-8865"
+    },
+    {
+     "ar": "أوكسيبين",
+     "en": "OXYBIN",
+     "strength": "5 مجم",
+     "form": "أقراص",
+     "maker": "الشركة المصرية الدولية للصناعات الدوائية (إيبيكو)",
+     "url": "https://pharonline.com/dawa/oxybin-7462"
+    },
+    {
+     "ar": "ديتروسان",
+     "en": "Detrusan",
+     "strength": "100 مجم/100 مل",
+     "form": "شراب",
+     "maker": "ممفيس للأدوية والصناعات الكيماوية",
+     "url": "https://pharonline.com/dawa/detrusan-10069"
+    },
+    {
+     "ar": "أوكسيبين",
+     "en": "OXYBIN",
+     "strength": "5 مجم/5 مل",
+     "form": "شراب فموي",
+     "maker": "الشركة المصرية الدولية للصناعات الدوائية (إيبيكو)",
+     "url": "https://pharonline.com/dawa/oxybin-6485"
+    },
+    {
+     "ar": "ديترونين 5 مجم",
+     "en": "DETRONIN 5 mg",
+     "strength": "5 مجم",
+     "form": "أقراص",
+     "maker": "فارو فارما",
+     "url": "https://pharonline.com/dawa/detronin-5-mg-12422"
+    },
+    {
+     "ar": "دراي تروبان دي إس 5 مجم/5 مل",
+     "en": "Dry Tropan DS 5 mg/5 ml",
+     "strength": "5 مجم/5 مل",
+     "form": "شراب فموي",
+     "maker": "شركة برج للصناعات الدوائية",
+     "url": "https://pharonline.com/dawa/dry-tropan-ds-5-mg-5-ml-690"
+    },
+    {
+     "ar": "دراي تروبان 2.5 مجم/ 5 مل",
+     "en": "Dry Tropan 2.5 mg/ 5 ml",
+     "strength": "2.5 مجم/5 مل",
+     "form": "محلول فموي",
+     "maker": "شركة برج للصناعات الدوائية",
+     "url": "https://pharonline.com/dawa/dry-tropan-2-5-mg-5-ml-7960"
+    },
+    {
+     "ar": "ديترونين شراب",
+     "en": "DETRONIN Syrup",
+     "strength": "5 مجم/5 مل",
+     "form": "شراب",
+     "maker": "فارو فارما",
+     "url": "https://pharonline.com/dawa/detronin-syrup-10014"
+    }
+   ]
+  },
+  "oxycodone": {
+   "names": [
+    {
+     "ar": "Oxacleran 10 mg",
+     "en": "Oxacleran 10 mg",
+     "strength": "10 مجم",
+     "form": "أقراص",
+     "maker": "كلير فارما جروب",
+     "url": "https://pharonline.com/dawa/oxacleran-10-mg-3930"
+    },
+    {
+     "ar": "Oxacleran 5 mg",
+     "en": "Oxacleran 5 mg",
+     "strength": "5 مجم",
+     "form": "أقراص",
+     "maker": "كلير فارما جروب",
+     "url": "https://pharonline.com/dawa/oxacleran-5-mg-3931"
+    },
+    {
+     "ar": "Oxycodon-HCL HEXAL 80 mg",
+     "en": "Oxycodon-HCL HEXAL 80 mg",
+     "strength": "80 مجم",
+     "form": "أقراص مطوّلة الإطلاق",
+     "maker": "Novartis Pharma Sandoz division",
+     "url": "https://pharonline.com/dawa/oxycodon-hcl-hexal-80-mg-3840"
+    },
+    {
+     "ar": "Oxycodon-HCL HEXAL 20 mg",
+     "en": "Oxycodon-HCL HEXAL 20 mg",
+     "strength": "20 مجم",
+     "form": "أقراص مطوّلة الإطلاق",
+     "maker": "Novartis Pharma Sandoz division",
+     "url": "https://pharonline.com/dawa/oxycodon-hcl-hexal-20-mg-3843"
+    },
+    {
+     "ar": "Oxycodon-HCL HEXAL 60 mg",
+     "en": "Oxycodon-HCL HEXAL 60 mg",
+     "strength": "60 مجم",
+     "form": "أقراص مطوّلة الإطلاق",
+     "maker": "Novartis Pharma Sandoz division",
+     "url": "https://pharonline.com/dawa/oxycodon-hcl-hexal-60-mg-3841"
+    },
+    {
+     "ar": "Oxycodon-HCL HEXAL 5mg",
+     "en": "Oxycodon-HCL HEXAL 5mg",
+     "strength": "5 مجم",
+     "form": "أقراص مطوّلة الإطلاق",
+     "maker": "Novartis Pharma Sandoz division",
+     "url": "https://pharonline.com/dawa/oxycodon-hcl-hexal-5mg-3845"
+    },
+    {
+     "ar": "Oxycodon-HCL HEXAL 10 mg",
+     "en": "Oxycodon-HCL HEXAL 10 mg",
+     "strength": "10 مجم",
+     "form": "أقراص مطوّلة الإطلاق",
+     "maker": "Novartis Pharma Sandoz division",
+     "url": "https://pharonline.com/dawa/oxycodon-hcl-hexal-10-mg-3844"
+    },
+    {
+     "ar": "Oxycodon-HCL HEXAL 40 mg",
+     "en": "Oxycodon-HCL HEXAL 40 mg",
+     "strength": "40 مجم",
+     "form": "أقراص مطوّلة الإطلاق",
+     "maker": "Novartis Pharma Sandoz division",
+     "url": "https://pharonline.com/dawa/oxycodon-hcl-hexal-40-mg-3842"
+    }
+   ]
+  },
+  "oxytocin": {
+   "names": [
+    {
+     "ar": "أوكسايتوسين",
+     "en": "Oxytocin 10 IU/ml",
+     "strength": "10 i.u.",
+     "form": "محلول للحقن العضلي / وريدي تسريب",
+     "maker": "شركة مينافارم للصناعات الدوائية والكيماوية",
+     "url": "https://pharonline.com/dawa/oxytocin-10-iu-ml-11244"
+    },
+    {
+     "ar": "أوكسايتوسين 5 وحدة دولية/مل",
+     "en": "Oxytocin 5 IU/ml",
+     "strength": "5 i.u.",
+     "form": "محلول للحقن العضلي، وريدي حقن / تسريب",
+     "maker": "شركة مينافارم للصناعات الدوائية والكيماوية",
+     "url": "https://pharonline.com/dawa/oxytocin-5-iu-ml-11427"
+    },
+    {
+     "ar": "أوكسيكينون",
+     "en": "OXYCINON",
+     "strength": "10 i.u. ml",
+     "form": "محلول للحقن",
+     "maker": "سيجما تك للصناعات الدوائية - مصر",
+     "url": "https://pharonline.com/dawa/oxycinon-12300"
+    },
+    {
+     "ar": "أوكسيكينون",
+     "en": "OXYCINON",
+     "strength": "5 i.u. ml",
+     "form": "محلول لـ بطيء وريدي حقن أو تسريب",
+     "maker": "سيجما تك للصناعات الدوائية - مصر",
+     "url": "https://pharonline.com/dawa/oxycinon-12301"
+    },
+    {
+     "ar": "أوكستوفليكس 10 وحدة دولية",
+     "en": "Oxytoflex 10 I.U",
+     "strength": "10 i.u. ml",
+     "form": "مركز لـ محلول للتسريب الوريدي",
+     "maker": "ماركيرل للصناعات الدوائية",
+     "url": "https://pharonline.com/dawa/oxytoflex-10-i-u-4039"
+    },
+    {
+     "ar": "سينتوسينون",
+     "en": "Syntocinon 10 I.U.",
+     "strength": "200 i.u. ml",
+     "form": "مركز لـ محلول للتسريب الوريدي أو short تسريب / محلول لـ عضلي حقن",
+     "maker": "شركة ميان",
+     "url": "https://pharonline.com/dawa/syntocinon-10-i-u-11542"
+    },
+    {
+     "ar": "يوتيروتوسين",
+     "en": "Uterotocin",
+     "strength": "10 unit ml",
+     "form": "مركز لـ محلول للتسريب الوريدي",
+     "maker": "أكديما انترناشيونال تريدينج",
+     "url": "https://pharonline.com/dawa/uterotocin-2923"
+    },
+    {
+     "ar": "ساني لابسين 5 وحدة دولية",
+     "en": "Sunnylabcin 5 IU",
+     "strength": "5 i.u. ml",
+     "form": "مركز محلول للتسريب",
+     "maker": "شركة ساني للأدوية - مصر",
+     "url": "https://pharonline.com/dawa/sunnylabcin-5-iu-5663"
+    },
+    {
+     "ar": "أوكستوفليكس 5 وحدة دولية",
+     "en": "Oxytoflex 5 I.U",
+     "strength": "5 i.u. ml",
+     "form": "مركز لـ محلول للتسريب الوريدي",
+     "maker": "ماركيرل للصناعات الدوائية",
+     "url": "https://pharonline.com/dawa/oxytoflex-5-i-u-4038"
+    },
+    {
+     "ar": "سينتوسينون",
+     "en": "Syntocinon 5 I.U.",
+     "strength": "25 مجم/مل",
+     "form": "مركز لـ محلول للتسريب الوريدي أو short تسريب / محلول لـ عضلي حقن",
+     "maker": "شركة ميان",
+     "url": "https://pharonline.com/dawa/syntocinon-5-i-u-11541"
+    }
+   ]
+  },
+  "paclitaxel": {
+   "names": [
+    {
+     "ar": "باكليتاكسيل ويكان",
+     "en": "Paclitaxel WECAN 100mg/16.7ml",
+     "strength": "100 مجم/16.7 مل",
+     "form": "مركز لـ محلول للتسريب الوريدي",
+     "maker": "وي كان فارما",
+     "url": "https://pharonline.com/dawa/paclitaxel-wecan-100mg-16-7ml-11652"
+    },
+    {
+     "ar": "باكليتاكسيل سيديكو",
+     "en": "Paclitaxel SEDICO",
+     "strength": "6 مجم/مل",
+     "form": "مركز لـ محلول للتسريب",
+     "maker": "شركة سيديكو للأدوية",
+     "url": "https://pharonline.com/dawa/paclitaxel-sedico-884"
+    },
+    {
+     "ar": "بكليتاكسيل فاريس",
+     "en": "Paclitaxel PhaRes 100 mg/16.7 ml",
+     "strength": "6 مجم/مل",
+     "form": "مركز لـ محلول للتسريب",
+     "maker": "إيكو فارم",
+     "url": "https://pharonline.com/dawa/paclitaxel-phares-100-mg-16-7-ml-3793"
+    },
+    {
+     "ar": "باكليتاكسيل ويكان 30 ملجم/5 مل",
+     "en": "Paclitaxel WECAN 30 mg/5ml",
+     "strength": "30 مجم/5 مل",
+     "form": "مركز لـ محلول للتسريب الوريدي",
+     "maker": "وي كان فارما",
+     "url": "https://pharonline.com/dawa/paclitaxel-wecan-30-mg-5ml-11653"
+    },
+    {
+     "ar": "باكليتاكسيل إبيوي",
+     "en": "Paclitaxel “Ebewe” 300 mg/50ml",
+     "strength": "6 مجم/مل",
+     "form": "مركز لـ محلول للتسريب الوريدي",
+     "maker": "ساندوز مصر فارما",
+     "url": "https://pharonline.com/dawa/paclitaxel-ebewe-300-mg-50ml-1603"
+    },
+    {
+     "ar": "باكليتاكسيل إبيوي",
+     "en": "Paclitaxel “Ebewe” 100 mg/16.7ml",
+     "strength": "6 مجم/مل",
+     "form": "مركز لـ محلول للتسريب الوريدي",
+     "maker": "ساندوز مصر فارما",
+     "url": "https://pharonline.com/dawa/paclitaxel-ebewe-100-mg-16-7ml-1601"
+    },
+    {
+     "ar": "باكليتاكسيل إبيوي",
+     "en": "Paclitaxel “Ebewe” 30 mg/5ml",
+     "strength": "6 مجم/مل",
+     "form": "مركز لـ محلول للتسريب الوريدي",
+     "maker": "ساندوز مصر فارما",
+     "url": "https://pharonline.com/dawa/paclitaxel-ebewe-30-mg-5ml-1602"
+    }
+   ]
+  },
+  "palonosetron": {
+   "names": [
+    {
+     "ar": "بالونوسيترون-صني فارما",
+     "en": "Palonosetron-Sunny Pharmaceutical",
+     "strength": "0.25 مجم/5 مل",
+     "form": "محلول للحقن الوريدي / تسريب",
+     "maker": "شركة ساني للأدوية - مصر",
+     "url": "https://pharonline.com/dawa/palonosetron-sunny-pharmaceutical-503"
+    },
+    {
+     "ar": "بالونوسيترون فريزينيوس كابي",
+     "en": "Palonosetron Fresenius Kabi",
+     "strength": "250 ميكروجرام / 5 مل",
+     "form": "محلول للحقن",
+     "maker": "فريزينيوس كابي",
+     "url": "https://pharonline.com/dawa/palonosetron-fresenius-kabi-3294"
+    },
+    {
+     "ar": "ناوزيترون",
+     "en": "NAUSETRON",
+     "strength": "0.5 مجم",
+     "form": "كبسولات جيلاتينية صلبة",
+     "maker": "إيفا فارما",
+     "url": "https://pharonline.com/dawa/nausetron-5293"
+    },
+    {
+     "ar": "بالوتيك 0.075 مجم/1.5 مل",
+     "en": "Palotech 0.075 mg/1.5 ml",
+     "strength": "0.075 مجم/1.5 مل",
+     "form": "محلول للحقن الوريدي",
+     "maker": "فارما تيك",
+     "url": "https://pharonline.com/dawa/palotech-0-075-mg-1-5-ml-138"
+    },
+    {
+     "ar": "روتابالونوتريل",
+     "en": "Rotapalonotryl",
+     "strength": "50 ميكروجرام",
+     "form": "محلول للحقن الوريدي / تسريب",
+     "maker": "روتابيوجين للاستثمارات الدوائية والكيماويات",
+     "url": "https://pharonline.com/dawa/rotapalonotryl-3039"
+    },
+    {
+     "ar": "إميجراند",
+     "en": "EMEGRAND",
+     "strength": "0.25 مجم/5 مل",
+     "form": "محلول للحقن الوريدي",
+     "maker": "دلتا جراند فارما للصناعات الدوائية",
+     "url": "https://pharonline.com/dawa/emegrand-7296"
+    },
+    {
+     "ar": "بالونوتورن",
+     "en": "Palonotron",
+     "strength": "0.25 مجم/5 مل",
+     "form": "محلول للحقن الوريدي / تسريب",
+     "maker": "شركة سجا للأدوية مصر",
+     "url": "https://pharonline.com/dawa/palonotron-4549"
+    },
+    {
+     "ar": "ناوزيترون",
+     "en": "Nausetron 0.075 mg/1.5 ml",
+     "strength": "0.05 مجم/مل",
+     "form": "محلول للحقن الوريدي",
+     "maker": "إيفا فارما",
+     "url": "https://pharonline.com/dawa/nausetron-0-075-mg-1-5-ml-5635"
+    },
+    {
+     "ar": "بالونومتيك",
+     "en": "Palonometic",
+     "strength": "0.5 مجم",
+     "form": "كبسولة جيلاتينية رخوة",
+     "maker": "أوريجينال فارما جروب لتجارة الأدوية - مصر",
+     "url": "https://pharonline.com/dawa/palonometic-875"
+    }
+   ]
+  },
+  "paroxetine": {
+   "names": [
+    {
+     "ar": "باروكستين",
+     "en": "Paroxetine 12.5mg",
+     "strength": "12.5 مجم",
+     "form": "enteric مغلف بفيلم متحكم الإطلاق أقراص",
+     "maker": "إيفا فارما",
+     "url": "https://pharonline.com/dawa/paroxetine-12-5mg-12124"
+    },
+    {
+     "ar": "باروكستين",
+     "en": "paroxetine",
+     "strength": "20 مجم",
+     "form": "أقراص مغلفة بفيلم",
+     "maker": "إيفا فارما",
+     "url": "https://pharonline.com/dawa/paroxetine-10514"
+    },
+    {
+     "ar": "باروكستين",
+     "en": "Paroxetine 25mg",
+     "strength": "25 مجم",
+     "form": "enteric مغلف بفيلم متحكم الإطلاق أقراص",
+     "maker": "إيفا فارما",
+     "url": "https://pharonline.com/dawa/paroxetine-25mg-12123"
+    },
+    {
+     "ar": "باروكستين",
+     "en": "Paroxetine 37.5mg",
+     "strength": "37.5 مجم",
+     "form": "enteric مغلف بفيلم متحكم الإطلاق أقراص",
+     "maker": "إيفا فارما",
+     "url": "https://pharonline.com/dawa/paroxetine-37-5mg-12122"
+    },
+    {
+     "ar": "باروكسيديب",
+     "en": "Paroxedep 25 mg",
+     "strength": "25 مجم",
+     "form": "enteric مغلف بفيلم متحكم الإطلاق أقراص",
+     "maker": "أبيكس فارما",
+     "url": "https://pharonline.com/dawa/paroxedep-25-mg-4627"
+    },
+    {
+     "ar": "باروكسيديب",
+     "en": "Paroxedep 37.5 mg",
+     "strength": "37.5 مجم",
+     "form": "enteric مغلف بفيلم متحكم الإطلاق أقراص",
+     "maker": "أبيكس فارما",
+     "url": "https://pharonline.com/dawa/paroxedep-37-5-mg-4626"
+    },
+    {
+     "ar": "زان دول",
+     "en": "XANDOL",
+     "strength": "20 مجم",
+     "form": "أقراص مغلفة بفيلم",
+     "maker": "الشركة الأوروبية المصرية للصناعات الدوائية",
+     "url": "https://pharonline.com/dawa/xandol-10336"
+    },
+    {
+     "ar": "ديبانكس",
+     "en": "DEPANX",
+     "strength": "20 مجم",
+     "form": "أقراص مغلفة بفيلم",
+     "maker": "جلوبال نابي للأدوية",
+     "url": "https://pharonline.com/dawa/depanx-9107"
+    },
+    {
+     "ar": "سيروكسات سي آر",
+     "en": "Seroxat CR 25 mg",
+     "strength": "25 مجم",
+     "form": "Enteric مغلف بفيلم قرص",
+     "maker": "جلاكسو سميث كلاين - مصر",
+     "url": "https://pharonline.com/dawa/seroxat-cr-25-mg-8744"
+    },
+    {
+     "ar": "سيروكسات سي آر 12.5 ملجم",
+     "en": "Seroxat CR 12.5 mg",
+     "strength": "12.5 مجم",
+     "form": "Enteric مغلف بفيلم قرص",
+     "maker": "جلاكسو سميث كلاين - مصر",
+     "url": "https://pharonline.com/dawa/seroxat-cr-12-5-mg-8743"
+    }
+   ]
+  },
+  "patiromer": {
+   "names": []
+  },
+  "pentamidine": {
+   "names": []
+  },
+  "pentoxifylline": {
+   "names": [
+    {
+     "ar": "ترينتال 400 إس آر",
+     "en": "Trental 400 SR",
+     "strength": "400 مجم",
+     "form": "ممتد الإطلاق أقراص مغلفة بفيلم",
+     "maker": "مجموعة فينكس للتسويق",
+     "url": "https://pharonline.com/dawa/trental-400-sr-11304"
+    },
+    {
+     "ar": "ريبكو فليكس سي آر 400 ملغ",
+     "en": "Rebcoflex CR 400 mg",
+     "strength": "400 مجم",
+     "form": "متحكم الإطلاق مغلف بفيلم قرص",
+     "maker": "ألفاكير للأدوية",
+     "url": "https://pharonline.com/dawa/rebcoflex-cr-400-mg-11090"
+    },
+    {
+     "ar": "سيركتال",
+     "en": "circutal",
+     "strength": "600 مجم",
+     "form": "ممتد الإطلاق كبسولة",
+     "maker": "سيجما للصناعات الدوائية",
+     "url": "https://pharonline.com/dawa/circutal-3858"
+    },
+    {
+     "ar": "ترينتوكسيمال",
+     "en": "Trentoximal",
+     "strength": "100 مجم/5 مل",
+     "form": "مركز لـ محلول للتسريب الوريدي",
+     "maker": "روتابيوجين للاستثمارات الدوائية والكيماويات",
+     "url": "https://pharonline.com/dawa/trentoximal-8954"
+    },
+    {
+     "ar": "بنتال",
+     "en": "PENTAL",
+     "strength": "400 مجم",
+     "form": "قرص ممتد الإطلاق",
+     "maker": "شركة الإسكندرية للأدوية والصناعات الكيماوية",
+     "url": "https://pharonline.com/dawa/pental-10695"
+    },
+    {
+     "ar": "فازوترينت",
+     "en": "Vasotrent",
+     "strength": "400 مجم",
+     "form": "ممتد الإطلاق أقراص مغلفة بفيلم",
+     "maker": "أكديما انترناشيونال تريدينج",
+     "url": "https://pharonline.com/dawa/vasotrent-6885"
+    },
+    {
+     "ar": "فازوكير",
+     "en": "Vasocare",
+     "strength": "400 مجم",
+     "form": "قرص ممتد الإطلاق",
+     "maker": "أكتوبر فارما",
+     "url": "https://pharonline.com/dawa/vasocare-10850"
+    },
+    {
+     "ar": "فاسوتال",
+     "en": "VASOTAL",
+     "strength": "400 مجم",
+     "form": "أقراص مغلفة بفيلم",
+     "maker": "شركة أدوية مصر العليا - يو بي فارما",
+     "url": "https://pharonline.com/dawa/vasotal-12600"
+    },
+    {
+     "ar": "فاسوتال",
+     "en": "VASOTAL",
+     "strength": "300 مجم/15 مل",
+     "form": "محلول للحقن",
+     "maker": "شركة أدوية مصر العليا - يو بي فارما",
+     "url": "https://pharonline.com/dawa/vasotal-12489"
+    },
+    {
+     "ar": "فاسوتال",
+     "en": "VASOTAL",
+     "strength": "100 مجم",
+     "form": "محلول للحقن",
+     "maker": "شركة أدوية مصر العليا - يو بي فارما",
+     "url": "https://pharonline.com/dawa/vasotal-12484"
+    }
+   ]
+  },
+  "phenobarbital": {
+   "names": [
+    {
+     "ar": "فينوباربيتال 100 ملغ أقراص",
+     "en": "Phenobarbital 100 mg tablets B.P 2025",
+     "strength": "100 مجم",
+     "form": "أقراص",
+     "maker": "الشركة المصرية الدولية للصناعات الدوائية (إيبيكو)",
+     "url": "https://pharonline.com/dawa/phenobarbital-100-mg-tablets-b-p-2025-11863"
+    },
+    {
+     "ar": "ريدوبيتون",
+     "en": "Ridobiton",
+     "strength": "15 مجم/5 مل",
+     "form": "إكسير",
+     "maker": "زاد للصناعات الدوائية",
+     "url": "https://pharonline.com/dawa/ridobiton-1153"
+    }
+   ]
+  },
+  "physostigmine": {
+   "names": []
+  },
+  "phytonadione": {
+   "names": []
+  },
+  "pioglitazone": {
+   "names": [
+    {
+     "ar": "هاي-جليتازون 15 مجم",
+     "en": "Hi-Glitazone 15mg",
+     "strength": "15 مجم",
+     "form": "أقراص",
+     "maker": "هاي فارم لتصنيع الأدوية والكيماويات",
+     "url": "https://pharonline.com/dawa/hi-glitazone-15mg-9651"
+    },
+    {
+     "ar": "هاي-جليتازون 30 مجم",
+     "en": "HI-GLITAZONE 30mg",
+     "strength": "30 مجم",
+     "form": "أقراص",
+     "maker": "هاي فارم لتصنيع الأدوية والكيماويات",
+     "url": "https://pharonline.com/dawa/hi-glitazone-30mg-9991"
+    },
+    {
+     "ar": "ديابيتين 30 مجم",
+     "en": "Diabetin® 30 mg",
+     "strength": "30 مجم",
+     "form": "أقراص",
+     "maker": "يونيفارما",
+     "url": "https://pharonline.com/dawa/diabetin-r-30-mg-9811"
+    },
+    {
+     "ar": "ديابيتونورم",
+     "en": "Diabetonorm",
+     "strength": "45 مجم",
+     "form": "أقراص",
+     "maker": "أكتوبر فارما",
+     "url": "https://pharonline.com/dawa/diabetonorm-9131"
+    },
+    {
+     "ar": "بيوجيت",
+     "en": "PIOJET",
+     "strength": "30 مجم",
+     "form": "أقراص",
+     "maker": "الشركة الأوروبية المصرية للصناعات الدوائية",
+     "url": "https://pharonline.com/dawa/piojet-9861"
+    }
+   ]
+  },
+  "piroxicam": {
+   "names": [
+    {
+     "ar": "بيروكسيكام-فارو فارما",
+     "en": "Piroxicam-Pharo Pharma",
+     "strength": "20 مجم",
+     "form": "كبسولات جيلاتينية صلبة",
+     "maker": "فارو فارما",
+     "url": "https://pharonline.com/dawa/piroxicam-pharo-pharma-4200"
+    },
+    {
+     "ar": "بيروكسيكام إي جي بي آي 0.5%",
+     "en": "Piroxicam-EGPI 0.5%",
+     "strength": "5 مجم",
+     "form": "جل موضعي",
+     "maker": "المجموعة المصرية للصناعات الدوائية",
+     "url": "https://pharonline.com/dawa/piroxicam-egpi-0-5-972"
+    },
+    {
+     "ar": "بيروكسيكام",
+     "en": "Piroxicam 20 mg",
+     "strength": "20 مجم",
+     "form": "كبسولة",
+     "maker": "The Arab company for gelatin and pharmaceutical products (Arab Caps)",
+     "url": "https://pharonline.com/dawa/piroxicam-20-mg-11778"
+    },
+    {
+     "ar": "بيروكسيكام 10 مجم (يو إس بي 24)",
+     "en": "Piroxicam 10 mg (USP 24)",
+     "strength": "10 مجم",
+     "form": "كبسولة",
+     "maker": "The Arab company for gelatin and pharmaceutical products (Arab Caps)",
+     "url": "https://pharonline.com/dawa/piroxicam-10-mg-usp-24-12743"
+    },
+    {
+     "ar": "بيروكسيكام – فارو فارما",
+     "en": "Piroxicam – Pharo pharma",
+     "strength": "5 مجم",
+     "form": "جل موضعي",
+     "maker": "فارو فارما",
+     "url": "https://pharonline.com/dawa/piroxicam-pharo-pharma-12072"
+    },
+    {
+     "ar": "بيروكسيكام-أتكو فارما",
+     "en": "Piroxicam-ATCO Pharma",
+     "strength": "20 مجم/مل",
+     "form": "محلول للحقن العضلي",
+     "maker": "شركة أبو النجا التجارية - أتكو فارما",
+     "url": "https://pharonline.com/dawa/piroxicam-atco-pharma-12065"
+    },
+    {
+     "ar": "إنفلاكام 10 مجم كبسولات",
+     "en": "Inflacam 10 mg Capsules",
+     "strength": "10 مجم",
+     "form": "كبسولات جيلاتينية صلبة",
+     "maker": "شركة ميبكو للأدوية والنباتات الطبية",
+     "url": "https://pharonline.com/dawa/inflacam-10-mg-capsules-9722"
+    },
+    {
+     "ar": "فيلدين أمبول",
+     "en": "FELDENE 20mg/ml ampoule",
+     "strength": "20 مجم/مل",
+     "form": "أمبولة",
+     "maker": "فايزر بيوبارما مصر",
+     "url": "https://pharonline.com/dawa/feldene-20mg-ml-ampoule-9660"
+    },
+    {
+     "ar": "فيلدين 20 مجم",
+     "en": "Feldene 20mg",
+     "strength": "20 مجم",
+     "form": "كبسولات جيلاتينية صلبة",
+     "maker": "فايزر بيوبارما مصر",
+     "url": "https://pharonline.com/dawa/feldene-20mg-11505"
+    },
+    {
+     "ar": "فيلدورال",
+     "en": "Feldoral",
+     "strength": "20 مجم/مل",
+     "form": "محلول للحقن العضلي",
+     "maker": "شركة سيديكو للأدوية",
+     "url": "https://pharonline.com/dawa/feldoral-10526"
+    }
+   ]
+  },
+  "plazomicin": {
+   "names": [
+    {
+     "ar": "نوبلازو",
+     "en": "Nuplazo",
+     "strength": "50 مجم",
+     "form": "مركز لـ محلول للتسريب الوريدي",
+     "maker": "نولايف إيجيبت",
+     "url": "https://pharonline.com/dawa/nuplazo-165"
+    }
+   ]
+  },
+  "polymyxin b": {
+   "names": []
+  },
+  "potassium iodide": {
+   "names": []
+  },
+  "potassium phosphate": {
+   "names": []
+  },
+  "povidone-iodine": {
+   "names": []
+  },
+  "pralidoxime": {
+   "names": []
+  },
+  "prasugrel": {
+   "names": [
+    {
+     "ar": "فاسكو هيل 10 ملجم",
+     "en": "Vascoheal 10 mg",
+     "strength": "10 مجم",
+     "form": "أقراص مغلفة بفيلم",
+     "maker": "أوميجا للصناعات الدوائية والكيميائية",
+     "url": "https://pharonline.com/dawa/vascoheal-10-mg-2628"
+    },
+    {
+     "ar": "ريستريكبليت",
+     "en": "Restricplate",
+     "strength": "10 مجم",
+     "form": "أقراص مغلفة بفيلم",
+     "maker": "ماركيرل للصناعات الدوائية",
+     "url": "https://pharonline.com/dawa/restricplate-2540"
+    },
+    {
+     "ar": "إيفوبريكارم 10 ملجم",
+     "en": "Effoprekarm 10 mg",
+     "strength": "10 مجم",
+     "form": "أقراص مغلفة بفيلم",
+     "maker": "كارمان للصناعات الدوائية",
+     "url": "https://pharonline.com/dawa/effoprekarm-10-mg-3205"
+    },
+    {
+     "ar": "فاسكوهيل 5 ملجم",
+     "en": "Vascoheal 5 mg",
+     "strength": "5 مجم",
+     "form": "أقراص مغلفة بفيلم",
+     "maker": "أوميجا للصناعات الدوائية والكيميائية",
+     "url": "https://pharonline.com/dawa/vascoheal-5-mg-2629"
+    },
+    {
+     "ar": "إيفوبريكارم 5 ملجم",
+     "en": "Effoprekarm 5 mg",
+     "strength": "10 مجم",
+     "form": "أقراص مغلفة بفيلم",
+     "maker": "كارمان للصناعات الدوائية",
+     "url": "https://pharonline.com/dawa/effoprekarm-5-mg-3206"
+    }
+   ]
+  },
+  "pretomanid": {
+   "names": []
+  },
+  "procainamide": {
+   "names": []
+  },
+  "prochlorperazine": {
+   "names": [
+    {
+     "ar": "إيميدروتيك",
+     "en": "EMEDROTEC",
+     "strength": "3 مجم",
+     "form": "Bioadhesive قرص",
+     "maker": "إيفا فارما",
+     "url": "https://pharonline.com/dawa/emedrotec-8368"
+    }
+   ]
+  },
+  "progesterone": {
+   "names": [
+    {
+     "ar": "بروجستيرون - إيه آي تي 100 مجم/2 مل",
+     "en": "Progesterone – AIT 100 mg/2ml",
+     "strength": "100 مجم/2 مل",
+     "form": "محلول لـ Deep عضلي حقن",
+     "maker": "أكديما انترناشيونال تريدينج",
+     "url": "https://pharonline.com/dawa/progesterone-ait-100-mg-2ml-3033"
+    },
+    {
+     "ar": "بروجستيرون كايرا 50 ملجم/مل",
+     "en": "Progesterone Kahira 50 mg/ml",
+     "strength": "50 مجم/مل",
+     "form": "Oily محلول لـ بطيء عضلي حقن",
+     "maker": "شركة القاهرة للأدوية والصناعات الكيماوية",
+     "url": "https://pharonline.com/dawa/progesterone-kahira-50-mg-ml-12333"
+    },
+    {
+     "ar": "بروجسترون-أمان فارما",
+     "en": "Progesterone-Aman pharma",
+     "strength": "200 مجم",
+     "form": "مهبلي و تحاميل شرجية",
+     "maker": "أمان فارما",
+     "url": "https://pharonline.com/dawa/progesterone-aman-pharma-3736"
+    },
+    {
+     "ar": "بروجستيرون 400",
+     "en": "PROGESTERONE 400",
+     "strength": "400 مجم",
+     "form": "شرجي أو مهبلي pessaries",
+     "maker": "شركة القاهرة للأدوية والصناعات الكيماوية",
+     "url": "https://pharonline.com/dawa/progesterone-400-8524"
+    },
+    {
+     "ar": "بروجستيرون - إيه آي تي 50 ملجم",
+     "en": "Progesterone -AIT 50 mg",
+     "strength": "50 مجم/مل",
+     "form": "محلول للحقن",
+     "maker": "أكديما انترناشيونال تريدينج",
+     "url": "https://pharonline.com/dawa/progesterone-ait-50-mg-4182"
+    },
+    {
+     "ar": "بروجست 200 مجم",
+     "en": "Progest 200mg",
+     "strength": "200 مجم",
+     "form": "فموي أو مهبلي كبسولة جيلاتينية رخوة",
+     "maker": "الشركة الإسلامية للأدوية والكيماويات والمستلزمات الطبية (فاركو للأدوية)",
+     "url": "https://pharonline.com/dawa/progest-200mg-5003"
+    },
+    {
+     "ar": "برونتوجيست 200 مجم",
+     "en": "Prontogest 200 mg",
+     "strength": "200 مجم",
+     "form": "شرجي أو مهبلي pessaries",
+     "maker": "ماركيرل للصناعات الدوائية",
+     "url": "https://pharonline.com/dawa/prontogest-200-mg-9119"
+    },
+    {
+     "ar": "أوتروكير 200 مجم",
+     "en": "Utrocare 200 mg",
+     "strength": "200 مجم",
+     "form": "كبسولة جيلاتينية رخوة",
+     "maker": "أكتوبر فارما",
+     "url": "https://pharonline.com/dawa/utrocare-200-mg-4843"
+    },
+    {
+     "ar": "برونتوجيست",
+     "en": "Prontogest 50 mg/ml",
+     "strength": "50 مجم/مل",
+     "form": "محلول للحقن العضلي",
+     "maker": "ماركيرل للصناعات الدوائية",
+     "url": "https://pharonline.com/dawa/prontogest-50-mg-ml-1246"
+    },
+    {
+     "ar": "بروجست 400 مجم",
+     "en": "Progest 400mg",
+     "strength": "400 مجم",
+     "form": "مهبلي كبسولة جيلاتينية رخوةs",
+     "maker": "الشركة الإسلامية للأدوية والكيماويات والمستلزمات الطبية (فاركو للأدوية)",
+     "url": "https://pharonline.com/dawa/progest-400mg-3262"
+    }
+   ]
+  },
+  "promethazine": {
+   "names": [
+    {
+     "ar": "روتافومند",
+     "en": "Rotavomend",
+     "strength": "25 مجم/مل",
+     "form": "محلول لـ Deep عضلي حقن و بطيء وريدي حقن بعد التخفيف",
+     "maker": "روتابيوجين للاستثمارات الدوائية والكيماويات",
+     "url": "https://pharonline.com/dawa/rotavomend-2153"
+    }
+   ]
+  },
+  "propafenone": {
+   "names": [
+    {
+     "ar": "ريتمونورم",
+     "en": "Rytmonorm ®",
+     "strength": "150 مجم",
+     "form": "أقراص مغلفة بفيلم",
+     "maker": "أبوت",
+     "url": "https://pharonline.com/dawa/rytmonorm-r-10142"
+    },
+    {
+     "ar": "نورمابافينون",
+     "en": "NORMAPAFENONE 300mg",
+     "strength": "300 مجم",
+     "form": "أقراص مغلفة بفيلم",
+     "maker": "بيوكابيتال للصناعات الدوائية والكيميائية",
+     "url": "https://pharonline.com/dawa/normapafenone-300mg-7570"
+    }
+   ]
+  },
+  "propylthiouracil": {
+   "names": [
+    {
+     "ar": "ثيروسيل",
+     "en": "Thyrocil",
+     "strength": "50 مجم",
+     "form": "أقراص",
+     "maker": "شركة آمون للأدوية",
+     "url": "https://pharonline.com/dawa/thyrocil-10842"
+    },
+    {
+     "ar": "ثيروراس",
+     "en": "Thyrorase",
+     "strength": "50 مجم",
+     "form": "أقراص",
+     "maker": "شركة أدوية مصر العليا - يو بي فارما",
+     "url": "https://pharonline.com/dawa/thyrorase-2577"
+    }
+   ]
+  },
+  "prothrombin complex concentrate": {
+   "names": []
+  },
+  "pyrazinamide": {
+   "names": [
+    {
+     "ar": "بيرازيناميد تابلتس يو إس بي 2021",
+     "en": "Pyrazinamide tablets USP 2021",
+     "strength": "500 مجم",
+     "form": "أقراص",
+     "maker": "ممفيس للأدوية والصناعات الكيماوية",
+     "url": "https://pharonline.com/dawa/pyrazinamide-tablets-usp-2021-11901"
+    },
+    {
+     "ar": "بي تي بي",
+     "en": "P.T.B.®",
+     "strength": "500 مجم",
+     "form": "أقراص",
+     "maker": "شركة آمون للأدوية",
+     "url": "https://pharonline.com/dawa/p-t-b-r-10429"
+    }
+   ]
+  },
+  "pyridostigmine": {
+   "names": [
+    {
+     "ar": "بيستينون",
+     "en": "PYSTINON",
+     "strength": "60 مجم",
+     "form": "أقراص مغلفة بالسكر",
+     "maker": "شركة الإسكندرية للأدوية والصناعات الكيماوية",
+     "url": "https://pharonline.com/dawa/pystinon-10598"
+    },
+    {
+     "ar": "ميستينون",
+     "en": "Mestinon",
+     "strength": "60 مجم",
+     "form": "أقراص مغلفة بالسكر",
+     "maker": "فياتريس مصر",
+     "url": "https://pharonline.com/dawa/mestinon-11641"
+    },
+    {
+     "ar": "بايريكلونيرف",
+     "en": "Pyriclonerve",
+     "strength": "60 مجم",
+     "form": "أقراص",
+     "maker": "ميرا انترناشيونال للصناعات الدوائية والكيماويات",
+     "url": "https://pharonline.com/dawa/pyriclonerve-4869"
+    },
+    {
+     "ar": "موسكليفيتال",
+     "en": "Musclifutal",
+     "strength": "60 مجم",
+     "form": "أقراص",
+     "maker": "شركة المستقبل للصناعات الدوائية - مصر",
+     "url": "https://pharonline.com/dawa/musclifutal-452"
+    },
+    {
+     "ar": "ديليوستيغار 180 مجم إس آر",
+     "en": "DELOSTIGAR 180 mg SR",
+     "strength": "180 مجم",
+     "form": "ممتد الإطلاق أقراص مغلفة بفيلم",
+     "maker": "شركة دلتا للصناعات الدوائية",
+     "url": "https://pharonline.com/dawa/delostigar-180-mg-sr-8156"
+    },
+    {
+     "ar": "ستيجموراز",
+     "en": "Stigmorase",
+     "strength": "60 مجم",
+     "form": "أقراص",
+     "maker": "شركة ميديكال يونيون فارما - إم يو بي",
+     "url": "https://pharonline.com/dawa/stigmorase-1482"
+    }
+   ]
+  },
+  "pyridoxine": {
+   "names": []
+  },
+  "quinidine": {
+   "names": []
+  },
+  "ranolazine": {
+   "names": [
+    {
+     "ar": "أنجيجارد 1000 مجم",
+     "en": "Angiguard 1000 mg",
+     "strength": "1000 مجم",
+     "form": "ممتد المفعول أقراص مغلفة بفيلم",
+     "maker": "ماركيرل للصناعات الدوائية",
+     "url": "https://pharonline.com/dawa/angiguard-1000-mg-2571"
+    },
+    {
+     "ar": "أنجيجارد 500 مجم",
+     "en": "Angiguard 500 mg",
+     "strength": "500 مجم",
+     "form": "ممتد المفعول أقراص مغلفة بفيلم",
+     "maker": "ماركيرل للصناعات الدوائية",
+     "url": "https://pharonline.com/dawa/angiguard-500-mg-2572"
+    },
+    {
+     "ar": "رانكزا",
+     "en": "Ranexa 750 mg",
+     "strength": "750 مجم",
+     "form": "أقراص مطوّلة الإطلاق",
+     "maker": "ميدسايتس",
+     "url": "https://pharonline.com/dawa/ranexa-750-mg-4356"
+    },
+    {
+     "ar": "رانكزا",
+     "en": "Ranexa 500 mg",
+     "strength": "500 مجم",
+     "form": "أقراص مطوّلة الإطلاق",
+     "maker": "ميدسايتس",
+     "url": "https://pharonline.com/dawa/ranexa-500-mg-4357"
+    },
+    {
+     "ar": "Ranexa 375 mg",
+     "en": "Ranexa 375 mg",
+     "strength": "375 مجم",
+     "form": "أقراص مطوّلة الإطلاق",
+     "maker": "ميدسايتس",
+     "url": "https://pharonline.com/dawa/ranexa-375-mg-4358"
+    }
+   ]
+  },
+  "repaglinide": {
+   "names": [
+    {
+     "ar": "ريباجلينيد 1 مجم",
+     "en": "repaglinide",
+     "strength": "1",
+     "form": "أقراص",
+     "maker": "",
+     "url": "https://pharonline.com/dawa/repaglinide-13774"
+    },
+    {
+     "ar": "ريباجلينيد 2 مجم",
+     "en": "repaglinide",
+     "strength": "2",
+     "form": "أقراص",
+     "maker": "",
+     "url": "https://pharonline.com/dawa/repaglinide-13775"
+    },
+    {
+     "ar": "ريبادين",
+     "en": "REPAGLINIDE 2mg",
+     "strength": "2 مجم",
+     "form": "أقراص",
+     "maker": "الشركة المصرية الدولية للصناعات الدوائية (إيبيكو)",
+     "url": "https://pharonline.com/dawa/repaglinide-2mg-8580"
+    },
+    {
+     "ar": "ريباديا",
+     "en": "Repaglinide 1mg",
+     "strength": "1 مجم",
+     "form": "أقراص",
+     "maker": "الشركة المصرية الدولية للصناعات الدوائية (إيبيكو)",
+     "url": "https://pharonline.com/dawa/repaglinide-1mg-9602"
+    },
+    {
+     "ar": "ريبيجلينيد",
+     "en": "Repaglinide 0.5 mg",
+     "strength": "0.5 مجم",
+     "form": "أقراص",
+     "maker": "الشركة المصرية الدولية للصناعات الدوائية (إيبيكو)",
+     "url": "https://pharonline.com/dawa/repaglinide-0-5-mg-8581"
+    },
+    {
+     "ar": "نوفونورم",
+     "en": "Novonorm® 1 mg",
+     "strength": "1 مجم",
+     "form": "أقراص",
+     "maker": "نوفو نورديسك",
+     "url": "https://pharonline.com/dawa/novonorm-r-1-mg-10704"
+    },
+    {
+     "ar": "نوفونورم",
+     "en": "Novonorm® 2mg",
+     "strength": "2 مجم",
+     "form": "أقراص",
+     "maker": "نوفو نورديسك",
+     "url": "https://pharonline.com/dawa/novonorm-r-2mg-10702"
+    },
+    {
+     "ar": "نوفونورم",
+     "en": "Novonorm® 0.5 mg",
+     "strength": "0.5 مجم",
+     "form": "أقراص",
+     "maker": "نوفو نورديسك",
+     "url": "https://pharonline.com/dawa/novonorm-r-0-5-mg-10703"
+    },
+    {
+     "ar": "مورجابيلون",
+     "en": "MORGABILON 0.5 mg",
+     "strength": "0.5 مجم",
+     "form": "أقراص",
+     "maker": "جلوبال نابي للأدوية",
+     "url": "https://pharonline.com/dawa/morgabilon-0-5-mg-7397"
+    },
+    {
+     "ar": "مورجابيلون",
+     "en": "MORGABILON 2 mg",
+     "strength": "2 مجم",
+     "form": "أقراص",
+     "maker": "جلوبال نابي للأدوية",
+     "url": "https://pharonline.com/dawa/morgabilon-2-mg-7399"
+    }
+   ]
+  },
+  "rifampin": {
+   "names": [
+    {
+     "ar": "ريفامبين يو إس بي 27",
+     "en": "RIFAMPIN USP 27",
+     "strength": "150 مجم",
+     "form": "كبسولات جيلاتينية صلبة",
+     "maker": "دي بي كي للصناعات الدوائية",
+     "url": "https://pharonline.com/dawa/rifampin-usp-27-11755"
+    },
+    {
+     "ar": "ريفامبين",
+     "en": "RIFAMPIN 300mg",
+     "strength": "300 مجم",
+     "form": "كبسولات جيلاتينية صلبة",
+     "maker": "دي بي كي للصناعات الدوائية",
+     "url": "https://pharonline.com/dawa/rifampin-300mg-11759"
+    },
+    {
+     "ar": "ريفامبين",
+     "en": "RIFAMPIN - USP 24",
+     "strength": "300 مجم",
+     "form": "كبسولات جيلاتينية صلبة",
+     "maker": "جيدكو انترناشيونال فارماسيوتيكالز",
+     "url": "https://pharonline.com/dawa/rifampin-usp-24-11855"
+    }
+   ]
+  },
+  "rifaximin": {
+   "names": [
+    {
+     "ar": "ريفاكسيمن",
+     "en": "Rifaximin 550mg",
+     "strength": "550 مجم",
+     "form": "أقراص مغلفة بفيلم",
+     "maker": "ثيرابيوتيكا فارماسيوتيكالز",
+     "url": "https://pharonline.com/dawa/rifaximin-550mg-2321"
+    },
+    {
+     "ar": "ريفاكسيمن",
+     "en": "RIFAXIMIN",
+     "strength": "200 مجم",
+     "form": "أقراص مغلفة بفيلم",
+     "maker": "ثيرابيوتيكا فارماسيوتيكالز",
+     "url": "https://pharonline.com/dawa/rifaximin-7109"
+    },
+    {
+     "ar": "جاستروبيوتك 200 مجم",
+     "en": "GASTROBIOTIC 200 mg",
+     "strength": "200 مجم",
+     "form": "أقراص مغلفة بفيلم",
+     "maker": "شركة الأندلس للصناعات الدوائية",
+     "url": "https://pharonline.com/dawa/gastrobiotic-200-mg-7834"
+    },
+    {
+     "ar": "ترينسيديا 200 ملجم",
+     "en": "Trencedia 200 mg",
+     "strength": "200 مجم",
+     "form": "أقراص مغلفة بفيلم",
+     "maker": "ماركيرل للصناعات الدوائية",
+     "url": "https://pharonline.com/dawa/trencedia-200-mg-7597"
+    },
+    {
+     "ar": "دوفاكسيمين 200 مجم",
+     "en": "Dufaximin 200 mg",
+     "strength": "200 مجم",
+     "form": "أقراص مغلفة بفيلم",
+     "maker": "أوج فارما",
+     "url": "https://pharonline.com/dawa/dufaximin-200-mg-2902"
+    },
+    {
+     "ar": "جاستروبيوتك 550 مجم",
+     "en": "Gastrobiotic 550mg",
+     "strength": "550 مجم",
+     "form": "أقراص مغلفة بفيلم",
+     "maker": "شركة الأندلس للصناعات الدوائية",
+     "url": "https://pharonline.com/dawa/gastrobiotic-550mg-6139"
+    },
+    {
+     "ar": "ترينسيديا 550",
+     "en": "Trencedia 550",
+     "strength": "550 مجم",
+     "form": "أقراص مغلفة بفيلم",
+     "maker": "ماركيرل للصناعات الدوائية",
+     "url": "https://pharonline.com/dawa/trencedia-550-5827"
+    },
+    {
+     "ar": "بيوريفامين 200",
+     "en": "Biorefamin 200",
+     "strength": "200 مجم",
+     "form": "أقراص مغلفة بفيلم",
+     "maker": "إنوفا فيتاي فارما",
+     "url": "https://pharonline.com/dawa/biorefamin-200-4556"
+    },
+    {
+     "ar": "بيوفاكسيمين 200 مجم",
+     "en": "Biofaximin 200 mg",
+     "strength": "200 مجم",
+     "form": "أقراص مغلفة بفيلم",
+     "maker": "شركة سجا للأدوية مصر",
+     "url": "https://pharonline.com/dawa/biofaximin-200-mg-6169"
+    },
+    {
+     "ar": "ريفاكسرروز",
+     "en": "Rifaxerose 550 mg",
+     "strength": "550 مجم",
+     "form": "أقراص مغلفة بفيلم",
+     "maker": "أفيروس فارما",
+     "url": "https://pharonline.com/dawa/rifaxerose-550-mg-5920"
+    }
+   ]
+  },
+  "riociguat": {
+   "names": [
+    {
+     "ar": "سيجوالانت 2.5 مجم",
+     "en": "Cigualant 2.5 mg",
+     "strength": "2.5 مجم",
+     "form": "أقراص مغلفة بفيلم",
+     "maker": "إيفا فارما",
+     "url": "https://pharonline.com/dawa/cigualant-2-5-mg-106"
+    },
+    {
+     "ar": "سيجوالانت 1 مجم",
+     "en": "Cigualant 1 mg",
+     "strength": "1 مجم",
+     "form": "أقراص مغلفة بفيلم",
+     "maker": "إيفا فارما",
+     "url": "https://pharonline.com/dawa/cigualant-1-mg-109"
+    },
+    {
+     "ar": "سيجوالانت 0.5 مجم",
+     "en": "Cigualant 0.5 mg",
+     "strength": "0.5 مجم",
+     "form": "أقراص مغلفة بفيلم",
+     "maker": "إيفا فارما",
+     "url": "https://pharonline.com/dawa/cigualant-0-5-mg-110"
+    },
+    {
+     "ar": "هايوسيجين",
+     "en": "Hayocigen",
+     "strength": "1 مجم",
+     "form": "أقراص مغلفة بفيلم",
+     "maker": "شركة الحياة",
+     "url": "https://pharonline.com/dawa/hayocigen-2569"
+    },
+    {
+     "ar": "ريودلتا",
+     "en": "Riodelta",
+     "strength": "1 مجم",
+     "form": "أقراص مغلفة بفيلم",
+     "maker": "شركة دلتا للصناعات الدوائية",
+     "url": "https://pharonline.com/dawa/riodelta-3207"
+    },
+    {
+     "ar": "سيجوالانت 2 مجم",
+     "en": "Cigualant 2 mg",
+     "strength": "2 مجم",
+     "form": "أقراص مغلفة بفيلم",
+     "maker": "إيفا فارما",
+     "url": "https://pharonline.com/dawa/cigualant-2-mg-107"
+    },
+    {
+     "ar": "سيجوالانت 1.5 مجم",
+     "en": "Cigualant 1.5 mg",
+     "strength": "1.5 مجم",
+     "form": "أقراص مغلفة بفيلم",
+     "maker": "إيفا فارما",
+     "url": "https://pharonline.com/dawa/cigualant-1-5-mg-108"
+    }
+   ]
+  },
+  "rivastigmine": {
+   "names": [
+    {
+     "ar": "إكسيلون 6 مجم",
+     "en": "Exelon®6mg",
+     "strength": "6 مجم",
+     "form": "كبسولات جيلاتينية صلبة",
+     "maker": "نوفارتس فارما",
+     "url": "https://pharonline.com/dawa/exelon-r-6mg-11037"
+    },
+    {
+     "ar": "إكسيلون 3 مجم",
+     "en": "Exelon®3mg",
+     "strength": "3 مجم",
+     "form": "كبسولات جيلاتينية صلبة",
+     "maker": "نوفارتس فارما",
+     "url": "https://pharonline.com/dawa/exelon-r-3mg-10978"
+    },
+    {
+     "ar": "ريفاماش",
+     "en": "RIVAMASH",
+     "strength": "6 مجم",
+     "form": "كبسولات جيلاتينية صلبة",
+     "maker": "بيو ميد للصناعات الدوائية",
+     "url": "https://pharonline.com/dawa/rivamash-7485"
+    },
+    {
+     "ar": "ريفاماش",
+     "en": "RIVAMASH",
+     "strength": "3 مجم",
+     "form": "كبسولات جيلاتينية صلبة",
+     "maker": "بيو ميد للصناعات الدوائية",
+     "url": "https://pharonline.com/dawa/rivamash-7486"
+    },
+    {
+     "ar": "إكسيلون 1.5 مجم",
+     "en": "Exelon®1.5 mg",
+     "strength": "1.5 مجم",
+     "form": "كبسولات جيلاتينية صلبة",
+     "maker": "نوفارتس فارما",
+     "url": "https://pharonline.com/dawa/exelon-r-1-5-mg-11039"
+    },
+    {
+     "ar": "إكسيلون",
+     "en": "Exelon® 4.5 mg",
+     "strength": "4.5 مجم",
+     "form": "كبسولات جيلاتينية صلبة",
+     "maker": "نوفارتس فارما",
+     "url": "https://pharonline.com/dawa/exelon-r-4-5-mg-11038"
+    },
+    {
+     "ar": "ريفاماش",
+     "en": "RIVAMASH",
+     "strength": "1.5 مجم",
+     "form": "كبسولات جيلاتينية صلبة",
+     "maker": "بيو ميد للصناعات الدوائية",
+     "url": "https://pharonline.com/dawa/rivamash-7487"
+    },
+    {
+     "ar": "ريفاماش",
+     "en": "RIVAMASH",
+     "strength": "4.5 مجم",
+     "form": "كبسولات جيلاتينية صلبة",
+     "maker": "بيو ميد للصناعات الدوائية",
+     "url": "https://pharonline.com/dawa/rivamash-12262"
+    },
+    {
+     "ar": "مينتياماكس 6 مجم",
+     "en": "Mentiamax 6 mg",
+     "strength": "6 مجم",
+     "form": "كبسولات جيلاتينية صلبة",
+     "maker": "كيميفارم للصناعات الدوائية",
+     "url": "https://pharonline.com/dawa/mentiamax-6-mg-3366"
+    },
+    {
+     "ar": "إكسيلون باتش 10",
+     "en": "Exelon® Patch 10",
+     "strength": "18 مجم",
+     "form": "لصقة عبر الجلد",
+     "maker": "نوفارتس فارما",
+     "url": "https://pharonline.com/dawa/exelon-r-patch-10-8414"
+    }
+   ]
+  },
+  "sacubitril": {
+   "names": [
+    {
+     "ar": "سابيفالسار 200 ملجم",
+     "en": "Sabivalsar 200 mg",
+     "strength": "200 مجم",
+     "form": "أقراص مغلفة بفيلم",
+     "maker": "شركة أدوية",
+     "url": "https://pharonline.com/dawa/sabivalsar-200-mg-1914"
+    }
+   ]
+  },
+  "salmeterol": {
+   "names": [
+    {
+     "ar": "ميتروفنت إنهيلر",
+     "en": "Metrovent inhaler",
+     "strength": "5 مجم",
+     "form": "Aerosol لـ فموي استنشاق",
+     "maker": "شركة الأدوية العربية للصناعات الدوائية والكيماوية",
+     "url": "https://pharonline.com/dawa/metrovent-inhaler-11275"
+    }
+   ]
+  },
+  "semaglutide": {
+   "names": [
+    {
+     "ar": "أوزمبيك 0.25 مجم",
+     "en": "Ozempic 0.25mg",
+     "strength": "0.25 مجم",
+     "form": "محلول لـ تحت الجلد حقن",
+     "maker": "نوفو نورديسك",
+     "url": "https://pharonline.com/dawa/ozempic-0-25mg-13068"
+    },
+    {
+     "ar": "ريبيلزوس 7 مجم أقراص",
+     "en": "Rybelsus 7mg Tablets",
+     "strength": "7 مجم",
+     "form": "أقراص",
+     "maker": "نوفو نورديسك",
+     "url": "https://pharonline.com/dawa/rybelsus-7mg-tablets-12825"
+    },
+    {
+     "ar": "ريبلسس 14 مجم أقراص",
+     "en": "Rybelsus 14mg Tablets",
+     "strength": "14 مجم",
+     "form": "أقراص",
+     "maker": "نوفو نورديسك",
+     "url": "https://pharonline.com/dawa/rybelsus-14mg-tablets-12823"
+    },
+    {
+     "ar": "أوزمبيك 1 مجم",
+     "en": "Ozempic 1mg",
+     "strength": "1 مجم",
+     "form": "محلول في قلم معبأ مسبقاً",
+     "maker": "نوفو نورديسك",
+     "url": "https://pharonline.com/dawa/ozempic-1mg-12995"
+    },
+    {
+     "ar": "Rybelsus 3mg Tablets",
+     "en": "Rybelsus 3mg Tablets",
+     "strength": "3 مجم",
+     "form": "أقراص",
+     "maker": "نوفو نورديسك",
+     "url": "https://pharonline.com/dawa/rybelsus-3mg-tablets-12824"
+    },
+    {
+     "ar": "ozempic 0.5mg",
+     "en": "ozempic 0.5mg",
+     "strength": "0.5 مجم",
+     "form": "محلول لـ تحت الجلد حقن",
+     "maker": "نوفو نورديسك",
+     "url": "https://pharonline.com/dawa/ozempic-0-5mg-13069"
+    },
+    {
+     "ar": "Wegovy 2.4®",
+     "en": "Wegovy 2.4®",
+     "strength": "2.4 مجم",
+     "form": "محلول للحقن في قلم معبأ مسبقاً flextouch",
+     "maker": "نوفو نورديسك",
+     "url": "https://pharonline.com/dawa/wegovy-2-4-r-13285"
+    },
+    {
+     "ar": "Wegovy 1.7®",
+     "en": "Wegovy 1.7®",
+     "strength": "1.7 مجم",
+     "form": "محلول للحقن في قلم معبأ مسبقاً flextouch",
+     "maker": "نوفو نورديسك",
+     "url": "https://pharonline.com/dawa/wegovy-1-7-r-13287"
+    },
+    {
+     "ar": "Wegovy1 mg®",
+     "en": "Wegovy1 mg®",
+     "strength": "1 مجم",
+     "form": "محلول للحقن في قلم معبأ مسبقاً flextouch",
+     "maker": "نوفو نورديسك",
+     "url": "https://pharonline.com/dawa/wegovy1-mg-r-13284"
+    },
+    {
+     "ar": "Wegovy 0.25®",
+     "en": "Wegovy 0.25®",
+     "strength": "0.25 مجم",
+     "form": "محلول للحقن في قلم معبأ مسبقاً flextouch",
+     "maker": "نوفو نورديسك",
+     "url": "https://pharonline.com/dawa/wegovy-0-25-r-13286"
+    }
+   ]
+  },
+  "sevelamer": {
+   "names": [
+    {
+     "ar": "ريجوفوز",
+     "en": "Reguphose",
+     "strength": "800 مجم",
+     "form": "أقراص مغلفة بفيلم",
+     "maker": "إيفا فارما",
+     "url": "https://pharonline.com/dawa/reguphose-7641"
+    },
+    {
+     "ar": "ريناجيل",
+     "en": "Renagel®",
+     "strength": "800 مجم",
+     "form": "أقراص مغلفة بفيلم",
+     "maker": "سانوفي",
+     "url": "https://pharonline.com/dawa/renagel-r-8723"
+    }
+   ]
+  },
+  "sevoflurane": {
+   "names": [
+    {
+     "ar": "سيفوفلورين يو إس بي",
+     "en": "Sevoflurane USP",
+     "strength": "250 مل",
+     "form": "Volatile liquid لـ استنشاق",
+     "maker": "باكستر",
+     "url": "https://pharonline.com/dawa/sevoflurane-usp-5584"
+    },
+    {
+     "ar": "سيفوفلوران - عرب كابس",
+     "en": "Sevoflurane –Arab caps",
+     "strength": "100",
+     "form": "Volatile liquid لـ استنشاق",
+     "maker": "The Arab company for gelatin and pharmaceutical products (Arab Caps)",
+     "url": "https://pharonline.com/dawa/sevoflurane-arab-caps-2148"
+    },
+    {
+     "ar": "سيفوفلوران",
+     "en": "Sevoflurane 100%",
+     "strength": "100",
+     "form": "سائل استنشاق",
+     "maker": "أكديما انترناشيونال تريدينج",
+     "url": "https://pharonline.com/dawa/sevoflurane-100-8326"
+    },
+    {
+     "ar": "سيفوفلوران",
+     "en": "Sevoflurane",
+     "strength": "100 v v",
+     "form": "سائل استنشاق",
+     "maker": "شركة القاهرة للأدوية والصناعات الكيماوية",
+     "url": "https://pharonline.com/dawa/sevoflurane-4256"
+    },
+    {
+     "ar": "سيفوفلوران - ساني فارماسيوتيكال",
+     "en": "Sevoflurane -Sunny pharmaceutical",
+     "strength": "100",
+     "form": "Volatile liquid لـ استنشاق",
+     "maker": "شركة ساني للأدوية - مصر",
+     "url": "https://pharonline.com/dawa/sevoflurane-sunny-pharmaceutical-11667"
+    },
+    {
+     "ar": "Sevoflurane-Genomics",
+     "en": "Sevoflurane-Genomics",
+     "strength": "100",
+     "form": "Volatile liquid لـ استنشاق",
+     "maker": "جينوميكس",
+     "url": "https://pharonline.com/dawa/sevoflurane-genomics-5887"
+    },
+    {
+     "ar": "Sevoflurane-Pharmastars Pharmaceuticals",
+     "en": "Sevoflurane-Pharmastars Pharmaceuticals",
+     "strength": "100",
+     "form": "Volatile liquid لـ استنشاق",
+     "maker": "فارماستارز للأدوية",
+     "url": "https://pharonline.com/dawa/sevoflurane-pharmastars-pharmaceuticals-3486"
+    },
+    {
+     "ar": "أماسيفو",
+     "en": "Amasevo",
+     "strength": "100 w w",
+     "form": "Volatile liquid لـ استنشاق",
+     "maker": "أمان فارما",
+     "url": "https://pharonline.com/dawa/amasevo-5268"
+    },
+    {
+     "ar": "سيفوثيزيا",
+     "en": "Sevothesia",
+     "strength": "100",
+     "form": "Volatile liquid لـ استنشاق",
+     "maker": "الشركة الدولية للصناعات الدوائية المتقدمة",
+     "url": "https://pharonline.com/dawa/sevothesia-2621"
+    },
+    {
+     "ar": "سيفاسند",
+     "en": "Sevascend",
+     "strength": "100",
+     "form": "Volatile liquid لـ استنشاق",
+     "maker": "شركة العامرية للصناعات الدوائية",
+     "url": "https://pharonline.com/dawa/sevascend-2539"
+    }
+   ]
   }
  }
 }
