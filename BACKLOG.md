@@ -40,3 +40,23 @@ Settled and shipped 2026-12-24: organophosphate poisoning and tetanus are pages 
 - Label section coverage (computed, see the content status screen): indications 472/473, dosage 472/473, contraindications 460/473, description 455/473, overdosage 434/473, pregnancy 408/473, interactions 396/473, forms 310/473, warnings 308/473, specific populations 302/473, boxed warning 173/473, storage 156/473.
 - `_patch/` holds the build scripts: `coverage_build.py` + `catalog_module.js` (content status), `fix_emergency.py`, `fix_eg_calc_inter.py`, `build_three.py` + `three_src.py` / `asthma.py` / `rosc.py` / `duration.py` (the asthma, post-arrest and duration work), and `restamp.py` (re-stamps the build after a stylesheet-only change). Each reads the live bundle named in `index.html` and stamps a new one.
 - The bundle mixes literal Arabic and `\uXXXX` escapes; patch anchors must try both forms and both hex cases.
+
+## 26 Dec — open items after the national crash-cart pass
+
+1. **Non-US sources approved by main**: Ringer's lactate (a national cart item, the app
+   has no page at all), streptokinase, hyoscine butylbromide. EMA product information or
+   the manufacturer's SPC, with the authority named on the page so it is never read as an
+   FDA label. Ringer first. Note: the only intravenous openFDA hit that mentions lactated
+   Ringer's is a modified solution with potassium and dextrose — it must not stand in.
+2. **Product line missing on a newly added drug.** Silver sulfadiazine renders its label,
+   brand, date and doses, but not the «النشرة دي عن …» line above it. `FormGuard` reads
+   `props.g` off the drug object; adding a `generic` field to the record did not fix it,
+   so the object reaching the page is not the data record. Find where the page's drug
+   object is built (not the data record) before touching it again.
+3. **The section screen itself** — «كراش كار», built on `curation/crash-cart.json`
+   (two national sections + a marked additions block, every empty cell carrying its own
+   state). Menu entry, route branch, one scannable list, one tap to the drug.
+4. **Concentration-versus-dose sweep** across all 474 drugs: find any page that pairs a
+   concentration with a dose as though they were the same thing. Not run yet.
+5. The EDA list has no 2025 edition at the two published URLs; both serve the identical
+   1/2024 document. Say إصدار 1/2024 everywhere.
