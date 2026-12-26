@@ -1,0 +1,531 @@
+{
+ "schema_version": 2,
+ "built": "2026-12-26",
+ "source": {
+  "name": "National Egyptian Crash Cart and Emergency Medication Lists",
+  "authority": "Egyptian Drug Authority (EDA) — Central Administration of Pharmaceutical Care",
+  "code": "EDREX:GL.CAP.Care.034",
+  "version": "1/2024",
+  "retrieved": "2026-12-26",
+  "urls": [
+   "https://edaegypt.gov.eg/media/jgaapmvq/final-crash-cart-and-emergency-medication-lis_guide-line.pdf",
+   "https://edaegypt.gov.eg/media/kjzfjenn/final-crash-cart-and-emergency-medication-lis-guide-2025.pdf"
+  ],
+  "note": "Both URLs served the same document; every page footer reads Version/Year 1/2024, so no separate 2025 edition exists at those links."
+ },
+ "rule": "القائمة القومية بتحدد الدوا والتركيز والدواعي. الجرعة والتحضير من نشرة الدوا نفسه. مفيش رقم من عندنا.",
+ "crash_cart_list": [
+  {
+   "name_national": "Adrenaline",
+   "strength_national": "1 mg / ml ampoule",
+   "indication_national": "Sudden cardiac arrest due to asystole, pulseless electrical activity, ventricular fibrillation, or pulseless ventricular tachycardia",
+   "app_key": "epinephrine",
+   "in_app": true,
+   "alias_of": null,
+   "dose_and_prep": "من نشرة الدوا نفسه، مش من القائمة القومية",
+   "source": "National Egyptian Crash Cart and Emergency Medication Lists (1/2024)"
+  },
+  {
+   "name_national": "Amiodarone",
+   "strength_national": "150 mg / 3 ml ampoule",
+   "indication_national": "Life-threatening arrhythmias: supraventricular arrhythmias, ventricular arrhythmias",
+   "app_key": "amiodarone",
+   "in_app": true,
+   "alias_of": null,
+   "dose_and_prep": "من نشرة الدوا نفسه، مش من القائمة القومية",
+   "source": "National Egyptian Crash Cart and Emergency Medication Lists (1/2024)"
+  },
+  {
+   "name_national": "Sodium Bicarbonate",
+   "strength_national": "8.4%",
+   "indication_national": "Prolonged cardiac arrest; acute severe metabolic acidosis",
+   "app_key": "sodium bicarbonate",
+   "in_app": true,
+   "alias_of": null,
+   "dose_and_prep": "من نشرة الدوا نفسه، مش من القائمة القومية",
+   "source": "National Egyptian Crash Cart and Emergency Medication Lists (1/2024)"
+  },
+  {
+   "name_national": "Lidocaine",
+   "strength_national": "2% vial",
+   "indication_national": "Ventricular arrhythmias",
+   "app_key": "lidocaine",
+   "in_app": true,
+   "alias_of": null,
+   "dose_and_prep": "من نشرة الدوا نفسه، مش من القائمة القومية",
+   "source": "National Egyptian Crash Cart and Emergency Medication Lists (1/2024)"
+  },
+  {
+   "name_national": "Dopamine",
+   "strength_national": "200 mg / 5 ml ampoule",
+   "indication_national": "Hypotension or shock; inotropic support",
+   "app_key": "dopamine",
+   "in_app": true,
+   "alias_of": null,
+   "dose_and_prep": "من نشرة الدوا نفسه، مش من القائمة القومية",
+   "source": "National Egyptian Crash Cart and Emergency Medication Lists (1/2024)"
+  },
+  {
+   "name_national": "Magnesium Sulfate",
+   "strength_national": "10% ampoule",
+   "indication_national": "Eclampsia/preeclampsia with severe features, seizure prophylaxis and treatment; torsades de pointes; hypomagnesemia",
+   "app_key": "magnesium sulfate",
+   "in_app": true,
+   "alias_of": null,
+   "dose_and_prep": "من نشرة الدوا نفسه، مش من القائمة القومية",
+   "source": "National Egyptian Crash Cart and Emergency Medication Lists (1/2024)"
+  },
+  {
+   "name_national": "Calcium Gluconate",
+   "strength_national": "10% injection",
+   "indication_national": "Hypocalcemia; hyperkalemia, severe/emergent",
+   "app_key": "calcium gluconate",
+   "in_app": true,
+   "alias_of": null,
+   "dose_and_prep": "من نشرة الدوا نفسه، مش من القائمة القومية",
+   "source": "National Egyptian Crash Cart and Emergency Medication Lists (1/2024)"
+  },
+  {
+   "name_national": "Atropine sulfate",
+   "strength_national": "1 mg / ml ampoule",
+   "indication_national": "Bradycardia; organophosphate or carbamate insecticide or nerve agent poisoning; muscarine-containing mushroom poisoning",
+   "app_key": "atropine",
+   "in_app": true,
+   "alias_of": null,
+   "dose_and_prep": "من نشرة الدوا نفسه، مش من القائمة القومية",
+   "source": "National Egyptian Crash Cart and Emergency Medication Lists (1/2024)"
+  },
+  {
+   "name_national": "Norepinephrine",
+   "strength_national": "4 mg / 4 ml ampoule",
+   "indication_national": "Cardiogenic shock; post-cardiac arrest shock; septic shock and other vasodilatory shock states",
+   "app_key": "norepinephrine",
+   "in_app": true,
+   "alias_of": null,
+   "dose_and_prep": "من نشرة الدوا نفسه، مش من القائمة القومية",
+   "source": "National Egyptian Crash Cart and Emergency Medication Lists (1/2024)"
+  },
+  {
+   "name_national": "Dextrose",
+   "strength_national": "25% or 50%",
+   "indication_national": "Hypoglycemia; severe/emergent hyperkalemia",
+   "app_key": "dextrose",
+   "in_app": true,
+   "alias_of": null,
+   "dose_and_prep": "من نشرة الدوا نفسه، مش من القائمة القومية",
+   "source": "National Egyptian Crash Cart and Emergency Medication Lists (1/2024)"
+  },
+  {
+   "name_national": "Sodium Chloride",
+   "strength_national": "0.9%",
+   "indication_national": "Septic shock or sepsis-induced hypoperfusion, fluid resuscitation; DKA or hyperosmolar hyperglycemic state, fluid management",
+   "app_key": "sodium chloride",
+   "in_app": true,
+   "alias_of": null,
+   "dose_and_prep": "من نشرة الدوا نفسه، مش من القائمة القومية",
+   "source": "National Egyptian Crash Cart and Emergency Medication Lists (1/2024)"
+  },
+  {
+   "name_national": "Midazolam",
+   "strength_national": "5 mg / ml ampoule",
+   "indication_national": "Status epilepticus",
+   "app_key": "midazolam",
+   "in_app": true,
+   "alias_of": null,
+   "dose_and_prep": "من نشرة الدوا نفسه، مش من القائمة القومية",
+   "source": "National Egyptian Crash Cart and Emergency Medication Lists (1/2024)"
+  }
+ ],
+ "emergency_medication_list": [
+  {
+   "name_national": "Adrenaline",
+   "strength_national": "1 mg / ml ampoule",
+   "indication_national": "Cardiac arrest (asystole, PEA, VF, pulseless VT)",
+   "app_key": "epinephrine",
+   "in_app": true,
+   "alias_of": null,
+   "dose_and_prep": "من نشرة الدوا نفسه، مش من القائمة القومية",
+   "source": "National Egyptian Crash Cart and Emergency Medication Lists (1/2024)"
+  },
+  {
+   "name_national": "Norepinephrine",
+   "strength_national": "4 mg / 4 ml ampoule",
+   "indication_national": "Cardiogenic shock; post-cardiac arrest shock; septic and other vasodilatory shock",
+   "app_key": "norepinephrine",
+   "in_app": true,
+   "alias_of": null,
+   "dose_and_prep": "من نشرة الدوا نفسه، مش من القائمة القومية",
+   "source": "National Egyptian Crash Cart and Emergency Medication Lists (1/2024)"
+  },
+  {
+   "name_national": "Dopamine",
+   "strength_national": "200 mg / 5 ml ampoule",
+   "indication_national": "Hypotension or shock; inotropic support",
+   "app_key": "dopamine",
+   "in_app": true,
+   "alias_of": null,
+   "dose_and_prep": "من نشرة الدوا نفسه، مش من القائمة القومية",
+   "source": "National Egyptian Crash Cart and Emergency Medication Lists (1/2024)"
+  },
+  {
+   "name_national": "Dobutamine",
+   "strength_national": "250 mg / 5 or 20 ml ampoule",
+   "indication_national": "Inotropic support; acute decompensated heart failure",
+   "app_key": "dobutamine",
+   "in_app": true,
+   "alias_of": null,
+   "dose_and_prep": "من نشرة الدوا نفسه، مش من القائمة القومية",
+   "source": "National Egyptian Crash Cart and Emergency Medication Lists (1/2024)"
+  },
+  {
+   "name_national": "Amiodarone",
+   "strength_national": "150 mg / 3 ml ampoule",
+   "indication_national": "Life-threatening arrhythmias: supraventricular, ventricular",
+   "app_key": "amiodarone",
+   "in_app": true,
+   "alias_of": null,
+   "dose_and_prep": "من نشرة الدوا نفسه، مش من القائمة القومية",
+   "source": "National Egyptian Crash Cart and Emergency Medication Lists (1/2024)"
+  },
+  {
+   "name_national": "Digoxin",
+   "strength_national": "250 mcg / ml ampoule",
+   "indication_national": "Atrial fibrillation/flutter rate control; supraventricular tachycardia",
+   "app_key": "digoxin",
+   "in_app": true,
+   "alias_of": null,
+   "dose_and_prep": "من نشرة الدوا نفسه، مش من القائمة القومية",
+   "source": "National Egyptian Crash Cart and Emergency Medication Lists (1/2024)"
+  },
+  {
+   "name_national": "Propranolol",
+   "strength_national": "1 mg / ml ampoule",
+   "indication_national": "Atrial fibrillation/flutter; thyroid storm",
+   "app_key": "propranolol",
+   "in_app": true,
+   "alias_of": null,
+   "dose_and_prep": "من نشرة الدوا نفسه، مش من القائمة القومية",
+   "source": "National Egyptian Crash Cart and Emergency Medication Lists (1/2024)"
+  },
+  {
+   "name_national": "Atropine sulfate",
+   "strength_national": "1 mg / ml ampoule",
+   "indication_national": "Bradycardia; organophosphate poisoning; muscarine mushroom poisoning",
+   "app_key": "atropine",
+   "in_app": true,
+   "alias_of": null,
+   "dose_and_prep": "من نشرة الدوا نفسه، مش من القائمة القومية",
+   "source": "National Egyptian Crash Cart and Emergency Medication Lists (1/2024)"
+  },
+  {
+   "name_national": "Verapamil",
+   "strength_national": "5 mg / 2 ml ampoule",
+   "indication_national": "Supraventricular tachycardia",
+   "app_key": "verapamil",
+   "in_app": true,
+   "alias_of": null,
+   "dose_and_prep": "من نشرة الدوا نفسه، مش من القائمة القومية",
+   "source": "National Egyptian Crash Cart and Emergency Medication Lists (1/2024)"
+  },
+  {
+   "name_national": "Furosemide",
+   "strength_national": "10 mg / ml ampoules",
+   "indication_national": "Edema or volume overload",
+   "app_key": "furosemide",
+   "in_app": true,
+   "alias_of": null,
+   "dose_and_prep": "من نشرة الدوا نفسه، مش من القائمة القومية",
+   "source": "National Egyptian Crash Cart and Emergency Medication Lists (1/2024)"
+  },
+  {
+   "name_national": "Short-acting insulin",
+   "strength_national": "not stated",
+   "indication_national": "Diabetic ketoacidosis or hyperosmolar hyperglycemic state",
+   "app_key": "insulin human",
+   "in_app": true,
+   "alias_of": null,
+   "dose_and_prep": "من نشرة الدوا نفسه، مش من القائمة القومية",
+   "source": "National Egyptian Crash Cart and Emergency Medication Lists (1/2024)"
+  },
+  {
+   "name_national": "Streptokinase",
+   "strength_national": "1.5 Million I.U",
+   "indication_national": "STEMI",
+   "app_key": null,
+   "in_app": false,
+   "alias_of": null,
+   "dose_and_prep": "من نشرة الدوا نفسه، مش من القائمة القومية",
+   "source": "National Egyptian Crash Cart and Emergency Medication Lists (1/2024)"
+  },
+  {
+   "name_national": "NaCl 0.9% Solution",
+   "strength_national": "0.9%",
+   "indication_national": "Septic shock or sepsis-induced hypoperfusion, fluid resuscitation; DKA or HHS fluid management",
+   "app_key": "sodium chloride",
+   "in_app": true,
+   "alias_of": null,
+   "dose_and_prep": "من نشرة الدوا نفسه، مش من القائمة القومية",
+   "source": "National Egyptian Crash Cart and Emergency Medication Lists (1/2024)"
+  },
+  {
+   "name_national": "Ringer Solution",
+   "strength_national": "not stated",
+   "indication_national": "not stated in the list",
+   "app_key": null,
+   "in_app": false,
+   "alias_of": null,
+   "dose_and_prep": "من نشرة الدوا نفسه، مش من القائمة القومية",
+   "source": "National Egyptian Crash Cart and Emergency Medication Lists (1/2024)"
+  },
+  {
+   "name_national": "Acetyl Salicylic Acid / Aspirin",
+   "strength_national": "75 mg tablets",
+   "indication_national": "Acute coronary syndrome",
+   "app_key": "aspirin",
+   "in_app": true,
+   "alias_of": null,
+   "dose_and_prep": "من نشرة الدوا نفسه، مش من القائمة القومية",
+   "source": "National Egyptian Crash Cart and Emergency Medication Lists (1/2024)"
+  },
+  {
+   "name_national": "Clopidogrel",
+   "strength_national": "75 mg tablets",
+   "indication_national": "Acute coronary syndrome; ischemic stroke/transient ischemic attack",
+   "app_key": "clopidogrel",
+   "in_app": true,
+   "alias_of": null,
+   "dose_and_prep": "من نشرة الدوا نفسه، مش من القائمة القومية",
+   "source": "National Egyptian Crash Cart and Emergency Medication Lists (1/2024)"
+  },
+  {
+   "name_national": "Acetylcysteine",
+   "strength_national": "concentrated solution for I.V infusion",
+   "indication_national": "Acetaminophen overdose",
+   "app_key": "acetylcysteine",
+   "in_app": true,
+   "alias_of": null,
+   "dose_and_prep": "من نشرة الدوا نفسه، مش من القائمة القومية",
+   "source": "National Egyptian Crash Cart and Emergency Medication Lists (1/2024)"
+  },
+  {
+   "name_national": "Silver Sulfadiazine",
+   "strength_national": "topical cream",
+   "indication_national": "Burn treatment",
+   "app_key": null,
+   "in_app": false,
+   "alias_of": null,
+   "dose_and_prep": "من نشرة الدوا نفسه، مش من القائمة القومية",
+   "source": "National Egyptian Crash Cart and Emergency Medication Lists (1/2024)"
+  },
+  {
+   "name_national": "Sodium Bicarbonate",
+   "strength_national": "8.4%",
+   "indication_national": "Prolonged cardiac arrest; acute severe metabolic acidosis",
+   "app_key": "sodium bicarbonate",
+   "in_app": true,
+   "alias_of": null,
+   "dose_and_prep": "من نشرة الدوا نفسه، مش من القائمة القومية",
+   "source": "National Egyptian Crash Cart and Emergency Medication Lists (1/2024)"
+  },
+  {
+   "name_national": "Hydrocortisone",
+   "strength_national": "100 mg injection",
+   "indication_national": "Septic shock; adrenal insufficiency, adrenal crisis",
+   "app_key": "hydrocortisone",
+   "in_app": true,
+   "alias_of": null,
+   "dose_and_prep": "من نشرة الدوا نفسه، مش من القائمة القومية",
+   "source": "National Egyptian Crash Cart and Emergency Medication Lists (1/2024)"
+  },
+  {
+   "name_national": "Heparin Sodium",
+   "strength_national": "5000 I.U ampoules",
+   "indication_national": "Atrial fibrillation; ACS; VTE",
+   "app_key": "heparin",
+   "in_app": true,
+   "alias_of": null,
+   "dose_and_prep": "من نشرة الدوا نفسه، مش من القائمة القومية",
+   "source": "National Egyptian Crash Cart and Emergency Medication Lists (1/2024)"
+  },
+  {
+   "name_national": "Ipratropium Bromide",
+   "strength_national": "250, 500 mcg / 2 ml nebulizer solution",
+   "indication_national": "Asthma, acute exacerbation, moderate to severe",
+   "app_key": "ipratropium",
+   "in_app": true,
+   "alias_of": null,
+   "dose_and_prep": "من نشرة الدوا نفسه، مش من القائمة القومية",
+   "source": "National Egyptian Crash Cart and Emergency Medication Lists (1/2024)"
+  },
+  {
+   "name_national": "Salbutamol",
+   "strength_national": "2.5, 5 mg / 5 ml nebulizer solution",
+   "indication_national": "Asthma acute exacerbation; hyperkalemia; COPD acute exacerbation",
+   "app_key": "albuterol",
+   "in_app": true,
+   "alias_of": "albuterol",
+   "dose_and_prep": "من نشرة الدوا نفسه، مش من القائمة القومية",
+   "source": "National Egyptian Crash Cart and Emergency Medication Lists (1/2024)"
+  },
+  {
+   "name_national": "Tranexamic acid",
+   "strength_national": "100 mg / ml ampoule",
+   "indication_national": "Trauma-associated hemorrhage or traumatic brain injury; intracranial hemorrhage associated with thrombolytic treatment",
+   "app_key": "tranexamic acid",
+   "in_app": true,
+   "alias_of": null,
+   "dose_and_prep": "من نشرة الدوا نفسه، مش من القائمة القومية",
+   "source": "National Egyptian Crash Cart and Emergency Medication Lists (1/2024)"
+  },
+  {
+   "name_national": "Nitroglycerin",
+   "strength_national": "1 mg / ml injection",
+   "indication_national": "Hypertensive emergency; acute decompensated heart failure",
+   "app_key": "nitroglycerin",
+   "in_app": true,
+   "alias_of": null,
+   "dose_and_prep": "من نشرة الدوا نفسه، مش من القائمة القومية",
+   "source": "National Egyptian Crash Cart and Emergency Medication Lists (1/2024)"
+  },
+  {
+   "name_national": "Glucose 5% (Dextrose 5%)",
+   "strength_national": "5% solution for infusion",
+   "indication_national": "Hypernatremia",
+   "app_key": "dextrose",
+   "in_app": true,
+   "alias_of": null,
+   "dose_and_prep": "من نشرة الدوا نفسه، مش من القائمة القومية",
+   "source": "National Egyptian Crash Cart and Emergency Medication Lists (1/2024)"
+  },
+  {
+   "name_national": "Glucose 10% (Dextrose 10%)",
+   "strength_national": "10% solution for infusion",
+   "indication_national": "Calcium channel blocker or beta-blocker overdose/toxicity; hyperkalemia, severe/emergent",
+   "app_key": "dextrose",
+   "in_app": true,
+   "alias_of": null,
+   "dose_and_prep": "من نشرة الدوا نفسه، مش من القائمة القومية",
+   "source": "National Egyptian Crash Cart and Emergency Medication Lists (1/2024)"
+  },
+  {
+   "name_national": "Hyoscine Butylbromide",
+   "strength_national": "ampoule",
+   "indication_national": "Gastrointestinal/genitourinary spasm",
+   "app_key": null,
+   "in_app": false,
+   "alias_of": null,
+   "dose_and_prep": "من نشرة الدوا نفسه، مش من القائمة القومية",
+   "source": "National Egyptian Crash Cart and Emergency Medication Lists (1/2024)"
+  },
+  {
+   "name_national": "Ondansetron",
+   "strength_national": "2 mg / ml ampoule",
+   "indication_national": "Nausea and/or vomiting, acute, severe",
+   "app_key": "ondansetron",
+   "in_app": true,
+   "alias_of": null,
+   "dose_and_prep": "من نشرة الدوا نفسه، مش من القائمة القومية",
+   "source": "National Egyptian Crash Cart and Emergency Medication Lists (1/2024)"
+  },
+  {
+   "name_national": "Calcium Gluconate",
+   "strength_national": "10% injection",
+   "indication_national": "Hypocalcemia; severe hyperkalemia; cardiac arrest or cardiotoxicity with hypocalcemia or hypomagnesemia; calcium channel blocker overdose; beta-blocker overdose",
+   "app_key": "calcium gluconate",
+   "in_app": true,
+   "alias_of": null,
+   "dose_and_prep": "من نشرة الدوا نفسه، مش من القائمة القومية",
+   "source": "National Egyptian Crash Cart and Emergency Medication Lists (1/2024)"
+  },
+  {
+   "name_national": "Magnesium Sulfate",
+   "strength_national": "10% ampoule",
+   "indication_national": "Eclampsia/preeclampsia; torsades de pointes; hypomagnesemia",
+   "app_key": "magnesium sulfate",
+   "in_app": true,
+   "alias_of": null,
+   "dose_and_prep": "من نشرة الدوا نفسه، مش من القائمة القومية",
+   "source": "National Egyptian Crash Cart and Emergency Medication Lists (1/2024)"
+  },
+  {
+   "name_national": "Potassium Chloride",
+   "strength_national": "injection",
+   "indication_national": "Hypokalemia; DKA or HHS",
+   "app_key": "potassium chloride",
+   "in_app": true,
+   "alias_of": null,
+   "dose_and_prep": "من نشرة الدوا نفسه، مش من القائمة القومية",
+   "source": "National Egyptian Crash Cart and Emergency Medication Lists (1/2024)"
+  },
+  {
+   "name_national": "Vitamin K (Phytomenadion)",
+   "strength_national": "10 mg / ml",
+   "indication_national": "Reversal of anticoagulation due to warfarin or other coumarin or indandione derivatives",
+   "app_key": "phytonadione",
+   "in_app": true,
+   "alias_of": null,
+   "dose_and_prep": "من نشرة الدوا نفسه، مش من القائمة القومية",
+   "source": "National Egyptian Crash Cart and Emergency Medication Lists (1/2024)"
+  },
+  {
+   "name_national": "Midazolam",
+   "strength_national": "5 mg / ml ampoule",
+   "indication_national": "Status epilepticus",
+   "app_key": "midazolam",
+   "in_app": true,
+   "alias_of": null,
+   "dose_and_prep": "من نشرة الدوا نفسه، مش من القائمة القومية",
+   "source": "National Egyptian Crash Cart and Emergency Medication Lists (1/2024)"
+  },
+  {
+   "name_national": "Phenytoin",
+   "strength_national": "50 mg / ml ampoule",
+   "indication_national": "Status epilepticus",
+   "app_key": "phenytoin",
+   "in_app": true,
+   "alias_of": null,
+   "dose_and_prep": "من نشرة الدوا نفسه، مش من القائمة القومية",
+   "source": "National Egyptian Crash Cart and Emergency Medication Lists (1/2024)"
+  },
+  {
+   "name_national": "Isosorbide dinitrate",
+   "strength_national": "sublingual tablets",
+   "indication_national": "Angina",
+   "app_key": "isosorbide dinitrate",
+   "in_app": true,
+   "alias_of": null,
+   "dose_and_prep": "من نشرة الدوا نفسه، مش من القائمة القومية",
+   "source": "National Egyptian Crash Cart and Emergency Medication Lists (1/2024)"
+  },
+  {
+   "name_national": "Naloxone",
+   "strength_national": "0.4 mg / ml injection",
+   "indication_national": "Opioid overdose",
+   "app_key": "naloxone",
+   "in_app": true,
+   "alias_of": null,
+   "dose_and_prep": "من نشرة الدوا نفسه، مش من القائمة القومية",
+   "source": "National Egyptian Crash Cart and Emergency Medication Lists (1/2024)"
+  },
+  {
+   "name_national": "Flumazenil",
+   "strength_national": "0.1 mg / ml ampoule",
+   "indication_national": "Benzodiazepine overdose",
+   "app_key": "flumazenil",
+   "in_app": true,
+   "alias_of": null,
+   "dose_and_prep": "من نشرة الدوا نفسه، مش من القائمة القومية",
+   "source": "National Egyptian Crash Cart and Emergency Medication Lists (1/2024)"
+  },
+  {
+   "name_national": "Activated Charcoal",
+   "strength_national": "not stated",
+   "indication_national": "Acute poisoning",
+   "app_key": "activated charcoal",
+   "in_app": true,
+   "alias_of": null,
+   "dose_and_prep": "من نشرة الدوا نفسه، مش من القائمة القومية",
+   "source": "National Egyptian Crash Cart and Emergency Medication Lists (1/2024)"
+  }
+ ]
+}
