@@ -5,11 +5,6 @@
    "name": "Pharonline (صيدلية أون لاين) — product catalogue",
    "search": "https://pharonline.com/search?q=",
    "retrieved": "2026-12-26"
-  },
-  "vademecum-eg": {
-   "name": "Vademecum — fichas de medicamentos de Egipto (Egypt section)",
-   "url": "https://www.vademecum.es/egipto/",
-   "retrieved": "2026-12-26"
   }
  },
  "drugs": {
@@ -651,26 +646,7 @@
    ]
   },
   "remifentanil": {
-   "names": [
-    {
-     "ar": "",
-     "en": "ULTIVA 1 mg powder for solution for injection",
-     "strength": "1 mg",
-     "form": "Polvo para solución inyectable — powder for solution for injection, intravenous",
-     "maker": "Glaxo SmithKline UK",
-     "url": "https://www.vademecum.es/egipto/medicamento/24004525/ultiva-powder-for-solution-for-injection-1-mg",
-     "source": "vademecum-eg"
-    },
-    {
-     "ar": "",
-     "en": "ULTIVA 2 mg powder for solution for injection",
-     "strength": "2 mg",
-     "form": "Polvo para solución inyectable — powder for solution for injection, intravenous",
-     "maker": "Glaxo SmithKline UK",
-     "url": "https://www.vademecum.es/egipto/medicamento/24004526/ultiva-powder-for-solution-for-injection-2-mg",
-     "source": "vademecum-eg"
-    }
-   ]
+   "names": []
   },
   "sufentanil": {
    "names": []
@@ -4519,6 +4495,253 @@
      "form": "معلق فموي",
      "maker": "فارو فارما",
      "url": "https://pharonline.com/dawa/ibuprofen-2688"
+    }
+   ]
+  },
+  "insulin human": {
+   "names": [
+    {
+     "ar": "Mixtard 30 Penfill",
+     "en": "Mixtard 30 Penfill",
+     "strength": "100 unit ml",
+     "form": "معلق للحقن",
+     "maker": "نوفو نورديسك",
+     "url": "https://pharonline.com/dawa/mixtard-30-penfill-12863"
+    }
+   ]
+  },
+  "insulin lispro": {
+   "names": [
+    {
+     "ar": "هومالوج ميكس 50 كويك بن",
+     "en": "Humalog Mix50 Kwikpen",
+     "strength": "100 i.u. ml",
+     "form": "معلق للحقن",
+     "maker": "أخناتون للتجارة والتوزيع",
+     "url": "https://pharonline.com/dawa/humalog-mix50-kwikpen-12849"
+    },
+    {
+     "ar": "هومالوج 100 وحدة/مل كويك بن",
+     "en": "Humalog 100 U/ml kwikpen",
+     "strength": "100 unit ml",
+     "form": "محلول للحقن",
+     "maker": "أخناتون للتجارة والتوزيع",
+     "url": "https://pharonline.com/dawa/humalog-100-u-ml-kwikpen-12969"
+    },
+    {
+     "ar": "Humalog KwikPen 200 U/ml",
+     "en": "Humalog KwikPen 200 U/ml",
+     "strength": "200 u ml",
+     "form": "محلول لـ تحت الجلد حقن",
+     "maker": "أخناتون للتجارة والتوزيع",
+     "url": "https://pharonline.com/dawa/humalog-kwikpen-200-u-ml-13107"
+    },
+    {
+     "ar": "HUMALOG MIX 25/100 U./ml Kwikpen",
+     "en": "HUMALOG MIX 25/100 U./ml Kwikpen",
+     "strength": "100 u ml",
+     "form": "معلق للحقن",
+     "maker": "أخناتون للتجارة والتوزيع",
+     "url": "https://pharonline.com/dawa/humalog-mix-25-100-u-ml-kwikpen-12846"
+    },
+    {
+     "ar": "Humalog Mix50 100 U/ml suspension for injection",
+     "en": "Humalog Mix50 100 U/ml suspension for injection",
+     "strength": "100 u ml",
+     "form": "معلق للحقن",
+     "maker": "أخناتون للتجارة والتوزيع",
+     "url": "https://pharonline.com/dawa/humalog-mix50-100-u-ml-suspension-for-injection-12850"
+    },
+    {
+     "ar": "HUMALOG MIX 25 100 U./ml Cartridge",
+     "en": "HUMALOG MIX 25 100 U./ml Cartridge",
+     "strength": "100 unit ml",
+     "form": "معلق للحقن",
+     "maker": "أخناتون للتجارة والتوزيع",
+     "url": "https://pharonline.com/dawa/humalog-mix-25-100-u-ml-cartridge-12851"
+    }
+   ]
+  },
+  "insulin aspart": {
+   "names": [
+    {
+     "ar": "رايزوديج",
+     "en": "Ryzodeg",
+     "strength": "100 unit ml",
+     "form": "محلول للحقن",
+     "maker": "نوفو نورديسك",
+     "url": "https://pharonline.com/dawa/ryzodeg-12951"
+    },
+    {
+     "ar": "نوفومكس 30 فليكس بن",
+     "en": "NovoMix 30 Flexpen",
+     "strength": "100 i.u. ml",
+     "form": "محلول لـ تحت الجلد حقن",
+     "maker": "نوفو نورديسك",
+     "url": "https://pharonline.com/dawa/novomix-30-flexpen-13070"
+    },
+    {
+     "ar": "نوفورابيد فليكس بن",
+     "en": "Novorapid flexpen",
+     "strength": "100 i.u. ml",
+     "form": "محلول للحقن",
+     "maker": "نوفو نورديسك",
+     "url": "https://pharonline.com/dawa/novorapid-flexpen-12947"
+    },
+    {
+     "ar": "Ryzodeg",
+     "en": "Ryzodeg",
+     "strength": "100",
+     "form": "محلول",
+     "maker": "نوفو نورديسك",
+     "url": "https://pharonline.com/dawa/ryzodeg-13355"
+    },
+    {
+     "ar": "Novorapid Penfill",
+     "en": "Novorapid Penfill",
+     "strength": "100 i.u.",
+     "form": "محلول لـ عضلي أو وريدي حقن",
+     "maker": "نوفو نورديسك",
+     "url": "https://pharonline.com/dawa/novorapid-penfill-13236"
+    },
+    {
+     "ar": "NOVO RAPID100I.u./ml penfill",
+     "en": "NOVO RAPID100I.u./ml penfill",
+     "strength": "100 i.u. ml",
+     "form": "محلول للحقن",
+     "maker": "نوفو نورديسك",
+     "url": "https://pharonline.com/dawa/novo-rapid100i-u-ml-penfill-13326"
+    }
+   ]
+  },
+  "insulin glargine": {
+   "names": [
+    {
+     "ar": "توجيو 300 وحدة/مل",
+     "en": "Toujeo 300unit/ml",
+     "strength": "300 unit ml",
+     "form": "محلول لـ تحت الجلد حقن",
+     "maker": "سانوفي",
+     "url": "https://pharonline.com/dawa/toujeo-300unit-ml-13063"
+    },
+    {
+     "ar": "لانتوس (خرطوشة)",
+     "en": "Lantus (cartridge )",
+     "strength": "100 u ml",
+     "form": "محلول لـ تحت الجلد حقن",
+     "maker": "سانوفي",
+     "url": "https://pharonline.com/dawa/lantus-cartridge-13062"
+    },
+    {
+     "ar": "سوليكوا 100/50",
+     "en": "Soliqua 100/50",
+     "strength": "0.000 mg",
+     "form": "محلول لـ تحت الجلد حقن",
+     "maker": "سانوفي",
+     "url": "https://pharonline.com/dawa/soliqua-100-50-13073"
+    },
+    {
+     "ar": "جلارجيفين قلم مسبق التعبئة",
+     "en": "Glargivin pre filled pen",
+     "strength": "100 i.u. ml",
+     "form": "محلول لـ تحت الجلد حقن",
+     "maker": "إيفا فارما",
+     "url": "https://pharonline.com/dawa/glargivin-pre-filled-pen-13282"
+    },
+    {
+     "ar": "أباساجلار 100 وحدة/مل محلول للحقن في قلم مسبق التعبئة (كويك بن)",
+     "en": "Abasaglar 100 units/ml solution for injection in a pre-filled pen (Kwikpen)",
+     "strength": "100 unit ml",
+     "form": "محلول للحقن",
+     "maker": "أخناتون للتجارة والتوزيع",
+     "url": "https://pharonline.com/dawa/abasaglar-100-units-ml-solution-for-injection-in-a-pre-filled-pen-kwikpen-12967"
+    },
+    {
+     "ar": "جلارجيفين",
+     "en": "Glargivin",
+     "strength": "100 u ml",
+     "form": "محلول للحقن",
+     "maker": "إيفا فارما",
+     "url": "https://pharonline.com/dawa/glargivin-13333"
+    },
+    {
+     "ar": "أباساجلار 100 وحدة/مل محلول للحقن في خرطوشة",
+     "en": "Abasaglar 100 units /ml solution for injection in a cartridge",
+     "strength": "100 unit ml",
+     "form": "محلول للحقن",
+     "maker": "أخناتون للتجارة والتوزيع",
+     "url": "https://pharonline.com/dawa/abasaglar-100-units-ml-solution-for-injection-in-a-cartridge-12968"
+    },
+    {
+     "ar": "Basalin",
+     "en": "Basalin",
+     "strength": "100 u ml",
+     "form": "محلول للحقن",
+     "maker": "جيبتو فارما للصناعات الدوائية والتجارة",
+     "url": "https://pharonline.com/dawa/basalin-12977"
+    },
+    {
+     "ar": "lantus solostar",
+     "en": "lantus solostar",
+     "strength": "100 u ml",
+     "form": "محلول لـ تحت الجلد حقن",
+     "maker": "سانوفي",
+     "url": "https://pharonline.com/dawa/lantus-solostar-13074"
+    }
+   ]
+  },
+  "insulin detemir": {
+   "names": []
+  },
+  "insulin degludec": {
+   "names": [
+    {
+     "ar": "رايزوديج",
+     "en": "Ryzodeg",
+     "strength": "100 unit ml",
+     "form": "محلول للحقن",
+     "maker": "نوفو نورديسك",
+     "url": "https://pharonline.com/dawa/ryzodeg-12951"
+    },
+    {
+     "ar": "زولتوفي",
+     "en": "Xultophy",
+     "strength": "100 ug",
+     "form": "محلول للحقن",
+     "maker": "نوفو نورديسك",
+     "url": "https://pharonline.com/dawa/xultophy-12960"
+    },
+    {
+     "ar": "تريسيبا",
+     "en": "Tresiba",
+     "strength": "100 unit ml",
+     "form": "محلول لـ تحت الجلد حقن",
+     "maker": "نوفو نورديسك",
+     "url": "https://pharonline.com/dawa/tresiba-13072"
+    },
+    {
+     "ar": "Ryzodeg",
+     "en": "Ryzodeg",
+     "strength": "100",
+     "form": "محلول",
+     "maker": "نوفو نورديسك",
+     "url": "https://pharonline.com/dawa/ryzodeg-13355"
+    },
+    {
+     "ar": "Tresiba",
+     "en": "Tresiba",
+     "strength": "100 u ml",
+     "form": "محلول لـ تحت الجلد حقن",
+     "maker": "نوفو نورديسك",
+     "url": "https://pharonline.com/dawa/tresiba-13071"
+    },
+    {
+     "ar": "Tresiba Flexpen",
+     "en": "Tresiba Flexpen",
+     "strength": "100 مجم",
+     "form": "محلول",
+     "maker": "نوفو نورديسك",
+     "url": "https://pharonline.com/dawa/tresiba-flexpen-13356"
     }
    ]
   }
