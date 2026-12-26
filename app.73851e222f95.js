@@ -1828,10 +1828,10 @@ function ACrow(k,v,label,cls){return (0,c.jsx)("div",{className:"ac-row "+(cls||
 function ACDose(g){var a=ACg(g);if(!a)return null;var ch=[];var k=0;var pres=a.presentations||[];var inds=a.indications||[];var gaps=a.gaps||[];
  if(!pres.length&&!inds.length&&!gaps.length)return null;
  if(a.source){ch.push((0,c.jsx)("p",{className:"dr-hint",key:"s",children:(a.citation&&a.citation.kind==="elabel"?"المصدر: النشرة الإلكترونية المصرية — "+a.citation.sections:"المصدر: دستور الأدوية المصري — أدوية أمراض الدم 2025 (EDREX: GL.CAP.Care.032)، ص "+a.pages)}));}
- if(pres.length){ch.push((0,c.jsx)("p",{className:"ac-h",key:"hp",children:"الأشكال والتركيزات في مصر"}));for(k=0;k<pres.length;k++){ch.push(ACrow(k,"",ISOL(pres[k].strength+" · "+pres[k].route)));}}
- if(inds.length){ch.push((0,c.jsx)("p",{className:"ac-h",key:"hi",children:"الجرعة لكل دواعي الاستخدام لوحدها"}));for(k=0;k<inds.length;k++){ch.push(ACrow(k,ISOL(inds[k].dose),inds[k].name));}}
- if(gaps.length){ch.push((0,c.jsx)("p",{className:"ac-h",key:"hg",children:"اللي مش متأكدين منه"}));for(k=0;k<gaps.length;k++){ch.push((0,c.jsx)("p",{className:"ac-gap",key:"g"+k,children:gaps[k]}));}}
- return (0,c.jsxs)(ae,{icon:"dose",title:"الجرعات المصرية",subtitle:"Egyptian presentations and doses — EDA formulary",cite:1,children:ch});}
+ if(pres.length){ch.push((0,c.jsx)("p",{className:"ac-h",key:"hp",children:(document.documentElement.lang||"ar").slice(0,2)==="ar"?"الأشكال والتركيزات في مصر":"Egyptian presentations"}));for(k=0;k<pres.length;k++){ch.push(ACrow(k,"",ISOL(pres[k].strength+" · "+pres[k].route)));}}
+ if(inds.length){ch.push((0,c.jsx)("p",{className:"ac-h",key:"hi",children:(document.documentElement.lang||"ar").slice(0,2)==="ar"?"الجرعة لكل دواعي الاستخدام لوحدها":"Dose by indication"}));for(k=0;k<inds.length;k++){ch.push(ACrow(k,ISOL(inds[k].dose),inds[k].name));}}
+ if(gaps.length){ch.push((0,c.jsx)("p",{className:"ac-h",key:"hg",children:(document.documentElement.lang||"ar").slice(0,2)==="ar"?"اللي مش متأكدين منه":"What we could not confirm"}));for(k=0;k<gaps.length;k++){ch.push((0,c.jsx)("p",{className:"ac-gap",key:"g"+k,children:gaps[k]}));}}
+ return (0,c.jsxs)(ae,{icon:"dose",title:(document.documentElement.lang||"ar").slice(0,2)==="ar"?"الجرعات المصرية":"Egyptian doses",subtitle:(document.documentElement.lang||"ar").slice(0,2)==="ar"?"أشكال مصرية وجرعات — دستور الأدوية المصري":"Egyptian presentations and doses — EDA formulary",cite:1,children:ch});}
 function ACLab(g){var a=ACg(g);if(!a||!a.lab)return null;var L=a.lab;var ch=[];var k=0;var b=L.before||[];var d=L.during||[];
  if(!b.length&&!d.length&&!L.target&&!L.stop_rule&&!a.reversal)return null;
  if(a.source){ch.push((0,c.jsx)("p",{className:"dr-hint",key:"s",children:"المصدر: دستور الأدوية المصري — أدوية أمراض الدم 2025، ص "+a.pages}));}
@@ -1841,7 +1841,7 @@ function ACLab(g){var a=ACg(g);if(!a||!a.lab)return null;var L=a.lab;var ch=[];v
  if(L.stop_rule){ch.push(ACrow(0,ISOL(L.stop_rule),"امتى توقف","ac-stop"));}
  if(L.note){ch.push((0,c.jsx)("p",{className:"ac-gap",key:"n",dir:"ltr",children:ISOL(L.note)}));}
  if(a.reversal){ch.push(ACrow(0,ISOL(a.reversal),"عكس التأثير"));}
- return (0,c.jsxs)(ae,{icon:"warn",title:"التحاليل المطلوبة",subtitle:"Lab tests and monitoring",cite:1,children:ch});}
+ return (0,c.jsxs)(ae,{icon:"warn",title:(document.documentElement.lang||"ar").slice(0,2)==="ar"?"التحاليل المطلوبة":"Lab tests",subtitle:(document.documentElement.lang||"ar").slice(0,2)==="ar"?"التحاليل والمتابعة":"Lab tests and monitoring",cite:1,children:ch});}
 function PG(a){var O=["أسماء في السوق المصري","المؤشرات","الجرعة حسب الدواعي","الجرعة كاملة","الجرعات المصرية","التحضير والتخفيف","الإعطاء ومعدل التسريب","تحذير في إطار","موانع الاستخدام","تحذيرات","الاحتياطات","تعديل الجرعة","الغسيل الكلوي (RRT)","التحاليل المطلوبة","التداخلات","الحمل والرضاعة","نقص إنزيم G6PD","الأشكال والتركيزات","فئات معينة","الجرعة الزائدة","التخزين","وصف الدوا","المصدر"];var out=[];for(var i=0;i<a.length;i++){var e=a[i],t=e&&e.props&&e.props.title;var k=t?O.indexOf(t):-1;out.push({e:e,o:k<0?-1:k,i:i});}out.sort(function(x,y){if(x.o!==y.o)return x.o-y.o;return x.i-y.i;});var r=[];for(var j=0;j<out.length;j++)r.push(out[j].e);return r;}
 function CartSec(props){
  var en=false;try{en=!!(window.__I18N&&window.__I18N.get&&window.__I18N.get()==="en");}catch(e){}
