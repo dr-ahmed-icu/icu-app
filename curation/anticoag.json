@@ -12,6 +12,11 @@
    "authority": "EDA",
    "version": "October 2025",
    "url": "https://edaegypt.gov.eg/media/cumpbd1o/high-alert-medication-list-final_oct-2025.pdf"
+  },
+  "eliquis-elabel": {
+   "name": "ELIQUIS (apixaban) 2.5 mg film-coated tablets — Summary of Product Characteristics, EDA e-labelling",
+   "authority": "EDA (Egyptian Drug Authority) e-labelling; reference market EU; Egypt listed as using this LPD",
+   "url": "https://www.edaegypt.gov.eg/ar/إصدارات-وتقارير-الهيئة-في-أرقام/نشرات-إلكترونية-elabelling/2-eliquis-2-5-mg-film-coated-tablets/"
   }
  },
  "drugs": {
@@ -81,6 +86,10 @@
     {
      "name": "PCI after a recent SC dose",
      "dose": "Last SC dose under 8 h before balloon inflation: no extra dose; otherwise IV 30 IU/kg (0.3 mg/kg)"
+    },
+    {
+     "name": "STEMI — 75 and over with CrCl 15–30 mL/min",
+     "dose": "No IV bolus; 0.75 mg/kg SC, then 0.75 mg/kg SC ONCE daily — this is the renal adjustment table's figure. The every-12-hours figure in the main dosing text is for normal renal function."
     }
    ],
    "renal": {
@@ -105,8 +114,16 @@
    },
    "reversal": "Protamine sulfate 1% by slow infusion; 1 mg neutralises about 100 enoxaparin units if given within 8 h; 0.5 mg if more than 8 h; after 12 h it may not be needed",
    "gaps": [
-    "No anti-Xa target range in this source"
-   ]
+    "No anti-Xa target range in this source",
+    "Arabic leaflet wording was not retrievable; the Arabic text on this page is ours, not quoted from a leaflet."
+   ],
+   "citation": {
+    "kind": "formulary",
+    "source": "edf-blood-2025",
+    "sections": "32-36",
+    "note": "No public Egyptian e-label was found for this product; the EDF 2025 blood disorders volume is the highest official Egyptian source available."
+   },
+   "renal_note": "In STEMI at 75 and over with CrCl 15–30, the renal table gives 0.75 mg/kg SC then 0.75 mg/kg once daily; the main text's every-12-hours figure applies to normal renal function."
   },
   "heparin": {
    "family": "heparin",
@@ -185,7 +202,13 @@
     "stop_rule": "Stop immediately if platelets fall; HIT can appear up to several weeks after stopping"
    },
    "reversal": "Protamine sulfate 1% by slow infusion, never more than 50 mg in any 10 minutes; each mg neutralises about 100 heparin units; lower doses are needed if more than 15 minutes have elapsed",
-   "gaps": []
+   "gaps": [],
+   "citation": {
+    "kind": "formulary",
+    "source": "edf-blood-2025",
+    "sections": "39-45",
+    "note": "No public Egyptian e-label was found for this product; the EDF 2025 blood disorders volume is the highest official Egyptian source available."
+   }
   },
   "fondaparinux": {
    "family": "heparin",
@@ -242,7 +265,13 @@
    "gaps": [
     "No anti-Xa target range",
     "No reversal agent stated"
-   ]
+   ],
+   "citation": {
+    "kind": "formulary",
+    "source": "edf-blood-2025",
+    "sections": "66-67",
+    "note": "No public Egyptian e-label was found for this product; the EDF 2025 blood disorders volume is the highest official Egyptian source available."
+   }
   },
   "dalteparin": {
    "family": "heparin",
@@ -251,7 +280,13 @@
    "pages": null,
    "gaps": [
     "Egyptian presentations unverified: the EDA registration search returned no results for dalteparin, Fragmin, or the control queries Clexane and enoxaparin, so the search itself is not answering. The gap is the source, not the drug — dalteparin is not shown as absent from Egypt."
-   ]
+   ],
+   "citation": {
+    "kind": "formulary",
+    "source": "edf-blood-2025",
+    "sections": null,
+    "note": "No public Egyptian e-label was found for this product; the EDF 2025 blood disorders volume is the highest official Egyptian source available."
+   }
   },
   "warfarin": {
    "family": "anticoagulant",
@@ -291,7 +326,13 @@
     "target": "INR 2.5 ±0.5 normally; INR 3 ±0.5 for treatment failures at normal intensity and after complicated MI",
     "note": "CYP2C9 and VKORC1 genotyping may be considered before starting; routine genetic testing is not recommended"
    },
-   "gaps": []
+   "gaps": [],
+   "citation": {
+    "kind": "formulary",
+    "source": "edf-blood-2025",
+    "sections": "60-62",
+    "note": "No public Egyptian e-label was found for this product; the EDF 2025 blood disorders volume is the highest official Egyptian source available."
+   }
   },
   "apixaban": {
    "family": "anticoagulant",
@@ -308,9 +349,16 @@
      "Kidney and hepatic function periodically"
     ],
     "target": "No routine monitoring of coagulation parameters is needed",
-    "note": "If a level is clinically indicated it is measured by calibrated quantitative anti-factor Xa tests"
+    "note": "No routine monitoring of coagulation parameters is needed; if a level is clinically indicated it is measured by calibrated quantitative anti-factor Xa tests. A reversal agent for factor Xa inhibitors is available for life-threatening bleeding (SPC section 4.9)."
    },
-   "gaps": []
+   "gaps": [],
+   "citation": {
+    "kind": "elabel",
+    "source": "eliquis-elabel",
+    "sections": "4.1-4.9",
+    "note": "Egyptian e-label for Eliquis, published by the EDA; SPC text with its section numbers."
+   },
+   "reversal": "A reversal agent for factor Xa inhibitors is available when reversal is needed for life-threatening or uncontrolled bleeding (Eliquis SPC section 4.9)"
   },
   "rivaroxaban": {
    "family": "anticoagulant",
@@ -328,7 +376,13 @@
     "target": "No routine monitoring of coagulation parameters is needed",
     "note": "If a level is clinically indicated it is measured by calibrated quantitative anti-factor Xa tests. INR is falsely elevated after rivaroxaban. Switch to rivaroxaban when INR is 3.0 or below (AF) or 2.5 or below (DVT/PE); converting back, give the VKA until INR is 2.0 or above"
    },
-   "gaps": []
+   "gaps": [],
+   "citation": {
+    "kind": "formulary",
+    "source": "edf-blood-2025",
+    "sections": "54-56",
+    "note": "No public Egyptian e-label was found for this product; the EDF 2025 blood disorders volume is the highest official Egyptian source available."
+   }
   },
   "dabigatran": {
    "family": "anticoagulant",
@@ -342,7 +396,13 @@
    },
    "gaps": [
     "No alternative assay stated in this source"
-   ]
+   ],
+   "citation": {
+    "kind": "formulary",
+    "source": "edf-blood-2025",
+    "sections": "24-27",
+    "note": "No public Egyptian e-label was found for this product; the EDF 2025 blood disorders volume is the highest official Egyptian source available."
+   }
   }
  }
 }

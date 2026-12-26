@@ -5101,3 +5101,17 @@ button.cov-drug:active {
 .honest-note{display:none}
 .pg{display:none}
 .dr-route-label{display:inline-block;padding:5px 12px;border-radius:999px;background:#f6ece5;color:#5c3a30;font-size:12.5px;font-weight:600}
+
+/* curated anticoagulant content: Egyptian doses and the lab block */
+.ac-warn{grid-column:1 / -1;margin:6px 0 10px;padding:9px 12px;border-radius:10px;background:#fff4ee;border:1px solid #e8c9b8;text-align:right;line-height:1.5}
+.ac-warn b{display:block;font-size:12.5px;color:#8a3b28;margin-bottom:3px}
+.ac-warn span{display:block;font-size:12.5px;font-weight:600}
+.ac-warn i{display:block;margin-top:4px;font-size:10.5px;color:#8a4b3a;font-style:normal;opacity:.9}
+.ac-block{margin-top:4px}
+.ac-h{margin:10px 0 4px;font-size:11.5px;font-weight:700;color:#8a4b3a}
+.ac-row{display:grid;grid-template-columns:96px 1fr;gap:8px;padding:5px 0;border-top:1px solid #f1e6de;align-items:start}
+.ac-k{font-size:11.5px;color:#6b5b57;text-align:right}
+.ac-v{font-size:12.5px;line-height:1.45;color:#2b2321;text-align:left}
+.ac-target .ac-v{font-weight:700}
+.ac-stop .ac-v{color:#8a3b28;font-weight:600}
+.ac-gap{margin:6px 0 0;font-size:11.5px;line-height:1.45;color:#8a4b3a}
