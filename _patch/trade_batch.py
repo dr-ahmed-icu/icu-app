@@ -24,7 +24,13 @@ def get(q):
     req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
     try:
         with urllib.request.urlopen(req, timeout=30) as r:
-            return json.load(r)
+            body = r.read()
+        # A zero answer is only an answer when the catalogue actually answered.
+        if not body.lstrip().startswith(b'['):
+            raise SystemExit("BLOCKED: catalogue did not return JSON (rate limit or block page) — stop and retry later")
+        return json.loads(body)
+    except SystemExit:
+        raise
     except Exception as e:
         print("  ! fetch failed", q, e); return []
 
