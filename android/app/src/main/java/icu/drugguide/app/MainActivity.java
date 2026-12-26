@@ -29,17 +29,22 @@ import java.net.URL;
  * with no network and no service worker needed.
  *
  * Because the site is inside the package, a content update only reaches the phone
- * through a new APK. The published version.json is checked once per launch, and when
- * the site has moved on the app offers the download instead of going stale silently.
+ * through a new APK. The newest published release is checked once per launch, and when
+ * it carries a build newer than this one the app offers the download, at most weekly,
+ * instead of going stale without telling him.
  */
 public class MainActivity extends Activity {
 
-    private static final String VERSION_URL =
-            "https://dr-ahmed-icu.github.io/icu-app/version.json";
+    /** The latest published APK, and the release that carries it. */
+    private static final String RELEASE_API =
+            "https://api.github.com/repos/dr-ahmed-icu/icu-app/releases/latest";
     private static final String APK_URL =
-            "https://github.com/dr-ahmed-icu/icu-app/releases/latest/download/drug-guide.apk";
+            "https://github.com/dr-ahmed-icu/icu-app/releases/latest/download/app-release.apk";
     private static final String PREFS = "icu-app";
     private static final String ASKED = "asked-for-version";
+    private static final String ASKED_AT = "asked-at";
+    /** A newer build can appear almost daily; asking more often than this would be noise. */
+    private static final long ASK_EVERY_MS = 7L * 24 * 60 * 60 * 1000;
 
     private WebView web;
 
@@ -112,54 +117,57 @@ public class MainActivity extends Activity {
     }
 
     /**
-     * Reads the published version.json in the background. Offline, slow or broken
-     * responses are ignored: the app is complete on its own and never waits for this.
+     * Asks GitHub for the newest published APK and compares its release tag with the
+     * build packed into this one. Offline, slow or broken responses are ignored: the app
+     * is complete on its own and never waits for this.
      */
     private void checkForUpdate() {
         final String installed = installedVersion();
         if (installed == null || installed.isEmpty()) return;
 
         new Thread(() -> {
-            String published = null;
+            String tag = null;
             HttpURLConnection c = null;
             try {
-                c = (HttpURLConnection) new URL(VERSION_URL + "?t=" + System.currentTimeMillis())
-                        .openConnection();
+                c = (HttpURLConnection) new URL(RELEASE_API).openConnection();
                 c.setConnectTimeout(4000);
                 c.setReadTimeout(4000);
                 c.setUseCaches(false);
+                c.setRequestProperty("Accept", "application/vnd.github+json");
                 ByteArrayOutputStream out = new ByteArrayOutputStream();
                 InputStream in = c.getInputStream();
                 byte[] buf = new byte[4096];
                 int n;
                 while ((n = in.read(buf)) > 0) out.write(buf, 0, n);
                 in.close();
-                published = new JSONObject(out.toString("UTF-8")).optString("version", "");
+                tag = new JSONObject(out.toString("UTF-8")).optString("tag_name", "");
             } catch (Exception ignored) {
                 // no network, or nothing usable: nothing to say
             } finally {
                 if (c != null) c.disconnect();
             }
-            if (published == null || published.isEmpty() || published.equals(installed)) return;
-            offerUpdate(published);
+            // the release tag is apk-<web build id>, which is this app's versionName
+            if (tag == null || tag.isEmpty() || tag.equals("apk-" + installed)) return;
+            offerUpdate(tag);
         }, "update-check").start();
     }
 
-    private void offerUpdate(final String published) {
+    private void offerUpdate(final String tag) {
         runOnUiThread(() -> {
             SharedPreferences prefs = getSharedPreferences(PREFS, MODE_PRIVATE);
-            if (published.equals(prefs.getString(ASKED, ""))) return;
+            long now = System.currentTimeMillis();
+            if (now - prefs.getLong(ASKED_AT, 0L) < ASK_EVERY_MS) return;
             if (isFinishing() || isDestroyed()) return;
 
             new AlertDialog.Builder(this)
                     .setTitle(R.string.update_title)
                     .setMessage(R.string.update_message)
                     .setPositiveButton(R.string.update_yes, (d, w) -> {
-                        prefs.edit().putString(ASKED, published).apply();
+                        prefs.edit().putString(ASKED, tag).putLong(ASKED_AT, now).apply();
                         openOutside(Uri.parse(APK_URL));
                     })
                     .setNegativeButton(R.string.update_later, (d, w) ->
-                            prefs.edit().putString(ASKED, published).apply())
+                            prefs.edit().putString(ASKED, tag).putLong(ASKED_AT, now).apply())
                     .show();
         });
     }
