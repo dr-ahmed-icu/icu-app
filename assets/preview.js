@@ -24,6 +24,21 @@
     el.textContent=out.join(" · ");
     el.setAttribute("data-dd","1");
   }
+  function asText(v){ if(v==null) return ""; if(Object.prototype.toString.call(v)==="[object Array]") return v.join(" "); return String(v); }
+  function firstWarning(l){
+    var keys=["warnings_and_cautions","warnings","precautions"];
+    for(var i=0;i<keys.length;i++){
+      var w=asText(l[keys[i]]).replace(/\s+/g," ").trim();
+      if(!w) continue;
+      w=w.replace(/^\d*\s*(WARNINGS?( AND PRECAUTIONS)?|PRECAUTIONS)\s*/i,"");
+      w=w.replace(/^[\u2022\-\s]+/,"");
+      var probe=w.replace(/e\.g\./gi,"eg").replace(/i\.e\./gi,"ie");
+      var m=probe.match(/^(.{15,150}?)(?:\s*\(\s*5(\.\d+)?\s*\)|\.(?=\s+[A-Z]))/);
+      var t=(m?m[1]:w.slice(0,150)).replace(/\s+$/,"");
+      if(t){ if(!/[.!?…]$/.test(t)) t=t+"…"; return t; }
+    }
+    return null;
+  }
   function boxedFor(key){
     if(warnCache[key]!==undefined) return Promise.resolve(warnCache[key]);
     return fetch("data/index.json").then(function(r){return r.json();}).then(function(ix){
@@ -33,7 +48,8 @@
         var rec=d[key];
         if(!rec){var ks=Object.keys(d);for(var i=0;i<ks.length;i++){if(ks[i].toLowerCase()===key){rec=d[ks[i]];break;}}}
         var gs=(rec&&rec.g)||[];
-        for(var i=0;i<gs.length;i++){var bw=gs[i]&&gs[i].l&&gs[i].l.boxed_warning;if(bw) return bw;}
+        for(var i=0;i<gs.length;i++){var bw=gs[i]&&gs[i].l&&asText(gs[i].l.boxed_warning).trim();if(bw) return {kind:"boxed",text:bw};}
+        for(var j=0;j<gs.length;j++){var fw=firstWarning(gs[j]&&gs[j].l||{});if(fw) return {kind:"first",text:fw};}
         return null;
       });
     }).then(function(bw){warnCache[key]=bw||null;return warnCache[key];}).catch(function(){return null;});
@@ -58,14 +74,19 @@
     box.innerHTML="<b>"+name+"</b>"+(route?" · "+route:"")+'<span class="pv-w">…</span>';
     anchorEl.parentNode.insertBefore(box,anchorEl.nextSibling);
     if(sf) sf.style.display="none";
-    boxedFor(name.toLowerCase().trim()).then(function(bw){
+    var ar=function(){return (document.documentElement.lang||"ar").slice(0,2)==="ar";};
+    boxedFor(name.toLowerCase().trim()).then(function(res){
       var w=box.querySelector(".pv-w");
       if(!w||!box.parentNode) return;
-      if(bw){
-        w.innerHTML='<i class="pv-k">أقوى تحذير — تحذير في إطار من النشرة</i>'+
-          '<span dir="ltr" style="display:block;font-weight:600;text-align:left">'+head(bw).replace(/</g,"&lt;")+'</span>';
+      var L=ar();
+      if(res&&res.kind==="boxed"){
+        w.innerHTML='<i class="pv-k">'+(L?"أقوى تحذير — تحذير في إطار من النشرة":"Strongest warning - the label's boxed warning")+'</i>'+
+          '<span dir="ltr" style="display:block;font-weight:600;text-align:left">'+head(res.text).replace(/</g,"&lt;")+'</span>';
+      }else if(res&&res.kind==="first"){
+        w.innerHTML='<i class="pv-k">'+(L?"أول تحذير في النشرة":"First warning in the label")+'</i>'+
+          '<span dir="ltr" style="display:block;font-weight:600;text-align:left">'+res.text.replace(/</g,"&lt;")+'</span>';
       }else{
-        w.innerHTML='<i class="pv-k">النشرة المحفوظة مش فيها تحذير في إطار للدوا ده</i>';
+        w.innerHTML='<i class="pv-k">'+(L?"النشرة المحفوظة مش فيها تحذير في إطار للدوا ده":"The stored label has no boxed warning")+'</i>';
       }
     });
   }
