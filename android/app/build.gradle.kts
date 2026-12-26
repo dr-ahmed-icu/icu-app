@@ -68,7 +68,8 @@ dependencies {
 val copyWeb by tasks.registering(Copy::class) {
     from(rootProject.projectDir.parentFile) {
         include("index.html", "sw.js", "version.json", "manifest.webmanifest", "app.*.js")
-        include("assets/**", "data/**", "icons/**")
+        include("coverage.json")
+        include("assets/**", "data/**", "icons/**", "img/**")
         exclude("**/*.map")
     }
     into(layout.projectDirectory.dir("src/main/assets/www"))

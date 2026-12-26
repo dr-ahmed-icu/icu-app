@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">دليل الدوا</string>
+    <string name="update_title">A newer version is available</string>
+    <string name="update_message">A newer build of the drug guide is ready, with updated content. Download it and install it over the copy you have?</string>
+    <string name="update_yes">Download</string>
+    <string name="update_later">Later</string>
+</resources>

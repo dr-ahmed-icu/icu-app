@@ -1,4 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="app_name">دليل الدوا</string>
+    <string name="update_title">فيه نسخة أحدث</string>
+    <string name="update_message">فيه نسخة أحدث من «دليل الدوا» فيها تحديثات المحتوى. تحمّلها دلوقتي وتثبّتها فوق النسخة اللي عندك؟</string>
+    <string name="update_yes">تحميل</string>
+    <string name="update_later">بعدين</string>
 </resources>
