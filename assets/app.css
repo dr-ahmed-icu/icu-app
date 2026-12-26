@@ -5065,3 +5065,7 @@ button.cov-drug:active {
 /* emergency strip: protocol dose above the label sentence */
 .crash-fixed{font-weight:700;display:block;line-height:1.45}
 .crash-src{grid-column:1 / -1;font-size:11px;line-height:1.4;color:var(--ink-3, #6b5b57);opacity:.85;text-align:right;margin-top:1px}
+
+/* crash cart section */
+.crash-row .crash-dose{grid-column:1 / -1;text-align:left;direction:ltr;font-size:12px;line-height:1.45}
+.crash-row .crash-src{grid-column:1 / -1;text-align:right;font-size:11px;color:#8a4b3a;opacity:.85}
