@@ -122,7 +122,21 @@
       "note": "من نص النشرة نفسه؛ null يعني لسه ما اتقراش"
      },
      "max_dose_display": "not_read",
-     "source_display": "not_read"
+     "source_display": "not_read",
+     "iv_status": "iv_document",
+     "iv_document": {
+      "route": "INTRAVENOUS",
+      "set_id": "0172280c-f7d6-4613-9dbd-f94d3ae5825a",
+      "brand": "Epinephrine",
+      "effective_time": "20260608"
+     },
+     "cart_document": {
+      "route": "INTRAVENOUS",
+      "set_id": "0172280c-f7d6-4613-9dbd-f94d3ae5825a",
+      "brand": "Epinephrine",
+      "effective_time": "20260608"
+     },
+     "cart_document_is_default": true
     },
     {
      "key": "amiodarone",
@@ -199,7 +213,21 @@
       "note": "من نص النشرة نفسه؛ null يعني لسه ما اتقراش"
      },
      "max_dose_display": "not_read",
-     "source_display": "not_read"
+     "source_display": "not_read",
+     "iv_status": "iv_document",
+     "iv_document": {
+      "route": "INTRAVENOUS",
+      "set_id": "0a28ae25-7cc4-4ac0-a2ba-7820fb93e25c",
+      "brand": "Amiodarone Hydrochloride",
+      "effective_time": "20261111"
+     },
+     "cart_document": {
+      "route": "INTRAVENOUS",
+      "set_id": "0a28ae25-7cc4-4ac0-a2ba-7820fb93e25c",
+      "brand": "Amiodarone Hydrochloride",
+      "effective_time": "20261111"
+     },
+     "cart_document_is_default": true
     },
     {
      "key": "lidocaine",
@@ -269,7 +297,21 @@
      },
      "presentation_label_display": "not_in_label",
      "max_dose_display": "not_read",
-     "source_display": "not_read"
+     "source_display": "not_read",
+     "iv_status": "iv_document",
+     "iv_document": {
+      "route": "INTRAVENOUS",
+      "set_id": "2177b6fe-aa37-6f6b-e063-6294a90af09a",
+      "brand": "LIDOCAINE HYDROCHLORIDE",
+      "effective_time": "20260710"
+     },
+     "cart_document": {
+      "route": "INTRAVENOUS",
+      "set_id": "2177b6fe-aa37-6f6b-e063-6294a90af09a",
+      "brand": "LIDOCAINE HYDROCHLORIDE",
+      "effective_time": "20260710"
+     },
+     "cart_document_is_default": true
     },
     {
      "key": "atropine",
@@ -342,7 +384,21 @@
       "note": "من نص النشرة نفسه؛ null يعني لسه ما اتقراش"
      },
      "max_dose_display": "not_read",
-     "source_display": "not_read"
+     "source_display": "not_read",
+     "iv_status": "iv_document",
+     "iv_document": {
+      "route": "INTRAVENOUS",
+      "set_id": "0060b971-19bd-2849-e063-6294a90afca8",
+      "brand": "ATROPINE SULFATE",
+      "effective_time": "20240128"
+     },
+     "cart_document": {
+      "route": "INTRAVENOUS",
+      "set_id": "0060b971-19bd-2849-e063-6294a90afca8",
+      "brand": "ATROPINE SULFATE",
+      "effective_time": "20240128"
+     },
+     "cart_document_is_default": true
     },
     {
      "key": "calcium chloride",
@@ -419,7 +475,21 @@
       "note": "من نص النشرة نفسه؛ null يعني لسه ما اتقراش"
      },
      "max_dose_display": "not_read",
-     "source_display": "not_read"
+     "source_display": "not_read",
+     "iv_status": "iv_document",
+     "iv_document": {
+      "route": "INTRAVENOUS",
+      "set_id": "0a3b8e0e-efb0-465b-84cb-d120b3096ebd",
+      "brand": "Calcium Chloride",
+      "effective_time": "20261208"
+     },
+     "cart_document": {
+      "route": "INTRAVENOUS",
+      "set_id": "0a3b8e0e-efb0-465b-84cb-d120b3096ebd",
+      "brand": "Calcium Chloride",
+      "effective_time": "20261208"
+     },
+     "cart_document_is_default": true
     },
     {
      "key": "calcium gluconate",
@@ -494,7 +564,21 @@
       "note": "من نص النشرة نفسه؛ null يعني لسه ما اتقراش"
      },
      "max_dose_display": "not_read",
-     "source_display": "not_read"
+     "source_display": "not_read",
+     "iv_status": "iv_document",
+     "iv_document": {
+      "route": "INTRAVENOUS",
+      "set_id": "0deed071-d89d-420e-b4b4-797dce0ad8f0",
+      "brand": "Calcium Gluconate in Sodium Chloride",
+      "effective_time": "20260731"
+     },
+     "cart_document": {
+      "route": "INTRAVENOUS",
+      "set_id": "0deed071-d89d-420e-b4b4-797dce0ad8f0",
+      "brand": "Calcium Gluconate in Sodium Chloride",
+      "effective_time": "20260731"
+     },
+     "cart_document_is_default": true
     },
     {
      "key": "sodium bicarbonate",
@@ -564,7 +648,21 @@
      },
      "presentation_label_display": "not_in_label",
      "max_dose_display": "not_read",
-     "source_display": "not_read"
+     "source_display": "not_read",
+     "iv_status": "iv_document",
+     "iv_document": {
+      "route": "INTRAVENOUS",
+      "set_id": "084f5572-8c1f-4802-b179-ca0cc838fc68",
+      "brand": "SODIUM BICARBONATE",
+      "effective_time": "20260309"
+     },
+     "cart_document": {
+      "route": "INTRAVENOUS",
+      "set_id": "084f5572-8c1f-4802-b179-ca0cc838fc68",
+      "brand": "SODIUM BICARBONATE",
+      "effective_time": "20260309"
+     },
+     "cart_document_is_default": true
     },
     {
      "key": "magnesium sulfate",
@@ -636,7 +734,21 @@
      },
      "presentation_label_display": "not_in_label",
      "max_dose_display": "not_read",
-     "source_display": "not_read"
+     "source_display": "not_read",
+     "iv_status": "iv_document",
+     "iv_document": {
+      "route": "INTRAVENOUS",
+      "set_id": "22ca78b4-f5a3-4144-cf89-5f633acf1e6d",
+      "brand": "Magnesium Sulfate in Water",
+      "effective_time": "20260824"
+     },
+     "cart_document": {
+      "route": "INTRAVENOUS",
+      "set_id": "22ca78b4-f5a3-4144-cf89-5f633acf1e6d",
+      "brand": "Magnesium Sulfate in Water",
+      "effective_time": "20260824"
+     },
+     "cart_document_is_default": true
     },
     {
      "key": "adenosine",
@@ -706,7 +818,21 @@
      },
      "presentation_label_display": "not_in_label",
      "max_dose_display": "not_read",
-     "source_display": "not_read"
+     "source_display": "not_read",
+     "iv_status": "iv_document",
+     "iv_document": {
+      "route": "INTRAVENOUS",
+      "set_id": "1809fc7e-f5d8-18d8-e063-6394a90a7713",
+      "brand": "ADENOSINE",
+      "effective_time": "20240509"
+     },
+     "cart_document": {
+      "route": "INTRAVENOUS",
+      "set_id": "1809fc7e-f5d8-18d8-e063-6394a90a7713",
+      "brand": "ADENOSINE",
+      "effective_time": "20240509"
+     },
+     "cart_document_is_default": true
     }
    ]
   },
@@ -790,7 +916,21 @@
       }
      ],
      "max_dose_display": "not_read",
-     "source_display": "not_read"
+     "source_display": "not_read",
+     "iv_status": "iv_document",
+     "iv_document": {
+      "route": "INTRAVENOUS",
+      "set_id": "0ea48ab6-e166-df31-b132-70ef982a2d02",
+      "brand": "NOREPINEPHRINE BITARTRATE",
+      "effective_time": "20250617"
+     },
+     "cart_document": {
+      "route": "INTRAVENOUS",
+      "set_id": "0ea48ab6-e166-df31-b132-70ef982a2d02",
+      "brand": "NOREPINEPHRINE BITARTRATE",
+      "effective_time": "20250617"
+     },
+     "cart_document_is_default": true
     },
     {
      "key": "dopamine",
@@ -868,7 +1008,21 @@
       }
      ],
      "max_dose_display": "not_read",
-     "source_display": "not_read"
+     "source_display": "not_read",
+     "iv_status": "iv_document",
+     "iv_document": {
+      "route": "INTRAVENOUS",
+      "set_id": "08f23f6e-150d-45ea-098e-f2edf64c21a1",
+      "brand": "Dopamine Hydrochloride in Dextrose",
+      "effective_time": "20261021"
+     },
+     "cart_document": {
+      "route": "INTRAVENOUS",
+      "set_id": "08f23f6e-150d-45ea-098e-f2edf64c21a1",
+      "brand": "Dopamine Hydrochloride in Dextrose",
+      "effective_time": "20261021"
+     },
+     "cart_document_is_default": true
     },
     {
      "key": "dobutamine",
@@ -938,7 +1092,21 @@
      ],
      "presentation_label_display": "not_in_label",
      "max_dose_display": "not_read",
-     "source_display": "not_read"
+     "source_display": "not_read",
+     "iv_status": "iv_document",
+     "iv_document": {
+      "route": "INTRAVENOUS",
+      "set_id": "3418aa46-2d9a-39f3-e063-6294a90a2961",
+      "brand": "DOBUTAMINE IN DEXTROSE",
+      "effective_time": "20260106"
+     },
+     "cart_document": {
+      "route": "INTRAVENOUS",
+      "set_id": "3418aa46-2d9a-39f3-e063-6294a90a2961",
+      "brand": "DOBUTAMINE IN DEXTROSE",
+      "effective_time": "20260106"
+     },
+     "cart_document_is_default": true
     },
     {
      "key": "vasopressin",
@@ -1018,7 +1186,21 @@
       }
      ],
      "max_dose_display": "not_read",
-     "source_display": "not_read"
+     "source_display": "not_read",
+     "iv_status": "iv_document",
+     "iv_document": {
+      "route": "INTRAVENOUS",
+      "set_id": "04e0c406-6b49-4c0b-abc5-9a1a75532485",
+      "brand": "VASOPRESSIN",
+      "effective_time": "20250215"
+     },
+     "cart_document": {
+      "route": "INTRAVENOUS",
+      "set_id": "04e0c406-6b49-4c0b-abc5-9a1a75532485",
+      "brand": "VASOPRESSIN",
+      "effective_time": "20250215"
+     },
+     "cart_document_is_default": true
     },
     {
      "key": "phenylephrine",
@@ -1098,7 +1280,21 @@
       }
      ],
      "max_dose_display": "not_read",
-     "source_display": "not_read"
+     "source_display": "not_read",
+     "iv_status": "iv_document",
+     "iv_document": {
+      "route": "INTRAVENOUS",
+      "set_id": "0930ec92-5654-078f-e063-6294a90aad02",
+      "brand": "Phenylephrine hydrochloride",
+      "effective_time": "20231102"
+     },
+     "cart_document": {
+      "route": "INTRAVENOUS",
+      "set_id": "0930ec92-5654-078f-e063-6294a90aad02",
+      "brand": "Phenylephrine hydrochloride",
+      "effective_time": "20231102"
+     },
+     "cart_document_is_default": true
     },
     {
      "key": "nitroglycerin",
@@ -1166,7 +1362,21 @@
      ],
      "presentation_label_display": "not_in_label",
      "max_dose_display": "not_read",
-     "source_display": "not_read"
+     "source_display": "not_read",
+     "iv_status": "iv_document",
+     "iv_document": {
+      "route": "INTRAVENOUS",
+      "set_id": "8c52cdf6-87be-4719-b105-f08be096d462",
+      "brand": "Nitroglycerin",
+      "effective_time": "20210722"
+     },
+     "cart_document": {
+      "route": "INTRAVENOUS",
+      "set_id": "8c52cdf6-87be-4719-b105-f08be096d462",
+      "brand": "Nitroglycerin",
+      "effective_time": "20210722"
+     },
+     "cart_document_is_default": false
     },
     {
      "key": "nitroprusside",
@@ -1237,7 +1447,21 @@
      ],
      "presentation_label_display": "not_in_label",
      "max_dose_display": "not_read",
-     "source_display": "not_read"
+     "source_display": "not_read",
+     "iv_status": "iv_document",
+     "iv_document": {
+      "route": "INTRAVENOUS",
+      "set_id": "01841345-bed3-458f-8e99-911fbd286512",
+      "brand": "Sodium Nitroprusside",
+      "effective_time": "20210722"
+     },
+     "cart_document": {
+      "route": "INTRAVENOUS",
+      "set_id": "01841345-bed3-458f-8e99-911fbd286512",
+      "brand": "Sodium Nitroprusside",
+      "effective_time": "20210722"
+     },
+     "cart_document_is_default": true
     },
     {
      "key": "labetalol",
@@ -1307,7 +1531,21 @@
      ],
      "presentation_label_display": "not_in_label",
      "max_dose_display": "not_read",
-     "source_display": "not_read"
+     "source_display": "not_read",
+     "iv_status": "iv_document",
+     "iv_document": {
+      "route": "INTRAVENOUS",
+      "set_id": "1b96ddc9-d0c3-488a-a113-66491fd3d899",
+      "brand": "Labetalol Hydrochloride",
+      "effective_time": "20260603"
+     },
+     "cart_document": {
+      "route": "INTRAVENOUS",
+      "set_id": "1b96ddc9-d0c3-488a-a113-66491fd3d899",
+      "brand": "Labetalol Hydrochloride",
+      "effective_time": "20260603"
+     },
+     "cart_document_is_default": true
     },
     {
      "key": "hydralazine",
@@ -1374,7 +1612,21 @@
      ],
      "presentation_label_display": "not_in_label",
      "max_dose_display": "not_read",
-     "source_display": "not_read"
+     "source_display": "not_read",
+     "iv_status": "iv_document",
+     "iv_document": {
+      "route": "INTRAMUSCULAR,INTRAVENOUS",
+      "set_id": "15b0f03b-b5a2-c49d-e063-6394a90a5b15",
+      "brand": "HYDRALAZINE HYDROCHLORIDE",
+      "effective_time": "20240409"
+     },
+     "cart_document": {
+      "route": "INTRAMUSCULAR,INTRAVENOUS",
+      "set_id": "15b0f03b-b5a2-c49d-e063-6394a90a5b15",
+      "brand": "HYDRALAZINE HYDROCHLORIDE",
+      "effective_time": "20240409"
+     },
+     "cart_document_is_default": false
     },
     {
      "key": "esmolol",
@@ -1450,7 +1702,21 @@
       }
      ],
      "max_dose_display": "not_read",
-     "source_display": "not_read"
+     "source_display": "not_read",
+     "iv_status": "iv_document",
+     "iv_document": {
+      "route": "INTRAVENOUS",
+      "set_id": "017023a9-00f0-4284-861f-a3634d4fdb17",
+      "brand": "Esmolol Hydrochloride",
+      "effective_time": "20230623"
+     },
+     "cart_document": {
+      "route": "INTRAVENOUS",
+      "set_id": "017023a9-00f0-4284-861f-a3634d4fdb17",
+      "brand": "Esmolol Hydrochloride",
+      "effective_time": "20230623"
+     },
+     "cart_document_is_default": true
     },
     {
      "key": "nicardipine",
@@ -1526,7 +1792,21 @@
       }
      ],
      "max_dose_display": "not_read",
-     "source_display": "not_read"
+     "source_display": "not_read",
+     "iv_status": "iv_document",
+     "iv_document": {
+      "route": "INTRAVENOUS",
+      "set_id": "0eb7d839-63d9-4b51-bf7b-4a8fde6339b5",
+      "brand": "Nicardipine Hydrochloride",
+      "effective_time": "20181212"
+     },
+     "cart_document": {
+      "route": "INTRAVENOUS",
+      "set_id": "0eb7d839-63d9-4b51-bf7b-4a8fde6339b5",
+      "brand": "Nicardipine Hydrochloride",
+      "effective_time": "20181212"
+     },
+     "cart_document_is_default": true
     },
     {
      "key": "isoproterenol",
@@ -1603,7 +1883,21 @@
       }
      ],
      "max_dose_display": "not_read",
-     "source_display": "not_read"
+     "source_display": "not_read",
+     "iv_status": "iv_document",
+     "iv_document": {
+      "route": "INTRAVENOUS",
+      "set_id": "051acbc2-7bf8-4059-e063-6394a90a115b",
+      "brand": "Isoproterenol hydrochloride",
+      "effective_time": "20261112"
+     },
+     "cart_document": {
+      "route": "INTRAVENOUS",
+      "set_id": "051acbc2-7bf8-4059-e063-6394a90a115b",
+      "brand": "Isoproterenol hydrochloride",
+      "effective_time": "20261112"
+     },
+     "cart_document_is_default": true
     }
    ]
   },
@@ -1685,7 +1979,21 @@
       }
      ],
      "max_dose_display": "not_read",
-     "source_display": "not_read"
+     "source_display": "not_read",
+     "iv_status": "iv_document",
+     "iv_document": {
+      "route": "INTRAVENOUS",
+      "set_id": "4155a60a-b023-4f4a-acae-7bb8fe9dc0c1",
+      "brand": "Midazolam in Sodium Chloride",
+      "effective_time": "20230207"
+     },
+     "cart_document": {
+      "route": "INTRAVENOUS",
+      "set_id": "4155a60a-b023-4f4a-acae-7bb8fe9dc0c1",
+      "brand": "Midazolam in Sodium Chloride",
+      "effective_time": "20230207"
+     },
+     "cart_document_is_default": true
     },
     {
      "key": "propofol",
@@ -1761,7 +2069,21 @@
       }
      ],
      "max_dose_display": "not_read",
-     "source_display": "not_read"
+     "source_display": "not_read",
+     "iv_status": "iv_document",
+     "iv_document": {
+      "route": "INTRAVENOUS",
+      "set_id": "10272dc1-657d-4798-a34a-b6341b92e560",
+      "brand": "propofol",
+      "effective_time": "20260925"
+     },
+     "cart_document": {
+      "route": "INTRAVENOUS",
+      "set_id": "10272dc1-657d-4798-a34a-b6341b92e560",
+      "brand": "propofol",
+      "effective_time": "20260925"
+     },
+     "cart_document_is_default": true
     },
     {
      "key": "dexmedetomidine",
@@ -1833,7 +2155,21 @@
       }
      ],
      "max_dose_display": "not_read",
-     "source_display": "not_read"
+     "source_display": "not_read",
+     "iv_status": "iv_document",
+     "iv_document": {
+      "route": "INTRAVENOUS",
+      "set_id": "0d2710f2-ee47-4114-ab5c-8dca74cdcb8d",
+      "brand": "Dexmedetomidine",
+      "effective_time": "20260602"
+     },
+     "cart_document": {
+      "route": "INTRAVENOUS",
+      "set_id": "0d2710f2-ee47-4114-ab5c-8dca74cdcb8d",
+      "brand": "Dexmedetomidine",
+      "effective_time": "20260602"
+     },
+     "cart_document_is_default": true
     },
     {
      "key": "fentanyl",
@@ -1910,7 +2246,21 @@
       }
      ],
      "max_dose_display": "not_read",
-     "source_display": "not_read"
+     "source_display": "not_read",
+     "iv_status": "iv_document",
+     "iv_document": {
+      "route": "INTRAMUSCULAR,INTRAVENOUS",
+      "set_id": "0c10e465-4117-48ba-a454-23ccb7a3fcc7",
+      "brand": "Fentanyl Citrate",
+      "effective_time": "20250924"
+     },
+     "cart_document": {
+      "route": "INTRAMUSCULAR,INTRAVENOUS",
+      "set_id": "0c10e465-4117-48ba-a454-23ccb7a3fcc7",
+      "brand": "Fentanyl Citrate",
+      "effective_time": "20250924"
+     },
+     "cart_document_is_default": true
     },
     {
      "key": "morphine",
@@ -1990,7 +2340,21 @@
       }
      ],
      "max_dose_display": "not_read",
-     "source_display": "not_read"
+     "source_display": "not_read",
+     "iv_status": "iv_document",
+     "iv_document": {
+      "route": "INTRAVENOUS",
+      "set_id": "1034467f-d436-4b87-a902-c7e8885daa8a",
+      "brand": "Morphine Sulfate",
+      "effective_time": "20241230"
+     },
+     "cart_document": {
+      "route": "INTRAVENOUS",
+      "set_id": "1034467f-d436-4b87-a902-c7e8885daa8a",
+      "brand": "Morphine Sulfate",
+      "effective_time": "20241230"
+     },
+     "cart_document_is_default": true
     },
     {
      "key": "hydromorphone",
@@ -2069,7 +2433,21 @@
       }
      ],
      "max_dose_display": "not_read",
-     "source_display": "not_read"
+     "source_display": "not_read",
+     "iv_status": "iv_document",
+     "iv_document": {
+      "route": "INTRAVENOUS",
+      "set_id": "31d5a37a-0e90-4e88-be14-75c877be9de2",
+      "brand": "Hydromorphone Hydrochloride",
+      "effective_time": "20260724"
+     },
+     "cart_document": {
+      "route": "INTRAVENOUS",
+      "set_id": "31d5a37a-0e90-4e88-be14-75c877be9de2",
+      "brand": "Hydromorphone Hydrochloride",
+      "effective_time": "20260724"
+     },
+     "cart_document_is_default": true
     },
     {
      "key": "ketamine",
@@ -2145,7 +2523,21 @@
       }
      ],
      "max_dose_display": "not_read",
-     "source_display": "not_read"
+     "source_display": "not_read",
+     "iv_status": "iv_document",
+     "iv_document": {
+      "route": "INTRAMUSCULAR,INTRAVENOUS",
+      "set_id": "14e8f864-8b8a-4e7e-8439-e510d3107063",
+      "brand": "Ketalar",
+      "effective_time": "20260327"
+     },
+     "cart_document": {
+      "route": "INTRAMUSCULAR,INTRAVENOUS",
+      "set_id": "14e8f864-8b8a-4e7e-8439-e510d3107063",
+      "brand": "Ketalar",
+      "effective_time": "20260327"
+     },
+     "cart_document_is_default": true
     },
     {
      "key": "rocuronium",
@@ -2230,7 +2622,21 @@
       }
      ],
      "max_dose_display": "not_read",
-     "source_display": "not_read"
+     "source_display": "not_read",
+     "iv_status": "iv_document",
+     "iv_document": {
+      "route": "INTRAVENOUS",
+      "set_id": "01825411-be08-4402-b101-cb546291c972",
+      "brand": "Rocuronium Bromide",
+      "effective_time": "20260922"
+     },
+     "cart_document": {
+      "route": "INTRAVENOUS",
+      "set_id": "01825411-be08-4402-b101-cb546291c972",
+      "brand": "Rocuronium Bromide",
+      "effective_time": "20260922"
+     },
+     "cart_document_is_default": true
     },
     {
      "key": "vecuronium",
@@ -2300,7 +2706,21 @@
      ],
      "presentation_label_display": "not_in_label",
      "max_dose_display": "not_read",
-     "source_display": "not_read"
+     "source_display": "not_read",
+     "iv_status": "iv_document",
+     "iv_document": {
+      "route": "INTRAVENOUS",
+      "set_id": "387b57ce-e50e-4e03-86d9-12638242bd36",
+      "brand": "VECURONIUM BROMIDE",
+      "effective_time": "20250117"
+     },
+     "cart_document": {
+      "route": "INTRAVENOUS",
+      "set_id": "387b57ce-e50e-4e03-86d9-12638242bd36",
+      "brand": "VECURONIUM BROMIDE",
+      "effective_time": "20250117"
+     },
+     "cart_document_is_default": true
     },
     {
      "key": "atracurium",
@@ -2371,7 +2791,21 @@
      ],
      "presentation_label_display": "not_in_label",
      "max_dose_display": "not_read",
-     "source_display": "not_read"
+     "source_display": "not_read",
+     "iv_status": "iv_document",
+     "iv_document": {
+      "route": "INTRAVENOUS",
+      "set_id": "71d4bc78-57df-474b-8b19-811a959f1fce",
+      "brand": "Atracurium Besylate",
+      "effective_time": "20220530"
+     },
+     "cart_document": {
+      "route": "INTRAVENOUS",
+      "set_id": "71d4bc78-57df-474b-8b19-811a959f1fce",
+      "brand": "Atracurium Besylate",
+      "effective_time": "20220530"
+     },
+     "cart_document_is_default": true
     },
     {
      "key": "cisatracurium",
@@ -2451,7 +2885,21 @@
       }
      ],
      "max_dose_display": "not_read",
-     "source_display": "not_read"
+     "source_display": "not_read",
+     "iv_status": "iv_document",
+     "iv_document": {
+      "route": "INTRAVENOUS",
+      "set_id": "0bacc37a-5e7f-4f05-9206-56fc8041c1ad",
+      "brand": "Cisatracurium besylate",
+      "effective_time": "20250404"
+     },
+     "cart_document": {
+      "route": "INTRAVENOUS",
+      "set_id": "0bacc37a-5e7f-4f05-9206-56fc8041c1ad",
+      "brand": "Cisatracurium besylate",
+      "effective_time": "20250404"
+     },
+     "cart_document_is_default": true
     },
     {
      "key": "succinylcholine",
@@ -2527,7 +2975,21 @@
       }
      ],
      "max_dose_display": "not_read",
-     "source_display": "not_read"
+     "source_display": "not_read",
+     "iv_status": "iv_document",
+     "iv_document": {
+      "route": "INTRAMUSCULAR,INTRAVENOUS",
+      "set_id": "017e5ad4-028e-4e34-ac09-d0c8d64c880a",
+      "brand": "Succinylcholine Chloride",
+      "effective_time": "20221223"
+     },
+     "cart_document": {
+      "route": "INTRAMUSCULAR,INTRAVENOUS",
+      "set_id": "017e5ad4-028e-4e34-ac09-d0c8d64c880a",
+      "brand": "Succinylcholine Chloride",
+      "effective_time": "20221223"
+     },
+     "cart_document_is_default": true
     },
     {
      "key": "pancuronium",
@@ -2603,7 +3065,21 @@
       }
      ],
      "max_dose_display": "not_read",
-     "source_display": "not_read"
+     "source_display": "not_read",
+     "iv_status": "iv_document",
+     "iv_document": {
+      "route": "INTRAVENOUS",
+      "set_id": "",
+      "brand": "Pancuronium Bromide",
+      "effective_time": "20201218"
+     },
+     "cart_document": {
+      "route": "INTRAVENOUS",
+      "set_id": "",
+      "brand": "Pancuronium Bromide",
+      "effective_time": "20201218"
+     },
+     "cart_document_is_default": true
     }
    ]
   },
@@ -2679,7 +3155,21 @@
      ],
      "presentation_label_display": "not_in_label",
      "max_dose_display": "not_read",
-     "source_display": "not_read"
+     "source_display": "not_read",
+     "iv_status": "iv_document",
+     "iv_document": {
+      "route": "INTRAVENOUS",
+      "set_id": "201fdedf-1736-4e52-9d7d-de14292547fd",
+      "brand": "Naloxone Hydrochloride",
+      "effective_time": "20250731"
+     },
+     "cart_document": {
+      "route": "INTRAVENOUS",
+      "set_id": "201fdedf-1736-4e52-9d7d-de14292547fd",
+      "brand": "Naloxone Hydrochloride",
+      "effective_time": "20250731"
+     },
+     "cart_document_is_default": true
     },
     {
      "key": "flumazenil",
@@ -2751,7 +3241,21 @@
      ],
      "presentation_label_display": "not_in_label",
      "max_dose_display": "not_read",
-     "source_display": "not_read"
+     "source_display": "not_read",
+     "iv_status": "iv_document",
+     "iv_document": {
+      "route": "INTRAVENOUS",
+      "set_id": "1855bb03-392f-4a0d-8361-24fc2a0e635e",
+      "brand": "FLUMAZENIL",
+      "effective_time": "20261030"
+     },
+     "cart_document": {
+      "route": "INTRAVENOUS",
+      "set_id": "1855bb03-392f-4a0d-8361-24fc2a0e635e",
+      "brand": "FLUMAZENIL",
+      "effective_time": "20261030"
+     },
+     "cart_document_is_default": true
     },
     {
      "key": "glucagon",
@@ -2826,7 +3330,21 @@
       }
      ],
      "max_dose_display": "not_read",
-     "source_display": "not_read"
+     "source_display": "not_read",
+     "iv_status": "iv_document",
+     "iv_document": {
+      "route": "INTRAVENOUS",
+      "set_id": "359982a8-ec5c-4927-8c0f-89771e0f942b",
+      "brand": "Gvoke VialDx",
+      "effective_time": "20260707"
+     },
+     "cart_document": {
+      "route": "INTRAVENOUS",
+      "set_id": "359982a8-ec5c-4927-8c0f-89771e0f942b",
+      "brand": "Gvoke VialDx",
+      "effective_time": "20260707"
+     },
+     "cart_document_is_default": true
     },
     {
      "key": "potassium chloride",
@@ -2892,7 +3410,21 @@
      ],
      "presentation_label_display": "not_in_label",
      "max_dose_display": "not_read",
-     "source_display": "not_read"
+     "source_display": "not_read",
+     "iv_status": "iv_document",
+     "iv_document": {
+      "route": "INTRAVENOUS",
+      "set_id": "092ddee4-572d-4771-8d95-880cea01097e",
+      "brand": "Potassium Chloride",
+      "effective_time": "20260109"
+     },
+     "cart_document": {
+      "route": "INTRAVENOUS",
+      "set_id": "092ddee4-572d-4771-8d95-880cea01097e",
+      "brand": "Potassium Chloride",
+      "effective_time": "20260109"
+     },
+     "cart_document_is_default": true
     },
     {
      "key": "sodium chloride",
@@ -2960,7 +3492,21 @@
      ],
      "presentation_label_display": "not_in_label",
      "max_dose_display": "not_read",
-     "source_display": "not_read"
+     "source_display": "not_read",
+     "iv_status": "iv_document",
+     "iv_document": {
+      "route": "INTRAVENOUS",
+      "set_id": "24a08a93-df23-474b-873e-c59ec8855f9f",
+      "brand": "Sodium Chloride",
+      "effective_time": "20220314"
+     },
+     "cart_document": {
+      "route": "INTRAVENOUS",
+      "set_id": "24a08a93-df23-474b-873e-c59ec8855f9f",
+      "brand": "Sodium Chloride",
+      "effective_time": "20220314"
+     },
+     "cart_document_is_default": true
     },
     {
      "key": "dextrose",
@@ -3038,7 +3584,21 @@
       }
      ],
      "max_dose_display": "not_read",
-     "source_display": "not_read"
+     "source_display": "not_read",
+     "iv_status": "iv_document",
+     "iv_document": {
+      "route": "INTRAVENOUS",
+      "set_id": "085614c7-ada4-4e2c-87c0-c9bc2f18365a",
+      "brand": "DEXTROSE",
+      "effective_time": "20261021"
+     },
+     "cart_document": {
+      "route": "INTRAVENOUS",
+      "set_id": "085614c7-ada4-4e2c-87c0-c9bc2f18365a",
+      "brand": "DEXTROSE",
+      "effective_time": "20261021"
+     },
+     "cart_document_is_default": true
     },
     {
      "key": "insulin human",
@@ -3104,7 +3664,21 @@
       }
      ],
      "max_dose_display": "not_read",
-     "source_display": "not_read"
+     "source_display": "not_read",
+     "iv_status": "iv_document",
+     "iv_document": {
+      "route": "INTRAVENOUS",
+      "set_id": "afca6e80-a802-49fb-a978-5fe28a173001",
+      "brand": "MYXREDLIN",
+      "effective_time": "20250307"
+     },
+     "cart_document": {
+      "route": "INTRAVENOUS",
+      "set_id": "afca6e80-a802-49fb-a978-5fe28a173001",
+      "brand": "MYXREDLIN",
+      "effective_time": "20250307"
+     },
+     "cart_document_is_default": true
     },
     {
      "key": "acetylcysteine",
@@ -3181,7 +3755,21 @@
       }
      ],
      "max_dose_display": "not_read",
-     "source_display": "not_read"
+     "source_display": "not_read",
+     "iv_status": "iv_document",
+     "iv_document": {
+      "route": "INTRAVENOUS",
+      "set_id": "2324d60b-4f49-4759-a46e-a06bfce7e8aa",
+      "brand": "Acetylcysteine",
+      "effective_time": "20220405"
+     },
+     "cart_document": {
+      "route": "INTRAVENOUS",
+      "set_id": "2324d60b-4f49-4759-a46e-a06bfce7e8aa",
+      "brand": "Acetylcysteine",
+      "effective_time": "20220405"
+     },
+     "cart_document_is_default": true
     },
     {
      "key": "phytonadione",
@@ -3255,7 +3843,21 @@
       }
      ],
      "max_dose_display": "not_read",
-     "source_display": "not_read"
+     "source_display": "not_read",
+     "iv_status": "iv_document",
+     "iv_document": {
+      "route": "INTRAMUSCULAR,INTRAVENOUS,SUBCUTANEOUS",
+      "set_id": "02445c07-7b4b-cd70-54e8-ebefc814f547",
+      "brand": "PHYTONADIONE PHYTONADIONE",
+      "effective_time": "20190530"
+     },
+     "cart_document": {
+      "route": "INTRAMUSCULAR,INTRAVENOUS,SUBCUTANEOUS",
+      "set_id": "02445c07-7b4b-cd70-54e8-ebefc814f547",
+      "brand": "PHYTONADIONE PHYTONADIONE",
+      "effective_time": "20190530"
+     },
+     "cart_document_is_default": false
     },
     {
      "key": "protamine",
@@ -3328,7 +3930,21 @@
      ],
      "presentation_label_display": "not_in_label",
      "max_dose_display": "not_read",
-     "source_display": "not_read"
+     "source_display": "not_read",
+     "iv_status": "iv_document",
+     "iv_document": {
+      "route": "INTRAVENOUS",
+      "set_id": "7a31fc4c-579f-45cc-9559-39cfad9a57b3",
+      "brand": "Protamine Sulfate",
+      "effective_time": "20240318"
+     },
+     "cart_document": {
+      "route": "INTRAVENOUS",
+      "set_id": "7a31fc4c-579f-45cc-9559-39cfad9a57b3",
+      "brand": "Protamine Sulfate",
+      "effective_time": "20240318"
+     },
+     "cart_document_is_default": true
     },
     {
      "key": "tranexamic acid",
@@ -3404,7 +4020,21 @@
       }
      ],
      "max_dose_display": "not_read",
-     "source_display": "not_read"
+     "source_display": "not_read",
+     "iv_status": "iv_document",
+     "iv_document": {
+      "route": "INTRAVENOUS",
+      "set_id": "00630e54-0e84-465d-96a5-63486c87dcd9",
+      "brand": "tranexamic acid",
+      "effective_time": "20240315"
+     },
+     "cart_document": {
+      "route": "INTRAVENOUS",
+      "set_id": "00630e54-0e84-465d-96a5-63486c87dcd9",
+      "brand": "tranexamic acid",
+      "effective_time": "20240315"
+     },
+     "cart_document_is_default": true
     }
    ]
   },
@@ -3486,7 +4116,21 @@
       }
      ],
      "max_dose_display": "not_read",
-     "source_display": "not_read"
+     "source_display": "not_read",
+     "iv_status": "iv_document",
+     "iv_document": {
+      "route": "INTRAVENOUS",
+      "set_id": "0413f511-6b34-4c15-e48b-3fad08baacbe",
+      "brand": "Heparin Sodium",
+      "effective_time": "20261124"
+     },
+     "cart_document": {
+      "route": "INTRAVENOUS",
+      "set_id": "0413f511-6b34-4c15-e48b-3fad08baacbe",
+      "brand": "Heparin Sodium",
+      "effective_time": "20261124"
+     },
+     "cart_document_is_default": true
     },
     {
      "key": "octreotide",
@@ -3563,7 +4207,21 @@
       }
      ],
      "max_dose_display": "not_read",
-     "source_display": "not_read"
+     "source_display": "not_read",
+     "iv_status": "iv_document",
+     "iv_document": {
+      "route": "INTRAVENOUS",
+      "set_id": "4e2c9856-1836-49f0-9472-4dbeeb408f39",
+      "brand": "Sandostatin",
+      "effective_time": "20260722"
+     },
+     "cart_document": {
+      "route": "INTRAVENOUS",
+      "set_id": "4e2c9856-1836-49f0-9472-4dbeeb408f39",
+      "brand": "Sandostatin",
+      "effective_time": "20260722"
+     },
+     "cart_document_is_default": true
     },
     {
      "key": "pantoprazole",
@@ -3639,7 +4297,21 @@
       }
      ],
      "max_dose_display": "not_read",
-     "source_display": "not_read"
+     "source_display": "not_read",
+     "iv_status": "iv_document",
+     "iv_document": {
+      "route": "INTRAVENOUS",
+      "set_id": "014f9762-6948-46b7-8659-5c89f35ad8bf",
+      "brand": "Pantoprazole Sodium",
+      "effective_time": "20250627"
+     },
+     "cart_document": {
+      "route": "INTRAVENOUS",
+      "set_id": "014f9762-6948-46b7-8659-5c89f35ad8bf",
+      "brand": "Pantoprazole Sodium",
+      "effective_time": "20250627"
+     },
+     "cart_document_is_default": true
     },
     {
      "key": "furosemide",
@@ -3714,7 +4386,21 @@
      ],
      "presentation_label_display": "not_in_label",
      "max_dose_display": "not_read",
-     "source_display": "not_read"
+     "source_display": "not_read",
+     "iv_status": "iv_document",
+     "iv_document": {
+      "route": "INTRAVENOUS",
+      "set_id": "0a105e0b-b5cc-d929-e063-6294a90a80af",
+      "brand": "Furosemide",
+      "effective_time": "20231113"
+     },
+     "cart_document": {
+      "route": "INTRAVENOUS",
+      "set_id": "0a105e0b-b5cc-d929-e063-6294a90a80af",
+      "brand": "Furosemide",
+      "effective_time": "20231113"
+     },
+     "cart_document_is_default": true
     },
     {
      "key": "tranexamic acid",
@@ -3790,7 +4476,21 @@
       }
      ],
      "max_dose_display": "not_read",
-     "source_display": "not_read"
+     "source_display": "not_read",
+     "iv_status": "iv_document",
+     "iv_document": {
+      "route": "INTRAVENOUS",
+      "set_id": "00630e54-0e84-465d-96a5-63486c87dcd9",
+      "brand": "tranexamic acid",
+      "effective_time": "20240315"
+     },
+     "cart_document": {
+      "route": "INTRAVENOUS",
+      "set_id": "00630e54-0e84-465d-96a5-63486c87dcd9",
+      "brand": "tranexamic acid",
+      "effective_time": "20240315"
+     },
+     "cart_document_is_default": true
     },
     {
      "key": "insulin human",
@@ -3856,7 +4556,21 @@
       }
      ],
      "max_dose_display": "not_read",
-     "source_display": "not_read"
+     "source_display": "not_read",
+     "iv_status": "iv_document",
+     "iv_document": {
+      "route": "INTRAVENOUS",
+      "set_id": "afca6e80-a802-49fb-a978-5fe28a173001",
+      "brand": "MYXREDLIN",
+      "effective_time": "20250307"
+     },
+     "cart_document": {
+      "route": "INTRAVENOUS",
+      "set_id": "afca6e80-a802-49fb-a978-5fe28a173001",
+      "brand": "MYXREDLIN",
+      "effective_time": "20250307"
+     },
+     "cart_document_is_default": true
     }
    ]
   }
