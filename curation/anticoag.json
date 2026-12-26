@@ -1,0 +1,348 @@
+{
+ "_note": "Curated anticoagulant content transcribed from named sources. Every number carries its page. Gaps are explicit; nothing here is from memory.",
+ "sources": {
+  "edf-blood-2025": {
+   "name": "Egyptian National Drug Formulary — Blood Disorder Medications",
+   "authority": "EDA (Egyptian Drug Authority)",
+   "version": "EDREX: GL.CAP.Care.032 · Version 1 · 2025",
+   "url": "https://www.edaegypt.gov.eg/media/nmrbvrfi/egyptian-national-blood-diorders-formulary.pdf"
+  },
+  "eda-high-alert-2025": {
+   "name": "EDA National Egyptian High Alert Medication List",
+   "authority": "EDA",
+   "version": "October 2025",
+   "url": "https://edaegypt.gov.eg/media/cumpbd1o/high-alert-medication-list-final_oct-2025.pdf"
+  }
+ },
+ "drugs": {
+  "enoxaparin": {
+   "family": "heparin",
+   "presentations": [
+    {
+     "strength": "20 mg (2,000 IU)/0.2 mL",
+     "route": "SC"
+    },
+    {
+     "strength": "40 mg (4,000 IU)/0.4 mL",
+     "route": "SC"
+    },
+    {
+     "strength": "60 mg (6,000 IU)/0.6 mL",
+     "route": "SC"
+    },
+    {
+     "strength": "80 mg (8,000 IU)/0.8 mL",
+     "route": "SC"
+    },
+    {
+     "strength": "100 mg/mL",
+     "route": "SC, IV"
+    }
+   ],
+   "source": "edf-blood-2025",
+   "pages": "32-36",
+   "indications": [
+    {
+     "name": "Prophylaxis — moderate-risk surgery",
+     "dose": "20–40 mg SC 2 h pre-op, then every 24 h; at least 7–10 days"
+    },
+    {
+     "name": "Prophylaxis — high-risk / orthopaedic surgery",
+     "dose": "40 mg SC 12 h pre-op, then 40 mg every 24 h; up to 5 weeks after major orthopaedic surgery, up to 4 weeks after abdominal or pelvic cancer surgery"
+    },
+    {
+     "name": "Prophylaxis — medical patients",
+     "dose": "4,000 IU (40 mg) SC once daily, 6–14 days"
+    },
+    {
+     "name": "Treatment of DVT and PE",
+     "dose": "150 IU/kg (1.5 mg/kg) SC once daily, or 100 IU/kg (1 mg/kg) SC twice daily; 7–10 days"
+    },
+    {
+     "name": "Extended treatment in active cancer",
+     "dose": "1 mg/kg SC twice daily 5–10 days, then 1.5 mg/kg once daily up to 6 months, then reassess"
+    },
+    {
+     "name": "Haemodialysis circuit",
+     "dose": "1 mg/kg into the arterial line at the start (sufficient for 4 h); further 0.5–1 mg/kg if fibrin rings; high bleeding risk 0.5 mg/kg double access or 0.75 mg/kg single access"
+    },
+    {
+     "name": "NSTE-ACS",
+     "dose": "1 mg/kg SC every 12 h, usually 2–8 days (minimum 2)"
+    },
+    {
+     "name": "STEMI — under 75 years",
+     "dose": "IV 30 mg bolus plus SC 1 mg/kg, then 1 mg/kg SC every 12 h (maximum 100 mg for each of the first two SC doses), up to 8 days or discharge"
+    },
+    {
+     "name": "STEMI — 75 years and over",
+     "dose": "No IV bolus; 0.75 mg/kg SC every 12 h (maximum 75 mg for the first two doses)"
+    },
+    {
+     "name": "PCI after a recent SC dose",
+     "dose": "Last SC dose under 8 h before balloon inflation: no extra dose; otherwise IV 30 IU/kg (0.3 mg/kg)"
+    }
+   ],
+   "renal": {
+    "CrCl >30": "no adjustment",
+    "CrCl 15-30": "prophylaxis 20 mg SC daily; DVT/PE 1 mg/kg SC daily; cancer extended 1 mg/kg SC daily; UA/NSTEMI 1 mg/kg SC daily; STEMI <75 30 mg IV + 1 mg/kg SC then daily; STEMI ≥75 no bolus, 0.75 mg/kg SC then daily",
+    "CrCl <15": "not recommended except the dialysis circuit"
+   },
+   "hepatic": "not studied; no adjustment; caution",
+   "lab": {
+    "before": [
+     "Full blood count including platelets",
+     "Serum creatinine at baseline"
+    ],
+    "during": [
+     "Platelets regularly",
+     "Serum creatinine during therapy",
+     "Plasma potassium regularly"
+    ],
+    "target": "No anti-Xa target given in this source",
+    "note": "aPTT and ACT are NOT adequate to monitor enoxaparin; anti-Xa-based adjustment is unreliable and not recommended in cirrhosis",
+    "stop_rule": "Platelets 30–50% of baseline or below 100,000/mm³: stop and evaluate for HIT"
+   },
+   "reversal": "Protamine sulfate 1% by slow infusion; 1 mg neutralises about 100 enoxaparin units if given within 8 h; 0.5 mg if more than 8 h; after 12 h it may not be needed",
+   "gaps": [
+    "No anti-Xa target range in this source"
+   ]
+  },
+  "heparin": {
+   "family": "heparin",
+   "presentations": [
+    {
+     "strength": "Heparin sodium 1,000 IU/mL",
+     "route": "IV, SC"
+    },
+    {
+     "strength": "Heparin sodium 5,000 IU/mL",
+     "route": "IV, SC"
+    },
+    {
+     "strength": "Heparin calcium 5,000 IU/0.5 mL",
+     "route": "SC, IV"
+    }
+   ],
+   "source": "edf-blood-2025",
+   "pages": "39-45",
+   "strength_warning": {
+    "text": "Two different heparins are on the Egyptian market at different strengths: heparin sodium at 1,000 and 5,000 IU/mL, and heparin calcium at 5,000 IU/0.5 mL. The label's own warning is about confirming the strength before administration.",
+    "source": "eda-high-alert-2025"
+   },
+   "indications": [
+    {
+     "name": "Prophylaxis of DVT and PE",
+     "dose": "5,000 units SC 2 h before operation, then 5,000 units SC every 8–12 h for 7–10 days or until fully ambulant"
+    },
+    {
+     "name": "Prophylaxis in pregnancy",
+     "dose": "5,000–10,000 units SC every 12 h, adjusted by aPTT or anti-Xa"
+    },
+    {
+     "name": "Treatment of DVT and PE",
+     "dose": "Loading 5,000 units IV (10,000 units in severe PE); maintenance 10,000–20,000 units SC every 12 h, or 1,000–2,000 units/hour IV infusion, or 5,000–10,000 units IV every 4 h"
+    },
+    {
+     "name": "Unstable angina and acute peripheral arterial occlusion",
+     "dose": "5,000 units IV loading, then 1,000–2,000 units/hour infusion or 5,000–10,000 units IV every 4 h"
+    },
+    {
+     "name": "Mural thrombosis prophylaxis after MI",
+     "dose": "12,500 units SC every 12 h for at least 10 days"
+    },
+    {
+     "name": "Cardiopulmonary bypass",
+     "dose": "300 units/kg IV, then adjusted to keep ACT 400–500 seconds"
+    },
+    {
+     "name": "Haemodialysis and haemofiltration",
+     "dose": "1,000–5,000 units initially, then 1,000–2,000 units/hour to keep clotting time above 40 minutes"
+    },
+    {
+     "name": "Cardiac surgery (sodium salt)",
+     "dose": "Not less than 150 units/kg; 300 units/kg for procedures under 60 minutes, 400 units/kg for longer"
+    },
+    {
+     "name": "Paediatrics — DVT and PE",
+     "dose": "Loading 50 units/kg IV (calcium salt) or 75–100 units/kg IV over 10 minutes (sodium salt); maintenance 15–25 units/kg/hour, or 250 units/kg SC every 12 h, or 100 units/kg IV every 4 h"
+    }
+   ],
+   "renal": "Caution; a reduction may be necessary in advanced renal disease",
+   "hepatic": "Caution; a reduction may be necessary in advanced hepatic disease",
+   "lab": {
+    "before": [
+     "Full blood count including haematocrit and platelets",
+     "aPTT baseline"
+    ],
+    "during": [
+     "aPTT daily, drawn 4–6 h after starting treatment, at the same time each day",
+     "Platelet count regularly",
+     "Plasma potassium initially and regularly beyond 7 days",
+     "Stool occult blood and bleeding signs"
+    ],
+    "target": "aPTT 1.5–2.5 times normal or control; for infusion adjustment aPTT 60–85 seconds and anti-factor Xa 0.35–0.70",
+    "stop_rule": "Stop immediately if platelets fall; HIT can appear up to several weeks after stopping"
+   },
+   "reversal": "Protamine sulfate 1% by slow infusion, never more than 50 mg in any 10 minutes; each mg neutralises about 100 heparin units; lower doses are needed if more than 15 minutes have elapsed",
+   "gaps": []
+  },
+  "fondaparinux": {
+   "family": "heparin",
+   "presentations": [
+    {
+     "strength": "2.5 mg/0.5 mL pre-filled syringe",
+     "route": "SC, IV"
+    },
+    {
+     "strength": "7.5 mg/0.6 mL pre-filled syringe",
+     "route": "SC"
+    }
+   ],
+   "source": "edf-blood-2025",
+   "pages": "66-67",
+   "indications": [
+    {
+     "name": "Treatment of DVT and PE",
+     "dose": "Under 50 kg 5 mg SC daily; 50–100 kg 7.5 mg daily; over 100 kg 10 mg daily; at least 5 days and until INR 2–3; warfarin within 72 h; no data beyond 10 days"
+    },
+    {
+     "name": "Prophylaxis — major orthopaedic or abdominal surgery",
+     "dose": "2.5 mg SC daily from no sooner than 6 h after surgical closure once haemostasis is established; 5–10 days"
+    },
+    {
+     "name": "Prophylaxis — high-risk medical patients",
+     "dose": "2.5 mg SC daily for 6–14 days"
+    },
+    {
+     "name": "Superficial-vein thrombosis",
+     "dose": "2.5 mg SC daily for 30 days, up to 45 days in high-risk patients; not recommended under 50 kg"
+    }
+   ],
+   "renal": {
+    "treatment": "CrCl >30 no adjustment; CrCl 30–50 with weight over 100 kg 10 mg initially then consider 7.5 mg; CrCl <30 not recommended",
+    "prophylaxis": "CrCl >20 no adjustment; CrCl 20–50 1.5 mg once daily with caution; CrCl <20 not recommended"
+   },
+   "hepatic": "Mild to moderate no adjustment; severe not studied and superficial-vein thrombosis not recommended",
+   "lab": {
+    "before": [
+     "Full blood count",
+     "Serum creatinine"
+    ],
+    "during": [
+     "PT and aPTT routinely",
+     "Platelets (stop below 100,000/mm³)",
+     "Stool occult blood",
+     "Bleeding signs"
+    ],
+    "target": "No anti-Xa target given in this source",
+    "note": "PT and aPTT are listed as routine tests but are not the assay that measures fondaparinux activity"
+   },
+   "reversal": "No antidote or protamine dose given in this source",
+   "gaps": [
+    "No anti-Xa target range",
+    "No reversal agent stated"
+   ]
+  },
+  "dalteparin": {
+   "family": "heparin",
+   "presentations": [],
+   "source": null,
+   "pages": null,
+   "gaps": [
+    "Egyptian presentations unverified: the EDA registration search returned no results for dalteparin, Fragmin, or the control queries Clexane and enoxaparin, so the search itself is not answering. The gap is the source, not the drug — dalteparin is not shown as absent from Egypt."
+   ]
+  },
+  "warfarin": {
+   "family": "anticoagulant",
+   "presentations": [
+    {
+     "strength": "Tablet 1 mg",
+     "route": "oral"
+    },
+    {
+     "strength": "Tablet 2 mg",
+     "route": "oral"
+    },
+    {
+     "strength": "Tablet 3 mg",
+     "route": "oral"
+    },
+    {
+     "strength": "Tablet 5 mg",
+     "route": "oral"
+    }
+   ],
+   "source": "edf-blood-2025",
+   "pages": "60-62",
+   "lab": {
+    "before": [
+     "Baseline INR",
+     "Haemoglobin",
+     "Renal and hepatic function"
+    ],
+    "during": [
+     "INR baseline and every day to every other day in week 1",
+     "Then once or twice weekly until on the maintenance dose",
+     "Then every 4–6 weeks or longer once stable",
+     "Haemoglobin and bleeding symptoms",
+     "Renal and hepatic function"
+    ],
+    "target": "INR 2.5 ±0.5 normally; INR 3 ±0.5 for treatment failures at normal intensity and after complicated MI",
+    "note": "CYP2C9 and VKORC1 genotyping may be considered before starting; routine genetic testing is not recommended"
+   },
+   "gaps": []
+  },
+  "apixaban": {
+   "family": "anticoagulant",
+   "source": "edf-blood-2025",
+   "pages": "50-52",
+   "lab": {
+    "before": [
+     "Full blood count including haemoglobin",
+     "Kidney and hepatic function"
+    ],
+    "during": [
+     "Haemoglobin and full blood count regularly",
+     "Stool occult blood and bleeding signs",
+     "Kidney and hepatic function periodically"
+    ],
+    "target": "No routine monitoring of coagulation parameters is needed",
+    "note": "If a level is clinically indicated it is measured by calibrated quantitative anti-factor Xa tests"
+   },
+   "gaps": []
+  },
+  "rivaroxaban": {
+   "family": "anticoagulant",
+   "source": "edf-blood-2025",
+   "pages": "54-56",
+   "lab": {
+    "before": [
+     "Full blood count including haemoglobin",
+     "Kidney and hepatic function"
+    ],
+    "during": [
+     "Haemoglobin and full blood count regularly",
+     "Stool occult blood and bleeding signs"
+    ],
+    "target": "No routine monitoring of coagulation parameters is needed",
+    "note": "If a level is clinically indicated it is measured by calibrated quantitative anti-factor Xa tests. INR is falsely elevated after rivaroxaban. Switch to rivaroxaban when INR is 3.0 or below (AF) or 2.5 or below (DVT/PE); converting back, give the VKA until INR is 2.0 or above"
+   },
+   "gaps": []
+  },
+  "dabigatran": {
+   "family": "anticoagulant",
+   "source": "edf-blood-2025",
+   "pages": "24-27",
+   "lab": {
+    "before": [],
+    "during": [],
+    "target": "INR should not be performed",
+    "note": "The formulary's monitoring row for dabigatran says only that INR should not be performed"
+   },
+   "gaps": [
+    "No alternative assay stated in this source"
+   ]
+  }
+ }
+}
