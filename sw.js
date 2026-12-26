@@ -1,12 +1,12 @@
-const VERSION = 'f33c5f1d8691';
+const VERSION = 'ce05f431e559';
 const DATA_V = '3d099a34c700';
 const CACHE = 'drug-ref-' + VERSION;
 /* Drug data lives in its own cache keyed on the DATA version, not the build: a new build
    keeps every label the doctor already downloaded, and only a data change replaces them. */
 const DATA_CACHE = 'drug-data-' + DATA_V;
 const ASSETS = [
-  './', './index.html', './app.f33c5f1d8691.js?v=f33c5f1d8691', './assets/app.css?v=f33c5f1d8691',
-  './assets/preview.js?v=f33c5f1d8691', './manifest.webmanifest', './icons/icon-192.png', './icons/icon-512.png', './icons/icon-maskable-512.png',
+  './', './index.html', './app.ce05f431e559.js?v=ce05f431e559', './assets/app.css?v=ce05f431e559',
+  './assets/preview.js?v=ce05f431e559', './manifest.webmanifest', './icons/icon-192.png', './icons/icon-512.png', './icons/icon-maskable-512.png',
 ];
 
 self.addEventListener('install', (event) => {

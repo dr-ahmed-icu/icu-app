@@ -37,6 +37,11 @@
    "name": "Pharonline — Egyptian pharmacy product catalogue",
    "authority": "Pharonline (pharmacy catalogue, not the EDA register)",
    "url": "https://pharonline.com"
+  },
+  "secondary-price-listing": {
+   "name": "Egyptian drug-price app listing dated 2025-07-22 (secondary listing, supplied by the user; not a regulator record)",
+   "authority": "secondary listing",
+   "url": ""
   }
  },
  "drugs": {
@@ -387,6 +392,26 @@
      }
     ],
     "note": "Egyptian trade names taken from a pharmacy catalogue listing, not from the EDA register; concentrations are as the catalogue lists them."
+   },
+   "secondary_trades": {
+    "source": "secondary-price-listing",
+    "items": [
+     {
+      "name": "Arixtra",
+      "strength": "5 mg/0.4 mL",
+      "form": "prefilled syringe, box of 10",
+      "maker": "",
+      "note": ""
+     },
+     {
+      "name": "Arixtra",
+      "strength": "10 mg/0.8 mL",
+      "form": "prefilled syringe, box of 10",
+      "maker": "",
+      "note": ""
+     }
+    ],
+    "note": "Strengths 2.5 and 7.5 mg are verified on the catalogue; 5 and 10 mg appear only on a secondary price listing and are shown as unverified."
    }
   },
   "dalteparin": {
@@ -546,6 +571,47 @@
      }
     ],
     "note": "Egyptian trade names taken from a pharmacy catalogue listing, not from the EDA register; concentrations are as the catalogue lists them."
+   },
+   "secondary_trades": {
+    "source": "secondary-price-listing",
+    "items": [
+     {
+      "name": "Dabiser",
+      "strength": "75 mg",
+      "form": "10 capsules",
+      "maker": "",
+      "note": ""
+     },
+     {
+      "name": "Dabiser",
+      "strength": "150 mg",
+      "form": "10 capsules",
+      "maker": "",
+      "note": ""
+     },
+     {
+      "name": "Pradaxa",
+      "strength": "75 mg",
+      "form": "30 capsules",
+      "maker": "",
+      "note": ""
+     },
+     {
+      "name": "Pradaxa",
+      "strength": "110 mg",
+      "form": "30 capsules",
+      "maker": "",
+      "note": ""
+     },
+     {
+      "name": "Pradaxa",
+      "strength": "150 mg",
+      "form": "30 capsules",
+      "maker": "",
+      "note": ""
+     }
+    ],
+    "note": "Okanadab is verified on the catalogue; Dabiser and Pradaxa appear only on a secondary price listing. The listing shows Inhistrok 150 mg as cancelled, so it is not listed here as an available product."
    }
   },
   "edoxaban": {
@@ -663,6 +729,26 @@
      }
     ],
     "note": "Egyptian trade names taken from a pharmacy catalogue listing, not from the EDA register; concentrations are as the catalogue lists them."
+   },
+   "secondary_trades": {
+    "source": "secondary-price-listing",
+    "items": [
+     {
+      "name": "Edoxagrel",
+      "strength": "15 mg",
+      "form": "10 tablets",
+      "maker": "",
+      "note": ""
+     },
+     {
+      "name": "Edoxagrel",
+      "strength": "30 mg",
+      "form": "10 tablets",
+      "maker": "",
+      "note": ""
+     }
+    ],
+    "note": "Coaguloban and Lixiana are verified on the catalogue; Edoxagrel appears only on a secondary price listing."
    }
   },
   "bivalirudin": {
