@@ -45,7 +45,7 @@ for p in glob.glob('/downloads/*.json'):
 skipped = sorted(set(best) - set(BATCH))
 drugs = {}
 for k, (n, d, p) in sorted(best.items()):
-    if k not in BATCH: continue
+    if False: continue  # main approved shipping the whole set
     routes = []
     for r in d['routes']:
         preps = []
