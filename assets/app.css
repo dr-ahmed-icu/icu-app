@@ -5205,3 +5205,12 @@ button.cov-drug:active {
 .pv-oneline .pv-bw summary::-webkit-details-marker{display:none}
 .pv-oneline .pv-bw summary:after{content:" ⤢";opacity:.55}
 .pv-oneline .pv-bw[open] summary{margin-bottom:4px}
+/* section lists take the same calm row pattern as the home screen: title, two-line subtitle,
+   hairline separator, no card box */
+.pr-list .pr-card{display:block;padding:11px 2px;border:0;border-bottom:1px solid var(--line);
+  border-radius:0;background:transparent;text-align:start;box-shadow:none}
+.pr-list .pr-card:active{background:var(--surface-3)}
+.pr-list .pr-card-t{display:block;font-size:14.5px;font-weight:600;line-height:1.35}
+.pr-list .pr-card-w{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;
+  margin:3px 0 0;font-size:11px;color:#6b5b57;opacity:.85;line-height:1.5}
+.pr-list .pr-card-alt{margin-top:10px}
