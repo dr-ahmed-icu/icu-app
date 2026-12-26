@@ -3770,8 +3770,8 @@ function PrInter(props) {
     ? "Pick two drugs. The grade is not my opinion: it is what the two labels themselves say. If one drug is named in the other's contraindications the pair is contraindicated per that label; if it is named in the interactions section it is listed there; if neither label names the other, the screen says so, and absence from a label is not evidence that the pair is safe."
     : "اختار دوايين. الدرجة مش رأيي: هي اللي النشرتين نفسهم بيقولوه. لو دوا مذكور في موانع التاني يبقى ممنوع حسب النشرة دي؛ ولو مذكور في قسم التداخلات يبقى متسجل هناك؛ ولو مفيش ولا نشرة ذكرت التانية، الشاشة بتقول كده، وغياب الدوا من النشرة مش دليل إن الاتنين آمنين مع بعض."));
   kids.push(prE("p", { key: "i2", className: "pr-intro" }, lang === "en"
-    ? PR3_NOINT+" of the "+names.length+" drugs in the app carry no interaction section in their label. If one of your two is one of them, this screen says so instead of showing an empty result."
-    : "من "+names.length+" دوا في التطبيق، "+PR3_NOINT+" نشرة مفيهاش قسم تداخلات أصلاً. لو واحد من الدوايين اللي اخترتهم منهم، الشاشة هتقولك كده بدل ما تسيب النتيجة فاضية."));
+    ? PR3_NOINT+" of the "+(names?names.length:0)+" drugs in the app carry no interaction section in their label. If one of your two is one of them, this screen says so instead of showing an empty result."
+    : "من "+(names?names.length:0)+" دوا في التطبيق، "+PR3_NOINT+" نشرة مفيهاش قسم تداخلات أصلاً. لو واحد من الدوايين اللي اخترتهم منهم، الشاشة هتقولك كده بدل ما تسيب النتيجة فاضية."));
   kids.push(Pr3Picker({ key: "pa", lang: lang, title: { ar: "الدوا الأول", en: "First drug" }, ph: { ar: "اسم الدوا الأول", en: "First drug name" },
     names: names, q: A.q, value: A.v, other: B.v, onQ: function (v) { setA({ q: v, v: A.v }); }, onPick: function (g) { setA({ q: g, v: g }); } }));
   kids.push(Pr3Picker({ key: "pb", lang: lang, title: { ar: "الدوا التاني", en: "Second drug" }, ph: { ar: "اسم الدوا التاني", en: "Second drug name" },
