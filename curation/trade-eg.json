@@ -1,0 +1,935 @@
+{
+ "_note": "Egyptian trade names read from a public pharmacy catalogue (pharonline.com). Name, strength, form and maker only. No prices, and no dose from a catalogue. This is a catalogue listing, not an EDA registration.",
+ "sources": {
+  "pharonline": {
+   "name": "Pharonline (صيدلية أون لاين) — product catalogue",
+   "search": "https://pharonline.com/search?q=",
+   "retrieved": "2026-12-26"
+  }
+ },
+ "drugs": {
+  "norepinephrine": {
+   "names": [
+    {
+     "ar": "نورإبينفرين - ميرولا",
+     "en": "Norepinephrine - Mirola",
+     "strength": "4 مجم/4 مل",
+     "form": "مركز محلول للتسريب",
+     "maker": "ميرولا",
+     "url": "https://pharonline.com/dawa/norepinephrine-mirola-3897"
+    },
+    {
+     "ar": "نورإبينفرين - ساني فارماسيوتيكال",
+     "en": "Norepinephrine – Sunny Pharmaceutical",
+     "strength": "1 مجم/مل",
+     "form": "مركز لـ محلول للتسريب الوريدي",
+     "maker": "شركة ساني للأدوية - مصر",
+     "url": "https://pharonline.com/dawa/norepinephrine-sunny-pharmaceutical-4371"
+    },
+    {
+     "ar": "ليفوفيرين",
+     "en": "LEVOPHRINE",
+     "strength": "4 مجم/4 مل",
+     "form": "مركز لـ محلول للتسريب الوريدي",
+     "maker": "روتابيوجين للاستثمارات الدوائية والكيماويات",
+     "url": "https://pharonline.com/dawa/levophrine-8769"
+    },
+    {
+     "ar": "نوربيساني",
+     "en": "Norepisunny",
+     "strength": "4 مجم/4 مل",
+     "form": "مركز لـ محلول للتسريب الوريدي",
+     "maker": "شركة ساني للأدوية - مصر",
+     "url": "https://pharonline.com/dawa/norepisunny-3186"
+    },
+    {
+     "ar": "ليفوفيرين 8 مجم/8 مل",
+     "en": "Levophrine 8mg/8ml",
+     "strength": "0.000 UnDefined",
+     "form": "مركز لـ محلول للتسريب الوريدي",
+     "maker": "روتابيوجين للاستثمارات الدوائية والكيماويات",
+     "url": "https://pharonline.com/dawa/levophrine-8mg-8ml-1207"
+    }
+   ]
+  },
+  "epinephrine": {
+   "names": [
+    {
+     "ar": "إبينفرين حقن",
+     "en": "EPINEPHRINE injection usp 43",
+     "strength": "0.25 مجم/مل",
+     "form": "محلول للحقن",
+     "maker": "شركة مصر للأدوية",
+     "url": "https://pharonline.com/dawa/epinephrine-injection-usp-43-11837"
+    },
+    {
+     "ar": "إبينفرين - شركة مصر للأدوية",
+     "en": "EPINEPHRINE - Misr Company for Pharmaceuticals",
+     "strength": "1 مجم/مل",
+     "form": "محلول لـ عضلي، وريدي و تحت الجلد حقن",
+     "maker": "شركة مصر للأدوية",
+     "url": "https://pharonline.com/dawa/epinephrine-misr-company-for-pharmaceuticals-11865"
+    },
+    {
+     "ar": "أدريناماكس",
+     "en": "ADRENAMAX",
+     "strength": "1 مجم/مل",
+     "form": "محلول للحقن الوريدي والعضلي وتحت الجلد وداخل العين",
+     "maker": "كيميفارم للصناعات الدوائية",
+     "url": "https://pharonline.com/dawa/adrenamax-6928"
+    },
+    {
+     "ar": "أرتينيبسا 40 مجم / 0.01 مجم / مل",
+     "en": "Artinibsa 40 mg /0.01 mg/ml",
+     "strength": "0.000 comb",
+     "form": "محلول لـ عضلي أو تحت الجلد حقن",
+     "maker": "كايرو دنت",
+     "url": "https://pharonline.com/dawa/artinibsa-40-mg-0-01-mg-ml-8338"
+    },
+    {
+     "ar": "أرتفارمادنت 1:200000",
+     "en": "Artpharmadent 1:200000",
+     "strength": "0.000 comb",
+     "form": "محلول لـ سني حقن",
+     "maker": "آرت فارما للصناعات الدوائية",
+     "url": "https://pharonline.com/dawa/artpharmadent-1-200000-5017"
+    },
+    {
+     "ar": "أرتفارمادنت 1:100000",
+     "en": "Artpharmadent 1:100000",
+     "strength": "0.000 comb",
+     "form": "محلول لـ سني حقن",
+     "maker": "آرت فارما للصناعات الدوائية",
+     "url": "https://pharonline.com/dawa/artpharmadent-1-100000-5018"
+    },
+    {
+     "ar": "أرتينيبسا 40 مجم /0.005 مجم/مل",
+     "en": "Artinibsa 40 mg /0.005 mg/ml",
+     "strength": "0.000 comb",
+     "form": "محلول لـ عضلي أو تحت الجلد حقن",
+     "maker": "كايرو دنت",
+     "url": "https://pharonline.com/dawa/artinibsa-40-mg-0-005-mg-ml-8339"
+    },
+    {
+     "ar": "سيبتانيست إس بي",
+     "en": "SEPTANEST SP",
+     "strength": "0.000 comb",
+     "form": "محلول لـ سني حقن",
+     "maker": "أكروستون للتصنيع والاستيراد والوكالات التجارية",
+     "url": "https://pharonline.com/dawa/septanest-sp-10434"
+    }
+   ]
+  },
+  "dopamine": {
+   "names": [
+    {
+     "ar": "دوبامينكت 1 ملجم",
+     "en": "Dopaminect 1 mg",
+     "strength": "1 مجم",
+     "form": "أقراص",
+     "maker": "ماركيرل للصناعات الدوائية",
+     "url": "https://pharonline.com/dawa/dopaminect-1-mg-6100"
+    },
+    {
+     "ar": "دوبامين فريزينيوس",
+     "en": "Dopamine Fresenius",
+     "strength": "200 مجم/5 مل",
+     "form": "مركز لـ محلول للتسريب الوريدي",
+     "maker": "فريزينيوس كابي",
+     "url": "https://pharonline.com/dawa/dopamine-fresenius-11029"
+    },
+    {
+     "ar": "دوبامينكت 0.5 مجم",
+     "en": "Dopaminect 0.5mg",
+     "strength": "0.5 مجم",
+     "form": "أقراص",
+     "maker": "ماركيرل للصناعات الدوائية",
+     "url": "https://pharonline.com/dawa/dopaminect-0-5mg-6101"
+    },
+    {
+     "ar": "دوباسوني",
+     "en": "Dopasunny",
+     "strength": "200 مجم/5 مل",
+     "form": "مركز محلول للتسريب",
+     "maker": "شركة ساني للأدوية - مصر",
+     "url": "https://pharonline.com/dawa/dopasunny-5431"
+    }
+   ]
+  },
+  "dobutamine": {
+   "names": [
+    {
+     "ar": "دوبوجكت",
+     "en": "Dobuject",
+     "strength": "250 مجم/5 مل",
+     "form": "مركز لـ محلول للتسريب الوريدي",
+     "maker": "فارماستارز للأدوية",
+     "url": "https://pharonline.com/dawa/dobuject-9137"
+    },
+    {
+     "ar": "روتاكاردوتامين",
+     "en": "Rotacardutamine",
+     "strength": "12.5 مجم/مل",
+     "form": "مركز لـ محلول للتسريب الوريدي",
+     "maker": "روتابيوجين للاستثمارات الدوائية والكيماويات",
+     "url": "https://pharonline.com/dawa/rotacardutamine-1979"
+    }
+   ]
+  },
+  "phenylephrine": {
+   "names": []
+  },
+  "vasopressin": {
+   "names": []
+  },
+  "isoprenaline": {
+   "names": []
+  },
+  "ephedrine": {
+   "names": [
+    {
+     "ar": "إفيدرين سلفات حقن",
+     "en": "Ephedrine Sulphate Injection USP 41 50mg/ml",
+     "strength": "50 مجم/مل",
+     "form": "محلول للحقن",
+     "maker": "شركة مصر للأدوية",
+     "url": "https://pharonline.com/dawa/ephedrine-sulphate-injection-usp-41-50mg-ml-11830"
+    },
+    {
+     "ar": "إيفيدرين سلفات حقن 25 مجم",
+     "en": "Ephedrine Sulfate Injection 25 mg USP43",
+     "strength": "25 مجم/مل",
+     "form": "محلول لـ عضلي، وريدي و تحت الجلد حقن",
+     "maker": "شركة مصر للأدوية",
+     "url": "https://pharonline.com/dawa/ephedrine-sulfate-injection-25-mg-usp43-11794"
+    },
+    {
+     "ar": "إيفيدرين سولفات حقن",
+     "en": "Ephedrine Sulfate Injection USP38 (30mg/1ml)",
+     "strength": "30 مجم/مل",
+     "form": "محلول لـ عضلي، وريدي و تحت الجلد حقن",
+     "maker": "شركة مصر للأدوية",
+     "url": "https://pharonline.com/dawa/ephedrine-sulfate-injection-usp38-30mg-1ml-2022"
+    },
+    {
+     "ar": "برونكوفان",
+     "en": "Bronchophane®",
+     "strength": "0.000 comb",
+     "form": "محلول فموي",
+     "maker": "الشركة المصرية الدولية للصناعات الدوائية (إيبيكو)",
+     "url": "https://pharonline.com/dawa/bronchophane-r-11294"
+    },
+    {
+     "ar": "توسكان",
+     "en": "Tusskan",
+     "strength": "0.000 comb",
+     "form": "شراب",
+     "maker": "شركة حكمة فارما",
+     "url": "https://pharonline.com/dawa/tusskan-10564"
+    },
+    {
+     "ar": "كولدال",
+     "en": "COLDAL",
+     "strength": "0.000 comb",
+     "form": "شراب فموي",
+     "maker": "شركة تنمية الصناعات الكيماوية (CID)",
+     "url": "https://pharonline.com/dawa/coldal-11173"
+    },
+    {
+     "ar": "زيرفان",
+     "en": "Zirvan",
+     "strength": "0.000 comb",
+     "form": "شراب فموي",
+     "maker": "الشركة الوطنية للصناعات الدوائية (نابكو فارما)",
+     "url": "https://pharonline.com/dawa/zirvan-301"
+    },
+    {
+     "ar": "دلترينو",
+     "en": "Deltarhino",
+     "strength": "0.000 comb",
+     "form": "بخاخ أنفي",
+     "maker": "جلوبال نابي للأدوية",
+     "url": "https://pharonline.com/dawa/deltarhino-9637"
+    },
+    {
+     "ar": "توسيفان",
+     "en": "Tussivan",
+     "strength": "0.000 comb",
+     "form": "شراب فموي",
+     "maker": "شركة مصر للأدوية",
+     "url": "https://pharonline.com/dawa/tussivan-11539"
+    }
+   ]
+  },
+  "midazolam": {
+   "names": [
+    {
+     "ar": "ميدازولام – ساني فارماسوتيكال 15 مجم / 3 مل",
+     "en": "Midazolam – Sunny Pharmaceutical 15mg / 3 ml",
+     "strength": "5 مجم/مل",
+     "form": "محلول للحقن / تسريب",
+     "maker": "شركة ساني للأدوية - مصر",
+     "url": "https://pharonline.com/dawa/midazolam-sunny-pharmaceutical-15mg-3-ml-77"
+    },
+    {
+     "ar": "ميدازولام-فاركو بي انترناشونال 10 ملغ/2 مل",
+     "en": "Midazolam-pharco B international 10 mg/2ml",
+     "strength": "5 مجم/مل",
+     "form": "محلول للحقن العضلي، وريدي حقن / تسريب",
+     "maker": "فاركو بي إنترناشيونال",
+     "url": "https://pharonline.com/dawa/midazolam-pharco-b-international-10-mg-2ml-3962"
+    },
+    {
+     "ar": "ميدازولام-هاملن 5ملجم/1مل",
+     "en": "Midazolam-hameln 5mg/ 1ml",
+     "strength": "5 مجم/مل",
+     "form": "محلول للحقن العضلي، وريدي حقن / تسريب",
+     "maker": "شركة ساني للأدوية - مصر",
+     "url": "https://pharonline.com/dawa/midazolam-hameln-5mg-1ml-219"
+    },
+    {
+     "ar": "ميدازولام – صني فارماسوتيكال 5 مجم / 1 مل",
+     "en": "Midazolam – Sunny Pharmaceutical 5mg / 1 ml",
+     "strength": "5 مجم/مل",
+     "form": "محلول للحقن العضلي، وريدي حقن / تسريب",
+     "maker": "شركة ساني للأدوية - مصر",
+     "url": "https://pharonline.com/dawa/midazolam-sunny-pharmaceutical-5mg-1-ml-78"
+    },
+    {
+     "ar": "ميدازولام-هاملن 15 ملغ/ 3 مل",
+     "en": "Midazolam-hameln 15 mg/ 3ml",
+     "strength": "5 مجم/مل",
+     "form": "محلول للحقن العضلي، وريدي حقن / تسريب",
+     "maker": "شركة ساني للأدوية - مصر",
+     "url": "https://pharonline.com/dawa/midazolam-hameln-15-mg-3ml-220"
+    },
+    {
+     "ar": "ميداثيتك",
+     "en": "Midathetic® 5 mg/1 ml",
+     "strength": "5 مجم/مل",
+     "form": "محلول لـ عضلي / بطيء وريدي حقن أو وريدي تسريب",
+     "maker": "شركة آمون للأدوية",
+     "url": "https://pharonline.com/dawa/midathetic-r-5-mg-1-ml-6216"
+    },
+    {
+     "ar": "دورميريتكس",
+     "en": "DORMIRETEX",
+     "strength": "5 مجم/مل",
+     "form": "محلول للحقن العضلي، وريدي حقن / تسريب",
+     "maker": "هوب فارما",
+     "url": "https://pharonline.com/dawa/dormiretex-7211"
+    },
+    {
+     "ar": "ميداثيتيك",
+     "en": "Midathetic ®15 mg /3 ml",
+     "strength": "15 مجم/3 مل",
+     "form": "محلول لـ عضلي / بطيء وريدي حقن أو وريدي تسريب",
+     "maker": "شركة آمون للأدوية",
+     "url": "https://pharonline.com/dawa/midathetic-r-15-mg-3-ml-10586"
+    },
+    {
+     "ar": "زوليسيرج",
+     "en": "Zolisurge",
+     "strength": "5 مجم/مل",
+     "form": "محلول للحقن / تسريب",
+     "maker": "الشركة المصرية الدولية للصناعات الدوائية (إيبيكو)",
+     "url": "https://pharonline.com/dawa/zolisurge-1918"
+    }
+   ]
+  },
+  "propofol": {
+   "names": [
+    {
+     "ar": "بروبوفول-دي جي بي",
+     "en": "Propofol-DGP",
+     "strength": "10 مجم/مل",
+     "form": "مستحلب لـ حقن / تسريب",
+     "maker": "دلتا جراند فارما للصناعات الدوائية",
+     "url": "https://pharonline.com/dawa/propofol-dgp-4074"
+    },
+    {
+     "ar": "بروبوفول ليبورو 2%",
+     "en": "Propofol-Lipuro 2%",
+     "strength": "1000 مجم/50 مل",
+     "form": "مستحلب لـ حقن / تسريب",
+     "maker": "شركة ساني ميديكال جروب",
+     "url": "https://pharonline.com/dawa/propofol-lipuro-2-4959"
+    },
+    {
+     "ar": "بروبوفول–ساني فارما 1%",
+     "en": "Propofol–Sunny Pharmaceutical 1%",
+     "strength": "2000 مجم/20 مل",
+     "form": "مستحلب لـ وريدي حقن أو تسريب",
+     "maker": "شركة ساني للأدوية - مصر",
+     "url": "https://pharonline.com/dawa/propofol-sunny-pharmaceutical-1-3698"
+    },
+    {
+     "ar": "بروبوفول ليبورو 1%",
+     "en": "PROPOFOL-LIPURO 1%",
+     "strength": "10 مجم/مل",
+     "form": "مستحلب لـ حقن / تسريب",
+     "maker": "شركة ساني ميديكال جروب",
+     "url": "https://pharonline.com/dawa/propofol-lipuro-1-7538"
+    },
+    {
+     "ar": "بروبوفول-ساني فارما 2%",
+     "en": "Propofol-Sunny Pharmaceutical 2%",
+     "strength": "20 مجم/مل",
+     "form": "مستحلب لـ وريدي حقن أو تسريب",
+     "maker": "شركة ساني للأدوية - مصر",
+     "url": "https://pharonline.com/dawa/propofol-sunny-pharmaceutical-2-3045"
+    },
+    {
+     "ar": "Propofol 2% MCT / LCT Fresenius",
+     "en": "Propofol 2% MCT / LCT Fresenius",
+     "strength": "2 مجم/مل",
+     "form": "مستحلب لـ حقن / تسريب",
+     "maker": "فريزينيوس كابي",
+     "url": "https://pharonline.com/dawa/propofol-2-mct-lct-fresenius-6621"
+    },
+    {
+     "ar": "PROPOFOL 1% MCT/LCT Fresenius",
+     "en": "PROPOFOL 1% MCT/LCT Fresenius",
+     "strength": "10 مجم/مل",
+     "form": "مستحلب لـ حقن / تسريب",
+     "maker": "فريزينيوس كابي",
+     "url": "https://pharonline.com/dawa/propofol-1-mct-lct-fresenius-12217"
+    },
+    {
+     "ar": "ديبريفان 10 مجم/مل (1%)",
+     "en": "Diprivan 10mg/ml (1%)",
+     "strength": "10 مجم/مل",
+     "form": "مستحلب لـ وريدي حقن أو تسريب",
+     "maker": "فارماسين",
+     "url": "https://pharonline.com/dawa/diprivan-10mg-ml-1-10029"
+    },
+    {
+     "ar": "بوفول",
+     "en": "Pofol 10mg/ml For I.V. inj. Or inf.",
+     "strength": "10 مجم/مل",
+     "form": "مستحلب لـ حقن",
+     "maker": "EIMC Africa",
+     "url": "https://pharonline.com/dawa/pofol-10mg-ml-for-i-v-inj-or-inf-12770"
+    }
+   ]
+  },
+  "dexmedetomidine": {
+   "names": [
+    {
+     "ar": "ديكسمديتوميدين إيفر فارما 200 ميكروغرام/2 مل",
+     "en": "Dexmedetomidine EVER pharma 200mcg/2ml",
+     "strength": "200 ميكروجرام / 2 مل",
+     "form": "مركز محلول للتسريب",
+     "maker": "Ever valinject GmbH",
+     "url": "https://pharonline.com/dawa/dexmedetomidine-ever-pharma-200mcg-2ml-1809"
+    },
+    {
+     "ar": "ديكسمديتوميدين إيفر فارما",
+     "en": "Dexmedetomidine EVER Pharma",
+     "strength": "400 ميكروجرام",
+     "form": "مركز لـ محلول للتسريب الوريدي",
+     "maker": "Ever valinject GmbH",
+     "url": "https://pharonline.com/dawa/dexmedetomidine-ever-pharma-1940"
+    },
+    {
+     "ar": "بريسيدكس",
+     "en": "PRECEDEX",
+     "strength": "100 ميكروجرام",
+     "form": "محلول للتسريب الوريدي",
+     "maker": "فايزر بيوبارما مصر",
+     "url": "https://pharonline.com/dawa/precedex-5865"
+    },
+    {
+     "ar": "ديكسميتوساني",
+     "en": "Dexmetosunny",
+     "strength": "200 ميكروجرام / 50 مل",
+     "form": "محلول للتسريب الوريدي",
+     "maker": "شركة ساني للأدوية - مصر",
+     "url": "https://pharonline.com/dawa/dexmetosunny-104"
+    },
+    {
+     "ar": "ميدريلاكسمدين 200 ميكروجرام/2 مل",
+     "en": "Medrelaxmidine 200 mcg/2 ml",
+     "strength": "200 ميكروجرام / 2 مل",
+     "form": "مركز لـ محلول للتسريب الوريدي",
+     "maker": "الشركة العربية للأدوية والمنتجات الطبية (أربكوميد)",
+     "url": "https://pharonline.com/dawa/medrelaxmidine-200-mcg-2-ml-1710"
+    },
+    {
+     "ar": "ميدرلاكسمدين",
+     "en": "Medrelaxmidine 400 mcg/ 100 ml",
+     "strength": "400 ميكروجرام / 100 مل",
+     "form": "محلول للتسريب الوريدي",
+     "maker": "الشركة العربية للأدوية والمنتجات الطبية (أربكوميد)",
+     "url": "https://pharonline.com/dawa/medrelaxmidine-400-mcg-100-ml-1709"
+    },
+    {
+     "ar": "ميدريلاكسمدين 80 ميكروغرام/ 20 مل",
+     "en": "Medrelaxmidine 80 mcg/ 20 ml",
+     "strength": "80 ميكروجرام / 20 مل",
+     "form": "محلول للتسريب الوريدي",
+     "maker": "الشركة العربية للأدوية والمنتجات الطبية (أربكوميد)",
+     "url": "https://pharonline.com/dawa/medrelaxmidine-80-mcg-20-ml-1708"
+    },
+    {
+     "ar": "مدريلاكسمدين ٢٠٠ ميكروغرام/٥٠ مل",
+     "en": "Medrelaxmidine 200 mcg/50 ml",
+     "strength": "0.004 مجم/مل",
+     "form": "محلول للتسريب الوريدي",
+     "maker": "الشركة العربية للأدوية والمنتجات الطبية (أربكوميد)",
+     "url": "https://pharonline.com/dawa/medrelaxmidine-200-mcg-50-ml-4508"
+    }
+   ]
+  },
+  "ketamine": {
+   "names": [
+    {
+     "ar": "كيتامين - ساني فارما",
+     "en": "KETAMINE-Sunny pharmaceutical",
+     "strength": "50 مجم/مل",
+     "form": "معقم محلول لـ عضلي حقن أو وريدي حقن و تسريب",
+     "maker": "شركة ساني للأدوية - مصر",
+     "url": "https://pharonline.com/dawa/ketamine-sunny-pharmaceutical-1665"
+    },
+    {
+     "ar": "كيتامين هيدروكلوريد",
+     "en": "ketamine hydrochloride",
+     "strength": "50 مجم/مل",
+     "form": "محلول للحقن",
+     "maker": "شركة أدوية مصر العليا - يو بي فارما",
+     "url": "https://pharonline.com/dawa/ketamine-hydrochloride-12492"
+    },
+    {
+     "ar": "Ketamine - accel pharma",
+     "en": "Ketamine - accel pharma",
+     "strength": "200 مجم/2 مل",
+     "form": "معقم محلول للحقن العضلي أو بطيء وريدي حقن (بعد التخفيف)",
+     "maker": "أكسيل فارما",
+     "url": "https://pharonline.com/dawa/ketamine-accel-pharma-2654"
+    },
+    {
+     "ar": "كيتام",
+     "en": "Ketam",
+     "strength": "500 مجم/10 مل",
+     "form": "محلول لـ عضلي، بطيء وريدي حقن أو وريدي تسريب",
+     "maker": "الشركة المصرية الدولية للصناعات الدوائية (إيبيكو)",
+     "url": "https://pharonline.com/dawa/ketam-11079"
+    },
+    {
+     "ar": "كيتامين 50 مجم/مل",
+     "en": "Ketamin 50 mg/ml",
+     "strength": "50 مجم/مل",
+     "form": "محلول للحقن العضلي، وريدي حقن / تسريب",
+     "maker": "سيجما تك للصناعات الدوائية - مصر",
+     "url": "https://pharonline.com/dawa/ketamin-50-mg-ml-9531"
+    }
+   ]
+  },
+  "fentanyl": {
+   "names": [
+    {
+     "ar": "فنتانيل-هاملن",
+     "en": "Fentanyl-Hameln",
+     "strength": "0.1 مجم/2 مل",
+     "form": "محلول لـ بطيء وريدي حقن",
+     "maker": "شركة ساني للأدوية - مصر",
+     "url": "https://pharonline.com/dawa/fentanyl-hameln-1806"
+    },
+    {
+     "ar": "فنتانيل-فارماسل",
+     "en": "Fentanyl-Pharmacell",
+     "strength": "100 ميكروجرام / 2 مل",
+     "form": "محلول لـ عضلي و بطيء وريدي حقن",
+     "maker": "فارماسل",
+     "url": "https://pharonline.com/dawa/fentanyl-pharmacell-748"
+    },
+    {
+     "ar": "فنتانيل - ساني فارما",
+     "en": "Fentanyl - Sunny Pharmaceutical",
+     "strength": "0.1 مجم/2 مل",
+     "form": "محلول لـ عضلي / بطيء وريدي حقن أو وريدي تسريب",
+     "maker": "شركة ساني للأدوية - مصر",
+     "url": "https://pharonline.com/dawa/fentanyl-sunny-pharmaceutical-810"
+    },
+    {
+     "ar": "فنتانيل - كيميفارم",
+     "en": "Fentanyl -Chemipharm pharmaceutical industries 0.05 mg /1 ml",
+     "strength": "0.05 مجم/مل",
+     "form": "محلول لـ عضلي، بطيء وريدي حقن أو وريدي تسريب",
+     "maker": "كيميفارم للصناعات الدوائية",
+     "url": "https://pharonline.com/dawa/fentanyl-chemipharm-pharmaceutical-industries-0-05-mg-1-ml-3209"
+    },
+    {
+     "ar": "فنتانيل - كيميفارم 0.1 مجم/2 مل",
+     "en": "Fentanyl -Chemipharm pharmaceutical industries 0.1 mg/2 ml",
+     "strength": "0.1 مجم/2 مل",
+     "form": "محلول لـ عضلي، بطيء وريدي حقن أو وريدي تسريب",
+     "maker": "كيميفارم للصناعات الدوائية",
+     "url": "https://pharonline.com/dawa/fentanyl-chemipharm-pharmaceutical-industries-0-1-mg-2-ml-3208"
+    },
+    {
+     "ar": "فنتانيل ترانسدرمال سيستم 50 ميكروغرام/ساعة",
+     "en": "Fentanyl Transdermal system 50mcg / hour",
+     "strength": "50 ميكروجرام",
+     "form": "لصقة عبر الجلد",
+     "maker": "إيكو فارم",
+     "url": "https://pharonline.com/dawa/fentanyl-transdermal-system-50mcg-hour-12133"
+    },
+    {
+     "ar": "فنتانيل ترانسديرمال سيستم 100 ميكروغرام / ساعة",
+     "en": "Fentanyl Transdermal system 100 mcg / hour",
+     "strength": "100 ميكروجرام",
+     "form": "لصقة عبر الجلد",
+     "maker": "إيكو فارم",
+     "url": "https://pharonline.com/dawa/fentanyl-transdermal-system-100-mcg-hour-12131"
+    },
+    {
+     "ar": "فنتانيل ترانسدرمال سيستم 25 ميكروغرام / ساعة",
+     "en": "Fentanyl Transdermal system 25mcg / hour",
+     "strength": "25 ميكروجرام",
+     "form": "لصقة عبر الجلد",
+     "maker": "إيكو فارم",
+     "url": "https://pharonline.com/dawa/fentanyl-transdermal-system-25mcg-hour-12134"
+    },
+    {
+     "ar": "فنتانيل ترانسديرمال سيستم 75 ميكروغرام/ساعة",
+     "en": "Fentanyl Transdermal system 75 mcg / hour",
+     "strength": "75 ميكروجرام",
+     "form": "لصقة عبر الجلد",
+     "maker": "إيكو فارم",
+     "url": "https://pharonline.com/dawa/fentanyl-transdermal-system-75-mcg-hour-12132"
+    },
+    {
+     "ar": "بيكفينت",
+     "en": "PecFent® 400 mcg",
+     "strength": "400 مجم",
+     "form": "بخاخ أنفي محلول",
+     "maker": "رامكو للاستيراد والتصدير والوكالات التجارية",
+     "url": "https://pharonline.com/dawa/pecfent-r-400-mcg-2074"
+    }
+   ]
+  },
+  "morphine": {
+   "names": [
+    {
+     "ar": "مورفين سلفات إنجيكشن 10 مجم/مل بي.بي 2022",
+     "en": "Morphine Sulphate Injection10mg/ml B.P 2022",
+     "strength": "10 مجم/مل",
+     "form": "محلول لـ عضلي، تحت الجلد أو بطيء وريدي حقن",
+     "maker": "شركة مصر للأدوية",
+     "url": "https://pharonline.com/dawa/morphine-sulphate-injection10mg-ml-b-p-2022-11873"
+    },
+    {
+     "ar": "مورفين سلفات بي بي 2011",
+     "en": "Morphine Sulphate B.P 2011",
+     "strength": "20 مجم/مل",
+     "form": "محلول لـ عضلي، وريدي و تحت الجلد حقن",
+     "maker": "شركة مصر للأدوية",
+     "url": "https://pharonline.com/dawa/morphine-sulphate-b-p-2011-11906"
+    },
+    {
+     "ar": "مورفيكسال",
+     "en": "Morphixal",
+     "strength": "20 مجم",
+     "form": "أقراص مغلفة بفيلم",
+     "maker": "شركة الإيمان فارما",
+     "url": "https://pharonline.com/dawa/morphixal-1586"
+    },
+    {
+     "ar": "ساني مورف",
+     "en": "Sunnymorph",
+     "strength": "10 مجم/مل",
+     "form": "محلول لـ عضلي، بطيء وريدي حقن أو وريدي تسريب",
+     "maker": "شركة ساني للأدوية - مصر",
+     "url": "https://pharonline.com/dawa/sunnymorph-1714"
+    }
+   ]
+  },
+  "remifentanil": {
+   "names": []
+  },
+  "sufentanil": {
+   "names": []
+  },
+  "pethidine": {
+   "names": [
+    {
+     "ar": "بيثيدين إنجكشن بي.بي. 2025",
+     "en": "Pethidine Injection B.P. 2025 (100 mg/2ml)",
+     "strength": "100 مجم/2 مل",
+     "form": "محلول لـ عضلي، تحت الجلد أو بطيء وريدي حقن",
+     "maker": "شركة مصر للأدوية",
+     "url": "https://pharonline.com/dawa/pethidine-injection-b-p-2025-100-mg-2ml-285"
+    },
+    {
+     "ar": "بيثيدين إنجيكشن بي.بي. 2025",
+     "en": "Pethidine Injection B.P. 2025 (50 mg/1ml)",
+     "strength": "50 مجم/2 مل",
+     "form": "محلول لـ عضلي، تحت الجلد أو بطيء وريدي حقن",
+     "maker": "شركة مصر للأدوية",
+     "url": "https://pharonline.com/dawa/pethidine-injection-b-p-2025-50-mg-1ml-284"
+    },
+    {
+     "ar": "لاموبيثيدكس",
+     "en": "Lamopethidex",
+     "strength": "50 مجم/مل",
+     "form": "محلول لـ عضلي، تحت الجلد أو بطيء وريدي حقن",
+     "maker": "هيلث كير فارماسيوتيكال",
+     "url": "https://pharonline.com/dawa/lamopethidex-4063"
+    }
+   ]
+  },
+  "paracetamol": {
+   "names": [
+    {
+     "ar": "باراسيتامول-دي بي كي فارما",
+     "en": "Paracetamol-DBK Pharma",
+     "strength": "10 مجم",
+     "form": "معقم محلول للتسريب الوريدي",
+     "maker": "دي بي كي للصناعات الدوائية",
+     "url": "https://pharonline.com/dawa/paracetamol-dbk-pharma-98"
+    },
+    {
+     "ar": "باراسيتامول - آمون للأدوية",
+     "en": "Paracetamol - Amoun Pharmaceutical",
+     "strength": "10 مجم/مل",
+     "form": "محلول للتسريب الوريدي",
+     "maker": "شركة آمون للأدوية",
+     "url": "https://pharonline.com/dawa/paracetamol-amoun-pharmaceutical-254"
+    },
+    {
+     "ar": "باراسيتامول-فارو فارما",
+     "en": "Paracetamol-Pharo Pharma",
+     "strength": "100 مجم/مل",
+     "form": "قطرات فموية",
+     "maker": "فارو فارما",
+     "url": "https://pharonline.com/dawa/paracetamol-pharo-pharma-4201"
+    },
+    {
+     "ar": "باراسيتامول تابلتس 1000 ملجم بي بي 2021",
+     "en": "Paracetamol Tablets 1000 mg B.P 2021",
+     "strength": "1000 مجم",
+     "form": "أقراص",
+     "maker": "شركة النصر للكيماويات الدوائية",
+     "url": "https://pharonline.com/dawa/paracetamol-tablets-1000-mg-b-p-2021-3900"
+    },
+    {
+     "ar": "باراسيتامول - المجموعة المصرية للصناعات الدوائية",
+     "en": "Paracetamol - Egyptian Group for Pharmaceutical Industries",
+     "strength": "120 مجم/5 مل",
+     "form": "محلول فموي",
+     "maker": "المجموعة المصرية للصناعات الدوائية",
+     "url": "https://pharonline.com/dawa/paracetamol-egyptian-group-for-pharmaceutical-industries-1276"
+    },
+    {
+     "ar": "باراسيتامول - أمان فارما",
+     "en": "Paracetamol –Aman pharma",
+     "strength": "10 مجم/مل",
+     "form": "محلول للتسريب الوريدي",
+     "maker": "أمان فارما",
+     "url": "https://pharonline.com/dawa/paracetamol-aman-pharma-1980"
+    },
+    {
+     "ar": "باراسيتامول سينتيتيكا",
+     "en": "Paracetamol Sintetica",
+     "strength": "1 جم / 100 مل",
+     "form": "محلول للتسريب الوريدي",
+     "maker": "شركة ساني للأدوية - مصر",
+     "url": "https://pharonline.com/dawa/paracetamol-sintetica-4296"
+    },
+    {
+     "ar": "باراسيتامول - النيل",
+     "en": "Paracetamol - El-Nile",
+     "strength": "500 مجم",
+     "form": "أقراص",
+     "maker": "شركة النيل للأدوية والصناعات الكيماوية",
+     "url": "https://pharonline.com/dawa/paracetamol-el-nile-11674"
+    },
+    {
+     "ar": "باراسيتامول - ساني فارماسيوتيكال",
+     "en": "Paracetamol - Sunny Pharmaceutical",
+     "strength": "1 جم / 100 مل",
+     "form": "محلول للتسريب الوريدي",
+     "maker": "شركة ساني للأدوية - مصر",
+     "url": "https://pharonline.com/dawa/paracetamol-sunny-pharmaceutical-1012"
+    },
+    {
+     "ar": "باراسيتامول",
+     "en": "Paracetamol",
+     "strength": "120 مجم/5 مل",
+     "form": "شراب",
+     "maker": "شركة العبور للصناعات الدوائية الحديثة - مصر",
+     "url": "https://pharonline.com/dawa/paracetamol-11725"
+    }
+   ]
+  },
+  "meropenem": {
+   "names": [
+    {
+     "ar": "ميروبينم-إيفا فارما 500 مجم",
+     "en": "Meropenem-Eva Pharma 500 mg",
+     "strength": "500 مجم",
+     "form": "مسحوق لمحلول لـ وريدي حقن أو تسريب",
+     "maker": "إيفا فارما",
+     "url": "https://pharonline.com/dawa/meropenem-eva-pharma-500-mg-2863"
+    },
+    {
+     "ar": "ميروبينيم - إيفا فارما",
+     "en": "Meropenem –Eva pharma",
+     "strength": "1 جم",
+     "form": "مسحوق لمحلول لـ وريدي حقن أو تسريب",
+     "maker": "إيفا فارما",
+     "url": "https://pharonline.com/dawa/meropenem-eva-pharma-4121"
+    },
+    {
+     "ar": "ميروبينيم-إيه بي آي 1 جرام",
+     "en": "Meropenem-API 1 g",
+     "strength": "1 جم",
+     "form": "مسحوق لمحلول لـ وريدي حقن أو تسريب",
+     "maker": "شركة أراكس للصناعات الدوائية",
+     "url": "https://pharonline.com/dawa/meropenem-api-1-g-1249"
+    },
+    {
+     "ar": "ميروبينيم-ميرولا 0.5 جرام",
+     "en": "Meropenem-Mirola 0.5 g",
+     "strength": "500 مجم",
+     "form": "مسحوق لـ محلول للحقن / تسريب",
+     "maker": "ميرولا",
+     "url": "https://pharonline.com/dawa/meropenem-mirola-0-5-g-1073"
+    },
+    {
+     "ar": "ميروبينيم-ميرولا 1 جم",
+     "en": "Meropenem-Mirola 1gm",
+     "strength": "1 جم",
+     "form": "مسحوق لمحلول لـ وريدي حقن أو تسريب",
+     "maker": "ميرولا",
+     "url": "https://pharonline.com/dawa/meropenem-mirola-1gm-2325"
+    },
+    {
+     "ar": "ميروبينيم 1 جم - ألباك",
+     "en": "Meropenem 1 gm - ALPAC",
+     "strength": "1 جم",
+     "form": "مسحوق لمحلول لـ وريدي حقن أو تسريب",
+     "maker": "شركة الوادي للأدوية",
+     "url": "https://pharonline.com/dawa/meropenem-1-gm-alpac-1729"
+    },
+    {
+     "ar": "ميروبينيم - إي دي فارما",
+     "en": "Meropenem - ED pharma",
+     "strength": "1 جم",
+     "form": "مسحوق لمحلول لـ وريدي حقن أو تسريب",
+     "maker": "الشركة المصرية الهولندية للصناعات الدوائية",
+     "url": "https://pharonline.com/dawa/meropenem-ed-pharma-1579"
+    },
+    {
+     "ar": "وينبينيم",
+     "en": "Winpenem ® 500 mg",
+     "strength": "500 مجم",
+     "form": "مسحوق لمحلول لـ وريدي حقن أو تسريب",
+     "maker": "الشركة المصرية الدولية للصناعات الدوائية (إيبيكو)",
+     "url": "https://pharonline.com/dawa/winpenem-r-500-mg-2081"
+    },
+    {
+     "ar": "أميروبم 500 مجم",
+     "en": "Ameropem 500 MG",
+     "strength": "500 مجم",
+     "form": "مسحوق لـ محلول للحقن / تسريب",
+     "maker": "فاركو بي إنترناشيونال",
+     "url": "https://pharonline.com/dawa/ameropem-500-mg-3882"
+    },
+    {
+     "ar": "ميروسيتركيل 500 ملجم",
+     "en": "MEROSTARKYL 500 mg",
+     "strength": "500 مجم",
+     "form": "مسحوق لـ محلول للحقن الوريدي",
+     "maker": "المتحدون للصناعات الدوائية والأجهزة الطبية ومستحضرات التجميل - يو فارما",
+     "url": "https://pharonline.com/dawa/merostarkyl-500-mg-7578"
+    }
+   ]
+  },
+  "vancomycin": {
+   "names": [
+    {
+     "ar": "فانكومايسين فياتريس 1 جم",
+     "en": "VANCOMYCINE viatris 1gm",
+     "strength": "1 جم",
+     "form": "مسحوق لـ محلول للتسريب الوريدي",
+     "maker": "شركة ميان",
+     "url": "https://pharonline.com/dawa/vancomycine-viatris-1gm-7318"
+    },
+    {
+     "ar": "فانكومايسين فياتريس 500 مجم",
+     "en": "Vancomycine Viatris 500mg",
+     "strength": "500 مجم",
+     "form": "مسحوق لمركز لـ محلول للتسريب / محلول فموي",
+     "maker": "شركة ميان",
+     "url": "https://pharonline.com/dawa/vancomycine-viatris-500mg-9405"
+    },
+    {
+     "ar": "فانكومايسين ليومارك ١ جم",
+     "en": "Vancomycin Lyomark 1gm",
+     "strength": "1000 مجم",
+     "form": "مسحوق لمركز لـ محلول للتسريب / محلول فموي",
+     "maker": "فارماكون للاستيراد",
+     "url": "https://pharonline.com/dawa/vancomycin-lyomark-1gm-8085"
+    },
+    {
+     "ar": "فيتوفانسين 1 جم",
+     "en": "Vetovancin 1 gm",
+     "strength": "1 جم",
+     "form": "مسحوق مجفف بالتجميد لـ محلول للتسريب الوريدي",
+     "maker": "فيتوفارم نيرهادو الدولية للأدوية والكيماويات",
+     "url": "https://pharonline.com/dawa/vetovancin-1-gm-5626"
+    },
+    {
+     "ar": "فانكولون",
+     "en": "Vancolon 500 mg",
+     "strength": "500 مجم",
+     "form": "مسحوق مجفف بالتجميد لـ محلول للتسريب الوريدي",
+     "maker": "جلفار",
+     "url": "https://pharonline.com/dawa/vancolon-500-mg-9669"
+    },
+    {
+     "ar": "فانكولون",
+     "en": "Vancolon 1g",
+     "strength": "1000 مجم",
+     "form": "مسحوق لـ محلول للتسريب الوريدي",
+     "maker": "جلفار",
+     "url": "https://pharonline.com/dawa/vancolon-1g-3761"
+    },
+    {
+     "ar": "فانكومايكس 1 جم",
+     "en": "Vancomix 1gm",
+     "strength": "1 جم",
+     "form": "مسحوق مجفف بالتجميد لـ إعادة الحل لـ وريدي تسريب",
+     "maker": "سيجما تك للصناعات الدوائية - مصر",
+     "url": "https://pharonline.com/dawa/vancomix-1gm-9844"
+    },
+    {
+     "ar": "فيتوفانسين 500 مجم",
+     "en": "Vetovancin 500 mg",
+     "strength": "500 مجم",
+     "form": "مسحوق مجفف بالتجميد لـ محلول للتسريب الوريدي",
+     "maker": "فيتوفارم نيرهادو الدولية للأدوية والكيماويات",
+     "url": "https://pharonline.com/dawa/vetovancin-500-mg-5338"
+    },
+    {
+     "ar": "فانكومايكس 500 مجم فيال IV",
+     "en": "VANCOMIX 500mg vial IV",
+     "strength": "500 مجم",
+     "form": "Vial",
+     "maker": "سيجما تك للصناعات الدوائية - مصر",
+     "url": "https://pharonline.com/dawa/vancomix-500mg-vial-iv-9794"
+    },
+    {
+     "ar": "فانكوباكت 500 مجم",
+     "en": "Vancobact 500mg",
+     "strength": "500 مجم",
+     "form": "مسحوق لـ محلول للتسريب الوريدي",
+     "maker": "الشركة المصرية للرعاية الصحية وتجارة الأدوية (إيجيفارما)",
+     "url": "https://pharonline.com/dawa/vancobact-500mg-7735"
+    }
+   ]
+  }
+ }
+}

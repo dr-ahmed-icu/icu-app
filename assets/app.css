@@ -5176,3 +5176,10 @@ button.cov-drug:active {
 .srcflag{display:grid;gap:3px;margin:10px 0;padding:9px 12px;border:1px dashed #c9836b;border-radius:12px;background:#fff7f2}
 .srcflag-t{font-size:12px;font-weight:700;color:#8a3b28}
 .srcflag p{margin:0;font-size:11.5px;line-height:1.5;color:#6b4a3f}
+.trd-tag{margin:0 0 8px;font-size:11.5px;line-height:1.55;color:#7a4a34;background:#fffaf2;border:1px solid #f0dfc4;border-radius:10px;padding:7px 9px}
+.trd-list{display:grid;gap:8px}
+.trd-row{border-top:1px solid #f6ece5;padding-top:6px}
+.trd-n{font-size:13px;font-weight:700;color:#2b2321}
+.trd-m{font-size:11.5px;color:#6b5b57;margin-top:2px;word-break:break-word}
+.trd-src{display:inline-block;margin-top:3px;font-size:10.5px;color:#8a4b3a;text-decoration:underline;text-underline-offset:2px}
+.trd-foot{margin:8px 0 0;font-size:10px;color:#9a8b85}
