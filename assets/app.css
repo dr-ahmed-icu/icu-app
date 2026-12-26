@@ -5200,3 +5200,8 @@ button.cov-drug:active {
 .trd-ing{font-size:var(--fs-tiny);color:var(--ink-2);margin-top:2px;line-height:1.45}
 .trd-combo{font-size:var(--fs-small);color:var(--ink-2);margin:4px 0 6px}
 .trd-ptr{font-size:var(--fs-small);color:var(--ink-2);margin:2px 0 6px;line-height:1.5}
+/* boxed-warning strip at the top of a drug page: one line that opens to the full label text */
+.pv-oneline .pv-bw summary{cursor:pointer;list-style:none}
+.pv-oneline .pv-bw summary::-webkit-details-marker{display:none}
+.pv-oneline .pv-bw summary:after{content:" ⤢";opacity:.55}
+.pv-oneline .pv-bw[open] summary{margin-bottom:4px}

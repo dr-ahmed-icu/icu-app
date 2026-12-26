@@ -125,10 +125,12 @@
       var L=ar();
       if(res&&res.kind==="boxed"){ window.__pvBoxed=1; hideBoxedCard(); var _n=0; var _iv=setInterval(function(){hideBoxedCard(); if(++_n>25) clearInterval(_iv);},160);
         w.innerHTML='<i class="pv-k">'+(L?"أقوى تحذير — تحذير في إطار من النشرة":"Strongest warning - the label's boxed warning")+'</i>'+
-          '<span dir="ltr" style="display:block;font-weight:600;text-align:left">'+head(res.text).replace(/</g,"&lt;")+'</span>';
+          '<details class="pv-bw"><summary dir="ltr" style="font-weight:600;text-align:left">'+head(res.text).replace(/</g,"&lt;")+'</summary>'+
+          '<span dir="ltr" style="display:block;text-align:left;font-weight:500">'+String(res.text||"").replace(/</g,"&lt;")+'</span></details>';
       }else if(res&&res.kind==="first"){
         w.innerHTML='<i class="pv-k">'+(L?"أول تحذير في النشرة":"First warning in the label")+'</i>'+
-          '<span dir="ltr" style="display:block;font-weight:600;text-align:left">'+res.text.replace(/</g,"&lt;")+'</span>';
+          '<details class="pv-bw"><summary dir="ltr" style="font-weight:600;text-align:left">'+head(res.text).replace(/</g,"&lt;")+'</summary>'+
+          '<span dir="ltr" style="display:block;text-align:left;font-weight:500">'+String(res.text||"").replace(/</g,"&lt;")+'</span></details>';
       }else{
         w.innerHTML='<i class="pv-k">'+(L?"النشرة المحفوظة مش فيها تحذير في إطار للدوا ده":"The stored label has no boxed warning")+'</i>';
       }
