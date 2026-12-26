@@ -5868,10 +5868,18 @@
    ]
   },
   "ceftazidime avibactam": {
-   "names": []
+   "names": [],
+   "empty_note": {
+    "ar": "الدوا ده أصلاً مركّب (سيفتازيديم + أفبكتام) وبيتباع باسم زافيسيفتا؛ مفيش منتج بالاسم ده في الكتالوج اللي اتفحص.",
+    "en": "This is itself a combination (ceftazidime with avibactam), sold as Zavicefta; no product under this name on the catalogue searched."
+   }
   },
   "ceftolozane": {
-   "names": []
+   "names": [],
+   "empty_note": {
+    "ar": "الدوا ده أصلاً مركّب (سيفتولوزان + تازوباكتام) وبيتباع باسم زيرباكسا؛ مفيش منتج بالاسم ده في الكتالوج اللي اتفحص.",
+    "en": "This is itself a combination (ceftolozane with tazobactam), sold as Zerbaxa; no product under this name on the catalogue searched."
+   }
   },
   "cisatracurium": {
    "names": [
