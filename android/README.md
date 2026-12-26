@@ -18,3 +18,17 @@ Version name is the web build id from `version.json`; version code is the commit
 
 <!-- build 01b28e47fef0: the APK now packs img/ and coverage.json too, rebuilds on every
      push to main, and asks in-app when the site has a newer build. -->
+
+## Rebuilding after a content change
+
+The APK carries the site inside it, so a content update reaches his phone only through a
+new APK. `.github/workflows/android.yml` builds on any push that touches `android/**`
+(changing the trigger to "every push" needs a token with the `workflow` scope, which the
+deploy token does not have). So a content push should carry a one-line touch here:
+
+    printf '\n<!-- rebuilt for %s -->\n' "$(cat version.json)" >> android/README.md
+    git add android/README.md && git commit -m "android: rebuild for the new content build" && git push
+
+That produces a release tagged `apk-<web build id>`, and the app itself offers the update
+when it next launches (at most once a week) by comparing its own versionName with the
+newest release tag.
