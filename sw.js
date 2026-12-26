@@ -1,5 +1,5 @@
 const VERSION = '17258403f8e0';
-const DATA_V = '9347242d1e15';
+const DATA_V = '1eda25c691b6';
 const CACHE = 'drug-ref-' + VERSION;
 /* Drug data lives in its own cache keyed on the DATA version, not the build: a new build
    keeps every label the doctor already downloaded, and only a data change replaces them. */
