@@ -177,7 +177,11 @@
    ]
   },
   "phenylephrine": {
-   "names": []
+   "names": [],
+   "empty_note": {
+    "ar": "مفيش منتج وريدي فردي في الكتالوج؛ اللي موجود منتجات برد وأنفلونزا مركّبة وقطرات عين، ومش هنحطهم على كارت دوا وريدي.",
+    "en": "No single-agent intravenous product on the catalogue; what exists is cold-and-flu combinations and eye drops, and neither belongs on an intravenous drug card."
+   }
   },
   "vasopressin": {
    "names": []
@@ -4706,7 +4710,89 @@
    ]
   },
   "acetaminophen": {
-   "names": []
+   "names": [
+    {
+     "ar": "باراسيتامول-دي بي كي فارما",
+     "en": "Paracetamol-DBK Pharma",
+     "strength": "10 مجم",
+     "form": "معقم محلول للتسريب الوريدي",
+     "maker": "دي بي كي للصناعات الدوائية",
+     "url": "https://pharonline.com/dawa/paracetamol-dbk-pharma-98"
+    },
+    {
+     "ar": "باراسيتامول - آمون للأدوية",
+     "en": "Paracetamol - Amoun Pharmaceutical",
+     "strength": "10 مجم/مل",
+     "form": "محلول للتسريب الوريدي",
+     "maker": "شركة آمون للأدوية",
+     "url": "https://pharonline.com/dawa/paracetamol-amoun-pharmaceutical-254"
+    },
+    {
+     "ar": "باراسيتامول-فارو فارما",
+     "en": "Paracetamol-Pharo Pharma",
+     "strength": "100 مجم/مل",
+     "form": "قطرات فموية",
+     "maker": "فارو فارما",
+     "url": "https://pharonline.com/dawa/paracetamol-pharo-pharma-4201"
+    },
+    {
+     "ar": "باراسيتامول تابلتس 1000 ملجم بي بي 2021",
+     "en": "Paracetamol Tablets 1000 mg B.P 2021",
+     "strength": "1000 مجم",
+     "form": "أقراص",
+     "maker": "شركة النصر للكيماويات الدوائية",
+     "url": "https://pharonline.com/dawa/paracetamol-tablets-1000-mg-b-p-2021-3900"
+    },
+    {
+     "ar": "باراسيتامول - المجموعة المصرية للصناعات الدوائية",
+     "en": "Paracetamol - Egyptian Group for Pharmaceutical Industries",
+     "strength": "120 مجم/5 مل",
+     "form": "محلول فموي",
+     "maker": "المجموعة المصرية للصناعات الدوائية",
+     "url": "https://pharonline.com/dawa/paracetamol-egyptian-group-for-pharmaceutical-industries-1276"
+    },
+    {
+     "ar": "باراسيتامول - أمان فارما",
+     "en": "Paracetamol –Aman pharma",
+     "strength": "10 مجم/مل",
+     "form": "محلول للتسريب الوريدي",
+     "maker": "أمان فارما",
+     "url": "https://pharonline.com/dawa/paracetamol-aman-pharma-1980"
+    },
+    {
+     "ar": "باراسيتامول سينتيتيكا",
+     "en": "Paracetamol Sintetica",
+     "strength": "1 جم / 100 مل",
+     "form": "محلول للتسريب الوريدي",
+     "maker": "شركة ساني للأدوية - مصر",
+     "url": "https://pharonline.com/dawa/paracetamol-sintetica-4296"
+    },
+    {
+     "ar": "باراسيتامول - النيل",
+     "en": "Paracetamol - El-Nile",
+     "strength": "500 مجم",
+     "form": "أقراص",
+     "maker": "شركة النيل للأدوية والصناعات الكيماوية",
+     "url": "https://pharonline.com/dawa/paracetamol-el-nile-11674"
+    },
+    {
+     "ar": "باراسيتامول - ساني فارماسيوتيكال",
+     "en": "Paracetamol - Sunny Pharmaceutical",
+     "strength": "1 جم / 100 مل",
+     "form": "محلول للتسريب الوريدي",
+     "maker": "شركة ساني للأدوية - مصر",
+     "url": "https://pharonline.com/dawa/paracetamol-sunny-pharmaceutical-1012"
+    },
+    {
+     "ar": "باراسيتامول",
+     "en": "Paracetamol",
+     "strength": "120 مجم/5 مل",
+     "form": "شراب",
+     "maker": "شركة العبور للصناعات الدوائية الحديثة - مصر",
+     "url": "https://pharonline.com/dawa/paracetamol-11725"
+    }
+   ],
+   "alias_of": "paracetamol"
   },
   "acetylcysteine": {
    "names": [
@@ -4824,10 +4910,166 @@
    "names": []
   },
   "albumin human": {
-   "names": []
+   "names": [
+    {
+     "ar": "ALBUMIN 20% I.V.injection",
+     "en": "ALBUMIN 20% I.V.injection",
+     "strength": "20",
+     "form": "محلول للحقن",
+     "maker": "المركز المصري الدولي الطبي",
+     "url": "https://pharonline.com/dawa/albumin-20-i-v-injection-13344"
+    },
+    {
+     "ar": "إس كي ألبومين 20% حقن",
+     "en": "SK ALBUMIN 20% injection",
+     "strength": "20",
+     "form": "محلول للحقن",
+     "maker": "Med Pharma Group",
+     "url": "https://pharonline.com/dawa/sk-albumin-20-injection-12963"
+    },
+    {
+     "ar": "Human Albumin Takeda",
+     "en": "Human Albumin Takeda",
+     "strength": "200 جم",
+     "form": "محلول للتسريب الوريدي",
+     "maker": "تاكيدا",
+     "url": "https://pharonline.com/dawa/human-albumin-takeda-13145"
+    },
+    {
+     "ar": "HUMAN ALBUMIN 20 % BIOTEST LOW SALT CONTENT",
+     "en": "HUMAN ALBUMIN 20 % BIOTEST LOW SALT CONTENT",
+     "strength": "20",
+     "form": "محلول للتسريب الوريدي",
+     "maker": "Egypco Pharma",
+     "url": "https://pharonline.com/dawa/human-albumin-20-biotest-low-salt-content-13144"
+    },
+    {
+     "ar": "HUMAN ALBUMIN 20 % Behring, Low salt",
+     "en": "HUMAN ALBUMIN 20 % Behring, Low salt",
+     "strength": "200 جم / 1000 جم",
+     "form": "محلول للتسريب",
+     "maker": "2s Pharma Group",
+     "url": "https://pharonline.com/dawa/human-albumin-20-behring-low-salt-13230"
+    },
+    {
+     "ar": "البيوتين 20% فيال",
+     "en": "ALBUTEIN 20% vial",
+     "strength": "20",
+     "form": "محلول للحقن",
+     "maker": "Grifols Middle East and Africa",
+     "url": "https://pharonline.com/dawa/albutein-20-vial-12980"
+    },
+    {
+     "ar": "بلاسبومين 20",
+     "en": "PLASBUMIN 20",
+     "strength": "20",
+     "form": "تسريب",
+     "maker": "Grifols Middle East and Africa",
+     "url": "https://pharonline.com/dawa/plasbumin-20-12775"
+    },
+    {
+     "ar": "Albapure 20 Solution for infusion",
+     "en": "Albapure 20 Solution for infusion",
+     "strength": "200 جم",
+     "form": "محلول للتسريب الوريدي",
+     "maker": "2s Pharma Group",
+     "url": "https://pharonline.com/dawa/albapure-20-solution-for-infusion-13139"
+    },
+    {
+     "ar": "Flexbumin 200 g/l solution for infusion",
+     "en": "Flexbumin 200 g/l solution for infusion",
+     "strength": "200 جم",
+     "form": "محلول للتسريب الوريدي",
+     "maker": "تاكيدا",
+     "url": "https://pharonline.com/dawa/flexbumin-200-g-l-solution-for-infusion-13142"
+    },
+    {
+     "ar": "ZENALB-20",
+     "en": "ZENALB-20",
+     "strength": "20",
+     "form": "محلول للحقن",
+     "maker": "Biocare Pharma Group",
+     "url": "https://pharonline.com/dawa/zenalb-20-12910"
+    }
+   ],
+   "alias_of": "albumin"
   },
   "albuterol": {
-   "names": []
+   "names": [
+    {
+     "ar": "سالبيوتامول-إي جي دي",
+     "en": "Salbutamol-EGD",
+     "strength": "2 مجم/5 مل",
+     "form": "شراب",
+     "maker": "المجموعة المصرية لتجارة الأدوية",
+     "url": "https://pharonline.com/dawa/salbutamol-egd-1596"
+    },
+    {
+     "ar": "سالبوتامول",
+     "en": "SALBUTAMOL",
+     "strength": "2 مجم",
+     "form": "أقراص",
+     "maker": "الشركة المصرية الدولية للصناعات الدوائية (إيبيكو)",
+     "url": "https://pharonline.com/dawa/salbutamol-11964"
+    },
+    {
+     "ar": "سالبوتامول",
+     "en": "Salbutamol",
+     "strength": "2 مجم/5 مل",
+     "form": "شراب",
+     "maker": "الشركة الإسلامية للأدوية والكيماويات والمستلزمات الطبية (فاركو للأدوية)",
+     "url": "https://pharonline.com/dawa/salbutamol-3889"
+    },
+    {
+     "ar": "سالبيوتامول سيد",
+     "en": "SALBUTAMOL -CID",
+     "strength": "4 مجم",
+     "form": "أقراص",
+     "maker": "شركة تنمية الصناعات الكيماوية (CID)",
+     "url": "https://pharonline.com/dawa/salbutamol-cid-12639"
+    },
+    {
+     "ar": "سالبيوتامول-سيديكو",
+     "en": "SALBUTAMOL-sedico",
+     "strength": "2 مجم/5 مل",
+     "form": "شراب",
+     "maker": "شركة سيديكو للأدوية",
+     "url": "https://pharonline.com/dawa/salbutamol-sedico-10581"
+    },
+    {
+     "ar": "سالبوفنت",
+     "en": "SALBOVENT",
+     "strength": "2 مجم",
+     "form": "أقراص",
+     "maker": "شركة الإسكندرية للأدوية والصناعات الكيماوية",
+     "url": "https://pharonline.com/dawa/salbovent-10114"
+    },
+    {
+     "ar": "سالبوفنت",
+     "en": "Salbovent",
+     "strength": "0.048 جم",
+     "form": "شراب",
+     "maker": "شركة الإسكندرية للأدوية والصناعات الكيماوية",
+     "url": "https://pharonline.com/dawa/salbovent-10989"
+    },
+    {
+     "ar": "برونكوتيرول",
+     "en": "Bronchoterol",
+     "strength": "2 مجم/5 مل",
+     "form": "شراب",
+     "maker": "فارو فارما",
+     "url": "https://pharonline.com/dawa/bronchoterol-7848"
+    },
+    {
+     "ar": "أكتيفنت إس آر",
+     "en": "Activent SR",
+     "strength": "8 مجم",
+     "form": "ممتد الإطلاق كبسولة",
+     "maker": "شركة ميديكال يونيون فارما - إم يو بي",
+     "url": "https://pharonline.com/dawa/activent-sr-8902"
+    }
+   ],
+   "alias_of": "salbutamol"
   },
   "alteplase": {
    "names": [
@@ -4933,10 +5175,18 @@
    ]
   },
   "amoxicillin clavulanate": {
-   "names": []
+   "names": [],
+   "empty_note": {
+    "ar": "مفيش منتج فردي بالاسم ده في الكتالوج؛ المنتجات المصرية كلها أموكسيسيلين + حمض كلافولانيك مع بعض، وبتتباع بأسماء تجارية زي أوجمنتين. مش هنحط منتج مركّب على كارت دوا فردي.",
+    "en": "No single-agent product under this name on the catalogue; the Egyptian products are amoxicillin with clavulanic acid together, sold under brand names. A combination product is not put on a single-agent card."
+   }
   },
   "ampicillin sulbactam": {
-   "names": []
+   "names": [],
+   "empty_note": {
+    "ar": "مفيش منتج فردي بالاسم ده في الكتالوج؛ المنتجات المصرية أمبيسيلين + سولباكتام مع بعض. الأمبيسيلين لوحده على كارت الأمبيسيلين.",
+    "en": "No single-agent product under this name on the catalogue; the Egyptian products are ampicillin with sulbactam. Plain ampicillin is on the ampicillin card."
+   }
   },
   "argatroban": {
    "names": [
@@ -6497,6 +6747,186 @@
   },
   "ethacrynic acid": {
    "names": []
+  },
+  "furosemide": {
+   "names": [
+    {
+     "ar": "فوروسيميد",
+     "en": "Furosemide -Biocapital for Pharmaceutical & Chemical Industries",
+     "strength": "40 مجم/4 مل",
+     "form": "معقم محلول لـ عضلي، بطيء وريدي حقن أو تسريب",
+     "maker": "بيوكابيتال للصناعات الدوائية والكيميائية",
+     "url": "https://pharonline.com/dawa/furosemide-biocapital-for-pharmaceutical-chemical-industries-12629"
+    },
+    {
+     "ar": "فوروسيميد-بيوكابيتال للصناعات الدوائية والكيميائية 20مجم/2مل",
+     "en": "Furosemide-Biocapital for Pharmaceutical and Chemical Industries 20mg/2ml",
+     "strength": "20 مجم/2 مل",
+     "form": "محلول للحقن العضلي، وريدي حقن / تسريب",
+     "maker": "بيوكابيتال للصناعات الدوائية والكيميائية",
+     "url": "https://pharonline.com/dawa/furosemide-biocapital-for-pharmaceutical-and-chemical-industries-20mg-2ml-83"
+    },
+    {
+     "ar": "فوروسيميد",
+     "en": "FUROSEMIDE",
+     "strength": "20 مجم/2 مل",
+     "form": "محلول للحقن",
+     "maker": "شركة الإسكندرية للأدوية والصناعات الكيماوية",
+     "url": "https://pharonline.com/dawa/furosemide-10044"
+    },
+    {
+     "ar": "فوروسيميد",
+     "en": "FUROSEMIDE",
+     "strength": "40 مجم",
+     "form": "أقراص",
+     "maker": "شركة الإسكندرية للأدوية والصناعات الكيماوية",
+     "url": "https://pharonline.com/dawa/furosemide-9880"
+    },
+    {
+     "ar": "فوروسيميد 40 مجم / 4 مل",
+     "en": "Furosemide 40 mg / 4 ml USP 2025",
+     "strength": "20 مجم/2 مل",
+     "form": "محلول لـ عضلي أو وريدي حقن",
+     "maker": "شركة سيديكو للأدوية",
+     "url": "https://pharonline.com/dawa/furosemide-40-mg-4-ml-usp-2025-604"
+    },
+    {
+     "ar": "فوروسيميد 20 مجم / 2 مل",
+     "en": "Furosemide 20 mg / 2 ml USP 2025",
+     "strength": "20 مجم/2 مل",
+     "form": "محلول لـ عضلي أو وريدي حقن",
+     "maker": "شركة سيديكو للأدوية",
+     "url": "https://pharonline.com/dawa/furosemide-20-mg-2-ml-usp-2025-605"
+    },
+    {
+     "ar": "فوروسيميد كابي",
+     "en": "Furosemide Kabi",
+     "strength": "20 مجم/2 مل",
+     "form": "محلول للحقن العضلي، وريدي حقن / تسريب",
+     "maker": "فريزينيوس كابي",
+     "url": "https://pharonline.com/dawa/furosemide-kabi-12139"
+    },
+    {
+     "ar": "لازيكس",
+     "en": "Lasix ®",
+     "strength": "20 مجم/2 مل",
+     "form": "محلول لـ بطيء عضلي أو وريدي حقن",
+     "maker": "سانوفي مصر",
+     "url": "https://pharonline.com/dawa/lasix-r-10046"
+    }
+   ]
+  },
+  "lidocaine": {
+   "names": [
+    {
+     "ar": "ليدوكايين 2%",
+     "en": "Lidocaine 2%",
+     "strength": "2",
+     "form": "جل موضعي",
+     "maker": "شركة الإسكندرية للأدوية والصناعات الكيماوية",
+     "url": "https://pharonline.com/dawa/lidocaine-2-11405"
+    },
+    {
+     "ar": "ليدوكايين هيدروكلوريد-إيفا فارما 2%/ 2 مل",
+     "en": "Lidocaine Hydrochloride-EVA Pharma 2%/ 2 ml",
+     "strength": "40 مجم/2 مل",
+     "form": "محلول للحقن العضلي",
+     "maker": "إيفا فارما",
+     "url": "https://pharonline.com/dawa/lidocaine-hydrochloride-eva-pharma-2-2-ml-1652"
+    },
+    {
+     "ar": "ليدوكايين هيدروكلوريد - إيفا فارما 1%",
+     "en": "Lidocaine Hydrochloride – Eva Pharma 1 %",
+     "strength": "20 مجم/2 مل",
+     "form": "محلول للحقن العضلي",
+     "maker": "إيفا فارما",
+     "url": "https://pharonline.com/dawa/lidocaine-hydrochloride-eva-pharma-1-2014"
+    },
+    {
+     "ar": "ليدوكايين - إيفا فارما",
+     "en": "Lidocaine- Eva Pharma",
+     "strength": "700 مجم",
+     "form": "موضعي Patch",
+     "maker": "إيفا فارما",
+     "url": "https://pharonline.com/dawa/lidocaine-eva-pharma-4125"
+    },
+    {
+     "ar": "ليدوكايين هيدروكلورايد - فاركو بي 50 مجم/5 مل",
+     "en": "Lidocaine Hydrochloride - Pharco B 50mg/5ml",
+     "strength": "10 مجم/مل",
+     "form": "محلول للحقن العضلي",
+     "maker": "فاركو بي إنترناشيونال",
+     "url": "https://pharonline.com/dawa/lidocaine-hydrochloride-pharco-b-50mg-5ml-4925"
+    },
+    {
+     "ar": "ليدوكايين هيدروكلوريد - فاركو بي 35 ملجم/3.5 مل",
+     "en": "Lidocaine Hydrochloride- Pharco B 35 mg/3.5 ml",
+     "strength": "10 مجم/مل",
+     "form": "محلول للحقن العضلي",
+     "maker": "فاركو بي إنترناشيونال",
+     "url": "https://pharonline.com/dawa/lidocaine-hydrochloride-pharco-b-35-mg-3-5-ml-4926"
+    },
+    {
+     "ar": "ليدوكايين هيدروكلوريد",
+     "en": "Lidocaine HCl — Rotabiogen for Pharmaceutical Investments and Chemicals",
+     "strength": "1 جم / 50 مل",
+     "form": "معقم محلول للحقن",
+     "maker": "روتابيوجين للاستثمارات الدوائية والكيماويات",
+     "url": "https://pharonline.com/dawa/lidocaine-hcl-rotabiogen-for-pharmaceutical-investments-and-chemicals-11649"
+    },
+    {
+     "ar": "ليدوكايين هيدروكلوريد - فاركو بي 20 مجم/2 مل",
+     "en": "Lidocaine Hydrochloride - Pharco B 20 mg/2ml",
+     "strength": "10 مجم/مل",
+     "form": "محلول للحقن العضلي",
+     "maker": "فاركو بي إنترناشيونال",
+     "url": "https://pharonline.com/dawa/lidocaine-hydrochloride-pharco-b-20-mg-2ml-7143"
+    },
+    {
+     "ar": "ليدوكايين هيدروكلوريد فارماسل",
+     "en": "LIDOCAINE HYDROCHLORIDE PHARMACELL (20 ml)",
+     "strength": "400 مجم/20 مل",
+     "form": "محلول لـ عضلي، وريدي و تحت الجلد حقن",
+     "maker": "فارماسل",
+     "url": "https://pharonline.com/dawa/lidocaine-hydrochloride-pharmacell-20-ml-2386"
+    },
+    {
+     "ar": "ليدوكايين",
+     "en": "LIDOCAINE",
+     "strength": "32.4 مجم/2 مل",
+     "form": "محلول لـ تحت الجلد حقن",
+     "maker": "شركة الإسكندرية للأدوية والصناعات الكيماوية",
+     "url": "https://pharonline.com/dawa/lidocaine-11469"
+    }
+   ]
+  },
+  "amoxicillin": {
+   "names": [
+    {
+     "ar": "أموكسيسيلين-نيو لايف فارما 250 مجم/ 5 مل",
+     "en": "Amoxicillin-New Life Pharma 250 mg/ 5 ml",
+     "strength": "250 مجم/5 مل",
+     "form": "مسحوق لـ معلق فموي",
+     "maker": "نيو لايف فارما",
+     "url": "https://pharonline.com/dawa/amoxicillin-new-life-pharma-250-mg-5-ml-587"
+    },
+    {
+     "ar": "أموكسيسيلين فارماستارز",
+     "en": "Amoxicillin-Pharmastars Pharmaceuticals",
+     "strength": "250 مجم/5 مل",
+     "form": "مسحوق لـ معلق فموي",
+     "maker": "فارماستارز للأدوية",
+     "url": "https://pharonline.com/dawa/amoxicillin-pharmastars-pharmaceuticals-4641"
+    },
+    {
+     "ar": "إبياموكس 400 مجم/5 مل",
+     "en": "Ibiamox 400 mg/5ml",
+     "strength": "400 مجم/5 مل",
+     "form": "مسحوق لـ معلق فموي",
+     "maker": "شركة آمون للأدوية",
+     "url": "https://pharonline.com/dawa/ibiamox-400-mg-5ml-9196"
+    }
+   ]
   }
  }
 }

@@ -2065,7 +2065,7 @@ function TradeCard(props){
     return (0,c.jsxs)("section",{className:"card trd-empty",children:[
       (0,c.jsxs)("div",{className:"card-title",children:[(0,c.jsx)(da,{name:"store",size:16}),
         (0,c.jsx)("span",{children:T("أسماء في السوق المصري","Egyptian trade names")})]}),
-      (0,c.jsx)("p",{className:"dr-hint",children:T("مفيش منتج مصري بالاسم ده في الكتالوج اللي اتفحص. الكارت سايب مكانه فاضي بدل ما يتألف.","No Egyptian product for this drug on the catalogue checked. The card stays empty rather than invented.")})]});
+      (0,c.jsx)("p",{className:"dr-hint",children:rec.empty_note?T(rec.empty_note.ar,rec.empty_note.en):T("ملقيناش منتج مصري بالاسم ده في الكتالوج اللي اتفحص — وده مش معناه إن الدوا مش موجود في مصر، معناه إن البحث في الكتالوج ده ما رجعش حاجة. الكارت سايب مكانه فاضي بدل ما يتألف.","We found no Egyptian product under this name in the catalogue searched. That is not a claim that the drug is unavailable in Egypt — only that this catalogue returned nothing for it. The card stays empty rather than invented.")})]});
   }
   var rows=names.map(function(n,k){
     var bits=[n.strength,n.form,n.maker].filter(Boolean).join(" · ");
@@ -2077,6 +2077,7 @@ function TradeCard(props){
   return (0,c.jsxs)("section",{className:"card trd-card",children:[
     (0,c.jsxs)("div",{className:"card-title",children:[(0,c.jsx)(da,{name:"store",size:16}),
       (0,c.jsx)("span",{children:T("أسماء في السوق المصري","Egyptian trade names")})]}),
+    rec.alias_of?(0,c.jsx)("p",{className:"trd-alias",children:T("الدوا ده في الكتالوج باسم ","In the catalogue this drug is listed as "),(0,c.jsx)("bdi",{dir:"ltr",children:rec.alias_of}),T(" — والمنتجات تحت بالاسم ده."," — the products below are under that name.")}):null,
     (0,c.jsx)("p",{className:"trd-tag",children:T("من كتالوجات صيدليات عامة (Pharonline، وVademecum قسم مصر) — دي بيانات عرض في كتالوج، مش تسجيل في هيئة الدواء. الاسم والتركيز والشكل والشركة بس، ومفيش أسعار.","From public pharmacy catalogues (Pharonline, and Vademecum's Egypt section) — a catalogue listing, not an EDA registration. Name, strength, form and maker only. No prices.")}),
     (0,c.jsx)("div",{className:"trd-list",children:rows}),
     (0,c.jsxs)("p",{className:"trd-foot",children:[T("الكتالوج اتقرأ في ","Catalogue read on "),"2026-12-26"]})]});
