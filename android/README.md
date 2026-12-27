@@ -42,3 +42,5 @@ newest release tag.
 <!-- rebuilt for {"version":"e6248bba4c2a","builtAt":"2026-12-27T18:42:00Z"} -->
 
 <!-- rebuilt for {"version":"98caba1e5b1e","builtAt":"2026-12-27T19:35:18Z"} -->
+
+<!-- rebuilt for {"version":"aef6bf19b615","builtAt":"2026-12-27T20:02:05Z"} -->
