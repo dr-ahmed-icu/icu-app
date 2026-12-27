@@ -34,3 +34,5 @@ when it next launches (at most once a week) by comparing its own versionName wit
 newest release tag.
 
 <!-- rebuilt for web build {"version":"2c7dee572673","builtAt":"2026-12-26T15:18:13Z"} -->
+
+<!-- rebuilt for {"version":"0dc65c615321","builtAt":"2026-12-27T05:45:05Z"} -->
