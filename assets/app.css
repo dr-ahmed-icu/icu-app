@@ -5357,3 +5357,177 @@ button.cov-drug:active {
 .dr-chip-link:active {
     color: var(--accent-ink);
 }
+
+/* Central venous lines: the flow table and the drawing. Rows keep the page's
+   hairline rhythm; the drawing is inline SVG so it stays sharp and takes labels
+   in either language. */
+.cvl-flow {
+    margin: 8px 0 2px;
+    border-top: 1px solid var(--line);
+}
+
+.cvl-flow-row {
+    display: grid;
+    grid-template-columns: 1fr auto auto;
+    gap: 10px;
+    align-items: baseline;
+    padding: 5px 0;
+    border-bottom: 1px solid var(--line);
+}
+
+.cvl-flow-head {
+    font-size: 11px;
+    color: var(--ink-3);
+    font-weight: 700;
+}
+
+.cvl-flow-l {
+    text-align: start;
+    font-size: 12.5px;
+    color: var(--ink);
+}
+
+.cvl-flow-v {
+    font-size: 12.5px;
+    color: var(--ink-2);
+    white-space: nowrap;
+}
+
+.cvl-fig {
+    margin: 10px 0 4px;
+    padding: 6px 2px;
+    border-top: 1px solid var(--line);
+    border-bottom: 1px solid var(--line);
+}
+
+.cvl-fig svg {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+.cvl-wrap .abx-note a {
+    color: var(--accent-ink);
+    overflow-wrap: anywhere;
+}
+
+.cvl-index {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    margin: 4px 0 10px;
+}
+
+.cvl-ix {
+    padding: 6px 11px;
+    font-family: inherit;
+    font-size: var(--fs-tiny);
+    font-weight: 700;
+    color: var(--ink-2);
+    background: var(--surface);
+    border: 1px solid var(--line-2);
+    border-radius: 999px;
+    cursor: pointer;
+}
+
+.cvl-ix:active {
+    color: var(--accent-ink);
+    background: var(--accent-soft);
+    border-color: var(--accent);
+}
+
+.cvl-legend {
+    display: grid;
+    gap: 2px;
+    margin: 8px 0 6px;
+}
+
+.cvl-lg-row {
+    display: grid;
+    grid-template-columns: 22px 1fr;
+    gap: 8px;
+    align-items: baseline;
+    padding: 4px 0;
+    border-bottom: 1px solid var(--line);
+}
+
+.cvl-lg-n {
+    font-size: 11px;
+    font-weight: 700;
+    color: var(--accent-ink, #8a4b3a);
+    text-align: center;
+}
+
+.cvl-lg-t b {
+    display: block;
+    font-size: 12.5px;
+    color: var(--ink);
+}
+
+.cvl-lg-t span {
+    display: block;
+    font-size: 11px;
+    color: var(--ink-3);
+}
+
+/* Central line technique: one drawing per type, then its steps. The image is
+   full width and never wider than the phone, so nothing scrolls sideways. */
+.cvl-type {
+    padding-top: 10px;
+}
+
+.cvl-img {
+    display: block;
+    width: 100%;
+    height: auto;
+    max-width: 100%;
+    margin: 0 0 10px;
+    border-radius: 2px;
+    background: var(--surface-2);
+}
+
+.cvl-t-head {
+    display: flex;
+    flex-direction: column;
+    gap: 1px;
+    padding-bottom: 6px;
+    border-bottom: 1px solid var(--line);
+    margin-bottom: 8px;
+}
+
+.cvl-t-head b {
+    font-size: var(--fs-item);
+    color: var(--ink);
+}
+
+.cvl-t-head span {
+    font-size: var(--fs-meta);
+    color: var(--ink-3);
+}
+
+.cvl-t-lab {
+    margin: 8px 0 2px;
+    font-size: var(--fs-tiny);
+    font-weight: 700;
+    color: var(--accent-ink);
+}
+
+.cvl-t-txt {
+    margin: 0;
+    font-size: var(--fs-meta);
+    line-height: 1.7;
+    color: var(--ink);
+}
+
+.cvl-t-list {
+    margin: 0;
+    padding-inline-start: 0;
+    list-style: none;
+}
+
+.cvl-t-list li {
+    margin: 0 0 6px;
+    font-size: var(--fs-meta);
+    line-height: 1.7;
+    color: var(--ink);
+}
