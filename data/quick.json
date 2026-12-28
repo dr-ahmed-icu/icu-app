@@ -2751,5 +2751,522 @@
    "src_ar": "نشرة FDA، آخر تحديث 27 يونيو 2025",
    "src_en": "FDA label, last updated 27 Jun 2025"
   }
+ },
+ "tranexamic acid": {
+  "INTRAVENOUS": {
+   "conc": [
+    {
+     "k_ar": "التركيز",
+     "k_en": "Strength",
+     "v_ar": "اقرأ التركيز على الأمبولة · (النشرة)",
+     "v_en": "Read the strength on the ampoule (label)"
+    }
+   ],
+   "dose": [
+    {
+     "k_ar": "قبل الخلع",
+     "k_en": "Before extraction",
+     "v_ar": "10 مجم/كجم من الوزن الفعلي وريد مع العلاج البديل · (نشرة FDA، 15 مارس 2024)",
+     "v_en": "10 mg/kg actual body weight IV with replacement therapy (FDA label, 15 Mar 2024)"
+    },
+    {
+     "k_ar": "بعد الخلع",
+     "k_en": "After extraction",
+     "v_ar": "10 مجم/كجم من 3 إلى 4 مرات يوميًا لمدة 2 إلى 8 أيام · (النشرة)",
+     "v_en": "10 mg/kg 3 to 4 times daily for 2 to 8 days (label)"
+    }
+   ],
+   "admin": [
+    {
+     "k_ar": "السرعة",
+     "k_en": "Rate",
+     "v_ar": "التسريب ما يزيدش عن 1 مل/دقيقة لتجنب هبوط الضغط · (النشرة)",
+     "v_en": "Infuse no more than 1 mL/minute to avoid hypotension (label)"
+    }
+   ],
+   "adjust": [
+    {
+     "k_ar": "الكلى",
+     "k_en": "Kidney",
+     "v_ar": "الجرعة بتتقلل في قصور الكلى · (النشرة)",
+     "v_en": "Reduce the dose in renal impairment (label)"
+    }
+   ],
+   "monitor": [
+    {
+     "k_ar": "الضغط",
+     "k_en": "Blood pressure",
+     "v_ar": "راقب الضغط أثناء التسريب السريع · (النشرة)",
+     "v_en": "Watch blood pressure during infusion (label)"
+    }
+   ],
+   "storage": [],
+   "src_ar": "نشرة FDA، آخر تحديث 15 مارس 2024",
+   "src_en": "FDA label, last updated 15 Mar 2024"
+  }
+ },
+ "phytonadione": {
+  "INTRAVENOUS": {
+   "conc": [
+    {
+     "k_ar": "التركيز",
+     "k_en": "Strength",
+     "v_ar": "أمبولات بتركيزات مختلفة — اقرأ الشدة على الأمبولة · (النشرة)",
+     "v_en": "Ampoules in different strengths; read the strength (label)"
+    }
+   ],
+   "dose": [
+    {
+     "k_ar": "فراغ",
+     "k_en": "Gap",
+     "v_ar": "النص المحفوظ مش فيه رقم جرعة واضح — الرقم لازم يتقري من النشرة كاملة قبل الاستخدام",
+     "v_en": "The stored text carries no clear dose number; read the full label before use"
+    }
+   ],
+   "admin": [
+    {
+     "k_ar": "الطريق",
+     "k_en": "Route",
+     "v_ar": "تحت الجلد هو المفضل. ولو الوريدي لازم، فببطء شديد · (النشرة، مع تحذير صدر النشرة)",
+     "v_en": "Subcutaneous is preferred; when IV is unavoidable it must be given very slowly (label, boxed warning)"
+    },
+    {
+     "k_ar": "السرعة الوريدية",
+     "k_en": "IV rate",
+     "v_ar": "ما يزيدش عن 1 مجم/دقيقة · (النشرة)",
+     "v_en": "Not exceeding 1 mg per minute (label)"
+    },
+    {
+     "k_ar": "الضوء",
+     "k_en": "Light",
+     "v_ar": "يتحمى من الضوء طول الوقت · (النشرة)",
+     "v_en": "Protect from light at all times (label)"
+    }
+   ],
+   "adjust": [
+    {
+     "k_ar": "التخفيف",
+     "k_en": "Dilution",
+     "v_ar": "ممكن يتخفف بمحلول ملح 0.9% أو دكستروز 5% أو الاتنين · (النشرة)",
+     "v_en": "May be diluted with 0.9% saline, 5% dextrose or both (label)"
+    }
+   ],
+   "monitor": [],
+   "storage": [],
+   "src_ar": "نشرة FDA، آخر تحديث 30 مايو 2019",
+   "src_en": "FDA label, last updated 30 May 2019"
+  }
+ },
+ "protamine": {
+  "INTRAVENOUS": {
+   "conc": [
+    {
+     "k_ar": "التركيز",
+     "k_en": "Strength",
+     "v_ar": "اقرأ التركيز على الأمبولة · (النشرة)",
+     "v_en": "Read the strength on the ampoule (label)"
+    }
+   ],
+   "dose": [
+    {
+     "k_ar": "التعادل",
+     "k_en": "Neutralisation",
+     "v_ar": "كل 1 مجم بروتامين بيتعادل مع 100 وحدة هيبارين على الأقل · (نشرة FDA، 18 مارس 2024)",
+     "v_en": "Each 1 mg of protamine neutralises not less than 100 USP heparin units (FDA label, 18 Mar 2024)"
+    },
+    {
+     "k_ar": "الحد",
+     "k_en": "Ceiling",
+     "v_ar": "الجرعة ما تزيدش عن 50 مجم في الحقنة · (النشرة)",
+     "v_en": "Doses not to exceed 50 mg (label)"
+    }
+   ],
+   "admin": [
+    {
+     "k_ar": "السرعة",
+     "k_en": "Rate",
+     "v_ar": "حقن وريدي بطيء جدًا على 10 دقايق · (النشرة)",
+     "v_en": "Very slow IV injection over a 10-minute period (label)"
+    },
+    {
+     "k_ar": "التخفيف",
+     "k_en": "Dilution",
+     "v_ar": "بيتعطى من غير تخفيف، ولو عايز تخففه ممكن بدكستروز 5% أو ملح · (النشرة)",
+     "v_en": "Given without further dilution; if dilution is wanted, D5W or saline may be used (label)"
+    }
+   ],
+   "adjust": [],
+   "monitor": [
+    {
+     "k_ar": "المراقبة",
+     "k_en": "Monitoring",
+     "v_ar": "الحقن السريع والجرعات الكبيرة ليهم تحذيرات في النشرة — راقب المريض أثناء الحقن · (تحذيرات النشرة)",
+     "v_en": "Rapid injection and large doses carry warnings; observe the patient during injection (label warnings)"
+    }
+   ],
+   "storage": [],
+   "src_ar": "نشرة FDA، آخر تحديث 18 مارس 2024",
+   "src_en": "FDA label, last updated 18 Mar 2024"
+  }
+ },
+ "cefazolin": {
+  "INTRAVENOUS": {
+   "conc": [
+    {
+     "k_ar": "التركيز",
+     "k_en": "Strength",
+     "v_ar": "فيال بودرة بيتحل — اقرأ الشدة على العلبة · (النشرة)",
+     "v_en": "Powder for solution; read the strength (label)"
+    }
+   ],
+   "dose": [
+    {
+     "k_ar": "عدوى متوسطة إلى شديدة",
+     "k_en": "Moderate to severe infection",
+     "v_ar": "500 مجم إلى 1 جم كل 6 إلى 8 ساعات · (نشرة FDA، 18 أبريل 2024)",
+     "v_en": "500 mg to 1 g every 6 to 8 hours (FDA label, 18 Apr 2024)"
+    },
+    {
+     "k_ar": "عدوى خفيفة",
+     "k_en": "Mild infection",
+     "v_ar": "250 إلى 500 مجم كل 8 ساعات · (النشرة)",
+     "v_en": "250 to 500 mg every 8 hours (label)"
+    },
+    {
+     "k_ar": "التهاب مسالك بسيط",
+     "k_en": "Uncomplicated UTI",
+     "v_ar": "1 جم كل 12 ساعة · (النشرة)",
+     "v_en": "1 g every 12 hours (label)"
+    },
+    {
+     "k_ar": "التهاب رئوي بالمكورات",
+     "k_en": "Pneumococcal pneumonia",
+     "v_ar": "500 مجم كل 12 ساعة · (النشرة)",
+     "v_en": "500 mg every 12 hours (label)"
+    }
+   ],
+   "admin": [
+    {
+     "k_ar": "الطريق",
+     "k_en": "Route",
+     "v_ar": "وريدي أو عضلي · (النشرة)",
+     "v_en": "Intravenous or intramuscular (label)"
+    }
+   ],
+   "adjust": [
+    {
+     "k_ar": "الكلى",
+     "k_en": "Kidney",
+     "v_ar": "النشرة فيها جدول تعديل لقصور الكلى — راجعه قبل الجرعات المتكررة",
+     "v_en": "The label carries a renal dosing table; check it before repeated doses"
+    }
+   ],
+   "monitor": [
+    {
+     "k_ar": "الحساسية",
+     "k_en": "Allergy",
+     "v_ar": "تحذير الحساسية المفرطة في النشرة · (تحذيرات النشرة)",
+     "v_en": "The label carries a hypersensitivity warning (label warnings)"
+    }
+   ],
+   "storage": [],
+   "src_ar": "نشرة FDA، آخر تحديث 18 أبريل 2024",
+   "src_en": "FDA label, last updated 18 Apr 2024"
+  }
+ },
+ "ceftazidime": {
+  "INTRAVENOUS": {
+   "conc": [
+    {
+     "k_ar": "التركيز",
+     "k_en": "Strength",
+     "v_ar": "فيال بودرة بيتحل — اقرأ الشدة على العلبة · (النشرة)",
+     "v_en": "Powder for solution; read the strength (label)"
+    }
+   ],
+   "dose": [
+    {
+     "k_ar": "الجرعة المعتادة",
+     "k_en": "Usual dose",
+     "v_ar": "1 جم وريد كل 8 إلى 12 ساعة · (نشرة FDA، 4 يوليو 2024)",
+     "v_en": "1 g IV every 8 to 12 hours (FDA label, 4 Jul 2024)"
+    }
+   ],
+   "admin": [
+    {
+     "k_ar": "الطريق",
+     "k_en": "Route",
+     "v_ar": "وريدي أو عضلي · (النشرة)",
+     "v_en": "Intravenous or intramuscular (label)"
+    }
+   ],
+   "adjust": [
+    {
+     "k_ar": "الجرعة",
+     "k_en": "Dose",
+     "v_ar": "بتتحدد حسب حساسية الميكروب وشدة العدوى ووظيفة الكلى · (النشرة)",
+     "v_en": "Determined by susceptibility, severity and renal function (label)"
+    }
+   ],
+   "monitor": [],
+   "storage": [],
+   "src_ar": "نشرة FDA، آخر تحديث 4 يوليو 2024",
+   "src_en": "FDA label, last updated 4 Jul 2024"
+  }
+ },
+ "linezolid": {
+  "INTRAVENOUS": {
+   "conc": [
+    {
+     "k_ar": "التركيز",
+     "k_en": "Strength",
+     "v_ar": "محلول جاهز أو فيال — اقرأ الشدة · (النشرة)",
+     "v_en": "Ready solution or vial; read the strength (label)"
+    }
+   ],
+   "dose": [
+    {
+     "k_ar": "الكبار",
+     "k_en": "Adults",
+     "v_ar": "600 مجم وريد أو فم كل 12 ساعة · (نشرة FDA، 17 يوليو 2024)",
+     "v_en": "600 mg IV or oral every 12 hours (FDA label, 17 Jul 2024)"
+    },
+    {
+     "k_ar": "الأطفال",
+     "k_en": "Children",
+     "v_ar": "10 مجم/كجم كل 8 ساعات · (النشرة)",
+     "v_en": "10 mg/kg every 8 hours (label)"
+    },
+    {
+     "k_ar": "مدة العلاج",
+     "k_en": "Duration",
+     "v_ar": "10 إلى 14 يوم في الالتهاب الرئوي المكتسب من المستشفى · (النشرة)",
+     "v_en": "10 to 14 days for nosocomial pneumonia (label)"
+    }
+   ],
+   "admin": [
+    {
+     "k_ar": "الطريق",
+     "k_en": "Route",
+     "v_ar": "وريدي أو فموي — نفس الجرعة · (النشرة)",
+     "v_en": "Intravenous or oral, same dose (label)"
+    }
+   ],
+   "adjust": [],
+   "monitor": [
+    {
+     "k_ar": "المراقبة",
+     "k_en": "Monitoring",
+     "v_ar": "النشرة بتحذر من تثبيط النخاع والاعتلال العصبي مع الاستخدام الطويل · (تحذيرات النشرة)",
+     "v_en": "The label warns of myelosuppression and neuropathy with prolonged use (label warnings)"
+    }
+   ],
+   "storage": [],
+   "src_ar": "نشرة FDA، آخر تحديث 17 يوليو 2024",
+   "src_en": "FDA label, last updated 17 Jul 2024"
+  }
+ },
+ "colistin": {
+  "INTRAVENOUS": {
+   "conc": [
+    {
+     "k_ar": "التركيز",
+     "k_en": "Strength",
+     "v_ar": "فيال 150 مجم كولستين بيز، بيتحل بـ2 مل ماء معقم فيبقى 75 مجم/مل · (نشرة FDA، 29 أغسطس 2024)",
+     "v_en": "150 mg colistin base vial reconstituted with 2 mL sterile water, giving 75 mg/mL (FDA label, 29 Aug 2024)"
+    }
+   ],
+   "dose": [
+    {
+     "k_ar": "الجرعة",
+     "k_en": "Dose",
+     "v_ar": "2.5 إلى 5 مجم/كجم في اليوم من كولستين بيز، مقسومة على 2 إلى 4 جرعات، حسب شدة العدوى · (النشرة)",
+     "v_en": "2.5 to 5 mg/kg per day of colistin base in 2 to 4 divided doses, by severity (label)"
+    },
+    {
+     "k_ar": "الوزن",
+     "k_en": "Weight",
+     "v_ar": "في مرضى السمنة الجرعة بتتحسب على الوزن المثالي · (النشرة)",
+     "v_en": "In obese patients base the dose on ideal body weight (label)"
+    }
+   ],
+   "admin": [
+    {
+     "k_ar": "الطريق",
+     "k_en": "Route",
+     "v_ar": "وريدي أو عضلي · (النشرة)",
+     "v_en": "Intravenous or intramuscular (label)"
+    }
+   ],
+   "adjust": [
+    {
+     "k_ar": "الكلى",
+     "k_en": "Kidney",
+     "v_ar": "الجرعة اليومية والتكرار بيتقللوا في قصور الكلى — النشرة فيها جدول · (النشرة)",
+     "v_en": "Daily dose and frequency are reduced in renal impairment; the label has a table (label)"
+    }
+   ],
+   "monitor": [],
+   "storage": [],
+   "src_ar": "نشرة FDA، آخر تحديث 29 أغسطس 2024",
+   "src_en": "FDA label, last updated 29 Aug 2024"
+  }
+ },
+ "tigecycline": {
+  "INTRAVENOUS": {
+   "conc": [
+    {
+     "k_ar": "التركيز",
+     "k_en": "Strength",
+     "v_ar": "فيال بودرة بيتحل — اقرأ الشدة · (النشرة)",
+     "v_en": "Powder for solution; read the strength (label)"
+    }
+   ],
+   "dose": [
+    {
+     "k_ar": "الجرعة",
+     "k_en": "Dose",
+     "v_ar": "100 مجم جرعة أولى، وبعدها 50 مجم كل 12 ساعة · (نشرة FDA، 6 يناير 2026)",
+     "v_en": "100 mg initial dose, then 50 mg every 12 hours (FDA label, 6 Jan 2026)"
+    },
+    {
+     "k_ar": "قصور الكبد الشديد",
+     "k_en": "Severe hepatic impairment",
+     "v_ar": "100 مجم أولى، وبعدها 25 مجم كل 12 ساعة (Child Pugh C) · (النشرة)",
+     "v_en": "100 mg then 25 mg every 12 hours in Child-Pugh C (label)"
+    }
+   ],
+   "admin": [
+    {
+     "k_ar": "السرعة",
+     "k_en": "Rate",
+     "v_ar": "تسريب وريدي على 30 إلى 60 دقيقة · (النشرة)",
+     "v_en": "IV infusion over approximately 30 to 60 minutes (label)"
+    }
+   ],
+   "adjust": [],
+   "monitor": [
+    {
+     "k_ar": "التجلط",
+     "k_en": "Coagulation",
+     "v_ar": "لازم تحليل تجلط أساسي وفبرينوجين قبل العلاج ومتابعة منتظمة · (النشرة، بند 2.4)",
+     "v_en": "Baseline coagulation including fibrinogen, monitored regularly during treatment (label, section 2.4)"
+    }
+   ],
+   "storage": [],
+   "src_ar": "نشرة FDA، آخر تحديث 6 يناير 2026",
+   "src_en": "FDA label, last updated 6 Jan 2026"
+  }
+ },
+ "acyclovir": {
+  "INTRAVENOUS": {
+   "conc": [
+    {
+     "k_ar": "التركيز",
+     "k_en": "Strength",
+     "v_ar": "فيال بودرة بيتحل — اقرأ الشدة · (النشرة)",
+     "v_en": "Powder for solution; read the strength (label)"
+    }
+   ],
+   "dose": [
+    {
+     "k_ar": "الكبار — الهربس",
+     "k_en": "Adults, herpes",
+     "v_ar": "5 مجم/كجم تسريب على ساعة، كل 8 ساعات لمدة 7 أيام · (نشرة FDA، 18 يوليو 2025)",
+     "v_en": "5 mg/kg infused over 1 hour every 8 hours for 7 days (FDA label, 18 Jul 2025)"
+    },
+    {
+     "k_ar": "الأطفال أقل من 12 سنة",
+     "k_en": "Children under 12",
+     "v_ar": "10 مجم/كجم تسريب على ساعة، كل 8 ساعات · (النشرة)",
+     "v_en": "10 mg/kg infused over 1 hour every 8 hours (label)"
+    },
+    {
+     "k_ar": "الحد الأقصى",
+     "k_en": "Maximum",
+     "v_ar": "ما يتعداش 20 مجم/كجم كل 8 ساعات لأي مريض · (النشرة)",
+     "v_en": "A maximum equivalent to 20 mg/kg every 8 hours for any patient (label)"
+    }
+   ],
+   "admin": [
+    {
+     "k_ar": "الطريق",
+     "k_en": "Route",
+     "v_ar": "تسريب وريدي على ساعة — ممنوع الحقن السريع أو البولس · (النشرة)",
+     "v_en": "IV infusion over 1 hour; rapid or bolus injection must be avoided (label)"
+    },
+    {
+     "k_ar": "ممنوع",
+     "k_en": "Never",
+     "v_ar": "ما يتعطاش عضلي ولا تحت الجلد · (النشرة)",
+     "v_en": "Not intramuscular or subcutaneous (label)"
+    }
+   ],
+   "adjust": [
+    {
+     "k_ar": "الكلى",
+     "k_en": "Kidney",
+     "v_ar": "الجرعة والفواصل بتتعدل في قصور الكلى — النشرة فيها الجدول",
+     "v_en": "Dose and interval are adjusted in renal impairment; the label has the table"
+    }
+   ],
+   "monitor": [
+    {
+     "k_ar": "الكلى",
+     "k_en": "Kidney",
+     "v_ar": "راقب وظيفة الكلى — الدوا ممكن يترسب في الأنابيب الكلوية لو التسريب سريع · (تحذيرات النشرة)",
+     "v_en": "Watch renal function; rapid infusion can cause renal tubular precipitation (label warnings)"
+    }
+   ],
+   "storage": [],
+   "src_ar": "نشرة FDA، آخر تحديث 18 يوليو 2025",
+   "src_en": "FDA label, last updated 18 Jul 2025"
+  }
+ },
+ "fluconazole": {
+  "INTRAVENOUS": {
+   "conc": [
+    {
+     "k_ar": "التركيز",
+     "k_en": "Strength",
+     "v_ar": "محلول وريدي أو كبسولات — اقرأ الشدة · (النشرة)",
+     "v_en": "IV solution or capsules; read the strength (label)"
+    }
+   ],
+   "dose": [
+    {
+     "k_ar": "الالتهاب الفطري في المرئ",
+     "k_en": "Esophageal candidiasis",
+     "v_ar": "200 مجم أول يوم، وبعدها 100 مجم مرة يوميًا، وممكن توصل لـ400 مجم/يوم حسب الاستجابة · (نشرة FDA، 17 أغسطس 2026)",
+     "v_en": "200 mg on day 1, then 100 mg once daily, up to 400 mg/day by response (FDA label, 17 Aug 2026)"
+    },
+    {
+     "k_ar": "العدوى الجهازية بالمبيضات",
+     "k_en": "Systemic candida infection",
+     "v_ar": "النشرة بتبدأ بجرعة تحميل ضعف الجرعة اليومية في اليوم الأول · (النشرة)",
+     "v_en": "The label recommends a loading dose of twice the daily dose on day 1 (label)"
+    }
+   ],
+   "admin": [
+    {
+     "k_ar": "الطريق",
+     "k_en": "Route",
+     "v_ar": "الجرعة اليومية واحدة للفموي والوريدي لأن الامتصاص الفموي سريع وشبه كامل · (النشرة)",
+     "v_en": "The daily dose is the same orally and intravenously because oral absorption is rapid and almost complete (label)"
+    }
+   ],
+   "adjust": [
+    {
+     "k_ar": "الكلى",
+     "k_en": "Kidney",
+     "v_ar": "النشرة فيها تعديل جرعة لقصور الكلى — راجعه",
+     "v_en": "The label gives renal dose adjustments; check them"
+    }
+   ],
+   "monitor": [],
+   "storage": [],
+   "src_ar": "نشرة FDA، آخر تحديث 17 أغسطس 2026",
+   "src_en": "FDA label, last updated 17 Aug 2026"
+  }
  }
 }
