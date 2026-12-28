@@ -4252,5 +4252,881 @@
    "src_ar": "نشرة FDA، آخر تحديث 30 أبريل 2022",
    "src_en": "FDA label, last updated 30 Apr 2022"
   }
+ },
+ "acetazolamide": {
+  "INTRAVENOUS": {
+   "conc": [
+    {
+     "k_ar": "التركيز",
+     "k_en": "Strength",
+     "v_ar": "فيال 500 مجم بودرة، بيتحل بـ5 مل ماء معقم على الأقل · (النشرة)",
+     "v_en": "500 mg vial reconstituted with at least 5 mL sterile water (label)"
+    }
+   ],
+   "dose": [
+    {
+     "k_ar": "الزرق المزمن",
+     "k_en": "Chronic glaucoma",
+     "v_ar": "250 مجم إلى 1 جم في 24 ساعة، مقسمة لو أكتر من 250 مجم · (النشرة)",
+     "v_en": "250 mg to 1 g per 24 hours, divided for amounts over 250 mg (label)"
+    }
+   ],
+   "admin": [
+    {
+     "k_ar": "الطريق",
+     "k_en": "Route",
+     "v_ar": "وريدي · (النشرة)",
+     "v_en": "Intravenous (label)"
+    }
+   ],
+   "adjust": [],
+   "monitor": [],
+   "storage": [],
+   "src_ar": "نشرة FDA، آخر تحديث 18 يونيو 2025",
+   "src_en": "FDA label, last updated 18 Jun 2025"
+  }
+ },
+ "acetylcysteine": {
+  "INTRAVENOUS": {
+   "conc": [
+    {
+     "k_ar": "التركيز",
+     "k_en": "Strength",
+     "v_ar": "200 مجم/مل (6 جم في 30 مل) · (نشرة FDA)",
+     "v_en": "200 mg/mL (6 g in 30 mL) (FDA label)"
+    }
+   ],
+   "dose": [
+    {
+     "k_ar": "التحميل",
+     "k_en": "Loading",
+     "v_ar": "150 مجم/كجم في 3 مل/كجم مذيب، تسريب على ساعة · (نشرة FDA، 5 أبريل 2022)",
+     "v_en": "150 mg/kg in 3 mL/kg diluent, infused over 1 hour (FDA label, 5 Apr 2022)"
+    },
+    {
+     "k_ar": "الجرعة التانية",
+     "k_en": "Second dose",
+     "v_ar": "50 مجم/كجم في 7 مل/كجم، تسريب على 4 ساعات · (النشرة)",
+     "v_en": "50 mg/kg in 7 mL/kg, infused over 4 hours (label)"
+    },
+    {
+     "k_ar": "الجرعة التالتة",
+     "k_en": "Third dose",
+     "v_ar": "100 مجم/كجم في 14 مل/كجم، تسريب على 16 ساعة · (النشرة)",
+     "v_en": "100 mg/kg in 14 mL/kg, infused over 16 hours (label)"
+    }
+   ],
+   "admin": [
+    {
+     "k_ar": "الطريق",
+     "k_en": "Route",
+     "v_ar": "وريدي، ويتخفف في ماء معقم أو ملح 0.45% أو دكستروز 5% · (النشرة)",
+     "v_en": "Intravenous, diluted in sterile water, 0.45% saline or 5% dextrose (label)"
+    }
+   ],
+   "adjust": [],
+   "monitor": [],
+   "storage": [],
+   "src_ar": "نشرة FDA، آخر تحديث 5 أبريل 2022",
+   "src_en": "FDA label, last updated 5 Apr 2022"
+  }
+ },
+ "alprostadil": {
+  "INTRAVENOUS": {
+   "conc": [
+    {
+     "k_ar": "التركيز",
+     "k_en": "Strength",
+     "v_ar": "0.5 مجم/مل · (بيانات السوق المصري)",
+     "v_en": "0.5 mg/mL (Egyptian market)"
+    }
+   ],
+   "dose": [
+    {
+     "k_ar": "البداية",
+     "k_en": "Start",
+     "v_ar": "0.05 إلى 0.1 ميكروجرام/كجم/دقيقة، و0.1 هي جرعة البداية الموصى بها · (نشرة FDA، 10 نوفمبر 2026)",
+     "v_en": "0.05 to 0.1 mcg/kg/min; 0.1 mcg/kg/min is the recommended starting dose (FDA label, 10 Nov 2026)"
+    }
+   ],
+   "admin": [
+    {
+     "k_ar": "الطريق",
+     "k_en": "Route",
+     "v_ar": "تسريب وريدي مستمر في وريد كبير، أو قسطرة شريان سري · (النشرة)",
+     "v_en": "Continuous IV infusion into a large vein, or via an umbilical artery catheter (label)"
+    }
+   ],
+   "adjust": [],
+   "monitor": [],
+   "storage": [],
+   "src_ar": "نشرة FDA، آخر تحديث 10 نوفمبر 2026",
+   "src_en": "FDA label, last updated 10 Nov 2026"
+  }
+ },
+ "alteplase": {
+  "INTRAVENOUS": {
+   "conc": [
+    {
+     "k_ar": "التركيز",
+     "k_en": "Strength",
+     "v_ar": "فيال 50 مجم أو 100 مجم بودرة · (نشرة FDA)",
+     "v_en": "50 mg or 100 mg powder vial (FDA label)"
+    }
+   ],
+   "dose": [
+    {
+     "k_ar": "الجلطة الدماغية",
+     "k_en": "Ischaemic stroke",
+     "v_ar": "0.9 مجم/كجم بحد أقصى 90 مجم، تسريب على 60 دقيقة، و10% من الجرعة بولس على دقيقة في الأول · (نشرة FDA، 9 نوفمبر 2026)",
+     "v_en": "0.9 mg/kg (not above 90 mg) over 60 minutes, with 10% of the dose as an initial bolus over 1 minute (FDA label, 9 Nov 2026)"
+    }
+   ],
+   "admin": [
+    {
+     "k_ar": "الطريق",
+     "k_en": "Route",
+     "v_ar": "وريدي · (النشرة)",
+     "v_en": "Intravenous (label)"
+    }
+   ],
+   "adjust": [],
+   "monitor": [
+    {
+     "k_ar": "النزيف",
+     "k_en": "Bleeding",
+     "v_ar": "أخطر مضاعفة هي النزيف — النشرة فيها تحذيرات كاملة · (تحذيرات النشرة)",
+     "v_en": "Bleeding is the main risk; the label carries full warnings (label warnings)"
+    }
+   ],
+   "storage": [],
+   "src_ar": "نشرة FDA، آخر تحديث 9 نوفمبر 2026",
+   "src_en": "FDA label, last updated 9 Nov 2026"
+  }
+ },
+ "aminophylline": {
+  "INTRAVENOUS": {
+   "conc": [
+    {
+     "k_ar": "التركيز",
+     "k_en": "Strength",
+     "v_ar": "250 مجم/10 مل، يعني 25 مجم/مل · (بيانات السوق المصري)",
+     "v_en": "250 mg/10 mL, i.e. 25 mg/mL (Egyptian market)"
+    }
+   ],
+   "dose": [
+    {
+     "k_ar": "التحميل",
+     "k_en": "Loading",
+     "v_ar": "4.6 مجم/كجم من الثيوفيلين، يعني 5.7 مجم/كجم أمينوفيلين، على 30 دقيقة · (نشرة FDA، 18 ديسمبر 2025)",
+     "v_en": "4.6 mg/kg theophylline, i.e. 5.7 mg/kg aminophylline, over 30 minutes (FDA label, 18 Dec 2025)"
+    },
+    {
+     "k_ar": "الصيانة",
+     "k_en": "Maintenance",
+     "v_ar": "0.4 مجم/كجم/ساعة ثيوفيلين (0.5 أمينوفيلين) لغير المدخنين، لتصل لتركيز 10 ميكروجرام/مل · (النشرة)",
+     "v_en": "0.4 mg/kg/hour theophylline (0.5 as aminophylline) in non-smokers, targeting 10 mcg/mL (label)"
+    }
+   ],
+   "admin": [
+    {
+     "k_ar": "الطريق",
+     "k_en": "Route",
+     "v_ar": "تسريب وريدي مستمر بعد جرعة التحميل · (النشرة)",
+     "v_en": "Continuous IV infusion after the loading dose (label)"
+    }
+   ],
+   "adjust": [],
+   "monitor": [
+    {
+     "k_ar": "المستوى",
+     "k_en": "Levels",
+     "v_ar": "الجرعة بتتظبط على تركيز الثيوفيلين في الدم · (النشرة)",
+     "v_en": "Dose is adjusted to serum theophylline concentration (label)"
+    }
+   ],
+   "storage": [],
+   "src_ar": "نشرة FDA، آخر تحديث 18 ديسمبر 2025",
+   "src_en": "FDA label, last updated 18 Dec 2025"
+  }
+ },
+ "amphotericin b": {
+  "INTRAVENOUS": {
+   "conc": [
+    {
+     "k_ar": "التركيز",
+     "k_en": "Strength",
+     "v_ar": "فيال 50 مجم بودرة · (بيانات السوق المصري)",
+     "v_en": "50 mg powder vial (Egyptian market)"
+    }
+   ],
+   "dose": [
+    {
+     "k_ar": "العلاج التجريبي",
+     "k_en": "Empirical therapy",
+     "v_ar": "3 مجم/كجم/يوم · (نشرة FDA، 20 أبريل 2026)",
+     "v_en": "3 mg/kg/day (FDA label, 20 Apr 2026)"
+    },
+    {
+     "k_ar": "العدوى الفطرية الجهازية",
+     "k_en": "Systemic fungal infection",
+     "v_ar": "3 إلى 5 مجم/كجم/يوم · (النشرة)",
+     "v_en": "3 to 5 mg/kg/day (label)"
+    },
+    {
+     "k_ar": "التهاب السحايا بالمكورات الخميرة",
+     "k_en": "Cryptococcal meningitis",
+     "v_ar": "6 مجم/كجم/يوم · (النشرة)",
+     "v_en": "6 mg/kg/day (label)"
+    }
+   ],
+   "admin": [
+    {
+     "k_ar": "الطريق",
+     "k_en": "Route",
+     "v_ar": "تسريب وريدي، وممكن يقصر لـ60 دقيقة لو المريض بيتحمل · (النشرة)",
+     "v_en": "IV infusion; may be shortened to about 60 minutes if tolerated (label)"
+    },
+    {
+     "k_ar": "الاستبدال",
+     "k_en": "Substitution",
+     "v_ar": "ما يتستبدلش منتج أمفوتريسين بمنتج تاني مجم بمجم — المنتجات مش متكافئة · (النشرة)",
+     "v_en": "Not interchangeable mg for mg with other amphotericin B products (label)"
+    }
+   ],
+   "adjust": [],
+   "monitor": [],
+   "storage": [],
+   "src_ar": "نشرة FDA، آخر تحديث 20 أبريل 2026",
+   "src_en": "FDA label, last updated 20 Apr 2026"
+  }
+ },
+ "ampicillin": {
+  "INTRAVENOUS": {
+   "conc": [
+    {
+     "k_ar": "التركيز",
+     "k_en": "Strength",
+     "v_ar": "فيال بودرة 250 مجم أو 500 مجم أو 1 جم أو 2 جم · (نشرة FDA)",
+     "v_en": "250 mg, 500 mg, 1 g or 2 g powder vial (FDA label)"
+    }
+   ],
+   "dose": [
+    {
+     "k_ar": "الكبار 40 كجم أو أكثر",
+     "k_en": "Adults 40 kg or more",
+     "v_ar": "250 إلى 500 مجم كل 6 ساعات في عدوى الجهاز التنفسي والأنسجة الرخوة · (النشرة)",
+     "v_en": "250 mg to 500 mg every 6 hours for respiratory and soft tissue infection (label)"
+    },
+    {
+     "k_ar": "أقل من 40 كجم",
+     "k_en": "Under 40 kg",
+     "v_ar": "25 إلى 50 مجم/كجم/يوم مقسمة كل 6 إلى 8 ساعات · (النشرة)",
+     "v_en": "25 to 50 mg/kg/day in equally divided doses every 6 to 8 hours (label)"
+    }
+   ],
+   "admin": [
+    {
+     "k_ar": "الطريق",
+     "k_en": "Route",
+     "v_ar": "وريدي أو عضلي · (النشرة)",
+     "v_en": "Intravenous or intramuscular (label)"
+    }
+   ],
+   "adjust": [],
+   "monitor": [],
+   "storage": [],
+   "src_ar": "نشرة FDA، آخر تحديث 30 أبريل 2026",
+   "src_en": "FDA label, last updated 30 Apr 2026"
+  }
+ },
+ "ampicillin sulbactam": {
+  "INTRAVENOUS": {
+   "conc": [
+    {
+     "k_ar": "التركيز",
+     "k_en": "Strength",
+     "v_ar": "فيال بودرة 1.5 جم أو 3 جم · (النشرة)",
+     "v_en": "1.5 g or 3 g powder vial (label)"
+    }
+   ],
+   "dose": [
+    {
+     "k_ar": "الجرعة",
+     "k_en": "Dose",
+     "v_ar": "1.5 جم (أمبيسيلين 1 جم + سولباكتام 0.5 جم) إلى 3 جم (2 جم + 1 جم) كل 6 ساعات · (النشرة)",
+     "v_en": "1.5 g (ampicillin 1 g + sulbactam 0.5 g) to 3 g (2 g + 1 g) every six hours (label)"
+    }
+   ],
+   "admin": [
+    {
+     "k_ar": "التخفيف",
+     "k_en": "Dilution",
+     "v_ar": "بيتخفف في 50 إلى 100 مل ويتعطى تسريب على 15 إلى 30 دقيقة · (النشرة)",
+     "v_en": "Diluted in 50 to 100 mL and infused over 15 to 30 minutes (label)"
+    }
+   ],
+   "adjust": [],
+   "monitor": [],
+   "storage": [],
+   "src_ar": "نشرة FDA، آخر تحديث 23 يوليو 2026",
+   "src_en": "FDA label, last updated 23 Jul 2026"
+  }
+ },
+ "anidulafungin": {
+  "INTRAVENOUS": {
+   "conc": [
+    {
+     "k_ar": "التركيز",
+     "k_en": "Strength",
+     "v_ar": "فيال 50 مجم أو 100 مجم بودرة · (النشرة)",
+     "v_en": "50 mg or 100 mg powder vial (label)"
+    }
+   ],
+   "dose": [
+    {
+     "k_ar": "التحميل",
+     "k_en": "Loading",
+     "v_ar": "200 مجم في اليوم الأول · (النشرة)",
+     "v_en": "200 mg on day 1 (label)"
+    },
+    {
+     "k_ar": "الصيانة",
+     "k_en": "Maintenance",
+     "v_ar": "100 مجم مرة يوميًا بعدها، لمدة 14 يوم على الأقل بعد آخر مزرعة موجبة · (النشرة)",
+     "v_en": "100 mg once daily after that, for at least 14 days after the last positive culture (label)"
+    }
+   ],
+   "admin": [
+    {
+     "k_ar": "الطريق",
+     "k_en": "Route",
+     "v_ar": "تسريب وريدي · (النشرة)",
+     "v_en": "Intravenous infusion (label)"
+    }
+   ],
+   "adjust": [],
+   "monitor": [],
+   "storage": [],
+   "src_ar": "نشرة FDA، آخر تحديث 19 أغسطس 2025",
+   "src_en": "FDA label, last updated 19 Aug 2025"
+  }
+ },
+ "argatroban": {
+  "INTRAVENOUS": {
+   "conc": [
+    {
+     "k_ar": "التركيز",
+     "k_en": "Strength",
+     "v_ar": "250 مجم/2.5 مل (100 مجم/مل)، بيتخفف 100 مرة لـ1 مجم/مل. وفيه 50 مجم/50 مل جاهز · (النشرة)",
+     "v_en": "250 mg/2.5 mL (100 mg/mL), diluted 100-fold to 1 mg/mL; also 50 mg/50 mL ready to use (label)"
+    }
+   ],
+   "dose": [
+    {
+     "k_ar": "نقص الصفائح بالهيبارين",
+     "k_en": "Heparin-induced thrombocytopenia",
+     "v_ar": "2 ميكروجرام/كجم/دقيقة تسريب مستمر، لو مفيش قصور كبدي · (النشرة)",
+     "v_en": "2 mcg/kg/min as a continuous infusion when there is no hepatic impairment (label)"
+    },
+    {
+     "k_ar": "قسطرة القلب",
+     "k_en": "PCI",
+     "v_ar": "يبدأ بـ25 ميكروجرام/كجم/دقيقة مع بولس 350 ميكروجرام/كجم · (النشرة)",
+     "v_en": "Starts at 25 mcg/kg/min with a 350 mcg/kg bolus (label)"
+    }
+   ],
+   "admin": [
+    {
+     "k_ar": "التخفيف",
+     "k_en": "Dilution",
+     "v_ar": "بيتخفف في ملح 0.9% أو دكستروز 5% أو رينجر لاكتات لـ1 مجم/مل · (النشرة)",
+     "v_en": "Diluted in 0.9% saline, 5% dextrose or lactated Ringer's to 1 mg/mL (label)"
+    }
+   ],
+   "adjust": [],
+   "monitor": [],
+   "storage": [],
+   "src_ar": "نشرة FDA، آخر تحديث 3 مايو 2026",
+   "src_en": "FDA label, last updated 3 May 2026"
+  }
+ },
+ "atracurium": {
+  "INTRAVENOUS": {
+   "conc": [
+    {
+     "k_ar": "التركيز",
+     "k_en": "Strength",
+     "v_ar": "25 مجم/مل · (بيانات السوق المصري)",
+     "v_en": "25 مجم/مل (Egyptian market)"
+    }
+   ],
+   "dose": [
+    {
+     "k_ar": "التنبيب",
+     "k_en": "Intubation",
+     "v_ar": "0.4 إلى 0.5 مجم/كجم بولس وريد، وظروف تنبيب جيدة أو ممتازة بعد 2 إلى 2.5 دقيقة · (النشرة)",
+     "v_en": "0.4 to 0.5 mg/kg IV bolus, with good or excellent intubating conditions in 2 to 2.5 minutes (label)"
+    }
+   ],
+   "admin": [
+    {
+     "k_ar": "قبل الإعطاء",
+     "k_en": "Before giving",
+     "v_ar": "ما يتعطاش قبل ما المريض يفقد الوعي · (النشرة)",
+     "v_en": "Not given before unconsciousness has been induced (label)"
+    },
+    {
+     "k_ar": "الخلط",
+     "k_en": "Mixing",
+     "v_ar": "ما يتخلطش في نفس السرنجة مع محاليل قلوية · (النشرة)",
+     "v_en": "Not mixed in the same syringe with alkaline solutions (label)"
+    }
+   ],
+   "adjust": [],
+   "monitor": [],
+   "storage": [],
+   "src_ar": "نشرة FDA، آخر تحديث 30 مايو 2022",
+   "src_en": "FDA label, last updated 30 May 2022"
+  }
+ },
+ "bumetanide": {
+  "INTRAVENOUS": {
+   "conc": [
+    {
+     "k_ar": "التركيز",
+     "k_en": "Strength",
+     "v_ar": "0.25 مجم/مل · (بيانات السوق المصري)",
+     "v_en": "0.25 mg/mL (Egyptian market)"
+    }
+   ],
+   "dose": [
+    {
+     "k_ar": "الجرعة الأولية",
+     "k_en": "Initial dose",
+     "v_ar": "0.5 إلى 1 مجم وريد أو عضل، والوريدي على 1 إلى 2 دقيقة · (نشرة FDA، 14 أبريل 2025)",
+     "v_en": "0.5 mg to 1 mg IV or IM, given IV over 1 to 2 minutes (FDA label, 14 Apr 2025)"
+    },
+    {
+     "k_ar": "التكرار",
+     "k_en": "Repeat",
+     "v_ar": "لو الاستجابة ضعيفة: جرعة تانية أو تالتة بفاصل 2 إلى 3 ساعات · (النشرة)",
+     "v_en": "A second or third dose at 2 to 3 hour intervals if the response is insufficient (label)"
+    }
+   ],
+   "admin": [
+    {
+     "k_ar": "الطريق",
+     "k_en": "Route",
+     "v_ar": "وريدي أو عضلي، ويتحول لفموي أول ما يبقى ممكن · (النشرة)",
+     "v_en": "IV or IM; switch to oral as soon as possible (label)"
+    }
+   ],
+   "adjust": [],
+   "monitor": [],
+   "storage": [],
+   "src_ar": "نشرة FDA، آخر تحديث 14 أبريل 2025",
+   "src_en": "FDA label, last updated 14 Apr 2025"
+  }
+ },
+ "clevidipine": {
+  "INTRAVENOUS": {
+   "conc": [
+    {
+     "k_ar": "التركيز",
+     "k_en": "Strength",
+     "v_ar": "0.5 مجم/مل في فيال 50 أو 100 أو 250 مل · (نشرة FDA)",
+     "v_en": "0.5 mg/mL in 50, 100 or 250 mL vials (FDA label)"
+    }
+   ],
+   "dose": [
+    {
+     "k_ar": "التظبيط",
+     "k_en": "Titration",
+     "v_ar": "بيتظبط حسب استجابة الضغط والهدف — النشرة بتحذر إن الخبرة محدودة فوق 32 مجم/ساعة · (نشرة FDA، 9 نوفمبر 2022)",
+     "v_en": "Titrated to blood pressure response and target; experience above 32 mg/hour is limited (FDA label, 9 Nov 2022)"
+    },
+    {
+     "k_ar": "الحد اليومي",
+     "k_en": "Daily limit",
+     "v_ar": "ما يزيدش عن 1000 مل أو متوسط 21 مجم/ساعة في 24 ساعة بسبب حمل الدهون · (النشرة)",
+     "v_en": "No more than 1,000 mL or an average of 21 mg/hour per 24 hours because of the lipid load (label)"
+    }
+   ],
+   "admin": [
+    {
+     "k_ar": "الطريق",
+     "k_en": "Route",
+     "v_ar": "وريدي فقط · (النشرة)",
+     "v_en": "Intravenous use only (label)"
+    }
+   ],
+   "adjust": [],
+   "monitor": [
+    {
+     "k_ar": "المراقبة",
+     "k_en": "Monitoring",
+     "v_ar": "ضغط ونبض باستمرار أثناء التسريب وبعده لحد استقرار العلامات · (النشرة)",
+     "v_en": "Continuous blood pressure and heart rate monitoring during and after the infusion (label)"
+    }
+   ],
+   "storage": [],
+   "src_ar": "نشرة FDA، آخر تحديث 9 نوفمبر 2022",
+   "src_en": "FDA label, last updated 9 Nov 2022"
+  }
+ },
+ "diltiazem": {
+  "INTRAVENOUS": {
+   "conc": [
+    {
+     "k_ar": "التركيز",
+     "k_en": "Strength",
+     "v_ar": "التركيز محتاج مراجعة — مش مثبت من ليبل صح للشكل الوريدي",
+     "v_en": "Concentration needs review; not confirmed from a correct IV label"
+    }
+   ],
+   "dose": [
+    {
+     "k_ar": "البولس",
+     "k_en": "Bolus",
+     "v_ar": "0.25 مجم/كجم من الوزن الفعلي بولس على دقيقتين (20 مجم جرعة معقولة للمريض المتوسط) · (نشرة FDA، 18 سبتمبر 2025)",
+     "v_en": "0.25 mg/kg actual body weight as a bolus over 2 minutes (20 mg is reasonable for the average patient) (FDA label, 18 Sep 2025)"
+    },
+    {
+     "k_ar": "التسريب",
+     "k_en": "Infusion",
+     "v_ar": "يبدأ بـ10 مجم/ساعة، وممكن 5 مجم/ساعة لبعض المرضى، والزيادة 5 مجم/ساعة لحد 15 مجم/ساعة · (النشرة)",
+     "v_en": "Start at 10 mg/hour (5 mg/hour for some patients), increasing by 5 mg/hour to 15 mg/hour (label)"
+    },
+    {
+     "k_ar": "المدة",
+     "k_en": "Duration",
+     "v_ar": "التسريب لحد 24 ساعة · (النشرة)",
+     "v_en": "Infusion maintained for up to 24 hours (label)"
+    }
+   ],
+   "admin": [
+    {
+     "k_ar": "الطريق",
+     "k_en": "Route",
+     "v_ar": "وريدي · (النشرة)",
+     "v_en": "Intravenous (label)"
+    }
+   ],
+   "adjust": [],
+   "monitor": [],
+   "storage": [],
+   "src_ar": "نشرة FDA، آخر تحديث 18 سبتمبر 2025",
+   "src_en": "FDA label, last updated 18 Sep 2025"
+  }
+ },
+ "famotidine": {
+  "INTRAVENOUS": {
+   "conc": [
+    {
+     "k_ar": "التركيز",
+     "k_en": "Strength",
+     "v_ar": "20 مجم/2 مل، يعني 10 مجم/مل · (بيانات السوق المصري)",
+     "v_en": "20 mg/2 mL, i.e. 10 mg/mL (Egyptian market)"
+    }
+   ],
+   "dose": [
+    {
+     "k_ar": "الجرعة",
+     "k_en": "Dose",
+     "v_ar": "20 مجم وريد كل 12 ساعة للكبار · (نشرة FDA، 9 أبريل 2024)",
+     "v_en": "20 mg intravenously every 12 hours in adults (FDA label, 9 Apr 2024)"
+    }
+   ],
+   "admin": [
+    {
+     "k_ar": "الطريق",
+     "k_en": "Route",
+     "v_ar": "وريدي لحد ما العلاج الفموي يبقى ممكن · (النشرة)",
+     "v_en": "Intravenous until oral therapy can start (label)"
+    }
+   ],
+   "adjust": [],
+   "monitor": [],
+   "storage": [],
+   "src_ar": "نشرة FDA، آخر تحديث 9 أبريل 2024",
+   "src_en": "FDA label, last updated 9 Apr 2024"
+  }
+ },
+ "levetiracetam": {
+  "INTRAVENOUS": {
+   "conc": [
+    {
+     "k_ar": "التركيز",
+     "k_en": "Strength",
+     "v_ar": "فيال 500 مجم، يعني 100 مجم/مل · (نشرة FDA)",
+     "v_en": "500 mg vial, i.e. 100 mg/mL (FDA label)"
+    }
+   ],
+   "dose": [
+    {
+     "k_ar": "الكبار 16 سنة وأكثر",
+     "k_en": "Adults 16 and over",
+     "v_ar": "500 مجم مرتين يوميًا، والزيادة 500 مجم مرتين يوميًا كل أسبوعين لحد 1500 مجم مرتين يوميًا · (نشرة FDA، 1 مايو 2025)",
+     "v_en": "500 mg twice daily, increasing by 500 mg twice daily every 2 weeks to 1,500 mg twice daily (FDA label, 1 May 2025)"
+    }
+   ],
+   "admin": [
+    {
+     "k_ar": "الطريق",
+     "k_en": "Route",
+     "v_ar": "وريدي فقط · (النشرة)",
+     "v_en": "Intravenous use only (label)"
+    }
+   ],
+   "adjust": [],
+   "monitor": [],
+   "storage": [],
+   "src_ar": "نشرة FDA، آخر تحديث 1 مايو 2025",
+   "src_en": "FDA label, last updated 1 May 2025"
+  }
+ },
+ "fosphenytoin": {
+  "INTRAVENOUS": {
+   "conc": [
+    {
+     "k_ar": "التركيز",
+     "k_en": "Strength",
+     "v_ar": "50 مجم معادل فينيتوين/مل (فيال 500 مجم معادل) · (نشرة FDA)",
+     "v_en": "50 mg phenytoin equivalents per mL (500 mg PE vial) (FDA label)"
+    }
+   ],
+   "dose": [
+    {
+     "k_ar": "حالة الصرع",
+     "k_en": "Status epilepticus",
+     "v_ar": "جرعة تحميل للكبار 15 إلى 20 مجم/كجم، والجرعة والتركيز والمعدل بيتكتبوا دايمًا كمعادل فينيتوين · (نشرة FDA، 17 أكتوبر 2023)",
+     "v_en": "Adult loading dose 15 to 20 mg/kg; dose, concentration and rate are always expressed as phenytoin equivalents (FDA label, 17 Oct 2023)"
+    }
+   ],
+   "admin": [
+    {
+     "k_ar": "الطريق",
+     "k_en": "Route",
+     "v_ar": "وريدي · (النشرة)",
+     "v_en": "Intravenous (label)"
+    }
+   ],
+   "adjust": [],
+   "monitor": [],
+   "storage": [],
+   "src_ar": "نشرة FDA، آخر تحديث 17 أكتوبر 2023",
+   "src_en": "FDA label, last updated 17 Oct 2023"
+  }
+ },
+ "glucagon": {
+  "INTRAVENOUS": {
+   "conc": [
+    {
+     "k_ar": "التركيز",
+     "k_en": "Strength",
+     "v_ar": "1 مجم/مل · (بيانات السوق المصري)",
+     "v_en": "1 mg/mL (Egyptian market)"
+    }
+   ],
+   "dose": [
+    {
+     "k_ar": "نقص السكر الشديد",
+     "k_en": "Severe hypoglycaemia",
+     "v_ar": "النشرة بتشرح جرعة الاستخدام تحت الجلد لحالات نقص السكر الشديد — راجع القسم كامل قبل الاستخدام · (نشرة FDA، 7 يوليو 2026)",
+     "v_en": "The label sets out the subcutaneous dose for severe hypoglycaemia; read the full section before use (FDA label, 7 Jul 2026)"
+    }
+   ],
+   "admin": [
+    {
+     "k_ar": "الطريق",
+     "k_en": "Route",
+     "v_ar": "تحت الجلد حسب النشرة · (النشرة)",
+     "v_en": "Subcutaneous per the label (label)"
+    }
+   ],
+   "adjust": [],
+   "monitor": [],
+   "storage": [],
+   "src_ar": "نشرة FDA، آخر تحديث 7 يوليو 2026",
+   "src_en": "FDA label, last updated 7 Jul 2026"
+  }
+ },
+ "lidocaine": {
+  "INTRAVENOUS": {
+   "conc": [
+    {
+     "k_ar": "التركيز",
+     "k_en": "Strength",
+     "v_ar": "أمبولات 5 مل (50 مجم) أو 100 مجم — دي الأحجام المسموح بها للحقن المباشر · (النشرة)",
+     "v_en": "5 mL (50 mg) or 100 mg ampoules; these are the sizes allowed for direct IV injection (label)"
+    }
+   ],
+   "dose": [
+    {
+     "k_ar": "البولس",
+     "k_en": "Bolus",
+     "v_ar": "50 إلى 100 مجم (0.7 إلى 1.4 مجم/كجم) · (نشرة FDA، 10 يوليو 2026)",
+     "v_en": "50 to 100 mg (0.70 to 1.4 mg/kg) (FDA label, 10 Jul 2026)"
+    }
+   ],
+   "admin": [
+    {
+     "k_ar": "الطريق",
+     "k_en": "Route",
+     "v_ar": "حقن وريدي مباشر بأحجام 5 مل أو 50 أو 100 مجم بس · (النشرة)",
+     "v_en": "Direct IV injection using only the 5 mL, 50 mg or 100 mg sizes (label)"
+    }
+   ],
+   "adjust": [],
+   "monitor": [],
+   "storage": [],
+   "src_ar": "نشرة FDA، آخر تحديث 10 يوليو 2026",
+   "src_en": "FDA label, last updated 10 Jul 2026"
+  }
+ },
+ "ketorolac": {
+  "INTRAVENOUS": {
+   "conc": [
+    {
+     "k_ar": "التركيز",
+     "k_en": "Strength",
+     "v_ar": "30 مجم/2 مل، يعني 15 مجم/مل · (بيانات السوق المصري)",
+     "v_en": "30 mg/2 mL, i.e. 15 mg/mL (Egyptian market)"
+    }
+   ],
+   "dose": [
+    {
+     "k_ar": "وريدي — أقل من 65 سنة",
+     "k_en": "IV, under 65",
+     "v_ar": "30 مجم جرعة واحدة · (نشرة FDA، 12 أكتوبر 2022)",
+     "v_en": "One dose of 30 mg (FDA label, 12 Oct 2022)"
+    },
+    {
+     "k_ar": "وريدي — 65 سنة أو أكثر",
+     "k_en": "IV, 65 and over",
+     "v_ar": "15 مجم جرعة واحدة (وكذلك مع قصور الكلى أو وزن أقل من 50 كجم) · (النشرة)",
+     "v_en": "One dose of 15 mg (also with renal impairment or under 50 kg) (label)"
+    }
+   ],
+   "admin": [
+    {
+     "k_ar": "الطريق",
+     "k_en": "Route",
+     "v_ar": "وريدي أو عضلي · (النشرة)",
+     "v_en": "Intravenous or intramuscular (label)"
+    }
+   ],
+   "adjust": [],
+   "monitor": [],
+   "storage": [],
+   "src_ar": "نشرة FDA، آخر تحديث 12 أكتوبر 2022",
+   "src_en": "FDA label, last updated 12 Oct 2022"
+  }
+ },
+ "phenylephrine": {
+  "INTRAVENOUS": {
+   "conc": [
+    {
+     "k_ar": "التركيز",
+     "k_en": "Strength",
+     "v_ar": "10 مجم/مل · (نشرة FDA)",
+     "v_en": "10 mg/mL (FDA label)"
+    }
+   ],
+   "dose": [
+    {
+     "k_ar": "هبوط الضغط أثناء التخدير",
+     "k_en": "Hypotension during anaesthesia",
+     "v_ar": "بيتعطى بولس وريدي أو تسريب مخفف — لازم يتخفف قبل الاستخدام · (نشرة FDA، 2 نوفمبر 2023)",
+     "v_en": "Given as an IV bolus or dilute infusion; must be diluted before use (FDA label, 2 Nov 2023)"
+    }
+   ],
+   "admin": [
+    {
+     "k_ar": "التخفيف",
+     "k_en": "Dilution",
+     "v_ar": "لازم يتخفف قبل الإعطاء · (النشرة)",
+     "v_en": "Dilute before administration (label)"
+    }
+   ],
+   "adjust": [],
+   "monitor": [],
+   "storage": [],
+   "src_ar": "نشرة FDA، آخر تحديث 2 نوفمبر 2023",
+   "src_en": "FDA label, last updated 2 Nov 2023"
+  }
+ },
+ "ephedrine": {
+  "INTRAVENOUS": {
+   "conc": [
+    {
+     "k_ar": "التركيز",
+     "k_en": "Strength",
+     "v_ar": "25 مجم/مل · (بيانات السوق المصري)",
+     "v_en": "25 mg/mL (Egyptian market)"
+    }
+   ],
+   "dose": [
+    {
+     "k_ar": "هبوط الضغط أثناء التخدير",
+     "k_en": "Hypotension during anaesthesia",
+     "v_ar": "5 إلى 10 مجم بولس وريد حسب الحاجة، بحد أقصى 50 مجم · (نشرة FDA، 17 مارس 2026)",
+     "v_en": "5 to 10 mg IV bolus as needed, not exceeding 50 mg (FDA label, 17 Mar 2026)"
+    }
+   ],
+   "admin": [
+    {
+     "k_ar": "التخفيف",
+     "k_en": "Dilution",
+     "v_ar": "لازم يتخفف قبل الاستخدام · (النشرة)",
+     "v_en": "Dilute before use (label)"
+    }
+   ],
+   "adjust": [],
+   "monitor": [],
+   "storage": [],
+   "src_ar": "نشرة FDA، آخر تحديث 17 مارس 2026",
+   "src_en": "FDA label, last updated 17 Mar 2026"
+  }
+ },
+ "epoprostenol": {
+  "INTRAVENOUS": {
+   "conc": [
+    {
+     "k_ar": "التركيز",
+     "k_en": "Strength",
+     "v_ar": "فيال بودرة بيتحل بماء معقم أو ملح 0.9% بس · (النشرة)",
+     "v_en": "Powder vial reconstituted only with sterile water or 0.9% saline (label)"
+    }
+   ],
+   "dose": [
+    {
+     "k_ar": "البداية",
+     "k_en": "Start",
+     "v_ar": "2 نانوجرام/كجم/دقيقة، والزيادة 2 نانوجرام/كجم/دقيقة كل 15 دقيقة أو أكثر لحد التأثير أو حد التحمل · (نشرة FDA، 15 مايو 2022)",
+     "v_en": "2 ng/kg/min, increasing by 2 ng/kg/min every 15 minutes or longer until dose-limiting effects or tolerance (FDA label, 15 May 2022)"
+    }
+   ],
+   "admin": [
+    {
+     "k_ar": "الطريق",
+     "k_en": "Route",
+     "v_ar": "تسريب وريدي مستمر · (النشرة)",
+     "v_en": "Continuous IV infusion (label)"
+    },
+    {
+     "k_ar": "الخلط",
+     "k_en": "Mixing",
+     "v_ar": "ما يتخلطش ولا يتعطى مع محاليل أو أدوية وريدية تانية · (النشرة)",
+     "v_en": "Not mixed or given with other parenteral solutions or drugs (label)"
+    }
+   ],
+   "adjust": [],
+   "monitor": [],
+   "storage": [],
+   "src_ar": "نشرة FDA، آخر تحديث 15 مايو 2022",
+   "src_en": "FDA label, last updated 15 May 2022"
+  }
  }
 }
