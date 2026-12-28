@@ -462,8 +462,8 @@
     {
      "k_ar": "الكالسيوم",
      "k_en": "Calcium",
-     "v_ar": "ممنوع يتعطى في نفس الوقت مع محاليل فيها كالسيوم (زي رينجر)، ولا في نفس الخط — ممكن يتكوّن راسب · (النشرة، قسم الجرعات)",
-     "v_en": "Must not be given at the same time as calcium-containing solutions such as Ringer's, nor in the same line; a precipitate can form (label, dosage section)"
+     "v_ar": "ممنوع يتعطى في نفس الوقت مع محاليل فيها كالسيوم (زي رينجر) ولا في نفس الخط — ممكن يتكوّن راسب. في الكبار ممكن يتعطى بالتتابع لو الخط اتغسل كويس بينهم. وفي الرضع أقل من 28 يوم ممنوع تمامًا · (نشرة FDA)",
+     "v_en": "Not at the same time as calcium-containing solutions such as Ringer's, and not in the same line, because a precipitate can form. In patients other than neonates it may be given sequentially if the line is thoroughly flushed between infusions; contraindicated in neonates 28 days or younger (FDA label)"
     }
    ],
    "adjust": [
@@ -749,6 +749,140 @@
    "storage": [],
    "src_ar": "نشرة FDA، آخر تحديث 25 سبتمبر 2026",
    "src_en": "FDA label, last updated 25 Sep 2026"
+  }
+ },
+ "metamizole": {
+  "INTRAVENOUS": {
+   "conc": [
+    {
+     "k_ar": "الأمبولة",
+     "k_en": "Ampoule",
+     "v_ar": "500 مجم/مل — يعني 1 جم في 2 مل",
+     "v_en": "500 mg/mL (1 g in 2 mL)"
+    },
+    {
+     "k_ar": "التخفيف",
+     "k_en": "Dilution",
+     "v_ar": "بيتعطى وريدي ببطء شديد لتقليل خطر هبوط الضغط · (EMA 2018)",
+     "v_en": "Give the IV dose very slowly to reduce the risk of hypotension (EMA 2018)"
+    }
+   ],
+   "dose": [
+    {
+     "k_ar": "جرعة الكبار",
+     "k_en": "Adult single dose",
+     "v_ar": "من 1 إلى 2 مل (500 إلى 1000 مجم) جرعة واحدة، وتتكرر حتى 4 مرات في اليوم بفاصل 6-8 ساعات · (EMA SmPC 2018)",
+     "v_en": "1 to 2 mL (500 to 1,000 mg) as a single dose, up to 4 times daily at 6-8 hour intervals (EMA SmPC 2018)"
+    },
+    {
+     "k_ar": "الحد اليومي",
+     "k_en": "Daily maximum",
+     "v_ar": "من 4 إلى 8 مل (2000 إلى 4000 مجم) في اليوم · (نفس المصدر)",
+     "v_en": "4 to 8 mL (2,000 to 4,000 mg) per day (same source)"
+    },
+    {
+     "k_ar": "لو الحاجة أكبر",
+     "k_en": "If more is needed",
+     "v_ar": "يجوز رفع الجرعة الواحدة لـ 5 مل (2500 مجم) واليومية لـ 10 مل (5000 مجم) · (نفس المصدر)",
+     "v_en": "The single dose may be raised to 5 mL (2,500 mg) and the daily dose to 10 mL (5,000 mg) (same source)"
+    }
+   ],
+   "admin": [
+    {
+     "k_ar": "الطريق",
+     "k_en": "Route",
+     "v_ar": "وريدي ببطء شديد، أو عضلي. الأطفال أقل من سنة عضلي بس · (نفس المصدر)",
+     "v_en": "Very slow IV, or IM; under 1 year intramuscular only (same source)"
+    },
+    {
+     "k_ar": "وقت التأثير",
+     "k_en": "Onset",
+     "v_ar": "التأثير بيبان بعد 30 دقيقة من الحقن · (نفس المصدر)",
+     "v_en": "Effect is expected 30 minutes after parenteral administration (same source)"
+    }
+   ],
+   "adjust": [
+    {
+     "k_ar": "الكبد والكلى",
+     "k_en": "Liver and kidney",
+     "v_ar": "في القصور الكبدي أو الكلوي: تتجنب الجرعات العالية المتكررة. الاستخدام القصير مش محتاج تعديل · (نفس المصدر)",
+     "v_en": "Impaired hepatic or renal function: avoid multiple high doses; short-term use needs no reduction (same source)"
+    }
+   ],
+   "monitor": [
+    {
+     "k_ar": "الحمل",
+     "k_en": "Pregnancy",
+     "v_ar": "ممنوع في الثلث التالت من الحمل · (نفس المصدر)",
+     "v_en": "Contraindicated in the third trimester of pregnancy (same source)"
+    },
+    {
+     "k_ar": "الضغط",
+     "k_en": "Blood pressure",
+     "v_ar": "السرعة العالية في الحقن بترفع خطر هبوط الضغط — لازم ببطء شديد · (نفس المصدر)",
+     "v_en": "Fast IV injection raises the risk of hypotension; give it very slowly (same source)"
+    }
+   ],
+   "storage": [],
+   "src_ar": "EMA SmPC — إحالة المادة 31، 2018",
+   "src_en": "EMA SmPC - Article 31 referral, 2018"
+  },
+  "ORAL": {
+   "conc": [
+    {
+     "k_ar": "الأقراص",
+     "k_en": "Tablets",
+     "v_ar": "500 مجم للقرص · (EMA SmPC 2018)",
+     "v_en": "500 mg per tablet (EMA SmPC 2018)"
+    }
+   ],
+   "dose": [
+    {
+     "k_ar": "جرعة الكبار",
+     "k_en": "Adult single dose",
+     "v_ar": "حتى 1000 مجم جرعة واحدة، وتتكرر حتى 4 مرات في اليوم بفاصل 6-8 ساعات · (EMA SmPC 2018)",
+     "v_en": "Up to 1,000 mg as a single dose, up to 4 times daily at 6-8 hour intervals (EMA SmPC 2018)"
+    },
+    {
+     "k_ar": "الحد اليومي",
+     "k_en": "Daily maximum",
+     "v_ar": "من 2000 إلى 4000 مجم في اليوم · (نفس المصدر)",
+     "v_en": "2,000 to 4,000 mg per day (same source)"
+    },
+    {
+     "k_ar": "الأطفال",
+     "k_en": "Children",
+     "v_ar": "8 إلى 16 مجم/كجم جرعة واحدة، وفي الحمى 10 مجم/كجم عادةً كافية · (نفس المصدر)",
+     "v_en": "8-16 mg/kg as a single dose; for fever 10 mg/kg is generally sufficient (same source)"
+    }
+   ],
+   "admin": [
+    {
+     "k_ar": "وقت التأثير",
+     "k_en": "Onset",
+     "v_ar": "التأثير بيبان بعد 30 إلى 60 دقيقة من البلع · (نفس المصدر)",
+     "v_en": "Effect is expected 30 to 60 minutes after oral administration (same source)"
+    }
+   ],
+   "adjust": [
+    {
+     "k_ar": "الكبد والكلى",
+     "k_en": "Liver and kidney",
+     "v_ar": "تتجنب الجرعات العالية المتكررة في القصور الكبدي أو الكلوي · (نفس المصدر)",
+     "v_en": "Avoid multiple high doses in hepatic or renal impairment (same source)"
+    }
+   ],
+   "monitor": [
+    {
+     "k_ar": "الحمل",
+     "k_en": "Pregnancy",
+     "v_ar": "ممنوع في الثلث التالت من الحمل · (نفس المصدر)",
+     "v_en": "Contraindicated in the third trimester of pregnancy (same source)"
+    }
+   ],
+   "storage": [],
+   "src_ar": "EMA SmPC — إحالة المادة 31، 2018",
+   "src_en": "EMA SmPC - Article 31 referral, 2018"
   }
  }
 }
