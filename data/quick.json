@@ -884,5 +884,294 @@
    "src_ar": "EMA SmPC — إحالة المادة 31، 2018",
    "src_en": "EMA SmPC - Article 31 referral, 2018"
   }
+ },
+ "insulin human": {
+  "INTRAVENOUS": {
+   "conc": [
+    {
+     "k_ar": "التركيز",
+     "k_en": "Strength",
+     "v_ar": "اقرأ التركيز المكتوب على الأمبولة — التركيزات مختلفة بين الشركات",
+     "v_en": "Read the strength printed on the ampoule; it differs between products"
+    },
+    {
+     "k_ar": "التخفيف",
+     "k_en": "Dilution",
+     "v_ar": "بيتخفف للتسريب الوريدي، وما يتضافش عليه أي دوا تاني، وما يتوصلش في سلسلة · (النشرة)",
+     "v_en": "Diluted for IV infusion; no additives, and not used in series connections (label)"
+    }
+   ],
+   "dose": [
+    {
+     "k_ar": "الجرعة",
+     "k_en": "Dose",
+     "v_ar": "مفيش جرعة ثابتة في النشرة — الجرعة بتتفرد حسب احتياج المريض ونتايج قياس السكر والهدف العلاجي · (نشرة FDA، 7 مارس 2025)",
+     "v_en": "The label sets no fixed dose; individualise to metabolic needs, glucose readings and the glycaemic goal (FDA label, 7 Mar 2025)"
+    },
+    {
+     "k_ar": "التعديل",
+     "k_en": "Adjustment",
+     "v_ar": "الجرعة بتتغير مع تغير التغذية أو وظيفة الكلى أو الكبد أو في المرض الحاد · (النشرة)",
+     "v_en": "Dose changes with nutrition, renal or hepatic function, or acute illness (label)"
+    }
+   ],
+   "admin": [
+    {
+     "k_ar": "الطريق",
+     "k_en": "Route",
+     "v_ar": "وريدي تحت إشراف طبي وبمراقبة قريبة للسكر والبوتاسيوم · (النشرة)",
+     "v_en": "Intravenous only under medical supervision with close monitoring of blood glucose and potassium (label)"
+    }
+   ],
+   "adjust": [
+    {
+     "k_ar": "الكلى والكبد",
+     "k_en": "Kidney and liver",
+     "v_ar": "ممكن تحتاج تعديل جرعة مع تغير وظيفة الكلى أو الكبد · (النشرة)",
+     "v_en": "Dose adjustment may be needed with changes in renal or hepatic function (label)"
+    }
+   ],
+   "monitor": [
+    {
+     "k_ar": "السكر والبوتاسيوم",
+     "k_en": "Glucose and potassium",
+     "v_ar": "مراقبة قريبة لسكر الدم والبوتاسيوم — التحذير الأساسي في النشرة · (النشرة، بند 2.1)",
+     "v_en": "Close monitoring of blood glucose and potassium is the label's main requirement (label, section 2.1)"
+    }
+   ],
+   "storage": [],
+   "src_ar": "نشرة FDA، آخر تحديث 7 مارس 2025",
+   "src_en": "FDA label, last updated 7 Mar 2025"
+  }
+ },
+ "potassium chloride": {
+  "INTRAVENOUS": {
+   "conc": [
+    {
+     "k_ar": "التركيز",
+     "k_en": "Strength",
+     "v_ar": "الأعلى 400 مكافئ/لتر بيتعطى في وريد مركزي بس · (نشرة FDA، 9 يناير 2026)",
+     "v_en": "The highest concentration (400 mEq/L) is given via a central line only (FDA label, 9 Jan 2026)"
+    }
+   ],
+   "dose": [
+    {
+     "k_ar": "المعدل المعتاد",
+     "k_en": "Usual rate",
+     "v_ar": "ما يزيدش عادةً عن 10 مكافئ/ساعة أو 200 مكافئ في 24 ساعة، لو البوتاسيوم أعلى من 2.5 مكافئ/لتر · (النشرة)",
+     "v_en": "Not usually above 10 mEq/hour or 200 mEq per 24 hours when serum potassium is above 2.5 mEq/L (label)"
+    },
+    {
+     "k_ar": "الحالات الطارئة",
+     "k_en": "Urgent",
+     "v_ar": "لو البوتاسيوم أقل من 2.0 أو فيه تغيرات في رسم القلب أو شلل عضلي: ممكن لحد 40 مكافئ/ساعة أو 400 مكافئ في 24 ساعة، بمراقبة قلب مستمرة وقياسات متكررة · (النشرة)",
+     "v_en": "If potassium is under 2.0 mEq/L, or with ECG changes or muscle paralysis: up to 40 mEq/hour or 400 mEq per 24 hours, with continuous ECG monitoring and frequent potassium levels (label)"
+    }
+   ],
+   "admin": [
+    {
+     "k_ar": "الطريق",
+     "k_en": "Route",
+     "v_ar": "وريدي بمضخة معايرة بسرعة بطيئة ومنتظمة — والمركزي أفضل لكل التركيزات · (النشرة)",
+     "v_en": "Intravenous by calibrated infusion device at a slow controlled rate; a central line is preferred for all concentrations (label)"
+    },
+    {
+     "k_ar": "الكاثيتر",
+     "k_en": "Catheter",
+     "v_ar": "اتأكد من مكان الكاثيتر قبل التسريب · (النشرة)",
+     "v_en": "Verify catheter placement before infusion (label)"
+    }
+   ],
+   "adjust": [
+    {
+     "k_ar": "البوتاسيوم",
+     "k_en": "Serum potassium",
+     "v_ar": "الجرعة والمعدل بيتحددوا حسب حالة المريض ومستوى البوتاسيوم · (النشرة)",
+     "v_en": "Dose and rate depend on the patient's condition and serum potassium (label)"
+    }
+   ],
+   "monitor": [
+    {
+     "k_ar": "رسم القلب",
+     "k_en": "ECG",
+     "v_ar": "في المعدلات العالية: مراقبة قلب مستمرة وقياسات بوتاسيوم متكررة لتجنب فرط البوتاسيوم وتوقف القلب · (النشرة)",
+     "v_en": "At high rates: continuous ECG and frequent potassium levels to avoid hyperkalaemia and cardiac arrest (label)"
+    }
+   ],
+   "storage": [],
+   "src_ar": "نشرة FDA، آخر تحديث 9 يناير 2026",
+   "src_en": "FDA label, last updated 9 Jan 2026"
+  }
+ },
+ "morphine": {
+  "INTRAVENOUS": {
+   "conc": [
+    {
+     "k_ar": "التركيز",
+     "k_en": "Strength",
+     "v_ar": "اقرأ التركيز المكتوب على الأمبولة — التركيزات مختلفة بين الشركات",
+     "v_en": "Read the strength printed on the ampoule; it differs between products"
+    }
+   ],
+   "dose": [
+    {
+     "k_ar": "الجرعة الوريدية للكبار",
+     "k_en": "Adult IV dose",
+     "v_ar": "1 مجم بولس، والمدى من 0.2 إلى 3 مجم للجرعة المتزايدة، وفاصل قفل 6 دقايق · (نشرة FDA، 30 ديسمبر 2024)",
+     "v_en": "A 1 mg bolus, with a range of 0.2 to 3 mg per incremental dose; lockout interval 6 minutes (FDA label, 30 Dec 2024)"
+    },
+    {
+     "k_ar": "المبدأ",
+     "k_en": "Principle",
+     "v_ar": "أقل جرعة فعالة لأقصر مدة، حسب شدة الألم واستجابة المريض وخبرته السابقة بالمسكنات · (النشرة)",
+     "v_en": "Lowest effective dose for the shortest duration, based on pain severity, response and prior analgesic experience (label)"
+    }
+   ],
+   "admin": [
+    {
+     "k_ar": "الطريق",
+     "k_en": "Route",
+     "v_ar": "وريدي بمضخة PCA معايرة — النشرة بتحذر من الخلط بين مجم ومل · (النشرة)",
+     "v_en": "Intravenous with a compatible PCA pump; the label warns about mg/mL mix-ups (label)"
+    }
+   ],
+   "adjust": [
+    {
+     "k_ar": "الوقف",
+     "k_en": "Stopping",
+     "v_ar": "ما يتوقفش فجأة في مريض معتمد على الأفيون · (النشرة)",
+     "v_en": "Do not stop abruptly in a physically dependent patient (label)"
+    }
+   ],
+   "monitor": [
+    {
+     "k_ar": "التنفس",
+     "k_en": "Breathing",
+     "v_ar": "مورفين وريدي ممكن يعمل تثبيط تنفسي — راقب معدل التنفس ومستوى الوعي · (تحذير النشرة)",
+     "v_en": "IV morphine can depress breathing; watch respiratory rate and level of consciousness (label warning)"
+    }
+   ],
+   "storage": [],
+   "src_ar": "نشرة FDA، آخر تحديث 30 ديسمبر 2024",
+   "src_en": "FDA label, last updated 30 Dec 2024"
+  }
+ },
+ "fentanyl": {
+  "INTRAVENOUS": {
+   "conc": [
+    {
+     "k_ar": "التركيز",
+     "k_en": "Strength",
+     "v_ar": "اقرأ التركيز المكتوب على الأمبولة — التركيزات مختلفة بين الشركات",
+     "v_en": "Read the strength printed on the ampoule; it differs between products"
+    }
+   ],
+   "dose": [
+    {
+     "k_ar": "بداية العلاج للكبار",
+     "k_en": "Adult starting dose",
+     "v_ar": "50 إلى 100 ميكروجرام · (نشرة FDA، 24 سبتمبر 2025)",
+     "v_en": "50 mcg to 100 mcg (FDA label, 24 Sep 2025)"
+    },
+    {
+     "k_ar": "الأطفال 2-12 سنة",
+     "k_en": "Children 2-12 years",
+     "v_ar": "جرعة أقل، من 2 إلى 3 ميكروجرام/كجم · (النشرة)",
+     "v_en": "A reduced dose, as low as 2 mcg/kg to 3 mcg/kg (label)"
+    }
+   ],
+   "admin": [
+    {
+     "k_ar": "مين يعطيه",
+     "k_en": "Who gives it",
+     "v_ar": "لازم يكون متدرب على التخدير الوريدي وإدارة تأثير الأفيونات على التنفس · (النشرة)",
+     "v_en": "Only by persons trained in IV anaesthesia and managing opioid respiratory effects (label)"
+    },
+    {
+     "k_ar": "التجهيز",
+     "k_en": "Equipment",
+     "v_ar": "لازم يكون فيه مضاد أفيونات وأجهزة إنعاش وتنبيب وأكسجين جاهزين · (النشرة)",
+     "v_en": "An opioid antagonist, resuscitation and intubation equipment and oxygen must be ready (label)"
+    }
+   ],
+   "adjust": [
+    {
+     "k_ar": "التفريد",
+     "k_en": "Individualise",
+     "v_ar": "حسب السن والوزن والحالة والمرض المصاحب والأدوية التانية ونوع التخدير · (النشرة)",
+     "v_en": "By age, weight, physical status, comorbidities, other drugs and the procedure (label)"
+    }
+   ],
+   "monitor": [
+    {
+     "k_ar": "التنفس",
+     "k_en": "Breathing",
+     "v_ar": "تثبيط تنفسي هو الخطر الأساسي — مراقبة مستمرة · (النشرة)",
+     "v_en": "Respiratory depression is the main risk; continuous monitoring (label)"
+    }
+   ],
+   "storage": [],
+   "src_ar": "نشرة FDA، آخر تحديث 24 سبتمبر 2025",
+   "src_en": "FDA label, last updated 24 Sep 2025"
+  }
+ },
+ "midazolam": {
+  "INTRAVENOUS": {
+   "conc": [
+    {
+     "k_ar": "التركيز",
+     "k_en": "Strength",
+     "v_ar": "اقرأ التركيز المكتوب على الأمبولة — التركيزات مختلفة بين الشركات",
+     "v_en": "Read the strength printed on the ampoule; it differs between products"
+    },
+    {
+     "k_ar": "الفرق",
+     "k_en": "Potency",
+     "v_ar": "أقوى من الديازيبام 3 إلى 4 مرات لكل مجم · (النشرة)",
+     "v_en": "3 to 4 times as potent per mg as diazepam (label)"
+    }
+   ],
+   "dose": [
+    {
+     "k_ar": "جرعة التحميل",
+     "k_en": "Loading",
+     "v_ar": "0.01 إلى 0.05 مجم/كجم (حوالي 0.5 إلى 4 مجم للبالغ العادي) ببطء أو تسريب على عدة دقايق، وتتكرر كل 10-15 دقيقة لحد التهدئة المطلوبة · (نشرة FDA، 12 أغسطس 2026)",
+     "v_en": "0.01 to 0.05 mg/kg (about 0.5 to 4 mg for a typical adult) slowly or infused over several minutes; repeat at 10-15 minute intervals until sedated (FDA label, 12 Aug 2026)"
+    },
+    {
+     "k_ar": "الصيانة",
+     "k_en": "Maintenance",
+     "v_ar": "0.02 إلى 0.1 مجم/كجم/ساعة (1 إلى 7 مجم/ساعة) كبداية، والتعديل بنسبة 25% إلى 50% · (النشرة)",
+     "v_en": "Initial infusion 0.02 to 0.1 mg/kg/hour (1 to 7 mg/hour); adjust by 25% to 50% of the initial rate (label)"
+    }
+   ],
+   "admin": [
+    {
+     "k_ar": "الطريق",
+     "k_en": "Route",
+     "v_ar": "وريدي ببطء — الإعطاء السريع بيعمل تثبيط تنفسي وانغلاق مجرى الهواء · (تحذير النشرة)",
+     "v_en": "Slow IV; rapid administration can cause respiratory depression and airway obstruction (label warning)"
+    }
+   ],
+   "adjust": [
+    {
+     "k_ar": "الحالات",
+     "k_en": "Situations",
+     "v_ar": "أقل جرعة لو فيه تأثير باقي من أدوية التخدير أو مع مسكنات أو مهدئات تانية · (النشرة)",
+     "v_en": "Use the lowest doses with residual anaesthetic effect or with other sedatives or opioids (label)"
+    }
+   ],
+   "monitor": [
+    {
+     "k_ar": "المراقبة",
+     "k_en": "Monitoring",
+     "v_ar": "لازم تجهيزات مراقبة واكتشاف وتصحيح أي تفاعل قلبي تنفسي لكل مريض، وتقييم التهدئة على فترات منتظمة · (النشرة)",
+     "v_en": "Monitoring, detection and correction of cardiorespiratory events must be available for every patient; assess sedation at regular intervals (label)"
+    }
+   ],
+   "storage": [],
+   "src_ar": "نشرة FDA، آخر تحديث 12 أغسطس 2026",
+   "src_en": "FDA label, last updated 12 Aug 2026"
+  }
  }
 }
