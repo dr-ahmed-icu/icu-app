@@ -5836,5 +5836,241 @@
    "src_ar": "نشرة FDA، آخر تحديث 29 مايو 2026",
    "src_en": "FDA label, last updated 29 May 2026"
   }
+ },
+ "ceftazidime avibactam": {
+  "INTRAVENOUS": {
+   "conc": [
+    {
+     "k_ar": "التركيز",
+     "k_en": "Strength",
+     "v_ar": "فيال 2.5 جم (سيفتازيديم 2 جم + أفبكتام 0.5 جم) · (النشرة)",
+     "v_en": "2.5 g vial (ceftazidime 2 g + avibactam 0.5 g) (label)"
+    }
+   ],
+   "dose": [
+    {
+     "k_ar": "الجرعة",
+     "k_en": "Dose",
+     "v_ar": "2.5 جم كل 8 ساعات تسريب على ساعتين، لتصفية كرياتينين أعلى من 50 · (نشرة FDA، 30 أبريل 2025)",
+     "v_en": "2.5 g every 8 hours infused over 2 hours, for creatinine clearance above 50 (FDA label, 30 Apr 2025)"
+    },
+    {
+     "k_ar": "مع الميترونيدازول",
+     "k_en": "With metronidazole",
+     "v_ar": "في عدوى البطن المركبة بيتستخدم مع ميترونيدازول 0.5 جم وريد كل 8 ساعات · (النشرة)",
+     "v_en": "In complicated intra-abdominal infection it is used with metronidazole 0.5 g IV every 8 hours (label)"
+    }
+   ],
+   "admin": [
+    {
+     "k_ar": "السرعة",
+     "k_en": "Rate",
+     "v_ar": "تسريب على ساعتين · (النشرة)",
+     "v_en": "Infused over 2 hours (label)"
+    }
+   ],
+   "adjust": [],
+   "monitor": [],
+   "storage": [],
+   "src_ar": "نشرة FDA، آخر تحديث 30 أبريل 2025",
+   "src_en": "FDA label, last updated 30 Apr 2025"
+  }
+ },
+ "clindamycin": {
+  "INTRAVENOUS": {
+   "conc": [
+    {
+     "k_ar": "التركيز",
+     "k_en": "Strength",
+     "v_ar": "أمبولات 300 و600 و900 مجم — اقرأ الشدة على الأمبولة · (النشرة)",
+     "v_en": "300, 600 and 900 mg ampoules; read the strength (label)"
+    }
+   ],
+   "dose": [
+    {
+     "k_ar": "الجرعة",
+     "k_en": "Dose",
+     "v_ar": "600 مجم كل 8 ساعات في العدوى الشديدة · (نشرة FDA، 15 مايو 2026)",
+     "v_en": "600 mg every 8 hours in serious infection (FDA label, 15 May 2026)"
+    }
+   ],
+   "admin": [
+    {
+     "k_ar": "السرعة",
+     "k_en": "Rate",
+     "v_ar": "معدل التسريب ما يزيدش عن 30 مجم/دقيقة · (النشرة)",
+     "v_en": "The infusion rate should not exceed 30 mg per minute (label)"
+    },
+    {
+     "k_ar": "التخفيف",
+     "k_en": "Dilution",
+     "v_ar": "300 مجم في 50 مل على 10 دقايق، 600 مجم في 50 مل على 20 دقيقة، 900 مجم في 50-100 مل على 30 دقيقة، 1200 مجم في 100 مل على 40 دقيقة · (النشرة)",
+     "v_en": "300 mg in 50 mL over 10 min; 600 mg in 50 mL over 20 min; 900 mg in 50-100 mL over 30 min; 1,200 mg in 100 mL over 40 min (label)"
+    }
+   ],
+   "adjust": [
+    {
+     "k_ar": "الحد",
+     "k_en": "Ceiling",
+     "v_ar": "أكتر من 1200 مجم في تسريب ساعة واحدة غير موصى به · (النشرة)",
+     "v_en": "More than 1,200 mg in a single 1-hour infusion is not recommended (label)"
+    }
+   ],
+   "monitor": [
+    {
+     "k_ar": "الإسهال",
+     "k_en": "Diarrhoea",
+     "v_ar": "لو حصل إسهال أثناء العلاج لازم يتوقف — تحذير في صدر النشرة · (النشرة)",
+     "v_en": "If diarrhoea occurs the drug should be discontinued; this is a boxed warning (label)"
+    }
+   ],
+   "storage": [],
+   "src_ar": "نشرة FDA، آخر تحديث 15 مايو 2026",
+   "src_en": "FDA label, last updated 15 May 2026"
+  }
+ },
+ "dantrolene": {
+  "INTRAVENOUS": {
+   "conc": [
+    {
+     "k_ar": "التركيز",
+     "k_en": "Strength",
+     "v_ar": "فيال 20 مجم بودرة · (النشرة)",
+     "v_en": "20 mg powder vial (label)"
+    }
+   ],
+   "dose": [
+    {
+     "k_ar": "الوقاية",
+     "k_en": "Prophylaxis",
+     "v_ar": "2.5 مجم/كجم تبدأ قبل التخدير بحوالي 1.25 ساعة، تسريب على حوالي ساعة · (نشرة FDA، 18 ديسمبر 2025)",
+     "v_en": "2.5 mg/kg starting about 1.25 hours before anaesthesia, infused over about 1 hour (FDA label, 18 Dec 2025)"
+    }
+   ],
+   "admin": [
+    {
+     "k_ar": "قبل الإعطاء",
+     "k_en": "Before giving",
+     "v_ar": "أول ما تظهر أعراض فرط الحرارة الخبيث لازم كل أدوية التخدير تتوقف ويبدأ أكسجين 100% · (النشرة)",
+     "v_en": "As soon as malignant hyperthermia is recognised, anaesthetic agents stop and 100% oxygen starts (label)"
+    }
+   ],
+   "adjust": [],
+   "monitor": [],
+   "storage": [],
+   "src_ar": "نشرة FDA، آخر تحديث 18 ديسمبر 2025",
+   "src_en": "FDA label, last updated 18 Dec 2025"
+  }
+ },
+ "daptomycin": {
+  "INTRAVENOUS": {
+   "conc": [
+    {
+     "k_ar": "التركيز",
+     "k_en": "Strength",
+     "v_ar": "فيال 350 مجم أو 500 مجم بودرة · (النشرة)",
+     "v_en": "350 mg or 500 mg powder vial (label)"
+    }
+   ],
+   "dose": [
+    {
+     "k_ar": "الجلد والأنسجة",
+     "k_en": "Skin and soft tissue",
+     "v_ar": "4 مجم/كجم كل 24 ساعة · (نشرة FDA، 19 أبريل 2023)",
+     "v_en": "4 mg/kg every 24 hours (FDA label, 19 Apr 2023)"
+    },
+    {
+     "k_ar": "تجرثم الدم بالمكورات العنقودية",
+     "k_en": "S. aureus bacteraemia",
+     "v_ar": "6 مجم/كجم كل 24 ساعة · (النشرة)",
+     "v_en": "6 mg/kg every 24 hours (label)"
+    },
+    {
+     "k_ar": "قلة الكلى",
+     "k_en": "Renal impairment",
+     "v_ar": "أقل من 30 مل/دقيقة (ومع الغسيل): نفس الجرعة كل 48 ساعة · (النشرة)",
+     "v_en": "Under 30 mL/min (including dialysis): the same dose every 48 hours (label)"
+    }
+   ],
+   "admin": [
+    {
+     "k_ar": "التخفيف",
+     "k_en": "Dilution",
+     "v_ar": "بيتعطى في محلول ملح 0.9% — حقن على دقيقتين أو تسريب على 30 دقيقة · (النشرة)",
+     "v_en": "Given in 0.9% sodium chloride by injection over 2 minutes or infusion over 30 minutes (label)"
+    }
+   ],
+   "adjust": [],
+   "monitor": [],
+   "storage": [],
+   "src_ar": "نشرة FDA، آخر تحديث 19 أبريل 2023",
+   "src_en": "FDA label, last updated 19 Apr 2023"
+  }
+ },
+ "desmopressin": {
+  "INTRAVENOUS": {
+   "conc": [
+    {
+     "k_ar": "التركيز",
+     "k_en": "Strength",
+     "v_ar": "أمبولات 4 ميكروجرام/مل · (النشرة)",
+     "v_en": "4 mcg/mL ampoules (label)"
+    }
+   ],
+   "dose": [
+    {
+     "k_ar": "البول السكري الكاذب",
+     "k_en": "Diabetes insipidus",
+     "v_ar": "2 إلى 4 ميكروجرام يوميًا، جرعة أو جرعتين تحت الجلد أو وريد · (نشرة FDA، 23 أكتوبر 2025)",
+     "v_en": "2 to 4 mcg daily as one or two subcutaneous or intravenous doses (FDA label, 23 Oct 2025)"
+    }
+   ],
+   "admin": [
+    {
+     "k_ar": "الطريق",
+     "k_en": "Route",
+     "v_ar": "تحت الجلد أو وريد · (النشرة)",
+     "v_en": "Subcutaneous or intravenous (label)"
+    }
+   ],
+   "adjust": [],
+   "monitor": [],
+   "storage": [],
+   "src_ar": "نشرة FDA، آخر تحديث 23 أكتوبر 2025",
+   "src_en": "FDA label, last updated 23 Oct 2025"
+  }
+ },
+ "diazepam": {
+  "INTRAVENOUS": {
+   "conc": [
+    {
+     "k_ar": "التركيز",
+     "k_en": "Strength",
+     "v_ar": "أمبولات 5 مجم/مل · (النشرة)",
+     "v_en": "5 mg/mL ampoules (label)"
+    }
+   ],
+   "dose": [
+    {
+     "k_ar": "الجرعة",
+     "k_en": "Dose",
+     "v_ar": "2 إلى 20 مجم عضلي أو وريدي حسب العمر والحالة · (نشرة FDA، 29 أبريل 2024)",
+     "v_en": "2 mg to 20 mg intramuscularly or intravenously depending on age and condition (FDA label, 29 Apr 2024)"
+    }
+   ],
+   "admin": [
+    {
+     "k_ar": "الطريق",
+     "k_en": "Route",
+     "v_ar": "وريدي أو عضلي · (النشرة)",
+     "v_en": "Intravenous or intramuscular (label)"
+    }
+   ],
+   "adjust": [],
+   "monitor": [],
+   "storage": [],
+   "src_ar": "نشرة FDA، آخر تحديث 29 أبريل 2024",
+   "src_en": "FDA label, last updated 29 Apr 2024"
+  }
  }
 }
