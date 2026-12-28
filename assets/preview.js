@@ -139,6 +139,7 @@
     var box=document.createElement("div");
     box.className="pv-oneline";
     box.innerHTML="<b>"+name+"</b>"+(route?" · "+route:"")+'<span class="pv-w">…</span>';
+    box.style.display="none";
     anchorEl.parentNode.insertBefore(box,anchorEl.nextSibling);
     if(sf) sf.style.display="none";
     var ar=function(){return (document.documentElement.lang||"ar").slice(0,2)==="ar";};

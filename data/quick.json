@@ -1,0 +1,342 @@
+{
+ "v": 1,
+ "note": "Compact dose cards. Every value is taken from the label text stored in data/ for that drug; the source line names the label and its effective date. No value is written from memory. A field with no label value says so instead of carrying a number.",
+ "vancomycin": {
+  "INTRAVENOUS": {
+   "conc": [
+    {
+     "k_ar": "الفيال",
+     "k_en": "Vial",
+     "v_ar": "500 مجم أو 1 جم بودرة للتحضير (NDC 68083-143-25 / 68083-144-10)",
+     "v_en": "500 mg or 1 g powder (NDC 68083-143-25 / 68083-144-10)"
+    },
+    {
+     "k_ar": "بعد التخفيف",
+     "k_en": "After dilution",
+     "v_ar": "5 مجم/مل أو أقل — الدليل والنشرة الاتنين على نفس التركيز",
+     "v_en": "5 mg/mL or less; guideline and label agree"
+    }
+   ],
+   "dose": [
+    {
+     "k_ar": "التحميل",
+     "k_en": "Loading",
+     "v_ar": "20-35 مجم/كجم من الوزن الفعلي، جرعة واحدة، للحالات الشديدة وفي العناية والغسيل. تسريب على 2-3 ساعات على الأقل، والسقف 3000 مجم · (دليل ASHP/IDSA 2020، B-II)",
+     "v_en": "20-35 mg/kg actual body weight, single dose, for serious infection and in ICU or dialysis; infuse over at least 2-3 hours; capped at 3,000 mg (ASHP/IDSA guideline 2020, B-II)"
+    },
+    {
+     "k_ar": "الصيانة",
+     "k_en": "Maintenance",
+     "v_ar": "15-20 مجم/كجم من الوزن الفعلي كل 8-12 ساعة، تسريب متقطع · (دليل ASHP/IDSA 2020)",
+     "v_en": "15-20 mg/kg actual body weight every 8-12 hours, intermittent infusion (ASHP/IDSA guideline 2020)"
+    },
+    {
+     "k_ar": "النشرة",
+     "k_en": "Label",
+     "v_ar": "النشرة الأمريكية لسه بتقول 2 جم/يوم (500 مجم كل 6 ساعات أو 1 جم كل 12 ساعة) — ده أقدم من الدليل",
+     "v_en": "The US label still says 2 g/day (500 mg q6h or 1 g q12h), which is older than the guideline"
+    }
+   ],
+   "admin": [
+    {
+     "k_ar": "الطريق",
+     "k_en": "Route",
+     "v_ar": "وريدي بالتنقيط — مش بولس",
+     "v_en": "Intravenous infusion, not a bolus"
+    },
+    {
+     "k_ar": "المعدل",
+     "k_en": "Rate",
+     "v_ar": "10-15 مجم/دقيقة، والأقل أفضل، أو 60 دقيقة على الأقل للجرعة العادية. جرعة التحميل 2-3 ساعات",
+     "v_en": "10-15 mg/min, less is better, or at least 60 minutes for a usual dose; a loading dose takes 2-3 hours"
+    }
+   ],
+   "adjust": [
+    {
+     "k_ar": "الكلى",
+     "k_en": "Kidney",
+     "v_ar": "الجرعة بتتحسب بالوزن زي ما فوق، والفاصل الزمني هو اللي بيتطوّل مع قلة الكلى — اتبع بروتوكول وحدتك. النشرة فيها nomogram قديم (الجرعة اليومية ≈ 15 × CrCl) في «تفاصيل»",
+     "v_en": "The dose stays weight-based; the interval is what lengthens with renal impairment - follow your unit protocol. The label's older nomogram (daily dose about 15 x CrCl) is inside Details"
+    },
+    {
+     "k_ar": "الوزن",
+     "k_en": "Weight",
+     "v_ar": "الوزن الفعلي، والسقف 3000 مجم للجرعة. في السمنة التحميل 20-25 مجم/كجم بحد أقصى 3000 مجم، ومراقبة أكتر · (دليل ASHP/IDSA 2020)",
+     "v_en": "Actual body weight, capped at 3,000 mg per dose. In obesity the loading dose is 20-25 mg/kg capped at 3,000 mg, with closer monitoring (ASHP/IDSA guideline 2020)"
+    }
+   ],
+   "src_ar": "الجرعة والمراقبة: دليل ASHP/IDSA/PIDS/SIDP 2020 (Rybak et al, AJHP 77:835) · التحذيرات والتركيز: نشرة FDA محدَّثة 30/01/2026",
+   "src_en": "Dose and monitoring: ASHP/IDSA/PIDS/SIDP guideline 2020 (Rybak et al, AJHP 77:835) · warnings and concentration: FDA label effective 30 Jan 2026",
+   "calc": {
+    "per_crcl": 15,
+    "splits": 2,
+    "hours": 12,
+    "conc": 5,
+    "max_mg_per_min": 10,
+    "min_minutes": 60,
+    "basis_ar": "الجرعة اليومية ≈ ١٥ × CrCl، مقسومة كل ١٢ ساعة، على تركيز ٥ مجم/مل، بمعدل ١٠ مجم/دقيقة أو ٦٠ دقيقة على الأقل — نشرة FDA",
+    "basis_en": "daily dose about 15 x CrCl, split every 12 hours, at 5 mg/mL, 10 mg/min or at least 60 minutes - FDA label"
+   },
+   "monitor": [
+    {
+     "k_ar": "الهدف",
+     "k_en": "Target",
+     "v_ar": "AUC24/MIC من 400 لـ 600 (على MIC = 1). الـ trough لوحده 15-20 مبقى مش موصى به · (دليل ASHP/IDSA 2020، توصية A-II)",
+     "v_en": "AUC24/MIC 400 to 600 assuming MIC 1 mg/L. Trough-only monitoring at 15-20 mg/L is no longer recommended (ASHP/IDSA 2020, A-II)"
+    },
+    {
+     "k_ar": "العينة",
+     "k_en": "Sample",
+     "v_ar": "قرب الـ steady state: عينة 1-2 ساعة بعد نهاية التسريب + عينة عند نهاية الفاصل. الـ Bayesian مفضّل، ويفضّل الوصول للهدف في أول 24-48 ساعة",
+     "v_en": "Near steady state: a level 1-2 hours after the infusion plus one at the end of the interval. Bayesian estimation is preferred; reach target within the first 24-48 hours"
+    },
+    {
+     "k_ar": "مين يتراقب",
+     "k_en": "Who",
+     "v_ar": "أي عدوى MRSA شديدة، أو خطر كلى عالي، أو وظائف كلوية متغيرة، أو كورس أطول من 3-5 أيام",
+     "v_en": "Any serious MRSA infection, high nephrotoxicity risk, unstable renal function, or a course longer than 3-5 days"
+    }
+   ]
+  }
+ },
+ "amiodarone": {
+  "INTRAVENOUS": {
+   "conc": [
+    {
+     "k_ar": "الفيال",
+     "k_en": "Vial",
+     "v_ar": "50 مجم/مل — 150 مجم/3 مل · 450 مجم/9 مل · 900 مجم/18 مل",
+     "v_en": "50 mg/mL - 150 mg/3 mL, 450 mg/9 mL, 900 mg/18 mL"
+    }
+   ],
+   "dose": [
+    {
+     "k_ar": "التحميل السريع",
+     "k_en": "Rapid loading",
+     "v_ar": "150 مجم على 10 دقايق (15 مجم/دقيقة): 3 مل في 100 مل D5W = 1.5 مجم/مل",
+     "v_en": "150 mg over 10 minutes (15 mg/min): 3 mL in 100 mL D5W = 1.5 mg/mL"
+    },
+    {
+     "k_ar": "أول 6 ساعات",
+     "k_en": "Next 6 hours",
+     "v_ar": "360 مجم على 6 ساعات (1 مجم/دقيقة): 18 مل (900 مجم) في 500 مل = 1.8 مجم/مل",
+     "v_en": "360 mg over 6 hours (1 mg/min): 18 mL (900 mg) in 500 mL = 1.8 mg/mL"
+    },
+    {
+     "k_ar": "الصيانة",
+     "k_en": "Maintenance",
+     "v_ar": "540 مجم على 18 ساعة (0.5 مجم/دقيقة)، وبعدها 0.5 مجم/دقيقة = 720 مجم/24 ساعة على تركيز 1-6 مجم/مل",
+     "v_en": "540 mg over 18 hours (0.5 mg/min), then 0.5 mg/min = 720 mg/24 h at 1-6 mg/mL"
+    },
+    {
+     "k_ar": "لو رجع اضطراب النظم",
+     "k_en": "Breakthrough",
+     "v_ar": "150 مجم إضافية في 100 مل على 10 دقايق (في VF أو VT غير مستقر)",
+     "v_en": "A further 150 mg in 100 mL over 10 minutes for VF or unstable VT"
+    }
+   ],
+   "admin": [
+    {
+     "k_ar": "التخفيف",
+     "k_en": "Dilution",
+     "v_ar": "محلول D5W. أي تركيز أعلى من 2 مجم/مل لازم خط مركزي",
+     "v_en": "D5W; any concentration above 2 mg/mL needs a central line"
+    }
+   ],
+   "src_ar": "نشرة FDA — Amiodarone Hydrochloride Injection 50 مجم/مل · محدَّثة 11/11/2026 · الجرعة من النشرة",
+   "src_en": "FDA label, amiodarone HCl injection 50 mg/mL, effective 11 Nov 2026 - dose from the label",
+   "storage": [
+    {
+     "k_ar": "التخزين",
+     "k_en": "Storage",
+     "v_ar": "يتحفظ محمي من الضوء والحرارة الزائدة — سيب الأمبولة في علبتها لحد الاستخدام",
+     "v_en": "Protect from light and excessive heat; keep the vial in its carton until use"
+    }
+   ]
+  }
+ },
+ "heparin": {
+  "INTRAVENOUS": {
+   "conc": [
+    {
+     "k_ar": "الفيال",
+     "k_en": "Vial",
+     "v_ar": "1000 · 5000 · 10000 وحدة/مل. وفيال 50,000 وحدة/10 مل (5000/مل) و40,000 وحدة/4 مل (10000/مل)",
+     "v_en": "1,000 / 5,000 / 10,000 units per mL; also 50,000 units/10 mL and 40,000 units/4 mL"
+    }
+   ],
+   "dose": [
+    {
+     "k_ar": "التسريب المستمر",
+     "k_en": "Continuous infusion",
+     "v_ar": "بلس 5000 وحدة وريدياً، وبعدها 20,000-40,000 وحدة/24 ساعة في 1000 مل محلول ملح 0.9٪",
+     "v_en": "5,000 units IV bolus, then 20,000-40,000 units/24 h in 1,000 mL sodium chloride 0.9%"
+    },
+    {
+     "k_ar": "المتقطع",
+     "k_en": "Intermittent",
+     "v_ar": "10,000 وحدة، وبعدها 5000-10,000 وحدة كل 4-6 ساعات",
+     "v_en": "10,000 units, then 5,000-10,000 units every 4-6 hours"
+    },
+    {
+     "k_ar": "تحت الجلد",
+     "k_en": "Subcutaneous",
+     "v_ar": "بلس 5000 وحدة وريدياً، وبعدها 10,000-20,000 وحدة تحت الجلد كل 8 أو 12 ساعة",
+     "v_en": "5,000 units IV bolus, then 10,000-20,000 units subcutaneously every 8 or 12 hours"
+    }
+   ],
+   "monitor": [
+    {
+     "k_ar": "الهدف",
+     "k_en": "Target",
+     "v_ar": "aPTT من 1.5 لـ 2 ضعف الطبيعي، أو زمن التجلط الكلي 2.5-3 أضعاف الكنترول",
+     "v_en": "aPTT 1.5 to 2 times normal, or whole-blood clotting time 2.5-3 times control"
+    }
+   ],
+   "adjust": [
+    {
+     "k_ar": "التعديل",
+     "k_en": "Adjustment",
+     "v_ar": "الجرعة بتتعدل على تحاليل التجلط، مش على الوزن",
+     "v_en": "The dose is adjusted on coagulation tests, not on weight"
+    }
+   ],
+   "src_ar": "نشرة FDA — Heparin Sodium Injection · محدَّثة 26/09/2025 · الجرعة من النشرة",
+   "src_en": "FDA label, heparin sodium injection, effective 26 Sep 2025 - dose from the label"
+  }
+ },
+ "furosemide": {
+  "INTRAVENOUS": {
+   "conc": [
+    {
+     "k_ar": "الفيال",
+     "k_en": "Vial",
+     "v_ar": "10 مجم/مل — 2 مل · 4 مل · 10 مل",
+     "v_en": "10 mg/mL - 2 mL, 4 mL, 10 mL vials"
+    }
+   ],
+   "dose": [
+    {
+     "k_ar": "الجرعة",
+     "k_en": "Dose",
+     "v_ar": "20-40 مجم جرعة أولى وريدياً",
+     "v_en": "20-40 mg as a single intravenous dose"
+    },
+    {
+     "k_ar": "التكرار",
+     "k_en": "Repeat",
+     "v_ar": "جرعة تانية بعد ساعتين، أو زيادة 20 مجم بفاصل ساعتين على الأقل",
+     "v_en": "A second dose after 2 hours, or 20 mg increments no sooner than 2 hours apart"
+    }
+   ],
+   "admin": [
+    {
+     "k_ar": "المعدل",
+     "k_en": "Rate",
+     "v_ar": "وريدي ببطء على 1-2 دقيقة",
+     "v_en": "Slow intravenous injection over 1-2 minutes"
+    }
+   ],
+   "src_ar": "نشرة FDA — Furosemide Injection 10 مجم/مل · محدَّثة 13/11/2023 · الجرعة من النشرة",
+   "src_en": "FDA label, furosemide injection 10 mg/mL, effective 13 Nov 2023 - dose from the label"
+  }
+ },
+ "meropenem": {
+  "INTRAVENOUS": {
+   "conc": [
+    {
+     "k_ar": "الفيال",
+     "k_en": "Vial",
+     "v_ar": "500 مجم أو 1 جم بودرة",
+     "v_en": "500 mg or 1 g powder vial"
+    }
+   ],
+   "dose": [
+    {
+     "k_ar": "الجرعة",
+     "k_en": "Dose",
+     "v_ar": "500 مجم كل 8 ساعات (جلد وأنسجة) · 1 جم كل 8 ساعات (بطن أو Pseudomonas)",
+     "v_en": "500 mg every 8 h (skin and soft tissue); 1 g every 8 h (intra-abdominal or Pseudomonas)"
+    }
+   ],
+   "admin": [
+    {
+     "k_ar": "المعدل",
+     "k_en": "Rate",
+     "v_ar": "تسريب وريدي على 15-30 دقيقة",
+     "v_en": "Intravenous infusion over 15-30 minutes"
+    }
+   ],
+   "src_ar": "نشرة FDA — Meropenem for Injection · محدَّثة 10/07/2024 · الجرعة من النشرة",
+   "src_en": "FDA label, meropenem for injection, effective 10 Jul 2024 - dose from the label"
+  }
+ },
+ "norepinephrine": {
+  "INTRAVENOUS": {
+   "conc": [
+    {
+     "k_ar": "الأمبولة",
+     "k_en": "Ampoule",
+     "v_ar": "4 مجم/4 مل = 1 مجم/مل",
+     "v_en": "4 mg/4 mL = 1 mg/mL"
+    },
+    {
+     "k_ar": "التخفيف",
+     "k_en": "Dilution",
+     "v_ar": "4 مجم (الفيال كله) في 1000 مل D5W = 4 ميكروجرام/مل (النشرة). ملح لوحده مش موصى به",
+     "v_en": "4 mg in 1,000 mL D5W = 4 mcg/mL (label); saline alone is not recommended"
+    },
+    {
+     "k_ar": "تركيزات أقل حجمًا",
+     "k_en": "Smaller volumes",
+     "v_ar": "نفس الـ4 مجم في 250 مل = 16 ميكروجرام/مل · في 50 مل = 80 ميكروجرام/مل (حساب من نفس الجرعة، مش نص النشرة)",
+     "v_en": "Same 4 mg in 250 mL = 16 mcg/mL; in 50 mL = 80 mcg/mL (arithmetic from the same dose, not label text)"
+    }
+   ],
+   "dose": [
+    {
+     "k_ar": "الهدف",
+     "k_en": "Target",
+     "v_ar": "MAP 65 ملم زئبق (Surviving Sepsis 2021، توصية 9)",
+     "v_en": "MAP 65 mmHg (Surviving Sepsis 2021, recommendation 9)"
+    },
+    {
+     "k_ar": "البداية",
+     "k_en": "Start",
+     "v_ar": "8-12 ميكروجرام/دقيقة وتعدّل على الهدف",
+     "v_en": "8-12 mcg/min, titrated to that target"
+    },
+    {
+     "k_ar": "الصيانة",
+     "k_en": "Maintenance",
+     "v_ar": "2-4 ميكروجرام/دقيقة في المتوسط",
+     "v_en": "Average maintenance 2-4 mcg/min"
+    }
+   ],
+   "admin": [
+    {
+     "k_ar": "الطريق",
+     "k_en": "Route",
+     "v_ar": "تسريب وريدي على مضخة، في وريد كبير. يفضل خط مركزي، ولو محيطي يكون فترة قصيرة وفي وريد قريب من المرفق",
+     "v_en": "Pump infusion into a large vein; a central line is preferred, and a peripheral line only briefly and proximal to the antecubital fossa"
+    },
+    {
+     "k_ar": "المعدل",
+     "k_en": "Rate",
+     "v_ar": "على 4 ميكروجرام/مل: 8-12 ميكروجرام/دقيقة = 2-3 مل/دقيقة = 120-180 مل/ساعة (حساب)",
+     "v_en": "At 4 mcg/mL: 8-12 mcg/min = 2-3 mL/min = 120-180 mL/h (arithmetic)"
+    }
+   ],
+   "src_ar": "الهدف: Surviving Sepsis 2021 (توصية 9) · الجرعة والتركيز: نشرة FDA محدَّثة 17/06/2025",
+   "src_en": "Target: Surviving Sepsis 2021 (rec 9) - dose and concentration: FDA label effective 17 Jun 2025",
+   "adjust": [
+    {
+     "k_ar": "لو الضغط مش مظبوط",
+     "k_en": "If MAP is not reached",
+     "v_ar": "على نورأدرينالين 0.25-0.5 ميكروجرام/كجم/دقيقة: يضاف فازوبريسين 0.03 وحدة/دقيقة بدل زيادة النورأدرينالين (Surviving Sepsis 2021، توصية ضعيفة II-E)",
+     "v_en": "At norepinephrine 0.25-0.5 mcg/kg/min, add vasopressin 0.03 units/min rather than escalating norepinephrine (Surviving Sepsis 2021, weak recommendation II-E)"
+    }
+   ]
+  }
+ }
+}
