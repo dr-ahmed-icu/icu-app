@@ -2672,10 +2672,16 @@
    ],
    "dose": [
     {
+     "k_ar": "جرعة الكبار في بطء القلب",
+     "k_en": "Adult bradycardia",
+     "v_ar": "1 مجم وريد جرعة أولى، وتتكرر كل 3 إلى 5 دقايق، بحد أقصى 3 مجم · (AHA ACLS 2020، خوارزمية بطء القلب)",
+     "v_en": "1 mg IV first dose, repeated every 3 to 5 minutes, maximum 3 mg (AHA ACLS 2020, bradycardia algorithm)"
+    },
+    {
      "k_ar": "الأطفال",
      "k_en": "Children",
-     "v_ar": "الجرعة الأولية المعتادة 0.01 إلى 0.03 مجم/كجم · (نشرة FDA، 28 يناير 2024)",
-     "v_en": "Usual initial dose 0.01 to 0.03 mg/kg (FDA label, 28 Jan 2024)"
+     "v_ar": "الجرعة الأولية المعتادة في النشرة 0.01 إلى 0.03 مجم/كجم · (نشرة FDA، 28 يناير 2024)",
+     "v_en": "The label's usual initial dose is 0.01 to 0.03 mg/kg (FDA label, 28 Jan 2024)"
     },
     {
      "k_ar": "مرضى الشرايين التاجية",
@@ -2695,10 +2701,10 @@
    "adjust": [],
    "monitor": [
     {
-     "k_ar": "فراغ",
-     "k_en": "Gap",
-     "v_ar": "النص المحفوظ مش فيه رقم جرعة الكبار — لازم يتقري من النشرة كاملة قبل الاستخدام",
-     "v_en": "The stored text carries no clear adult dose; that number must be read from the full label before use"
+     "k_ar": "التظبيط",
+     "k_en": "Titration",
+     "v_ar": "التظبيط حسب النبض وفاصل PR والضغط والأعراض · (النشرة)",
+     "v_en": "Titrate to heart rate, PR interval, blood pressure and symptoms (label)"
     }
    ],
    "storage": [],
