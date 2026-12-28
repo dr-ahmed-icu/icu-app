@@ -338,5 +338,417 @@
     }
    ]
   }
+ },
+ "piperacillin": {
+  "INTRAVENOUS": {
+   "conc": [
+    {
+     "k_ar": "الفيال",
+     "k_en": "Vial",
+     "v_ar": "2.25 جم أو 3.375 جم أو 4.5 جم بودرة (بيبراسيلين/تازوباكتام)",
+     "v_en": "2.25 g, 3.375 g or 4.5 g powder (piperacillin/tazobactam)"
+    },
+    {
+     "k_ar": "قبل التسريب",
+     "k_en": "Before infusion",
+     "v_ar": "بودرة بتتحل وبتتخفف قبل التسريب — الحجم حسب النشرة وبروتوكول الوحدة",
+     "v_en": "Powder is reconstituted and diluted before infusion; volume per the label and unit protocol"
+    }
+   ],
+   "dose": [
+    {
+     "k_ar": "الجرعة المعتادة",
+     "k_en": "Usual dose",
+     "v_ar": "3.375 جم كل 6 ساعات، يعني 13.5 جم في اليوم (12 جم بيبراسيلين + 1.5 جم تازوباكتام) · (نشرة FDA، 22 سبتمبر 2026)",
+     "v_en": "3.375 g every 6 hours, totaling 13.5 g/day (12 g piperacillin + 1.5 g tazobactam) (FDA label, 22 Sep 2026)"
+    },
+    {
+     "k_ar": "الالتهاب الرئوي المكتسب من المستشفى",
+     "k_en": "Nosocomial pneumonia",
+     "v_ar": "4.5 جم كل 6 ساعات، يعني 18 جم في اليوم، مع أمينوجليكوزيد · (نفس النشرة، بند 2.2)",
+     "v_en": "4.5 g every 6 hours, totaling 18 g/day, plus an aminoglycoside (same label, section 2.2)"
+    }
+   ],
+   "admin": [
+    {
+     "k_ar": "الطريق",
+     "k_en": "Route",
+     "v_ar": "تسريب وريدي على 30 دقيقة",
+     "v_en": "Intravenous infusion over 30 minutes"
+    },
+    {
+     "k_ar": "الخلط",
+     "k_en": "Mixing",
+     "v_ar": "ما يتخلطش مع الأمينوجليكوزيد في نفس الخط — كل واحد بيتحل ويتخفف ويتعطى لوحده · (النشرة، بند 2.6)",
+     "v_en": "Not mixed with an aminoglycoside in the same line; each is reconstituted, diluted and given separately (label, section 2.6)"
+    }
+   ],
+   "adjust": [
+    {
+     "k_ar": "الكلى — CrCl أكثر من 40",
+     "k_en": "Kidney, CrCl over 40",
+     "v_ar": "3.375 جم كل 6 ساعات (أو 4.5 جم كل 6 ساعات في التهاب الرئة المكتسب من المستشفى)",
+     "v_en": "3.375 g every 6 h (or 4.5 g every 6 h for nosocomial pneumonia)"
+    },
+    {
+     "k_ar": "الكلى — CrCl 20 إلى 40",
+     "k_en": "Kidney, CrCl 20 to 40",
+     "v_ar": "2.25 جم كل 6 ساعات (أو 3.375 جم كل 6 ساعات في التهاب الرئة)",
+     "v_en": "2.25 g every 6 h (or 3.375 g every 6 h for pneumonia)"
+    },
+    {
+     "k_ar": "الكلى — CrCl أقل من 20",
+     "k_en": "Kidney, CrCl under 20",
+     "v_ar": "2.25 جم كل 8 ساعات (أو 2.25 جم كل 6 ساعات في التهاب الرئة)",
+     "v_en": "2.25 g every 8 h (or 2.25 g every 6 h for pneumonia)"
+    },
+    {
+     "k_ar": "غسيل الكلى",
+     "k_en": "Hemodialysis",
+     "v_ar": "2.25 جم كل 12 ساعة (أو كل 8 ساعات في التهاب الرئة)، و0.75 جم بعد كل جلسة غسيل",
+     "v_en": "2.25 g every 12 h (or every 8 h for pneumonia); 0.75 g after each dialysis session"
+    },
+    {
+     "k_ar": "الغسيل البريتوني",
+     "k_en": "CAPD",
+     "v_ar": "2.25 جم كل 12 ساعة (أو كل 8 ساعات في التهاب الرئة)",
+     "v_en": "2.25 g every 12 h (or every 8 h for pneumonia)"
+    }
+   ],
+   "monitor": [
+    {
+     "k_ar": "النوبات",
+     "k_en": "Seizures",
+     "v_ar": "الجرعات العالية، خصوصًا مع قلة الكلى، بترفع خطر النوبات — راقب علامات فرط الاستثارة العصبية العضلية · (النشرة، بند 5.6)",
+     "v_en": "Higher doses, especially with renal impairment, carry higher seizure risk; watch for neuromuscular excitability (label, section 5.6)"
+    }
+   ],
+   "storage": [],
+   "src_ar": "نشرة FDA، آخر تحديث 22 سبتمبر 2026",
+   "src_en": "FDA label, last updated 22 Sep 2026"
+  }
+ },
+ "ceftriaxone": {
+  "INTRAVENOUS": {
+   "conc": [
+    {
+     "k_ar": "الفيال",
+     "k_en": "Vial",
+     "v_ar": "بودرة للحل — الشدة على العلبة",
+     "v_en": "Powder for solution; strength printed on the vial"
+    }
+   ],
+   "dose": [
+    {
+     "k_ar": "الجرعة اليومية",
+     "k_en": "Daily dose",
+     "v_ar": "1 إلى 2 جم مرة واحدة في اليوم (أو مقسومة مرتين)، حسب نوع وشدة العدوى. المجموع اليومي ما يزيدش عن 4 جم · (نشرة FDA، 22 يناير 2026)",
+     "v_en": "1 to 2 g once daily (or in two equally divided doses) depending on the infection; total daily dose not above 4 g (FDA label, 22 Jan 2026)"
+    },
+    {
+     "k_ar": "الوقاية الجراحية",
+     "k_en": "Surgical prophylaxis",
+     "v_ar": "1 جم وريد مرة واحدة قبل العملية بنص ساعة إلى ساعتين",
+     "v_en": "1 g IV once, 30 minutes to 2 hours before surgery"
+    }
+   ],
+   "admin": [
+    {
+     "k_ar": "الطريق",
+     "k_en": "Route",
+     "v_ar": "تسريب وريدي — في الأطفال حديثي الولادة على 60 دقيقة",
+     "v_en": "Intravenous infusion; over 60 minutes in neonates"
+    },
+    {
+     "k_ar": "الكالسيوم",
+     "k_en": "Calcium",
+     "v_ar": "ممنوع يتعطى في نفس الوقت مع محاليل فيها كالسيوم (زي رينجر)، ولا في نفس الخط — ممكن يتكوّن راسب · (النشرة، قسم الجرعات)",
+     "v_en": "Must not be given at the same time as calcium-containing solutions such as Ringer's, nor in the same line; a precipitate can form (label, dosage section)"
+    }
+   ],
+   "adjust": [
+    {
+     "k_ar": "الكلى والكبد",
+     "k_en": "Kidney and liver",
+     "v_ar": "مش محتاج تعديل جرعة في قلة وظائف الكلى أو الكبد · (النشرة)",
+     "v_en": "No dose adjustment for renal or hepatic impairment (label)"
+    }
+   ],
+   "monitor": [
+    {
+     "k_ar": "مدة العلاج",
+     "k_en": "Duration",
+     "v_ar": "العلاج بيستمر على الأقل يومين بعد اختفاء الأعراض، والمدة المعتادة 4 إلى 14 يوم · (النشرة)",
+     "v_en": "Continue at least 2 days after symptoms resolve; usual duration 4 to 14 days (label)"
+    }
+   ],
+   "storage": [],
+   "src_ar": "نشرة FDA، آخر تحديث 22 يناير 2026",
+   "src_en": "FDA label, last updated 22 Jan 2026"
+  },
+  "INTRAMUSCULAR,INTRAVENOUS": {
+   "conc": [
+    {
+     "k_ar": "الفيال",
+     "k_en": "Vial",
+     "v_ar": "بودرة للحل — الشدة على العلبة",
+     "v_en": "Powder for solution; strength printed on the vial"
+    }
+   ],
+   "dose": [
+    {
+     "k_ar": "الجرعة اليومية",
+     "k_en": "Daily dose",
+     "v_ar": "1 إلى 2 جم مرة واحدة في اليوم (أو مقسومة مرتين)، حسب نوع وشدة العدوى. المجموع اليومي ما يزيدش عن 4 جم · (نشرة FDA، 22 يناير 2026)",
+     "v_en": "1 to 2 g once daily (or in two equally divided doses) depending on the infection; total daily dose not above 4 g (FDA label, 22 Jan 2026)"
+    },
+    {
+     "k_ar": "الوقاية الجراحية",
+     "k_en": "Surgical prophylaxis",
+     "v_ar": "1 جم وريد مرة واحدة قبل العملية بنص ساعة إلى ساعتين",
+     "v_en": "1 g IV once, 30 minutes to 2 hours before surgery"
+    }
+   ],
+   "admin": [
+    {
+     "k_ar": "الطريق",
+     "k_en": "Route",
+     "v_ar": "تسريب وريدي — في الأطفال حديثي الولادة على 60 دقيقة",
+     "v_en": "Intravenous infusion; over 60 minutes in neonates"
+    },
+    {
+     "k_ar": "الكالسيوم",
+     "k_en": "Calcium",
+     "v_ar": "ممنوع يتعطى في نفس الوقت مع محاليل فيها كالسيوم (زي رينجر)، ولا في نفس الخط — ممكن يتكوّن راسب · (النشرة، قسم الجرعات)",
+     "v_en": "Must not be given at the same time as calcium-containing solutions such as Ringer's, nor in the same line; a precipitate can form (label, dosage section)"
+    }
+   ],
+   "adjust": [
+    {
+     "k_ar": "الكلى والكبد",
+     "k_en": "Kidney and liver",
+     "v_ar": "مش محتاج تعديل جرعة في قلة وظائف الكلى أو الكبد · (النشرة)",
+     "v_en": "No dose adjustment for renal or hepatic impairment (label)"
+    }
+   ],
+   "monitor": [
+    {
+     "k_ar": "مدة العلاج",
+     "k_en": "Duration",
+     "v_ar": "العلاج بيستمر على الأقل يومين بعد اختفاء الأعراض، والمدة المعتادة 4 إلى 14 يوم · (النشرة)",
+     "v_en": "Continue at least 2 days after symptoms resolve; usual duration 4 to 14 days (label)"
+    }
+   ],
+   "storage": [],
+   "src_ar": "نشرة FDA، آخر تحديث 22 يناير 2026",
+   "src_en": "FDA label, last updated 22 Jan 2026"
+  }
+ },
+ "amikacin": {
+  "INTRAVENOUS": {
+   "conc": [
+    {
+     "k_ar": "الفيال",
+     "k_en": "Vial",
+     "v_ar": "أميكاسين بودرة أو محلول — التركيز على العلبة",
+     "v_en": "Amikacin powder or solution; concentration on the vial"
+    }
+   ],
+   "dose": [
+    {
+     "k_ar": "الجرعة اليومية",
+     "k_en": "Daily dose",
+     "v_ar": "15 مجم/كجم في اليوم، مقسومة على جرعتين أو تلاتة: 7.5 مجم/كجم كل 12 ساعة أو 5 مجم/كجم كل 8 ساعات. والحد الأقصى 1.5 جم في اليوم · (نشرة FDA، 8 أبريل 2024)",
+     "v_en": "15 mg/kg/day divided into 2 or 3 equal doses: 7.5 mg/kg q12h or 5 mg/kg q8h; not above 1.5 g/day (FDA label, 8 Apr 2024)"
+    },
+    {
+     "k_ar": "حد الجرعة",
+     "k_en": "Ceiling",
+     "v_ar": "المجموع اليومي بكل الطرق ما يزيدش عن 15 مجم/كجم/يوم",
+     "v_en": "Total daily dose by all routes not above 15 mg/kg/day"
+    }
+   ],
+   "admin": [
+    {
+     "k_ar": "الطريق",
+     "k_en": "Route",
+     "v_ar": "وريدي أو عضلي — بيتعطى على جرعات متساوية وفواصل متساوية",
+     "v_en": "IV or IM, in equal doses at equal intervals"
+    }
+   ],
+   "adjust": [
+    {
+     "k_ar": "الكلى",
+     "k_en": "Kidney",
+     "v_ar": "الجرعة اللي فوق للكلى الطبيعية. في قلة الكلى بيتظبط حسب وظايف الكلى والقياسات",
+     "v_en": "The dose above is for normal renal function; in renal impairment adjust to renal function and levels"
+    }
+   ],
+   "monitor": [
+    {
+     "k_ar": "التحذير الأساسي",
+     "k_en": "Boxed warning",
+     "v_ar": "المريض لازم يكون تحت مراقبة إكلينيكية قريبة بسبب احتمال سُمية الأذن وسُمية الكلى، والسلامة مش متأكدة بعد 14 يوم · (نشرة FDA)",
+     "v_en": "Close clinical observation because of potential ototoxicity and nephrotoxicity; safety beyond 14 days not established (FDA label)"
+    },
+    {
+     "k_ar": "المطلوب متابعته",
+     "k_en": "What to monitor",
+     "v_ar": "مستوى الدوا في الدم، ووظيفة الكلى، والسمع، والتوازن — خصوصًا لو العلاج هيطول عن 10 أيام · (النشرة)",
+     "v_en": "Serum levels, renal, auditory and vestibular function, especially beyond 10 days (label)"
+    }
+   ],
+   "storage": [],
+   "src_ar": "نشرة FDA، آخر تحديث 8 أبريل 2024",
+   "src_en": "FDA label, last updated 8 Apr 2024"
+  }
+ },
+ "epinephrine": {
+  "INTRAVENOUS": {
+   "conc": [
+    {
+     "k_ar": "الأمبولة",
+     "k_en": "Ampoule",
+     "v_ar": "1 مجم/مل (1:1000)",
+     "v_en": "1 mg/mL (1:1000)"
+    },
+    {
+     "k_ar": "للتسريب",
+     "k_en": "For infusion",
+     "v_ar": "بيتخفف في محلول دكستروز قبل التسريب · (النشرة، بند 2.2)",
+     "v_en": "Diluted in dextrose solution before infusion (label, section 2.2)"
+    }
+   ],
+   "dose": [
+    {
+     "k_ar": "هبوط الضغط في الصدمة الإنتانية",
+     "k_en": "Hypotension in septic shock",
+     "v_ar": "من 0.05 إلى 2 ميكروجرام/كجم/دقيقة، بيتظبط لحد ما الضغط يوصل للهدف، والفطام بالتدريج · (نشرة FDA، 18 ديسمبر 2025)",
+     "v_en": "0.05 to 2 mcg/kg/min, titrated to the target blood pressure, and weaned gradually (FDA label, 18 Dec 2025)"
+    },
+    {
+     "k_ar": "الحساسية المفرطة (عضلي)",
+     "k_en": "Anaphylaxis (IM)",
+     "v_ar": "0.3 إلى 0.5 مجم في الفخذ الأمامي الجانبي كل 5 إلى 10 دقايق حسب الحاجة · (نفس النشرة، بند 2.3)",
+     "v_en": "0.3 to 0.5 mg into the anterolateral thigh every 5 to 10 minutes as needed (same label, section 2.3)"
+    }
+   ],
+   "admin": [
+    {
+     "k_ar": "الطريق",
+     "k_en": "Route",
+     "v_ar": "وريدي في وريد كبير، أو عضلي في الحساسية المفرطة",
+     "v_en": "Intravenous into a large vein; intramuscular for anaphylaxis"
+    },
+    {
+     "k_ar": "ممنوع",
+     "k_en": "Never",
+     "v_ar": "ما يتعطاش في الأرداف ولا الأصابع ولا الكف ولا القدم · (النشرة، بند 5.3)",
+     "v_en": "Not into the buttocks, digits, hands or feet (label, section 5.3)"
+    }
+   ],
+   "adjust": [
+    {
+     "k_ar": "الوقف",
+     "k_en": "Stopping",
+     "v_ar": "الفطام بالتدريج، مش وقف مفاجئ · (النشرة)",
+     "v_en": "Wean gradually, never stop abruptly (label)"
+    }
+   ],
+   "monitor": [
+    {
+     "k_ar": "التسريب خارج الوريد",
+     "k_en": "Extravasation",
+     "v_ar": "التسريب خارج الوريد ممكن يعمل نخر موضعي — راقب مكان الإبرة · (النشرة، بند 5.2)",
+     "v_en": "Extravasation can cause local necrosis; watch the cannula site (label, section 5.2)"
+    },
+    {
+     "k_ar": "الرئة",
+     "k_en": "Lungs",
+     "v_ar": "احتمال وذمة رئوية ممكن تكون قاتلة · (النشرة، بند 5.4)",
+     "v_en": "Potential for pulmonary edema, which may be fatal (label, section 5.4)"
+    }
+   ],
+   "storage": [],
+   "src_ar": "نشرة FDA، آخر تحديث 18 ديسمبر 2025",
+   "src_en": "FDA label, last updated 18 Dec 2025"
+  }
+ },
+ "propofol": {
+  "INTRAVENOUS": {
+   "conc": [
+    {
+     "k_ar": "الأمبولة/الفيال",
+     "k_en": "Vial",
+     "v_ar": "10 مجم/مل (200 مجم في 20 مل، 500 مجم في 50 مل، 1 جم في 100 مل)",
+     "v_en": "10 mg/mL (200 mg in 20 mL, 500 mg in 50 mL, 1 g in 100 mL)"
+    },
+    {
+     "k_ar": "الشكل",
+     "k_en": "Form",
+     "v_ar": "مستحلب زيتي — مش محلول مائي",
+     "v_en": "Oil-in-water emulsion, not an aqueous solution"
+    }
+   ],
+   "dose": [
+    {
+     "k_ar": "بداية التهدئة في العناية",
+     "k_en": "Starting ICU sedation",
+     "v_ar": "5 ميكروجرام/كجم/دقيقة (0.3 مجم/كجم/ساعة) · (نشرة FDA، 25 سبتمبر 2026)",
+     "v_en": "5 mcg/kg/min (0.3 mg/kg/hour) (FDA label, 25 Sep 2026)"
+    },
+    {
+     "k_ar": "الزيادة",
+     "k_en": "Titration",
+     "v_ar": "زيادة 5 إلى 10 ميكروجرام/كجم/دقيقة كل مرة، وبين كل تعديل وتعديل 5 دقايق على الأقل · (النشرة)",
+     "v_en": "Increase by 5 to 10 mcg/kg/min, allowing at least 5 minutes between adjustments (label)"
+    },
+    {
+     "k_ar": "الصيانة",
+     "k_en": "Maintenance",
+     "v_ar": "من 5 إلى 50 ميكروجرام/كجم/دقيقة (0.3 إلى 3 مجم/كجم/ساعة)، حسب مستوى التهدئة المطلوب · (النشرة)",
+     "v_en": "5 to 50 mcg/kg/min (0.3 to 3 mg/kg/hour) titrated to the desired sedation level (label)"
+    }
+   ],
+   "admin": [
+    {
+     "k_ar": "الطريق",
+     "k_en": "Route",
+     "v_ar": "تسريب وريدي مستمر — بيتعطى بس على إيد متدربة على العناية والإنعاش",
+     "v_en": "Continuous IV infusion, only by staff trained in critical care and resuscitation"
+    },
+    {
+     "k_ar": "التعقيم",
+     "k_en": "Asepsis",
+     "v_ar": "الفيال بيتفتح مرة واحدة، والتسريب يبدأ فورًا ويكمل خلال 12 ساعة، والباقي بيتشال · (النشرة، بند 5.2)",
+     "v_en": "A vial is accessed once; infusion starts promptly and is completed within 12 hours; the remainder is discarded (label, section 5.2)"
+    }
+   ],
+   "adjust": [
+    {
+     "k_ar": "الوزن",
+     "k_en": "Weight",
+     "v_ar": "الجرعة بالميكروجرام/كجم/دقيقة — الوزن لازم يكون متسجل في كارت المريض",
+     "v_en": "Dose is per kg per minute; the patient weight must be in the patient card"
+    }
+   ],
+   "monitor": [
+    {
+     "k_ar": "القلب",
+     "k_en": "Cardiovascular",
+     "v_ar": "حالات بطء قلب وتوقف قلب اتسجلت — راقب القلب والضغط · (النشرة، بند 5.4)",
+     "v_en": "Bradycardia, asystole and cardiac arrest have been reported; monitor heart rate and blood pressure (label, section 5.4)"
+    },
+    {
+     "k_ar": "الدهون",
+     "k_en": "Lipids",
+     "v_ar": "الجرعة بتتظبط حسب حالة المريض ودهون الدم والعلامات الحيوية · (النشرة، بند 2.6)",
+     "v_en": "Dose is individualised to the patient's condition, blood lipid profile and vital signs (label, section 2.6)"
+    }
+   ],
+   "storage": [],
+   "src_ar": "نشرة FDA، آخر تحديث 25 سبتمبر 2026",
+   "src_en": "FDA label, last updated 25 Sep 2026"
+  }
  }
 }
