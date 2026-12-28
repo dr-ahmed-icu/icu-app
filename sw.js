@@ -1,5 +1,5 @@
-const VERSION = '0bf26bce939c';
-const DATA_V = '9eb35683b977';
+const VERSION = '50b52ea24442';
+const DATA_V = 'd834dfc09378';
 const CACHE = 'drug-ref-' + VERSION;
 /* Drug data lives in its own cache keyed on the DATA version, not the build: a new build
    keeps every label the doctor already downloaded, and only a data change replaces them. */
@@ -8,8 +8,8 @@ const EU_IMGS = ["./img/a2c-diagram.png","./img/a4c-diagram.png","./img/a4c-real
 const CVL_IMGS = ['./img/cvl/t1.png','./img/cvl/t2.png','./img/cvl/t3.png','./img/cvl/t4.png','./img/cvl/t5.png','./img/cvl/t6.png','./img/cvl/t7.png'];
 const ABX_IMG = ['./img/abx-chart.jpg','./img/aware-poster.jpg'];
 const ASSETS = [
-  './', './index.html', './app.0bf26bce939c.js?v=0bf26bce939c', './assets/app.css?v=0bf26bce939c',
-  './assets/preview.js?v=0bf26bce939c', ...EU_IMGS, ...CVL_IMGS, ...ABX_IMG, './manifest.webmanifest', './icons/icon-192.png', './icons/icon-512.png', './icons/icon-maskable-512.png',
+  './', './index.html', './app.50b52ea24442.js?v=50b52ea24442', './assets/app.css?v=50b52ea24442',
+  './assets/preview.js?v=50b52ea24442', ...EU_IMGS, ...CVL_IMGS, ...ABX_IMG, './manifest.webmanifest', './icons/icon-192.png', './icons/icon-512.png', './icons/icon-maskable-512.png',
 ];
 
 self.addEventListener('install', (event) => {
