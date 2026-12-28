@@ -1531,5 +1531,441 @@
    "src_ar": "نشرة FDA، آخر تحديث 4 فبراير 2026",
    "src_en": "FDA label, last updated 4 Feb 2026"
   }
+ },
+ "cefepime": {
+  "INTRAVENOUS": {
+   "conc": [
+    {
+     "k_ar": "التركيز",
+     "k_en": "Strength",
+     "v_ar": "اقرأ التركيز على الأمبولة/الفيال",
+     "v_en": "Read the strength on the ampoule or vial"
+    }
+   ],
+   "dose": [
+    {
+     "k_ar": "المعتاد",
+     "k_en": "Usual",
+     "v_ar": "1 أو 2 جم وريد كل 8 إلى 12 ساعة حسب نوع العدوى · (نشرة FDA، 7 أبريل 2026)",
+     "v_en": "1 or 2 g IV every 8 to 12 hours depending on the infection (FDA label, 7 Apr 2026)"
+    },
+    {
+     "k_ar": "الالتهاب الرئوي بالزائفة",
+     "k_en": "Pseudomonas pneumonia",
+     "v_ar": "2 جم كل 8 ساعات · (النشرة)",
+     "v_en": "2 g every 8 hours (label)"
+    },
+    {
+     "k_ar": "قلة المناعة مع الحمى",
+     "k_en": "Febrile neutropenia",
+     "v_ar": "2 جم كل 8 ساعات · (النشرة)",
+     "v_en": "2 g every 8 hours (label)"
+    },
+    {
+     "k_ar": "التهاب المسالك",
+     "k_en": "Urinary tract",
+     "v_ar": "0.5 إلى 1 جم كل 12 ساعة في البسيط، و2 جم كل 12 ساعة في الشديد · (النشرة)",
+     "v_en": "0.5 to 1 g every 12 hours for mild to moderate, 2 g every 12 hours for severe (label)"
+    }
+   ],
+   "admin": [
+    {
+     "k_ar": "الطريق",
+     "k_en": "Route",
+     "v_ar": "تسريب وريدي على حوالي 30 دقيقة · (النشرة)",
+     "v_en": "Intravenous infusion over approximately 30 minutes (label)"
+    }
+   ],
+   "adjust": [
+    {
+     "k_ar": "الكلى",
+     "k_en": "Kidney",
+     "v_ar": "الجدول فوق لتصفية كرياتينين أعلى من 60 — أقل من كده محتاج تعديل جرعة حسب جدول النشرة",
+     "v_en": "The table above is for creatinine clearance over 60; below that the label gives adjusted regimens"
+    }
+   ],
+   "monitor": [
+    {
+     "k_ar": "الجرعة",
+     "k_en": "Dose",
+     "v_ar": "الفيال ده للجرعات الكاملة 1 أو 2 جم بس، مش للكسور منها · (النشرة، بند 2.1)",
+     "v_en": "This formulation is only for whole 1 g or 2 g doses, not fractions (label, section 2.1)"
+    }
+   ],
+   "storage": [],
+   "src_ar": "نشرة FDA، آخر تحديث 7 أبريل 2026",
+   "src_en": "FDA label, last updated 7 Apr 2026"
+  }
+ },
+ "mannitol": {
+  "INTRAVENOUS": {
+   "conc": [
+    {
+     "k_ar": "التركيز",
+     "k_en": "Strength",
+     "v_ar": "15% أو 20% (وزن/حجم) — اقرأ العلبة · (النشرة)",
+     "v_en": "15% or 20% w/v; read the label (label)"
+    }
+   ],
+   "dose": [
+    {
+     "k_ar": "ضغط المخ",
+     "k_en": "Intracranial pressure",
+     "v_ar": "0.25 جم/كجم كل 6 إلى 8 ساعات، تسريب وريدي على 30 دقيقة · (نشرة FDA، 26 أغسطس 2025)",
+     "v_en": "0.25 g/kg every 6 to 8 hours, IV infusion over 30 minutes (FDA label, 26 Aug 2025)"
+    },
+    {
+     "k_ar": "ضغط العين",
+     "k_en": "Intraocular pressure",
+     "v_ar": "1.5 إلى 2 جم/كجم من محلول 15% أو 20%، جرعة واحدة على 30 دقيقة على الأقل · (النشرة)",
+     "v_en": "1.5 to 2 g/kg of a 15% or 20% solution as a single dose over at least 30 minutes (label)"
+    }
+   ],
+   "admin": [
+    {
+     "k_ar": "الطريق",
+     "k_en": "Route",
+     "v_ar": "تسريب وريدي، ويفضل في وريد مركزي كبير · (النشرة)",
+     "v_en": "IV infusion, preferably into a large central vein (label)"
+    },
+    {
+     "k_ar": "قبل البدء",
+     "k_en": "Before starting",
+     "v_ar": "قيّم حالة الكلى والقلب والرئة وصحّح السوائل والأملاح الأول · (النشرة)",
+     "v_en": "Evaluate renal, cardiac and pulmonary status and correct fluid and electrolyte imbalances first (label)"
+    }
+   ],
+   "adjust": [
+    {
+     "k_ar": "الحالة",
+     "k_en": "Condition",
+     "v_ar": "الجرعة والتركيز والمعدل بيتوقفوا على السن والوزن وحالة المريض واحتياجه للسوائل وحجم البول · (النشرة)",
+     "v_en": "Dose, concentration and rate depend on age, weight, condition, fluid requirement and urine output (label)"
+    }
+   ],
+   "monitor": [
+    {
+     "k_ar": "البول والأملاح",
+     "k_en": "Urine and electrolytes",
+     "v_ar": "متابعة حجم البول والأملاح أثناء التسريب · (النشرة)",
+     "v_en": "Monitor urine output and electrolytes during the infusion (label)"
+    }
+   ],
+   "storage": [],
+   "src_ar": "نشرة FDA، آخر تحديث 26 أغسطس 2025",
+   "src_en": "FDA label, last updated 26 Aug 2025"
+  }
+ },
+ "calcium chloride": {
+  "INTRAVENOUS": {
+   "conc": [
+    {
+     "k_ar": "الأمبولة",
+     "k_en": "Ampoule",
+     "v_ar": "اقرأ التركيز والشدة المكتوبين على الأمبولة",
+     "v_en": "Read the strength printed on the ampoule"
+    }
+   ],
+   "dose": [
+    {
+     "k_ar": "الكبار",
+     "k_en": "Adults",
+     "v_ar": "من 200 إلى 1000 مجم · (نشرة FDA، 8 ديسمبر 2026)",
+     "v_en": "200 mg to 1,000 mg (FDA label, 8 Dec 2026)"
+    },
+    {
+     "k_ar": "الأطفال",
+     "k_en": "Children",
+     "v_ar": "من 2.7 إلى 5 مجم/كجم من كلوريد الكالسيوم · (النشرة)",
+     "v_en": "2.7 to 5 mg/kg of calcium chloride (label)"
+    },
+    {
+     "k_ar": "التكرار",
+     "k_en": "Repeat",
+     "v_ar": "ممكن تحتاج جرعات متكررة لأن الكالسيوم بيتخرج بسرعة · (النشرة)",
+     "v_en": "Repeated injections may be needed because calcium is excreted rapidly (label)"
+    }
+   ],
+   "admin": [
+    {
+     "k_ar": "الطريق",
+     "k_en": "Route",
+     "v_ar": "تسريب وريدي ببطء في وريد مركزي أو عميق — مش بولس · (النشرة، بند 2.1)",
+     "v_en": "Slow IV infusion into a central or deep vein; not a bolus (label, section 2.1)"
+    },
+    {
+     "k_ar": "السرعة",
+     "k_en": "Rate",
+     "v_ar": "أقصى معدل 1 مل/دقيقة (100 مجم/دقيقة) · (النشرة)",
+     "v_en": "Maximum rate 1 mL/minute (100 mg/minute) (label)"
+    },
+    {
+     "k_ar": "ممنوع",
+     "k_en": "Never",
+     "v_ar": "ما يتعطاش عضلي ولا تحت الجلد — بيعمل نخر موضعي وتكلس جلدي · (النشرة، بند 5.4)",
+     "v_en": "Not intramuscular or subcutaneous: tissue necrosis and calcinosis cutis (label, section 5.4)"
+    }
+   ],
+   "adjust": [
+    {
+     "k_ar": "الجرعة",
+     "k_en": "Individualise",
+     "v_ar": "الجرعة بتتفرد حسب الكالسيوم المتأين وشدة الأعراض وسرعة حدوثها · (النشرة، بند 2.2)",
+     "v_en": "Individualise by ionised calcium, symptom severity and acuity (label, section 2.2)"
+    }
+   ],
+   "monitor": [
+    {
+     "k_ar": "أثناء الحقن",
+     "k_en": "During infusion",
+     "v_ar": "وقّف التسريب لو المريض اشتكى من أي إحساس موضعي · (النشرة)",
+     "v_en": "Stop the infusion if the patient reports any administration-related discomfort (label)"
+    }
+   ],
+   "storage": [],
+   "src_ar": "نشرة FDA، آخر تحديث 8 ديسمبر 2026",
+   "src_en": "FDA label, last updated 8 Dec 2026"
+  }
+ },
+ "magnesium sulfate": {
+  "INTRAVENOUS": {
+   "conc": [
+    {
+     "k_ar": "التركيز",
+     "k_en": "Strength",
+     "v_ar": "50% مركز أو محاليل مخففة 1% إلى 8% · (النشرة)",
+     "v_en": "50% concentrate, or dilute solutions of 1% to 8% (label)"
+    }
+   ],
+   "dose": [
+    {
+     "k_ar": "الجرعة الأولية في تسمم الحمل",
+     "k_en": "Initial dose in eclampsia",
+     "v_ar": "المجموع الأولي 10 إلى 14 جم، وبيتبدأ بـ4 جم وريد · (نشرة FDA، 24 أغسطس 2026)",
+     "v_en": "Total initial dose 10 to 14 g, started with 4 g IV (FDA label, 24 Aug 2026)"
+    },
+    {
+     "k_ar": "الصيانة",
+     "k_en": "Maintenance",
+     "v_ar": "بعد الجرعة الأولية: 1 إلى 2 جم/ساعة تسريب مستمر · (النشرة)",
+     "v_en": "After the initial dose: 1 to 2 g/hour by constant infusion (label)"
+    },
+    {
+     "k_ar": "الحد اليومي",
+     "k_en": "Daily ceiling",
+     "v_ar": "ما يتعداش 30 إلى 40 جم في 24 ساعة · (النشرة)",
+     "v_en": "A total 24-hour dose of 30 to 40 g should not be exceeded (label)"
+    }
+   ],
+   "admin": [
+    {
+     "k_ar": "السرعة",
+     "k_en": "Rate",
+     "v_ar": "معدل التسريب ما يزيدش عادةً عن 150 مجم/دقيقة إلا في التشنجات الشديدة · (النشرة)",
+     "v_en": "The IV rate should generally not exceed 150 mg/minute except in severe eclampsia with seizures (label)"
+    },
+    {
+     "k_ar": "الطريق",
+     "k_en": "Route",
+     "v_ar": "وريدي، ومعاه عضلي في البروتوكول المذكور في النشرة · (النشرة)",
+     "v_en": "Intravenous, with intramuscular doses in the regimen the label describes (label)"
+    }
+   ],
+   "adjust": [
+    {
+     "k_ar": "الكلى",
+     "k_en": "Kidney",
+     "v_ar": "في القصور الكلوي الشديد لازم قياسات متكررة للماغنيسيوم في الدم · (النشرة)",
+     "v_en": "Severe renal insufficiency requires frequent serum magnesium levels (label)"
+    }
+   ],
+   "monitor": [
+    {
+     "k_ar": "علامات السمية",
+     "k_en": "Toxicity",
+     "v_ar": "راقب Reflex الركبة والتنفس وعلامات سمية الماغنيسيوم قبل كل جرعة متابعة · (النشرة)",
+     "v_en": "Check the patellar reflex, respiratory function and signs of magnesium toxicity before further doses (label)"
+    },
+    {
+     "k_ar": "المستوى",
+     "k_en": "Target level",
+     "v_ar": "مستوى 6 مجم/100 مل بيعتبر مناسب للتحكم في التشنجات · (النشرة)",
+     "v_en": "A serum magnesium of 6 mg/100 mL is considered optimal for seizure control (label)"
+    }
+   ],
+   "storage": [],
+   "src_ar": "نشرة FDA، آخر تحديث 24 أغسطس 2026",
+   "src_en": "FDA label, last updated 24 Aug 2026"
+  }
+ },
+ "sodium bicarbonate": {
+  "INTRAVENOUS": {
+   "conc": [
+    {
+     "k_ar": "الفيال",
+     "k_en": "Vial",
+     "v_ar": "فيال 50 مل — حوالي 44.6 إلى 50 مكافئ · (النشرة)",
+     "v_en": "50 mL vial, about 44.6 to 50 mEq (label)"
+    }
+   ],
+   "dose": [
+    {
+     "k_ar": "توقف القلب",
+     "k_en": "Cardiac arrest",
+     "v_ar": "جرعة وريدية سريعة من فيال إلى فيالين (44.6 إلى 100 مكافئ) في الأول، وبعدها 50 مل (44.6 إلى 50 مكافئ) كل 5 إلى 10 دقايق حسب غازات الدم · (نشرة FDA، 9 مارس 2026)",
+     "v_en": "A rapid IV dose of one to two 50 mL vials (44.6 to 100 mEq) initially, then 50 mL (44.6 to 50 mEq) every 5 to 10 minutes guided by blood gases (FDA label, 9 Mar 2026)"
+    }
+   ],
+   "admin": [
+    {
+     "k_ar": "الطريق",
+     "k_en": "Route",
+     "v_ar": "وريدي — وفي التوقف القلبي بتبقى السرعة العالية مقبولة لأن خطر الحماض أكبر · (النشرة)",
+     "v_en": "Intravenous; in cardiac arrest the rapid rate is accepted because the risk of acidosis exceeds that of hypernatraemia (label)"
+    }
+   ],
+   "adjust": [
+    {
+     "k_ar": "الصوديوم",
+     "k_en": "Sodium",
+     "v_ar": "المحلول مفرط التوتر وممكن يرفع الصوديوم — راقب الصوديوم والـpH · (النشرة)",
+     "v_en": "The solution is hypertonic and can raise plasma sodium; monitor sodium and pH (label)"
+    }
+   ],
+   "monitor": [
+    {
+     "k_ar": "غازات الدم",
+     "k_en": "Blood gases",
+     "v_ar": "التكرار بيتحدد بغازات الدم والـpH الشرياني · (النشرة)",
+     "v_en": "Repeat dosing is guided by arterial pH and blood gas monitoring (label)"
+    }
+   ],
+   "storage": [],
+   "src_ar": "نشرة FDA، آخر تحديث 9 مارس 2026",
+   "src_en": "FDA label, last updated 9 Mar 2026"
+  }
+ },
+ "acetaminophen": {
+  "ORAL": {
+   "conc": [
+    {
+     "k_ar": "الشكل",
+     "k_en": "Form",
+     "v_ar": "كبسولات جيلاتينية — الشدة مكتوبة على العلبة · (النشرة)",
+     "v_en": "Gelcaps; the strength is printed on the pack (label)"
+    }
+   ],
+   "dose": [
+    {
+     "k_ar": "الكبار والأطفال 12 سنة وأكثر",
+     "k_en": "Adults and children 12+",
+     "v_ar": "كبسولتين كل 6 ساعات طول ما فيه أعراض · (نشرة FDA، 2 يناير 2026)",
+     "v_en": "2 gelcaps every 6 hours while symptoms last (FDA label, 2 Jan 2026)"
+    },
+    {
+     "k_ar": "الحد اليومي",
+     "k_en": "Daily maximum",
+     "v_ar": "ما يزيدش عن 6 كبسولات في 24 ساعة إلا بتعليمات طبيب · (النشرة)",
+     "v_en": "Not more than 6 gelcaps in 24 hours unless directed by a doctor (label)"
+    },
+    {
+     "k_ar": "المدة",
+     "k_en": "Duration",
+     "v_ar": "ما يتاخدش أكتر من 10 أيام إلا بتعليمات طبيب · (النشرة)",
+     "v_en": "Not for more than 10 days unless directed by a doctor (label)"
+    },
+    {
+     "k_ar": "أقل من 12 سنة",
+     "k_en": "Under 12",
+     "v_ar": "اسأل طبيب · (النشرة)",
+     "v_en": "Ask a doctor (label)"
+    }
+   ],
+   "admin": [
+    {
+     "k_ar": "الطريق",
+     "k_en": "Route",
+     "v_ar": "فموي",
+     "v_en": "Oral"
+    }
+   ],
+   "adjust": [],
+   "monitor": [
+    {
+     "k_ar": "الحد الأقصى",
+     "k_en": "Ceiling",
+     "v_ar": "تجاوز الحد اليومي خطر على الكبد — النشرة بتحدد 6 كبسولات في 24 ساعة",
+     "v_en": "Exceeding the daily maximum is a liver risk; the label sets 6 gelcaps in 24 hours"
+    }
+   ],
+   "storage": [],
+   "src_ar": "نشرة FDA، آخر تحديث 2 يناير 2026",
+   "src_en": "FDA label, last updated 2 Jan 2026"
+  }
+ },
+ "ondansetron": {
+  "INTRAVENOUS": {
+   "conc": [
+    {
+     "k_ar": "الأمبولة",
+     "k_en": "Ampoule",
+     "v_ar": "اقرأ الشدة على الأمبولة",
+     "v_en": "Read the strength on the ampoule"
+    },
+    {
+     "k_ar": "التخفيف",
+     "k_en": "Dilution",
+     "v_ar": "للقئ الكيماوي لازم يتخفف في 50 مل من دكستروز 5% أو محلول ملح 0.9% · (النشرة)",
+     "v_en": "For chemotherapy-induced nausea it must be diluted in 50 mL of 5% dextrose or 0.9% saline (label)"
+    }
+   ],
+   "dose": [
+    {
+     "k_ar": "الغثيان بعد العملية",
+     "k_en": "Postoperative nausea",
+     "v_ar": "4 مجم جرعة واحدة، وريد أو عضلي · (نشرة FDA، 26 أغسطس 2025)",
+     "v_en": "4 mg as a single dose, IV or IM (FDA label, 26 Aug 2025)"
+    },
+    {
+     "k_ar": "الأطفال 1 شهر إلى 12 سنة",
+     "k_en": "Children 1 month to 12 years",
+     "v_ar": "4 مجم لو الوزن أكتر من 40 كجم، و0.1 مجم/كجم لو 40 كجم أو أقل · (النشرة)",
+     "v_en": "4 mg if over 40 kg, 0.1 mg/kg if 40 kg or less (label)"
+    }
+   ],
+   "admin": [
+    {
+     "k_ar": "السرعة",
+     "k_en": "Rate",
+     "v_ar": "وريدي على 30 ثانية على الأقل، ويفضل 2 إلى 5 دقايق · (النشرة)",
+     "v_en": "IV over at least 30 seconds, preferably 2 to 5 minutes (label)"
+    },
+    {
+     "k_ar": "التوقيت",
+     "k_en": "Timing",
+     "v_ar": "قبل التخدير مباشرة، أو بعد العملية لو المريض حس بالغثيان · (النشرة)",
+     "v_en": "Immediately before induction of anaesthesia, or postoperatively if nausea occurs (label)"
+    }
+   ],
+   "adjust": [
+    {
+     "k_ar": "الكبد",
+     "k_en": "Liver",
+     "v_ar": "في القصور الكبدي الشديد: ما يتعداش 8 مجم في اليوم · (النشرة، بند 2.3)",
+     "v_en": "Severe hepatic impairment: do not exceed 8 mg in a day (label, section 2.3)"
+    }
+   ],
+   "monitor": [
+    {
+     "k_ar": "الكبد",
+     "k_en": "Liver",
+     "v_ar": "الحد اليومي 8 مجم في القصور الكبدي الشديد · (النشرة)",
+     "v_en": "The daily limit is 8 mg in severe hepatic impairment (label)"
+    }
+   ],
+   "storage": [],
+   "src_ar": "نشرة FDA، آخر تحديث 26 أغسطس 2025",
+   "src_en": "FDA label, last updated 26 Aug 2025"
+  }
  }
 }
