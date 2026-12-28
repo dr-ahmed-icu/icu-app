@@ -1180,8 +1180,8 @@
     {
      "k_ar": "التركيز",
      "k_en": "Strength",
-     "v_ar": "اقرأ التركيز على الأمبولة — التركيزات مختلفة بين الشركات",
-     "v_en": "Read the strength on the ampoule; it differs between products"
+     "v_ar": "40 مجم/مل (400 مجم/10 مل)، وفيه 200 مجم/5 مل · (نشرة FDA)",
+     "v_en": "40 mg/mL (400 mg/10 mL), also 200 mg/5 mL (FDA label)"
     }
    ],
    "dose": [
@@ -1292,8 +1292,8 @@
     {
      "k_ar": "التركيز",
      "k_en": "Strength",
-     "v_ar": "اقرأ الشدة المكتوبة على الأمبولة",
-     "v_en": "Read the strength printed on the vial"
+     "v_ar": "50 مجم/مل · (نشرة FDA)",
+     "v_en": "50 mg/mL (FDA label)"
     },
     {
      "k_ar": "التخفيف",
@@ -2555,8 +2555,8 @@
     {
      "k_ar": "التركيز",
      "k_en": "Strength",
-     "v_ar": "اقرأ التركيز على الفيال · (النشرة)",
-     "v_en": "Read the strength on the vial (label)"
+     "v_ar": "10 مجم/مل و50 مجم/مل (500 مجم/10 مل) · (نشرة FDA)",
+     "v_en": "10 mg/mL and 50 mg/mL (500 mg/10 mL) (FDA label)"
     }
    ],
    "dose": [
@@ -2811,8 +2811,8 @@
     {
      "k_ar": "التركيز",
      "k_en": "Strength",
-     "v_ar": "أمبولات بتركيزات مختلفة — اقرأ الشدة على الأمبولة · (النشرة)",
-     "v_en": "Ampoules in different strengths; read the strength (label)"
+     "v_ar": "التركيز محتاج مراجعة — مش مثبت من ليبل صح للشكل الوريدي",
+     "v_en": "Concentration needs review; not confirmed from a correct IV label"
     }
    ],
    "dose": [
@@ -2869,8 +2869,8 @@
     {
      "k_ar": "التركيز",
      "k_en": "Strength",
-     "v_ar": "اقرأ التركيز على الأمبولة · (النشرة)",
-     "v_en": "Read the strength on the ampoule (label)"
+     "v_ar": "10 مجم/مل · (بيانات السوق المصري)",
+     "v_en": "10 mg/mL (Egyptian market)"
     }
    ],
    "dose": [
@@ -2921,8 +2921,8 @@
     {
      "k_ar": "التركيز",
      "k_en": "Strength",
-     "v_ar": "فيال بودرة بيتحل — اقرأ الشدة على العلبة · (النشرة)",
-     "v_en": "Powder for solution; read the strength (label)"
+     "v_ar": "فيال 500 مجم بودرة · (بيانات السوق المصري)",
+     "v_en": "500 mg powder vial (Egyptian market)"
     }
    ],
    "dose": [
@@ -3170,8 +3170,8 @@
     {
      "k_ar": "التركيز",
      "k_en": "Strength",
-     "v_ar": "فيال بودرة بيتحل — اقرأ الشدة · (النشرة)",
-     "v_en": "Powder for solution; read the strength (label)"
+     "v_ar": "التركيز محتاج مراجعة — مش مثبت من ليبل صح للشكل الوريدي",
+     "v_en": "Concentration needs review; not confirmed from a correct IV label"
     }
    ],
    "dose": [
@@ -3235,8 +3235,8 @@
     {
      "k_ar": "التركيز",
      "k_en": "Strength",
-     "v_ar": "محلول وريدي أو كبسولات — اقرأ الشدة · (النشرة)",
-     "v_en": "IV solution or capsules; read the strength (label)"
+     "v_ar": "2 مجم/مل محلول للتسريب · (بيانات السوق المصري)",
+     "v_en": "2 mg/mL infusion solution (Egyptian market)"
     }
    ],
    "dose": [
@@ -3281,8 +3281,8 @@
     {
      "k_ar": "التركيز",
      "k_en": "Strength",
-     "v_ar": "اقرأ الشدة على الأمبولة/الفيال · (النشرة)",
-     "v_en": "Read the strength on the ampoule or vial (label)"
+     "v_ar": "4 مجم/مل، وفيه 10 مجم/مل · (نشرة FDA)",
+     "v_en": "4 mg/mL, also 10 mg/mL (FDA label)"
     }
    ],
    "dose": [
@@ -3314,8 +3314,8 @@
     {
      "k_ar": "التركيز",
      "k_en": "Strength",
-     "v_ar": "اقرأ الشدة على الأمبولة/الفيال · (النشرة)",
-     "v_en": "Read the strength on the ampoule or vial (label)"
+     "v_ar": "فيال 1000 مجم بودرة · (بيانات السوق المصري)",
+     "v_en": "1,000 mg powder vial (Egyptian market)"
     }
    ],
    "dose": [
@@ -3412,8 +3412,8 @@
     {
      "k_ar": "التركيز",
      "k_en": "Strength",
-     "v_ar": "اقرأ الشدة على الأمبولة/الفيال · (النشرة)",
-     "v_en": "Read the strength on the ampoule or vial (label)"
+     "v_ar": "التركيز محتاج مراجعة — مش مثبت من ليبل صح للشكل الوريدي",
+     "v_en": "Concentration needs review; not confirmed from a correct IV label"
     }
    ],
    "dose": [
@@ -3535,8 +3535,8 @@
     {
      "k_ar": "التركيز",
      "k_en": "Strength",
-     "v_ar": "اقرأ الشدة على الأمبولة/الفيال · (النشرة)",
-     "v_en": "Read the strength on the ampoule or vial (label)"
+     "v_ar": "10 مجم/2 مل، يعني 5 مجم/مل · (بيانات السوق المصري)",
+     "v_en": "10 mg/2 mL, i.e. 5 mg/mL (Egyptian market)"
     }
    ],
    "dose": [
@@ -3691,8 +3691,8 @@
     {
      "k_ar": "التركيز",
      "k_en": "Strength",
-     "v_ar": "اقرأ الشدة على الأمبولة/الفيال · (النشرة)",
-     "v_en": "Read the strength on the ampoule or vial (label)"
+     "v_ar": "التركيز محتاج مراجعة — مش مثبت من ليبل صح للشكل الوريدي",
+     "v_en": "Concentration needs review; not confirmed from a correct IV label"
     }
    ],
    "dose": [
@@ -3882,8 +3882,8 @@
     {
      "k_ar": "التركيز",
      "k_en": "Strength",
-     "v_ar": "اقرأ الشدة على الأمبولة/الفيال · (النشرة)",
-     "v_en": "Read the strength on the ampoule or vial (label)"
+     "v_ar": "0.9% — كل 1 مل فيه 9 مجم كلوريد صوديوم · (نشرة FDA)",
+     "v_en": "0.9%: each mL contains 9 mg sodium chloride (FDA label)"
     }
    ],
    "dose": [
@@ -3921,8 +3921,8 @@
     {
      "k_ar": "التركيز",
      "k_en": "Strength",
-     "v_ar": "اقرأ الشدة على الأمبولة/الفيال · (النشرة)",
-     "v_en": "Read the strength on the ampoule or vial (label)"
+     "v_ar": "0.2 مجم/مل · (بيانات السوق المصري)",
+     "v_en": "0.2 mg/mL (Egyptian market)"
     }
    ],
    "dose": [
@@ -3960,8 +3960,8 @@
     {
      "k_ar": "التركيز",
      "k_en": "Strength",
-     "v_ar": "اقرأ الشدة على الأمبولة/الفيال · (النشرة)",
-     "v_en": "Read the strength on the ampoule or vial (label)"
+     "v_ar": "فيال 10 مجم بودرة · (بيانات السوق المصري)",
+     "v_en": "10 mg powder vial (Egyptian market)"
     }
    ],
    "dose": [
@@ -3999,8 +3999,8 @@
     {
      "k_ar": "التركيز",
      "k_en": "Strength",
-     "v_ar": "اقرأ الشدة على الأمبولة/الفيال · (النشرة)",
-     "v_en": "Read the strength on the ampoule or vial (label)"
+     "v_ar": "80 مجم/2 مل، يعني 40 مجم/مل · (بيانات السوق المصري)",
+     "v_en": "80 mg/2 mL, i.e. 40 mg/mL (Egyptian market)"
     }
    ],
    "dose": [
@@ -4051,8 +4051,8 @@
     {
      "k_ar": "التركيز",
      "k_en": "Strength",
-     "v_ar": "اقرأ الشدة على الأمبولة/الفيال · (النشرة)",
-     "v_en": "Read the strength on the ampoule or vial (label)"
+     "v_ar": "500 مجم/100 مل، يعني 5 مجم/مل · (بيانات السوق المصري)",
+     "v_en": "500 mg/100 mL, i.e. 5 mg/mL (Egyptian market)"
     }
    ],
    "dose": [
@@ -4090,8 +4090,8 @@
     {
      "k_ar": "التركيز",
      "k_en": "Strength",
-     "v_ar": "اقرأ الشدة على الأمبولة/الفيال · (النشرة)",
-     "v_en": "Read the strength on the ampoule or vial (label)"
+     "v_ar": "100 مجم/100 مل مركز للتسريب · (بيانات السوق المصري)",
+     "v_en": "100 mg/100 mL concentrate for infusion (Egyptian market)"
     }
    ],
    "dose": [
