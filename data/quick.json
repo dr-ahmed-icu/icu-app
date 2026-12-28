@@ -5128,5 +5128,339 @@
    "src_ar": "نشرة FDA، آخر تحديث 15 مايو 2022",
    "src_en": "FDA label, last updated 15 May 2022"
   }
+ },
+ "allopurinol": {
+  "INTRAVENOUS": {
+   "conc": [
+    [
+     "التركيز محتاج مراجعة — مش مثبت من ليبل صح للشكل الوريدي",
+     "Concentration needs review; not confirmed from a correct IV label"
+    ]
+   ],
+   "dose": [
+    {
+     "k_ar": "الكبار",
+     "k_en": "Adults",
+     "v_ar": "200 إلى 400 مجم/م²/يوم، بحد أقصى 600 مجم/يوم · (نشرة FDA، 18 فبراير 2022)",
+     "v_en": "200 mg/m2/day to 400 mg/m2/day, maximum 600 mg/day (FDA label, 18 Feb 2022)"
+    },
+    {
+     "k_ar": "الأطفال",
+     "k_en": "Children",
+     "v_ar": "بداية 200 مجم/م²/يوم، بحد أقصى 400 مجم/م²/يوم · (النشرة)",
+     "v_en": "Starting 200 mg/m2/day, maximum 400 mg/m2/day (label)"
+    }
+   ],
+   "admin": [
+    {
+     "k_ar": "الطريق",
+     "k_en": "Route",
+     "v_ar": "وريدي · (النشرة)",
+     "v_en": "Intravenous (label)"
+    }
+   ],
+   "adjust": [],
+   "monitor": [],
+   "storage": [],
+   "src_ar": "نشرة FDA، آخر تحديث 18 فبراير 2022",
+   "src_en": "FDA label, last updated 18 Feb 2022"
+  }
+ },
+ "amino acids": {
+  "INTRAVENOUS": {
+   "conc": [
+    [
+     "التركيز محتاج مراجعة — مش مثبت من ليبل صح للشكل الوريدي",
+     "Concentration needs review; not confirmed from a correct IV label"
+    ]
+   ],
+   "dose": [
+    {
+     "k_ar": "الجرعة",
+     "k_en": "Dose",
+     "v_ar": "النشرة بتحيل للتفاصيل الكاملة للتغذية الوريدية، ومكتوب صريح إن العبوة دي مش للحقن الوريدي المباشر · (نشرة FDA، 7 أكتوبر 2020)",
+     "v_en": "The label refers to the full prescribing information for parenteral nutrition; this package is not for direct intravenous infusion (FDA label, 7 Oct 2020)"
+    }
+   ],
+   "admin": [
+    {
+     "k_ar": "الطريق",
+     "k_en": "Route",
+     "v_ar": "تغذية وريدية عن طريق خط مركزي حسب النشرة · (النشرة)",
+     "v_en": "Parenteral nutrition via a central line per the label (label)"
+    }
+   ],
+   "adjust": [],
+   "monitor": [],
+   "storage": [],
+   "src_ar": "نشرة FDA، آخر تحديث 7 أكتوبر 2020",
+   "src_en": "FDA label, last updated 7 Oct 2020"
+  }
+ },
+ "amino acids dextrose": {
+  "INTRAVENOUS": {
+   "conc": [
+    [
+     "التركيز محتاج مراجعة — مش مثبت من ليبل صح للشكل الوريدي",
+     "Concentration needs review; not confirmed from a correct IV label"
+    ]
+   ],
+   "dose": [
+    {
+     "k_ar": "الجرعة",
+     "k_en": "Dose",
+     "v_ar": "النشرة بتحيل للتفاصيل الكاملة للتغذية الوريدية · (نشرة FDA، 13 أبريل 2021)",
+     "v_en": "The label refers to the full prescribing information for parenteral nutrition (FDA label, 13 Apr 2021)"
+    }
+   ],
+   "admin": [
+    {
+     "k_ar": "الطريق",
+     "k_en": "Route",
+     "v_ar": "تغذية وريدية · (النشرة)",
+     "v_en": "Parenteral nutrition (label)"
+    }
+   ],
+   "adjust": [],
+   "monitor": [],
+   "storage": [],
+   "src_ar": "نشرة FDA، آخر تحديث 13 أبريل 2021",
+   "src_en": "FDA label, last updated 13 Apr 2021"
+  }
+ },
+ "aminocaproic acid": {
+  "INTRAVENOUS": {
+   "conc": [
+    [
+     "التركيز محتاج مراجعة — مش مثبت من ليبل صح للشكل الوريدي",
+     "Concentration needs review; not confirmed from a correct IV label"
+    ]
+   ],
+   "dose": [
+    {
+     "k_ar": "الجرعة",
+     "k_en": "Dose",
+     "v_ar": "بيتعطى تسريب وريدي في محاليل متوافقة (ماء معقم، ملح 0.9%، دكستروز) — النشرة فيها الجرعة الكاملة للاستطبابات المختلفة",
+     "v_en": "Given by intravenous infusion in compatible vehicles (sterile water, 0.9% saline, dextrose); the label carries the full dosing for each indication"
+    }
+   ],
+   "admin": [
+    {
+     "k_ar": "الطريق",
+     "k_en": "Route",
+     "v_ar": "تسريب وريدي · (النشرة)",
+     "v_en": "Intravenous infusion (label)"
+    }
+   ],
+   "adjust": [],
+   "monitor": [],
+   "storage": [],
+   "src_ar": "نشرة FDA، آخر تحديث 16 يوليو 2020",
+   "src_en": "FDA label, last updated 16 Jul 2020"
+  }
+ },
+ "aminoleban": {
+  "INTRAVENOUS": {
+   "conc": [
+    {
+     "k_ar": "التركيز",
+     "k_en": "Strength",
+     "v_ar": "أكياس 500 مل و200 مل محلول للتسريب · (النشرة)",
+     "v_en": "500 mL and 200 mL infusion bags (label)"
+    }
+   ],
+   "dose": [
+    {
+     "k_ar": "الجرعة",
+     "k_en": "Dose",
+     "v_ar": "500 إلى 1000 مل للكبار في المرة، بمعدل 500 مل على 180 إلى 300 دقيقة · (نشرة FDA)",
+     "v_en": "500 to 1,000 mL per dose in adults, at 500 mL over 180 to 300 minutes (FDA label)"
+    }
+   ],
+   "admin": [
+    {
+     "k_ar": "الطريق",
+     "k_en": "Route",
+     "v_ar": "تسريب وريدي · (النشرة)",
+     "v_en": "Intravenous drip infusion (label)"
+    }
+   ],
+   "adjust": [],
+   "monitor": [],
+   "storage": [],
+   "src_ar": "نشرة FDA",
+   "src_en": "FDA label"
+  }
+ },
+ "ammonium chloride": {
+  "INTRAVENOUS": {
+   "conc": [
+    {
+     "k_ar": "التركيز",
+     "k_en": "Strength",
+     "v_ar": "فيال 100 مكافئ — فيال إلى فيالين (100 إلى 200 مكافئ) في 500 أو 1000 مل ملح 0.9% · (النشرة)",
+     "v_en": "100 mEq vial; one to two vials (100 to 200 mEq) added to 500 or 1,000 mL of 0.9% saline (label)"
+    }
+   ],
+   "dose": [
+    {
+     "k_ar": "الجرعة",
+     "k_en": "Dose",
+     "v_ar": "100 إلى 200 مكافئ في 500 أو 1000 مل محلول ملح متساوي التوتر · (نشرة FDA، 13 مايو 2026)",
+     "v_en": "100 to 200 mEq in 500 or 1,000 mL of isotonic saline (FDA label, 13 May 2026)"
+    },
+    {
+     "k_ar": "السرعة",
+     "k_en": "Rate",
+     "v_ar": "التسريب ما يزيدش عن 5 مل/دقيقة للكبار (حوالي 3 ساعات للتر) · (النشرة)",
+     "v_en": "The infusion should not exceed 5 mL per minute in adults (about 3 hours per litre) (label)"
+    }
+   ],
+   "admin": [
+    {
+     "k_ar": "التخفيف",
+     "k_en": "Dilution",
+     "v_ar": "لازم يتخفف قبل الاستخدام، والتركيز في محلول التسريب محدود · (النشرة)",
+     "v_en": "Must be diluted before use; infusion concentration is limited (label)"
+    }
+   ],
+   "adjust": [],
+   "monitor": [],
+   "storage": [],
+   "src_ar": "نشرة FDA، آخر تحديث 13 مايو 2026",
+   "src_en": "FDA label, last updated 13 May 2026"
+  }
+ },
+ "andexanet alfa": {
+  "INTRAVENOUS": {
+   "conc": [
+    [
+     "التركيز محتاج مراجعة — مش مثبت من ليبل صح للشكل الوريدي",
+     "Concentration needs review; not confirmed from a correct IV label"
+    ]
+   ],
+   "dose": [
+    {
+     "k_ar": "الجرعة",
+     "k_en": "Dose",
+     "v_ar": "الجرعة بتتحدد حسب نوع مضاد عامل Xa وجرعته والوقت من آخر جرعة — النشرة فيها الجدول الكامل · (نشرة FDA، 23 مايو 2025)",
+     "v_en": "Dose depends on the FXa inhibitor, its dose and the time since the last dose; the label carries the full table (FDA label, 23 May 2025)"
+    }
+   ],
+   "admin": [
+    {
+     "k_ar": "الطريق",
+     "k_en": "Route",
+     "v_ar": "وريدي فقط · (النشرة)",
+     "v_en": "Intravenous use only (label)"
+    }
+   ],
+   "adjust": [],
+   "monitor": [],
+   "storage": [],
+   "src_ar": "نشرة FDA، آخر تحديث 23 مايو 2025",
+   "src_en": "FDA label, last updated 23 May 2025"
+  }
+ },
+ "angiotensin ii": {
+  "INTRAVENOUS": {
+   "conc": [
+    [
+     "التركيز محتاج مراجعة — مش مثبت من ليبل صح للشكل الوريدي",
+     "Concentration needs review; not confirmed from a correct IV label"
+    ]
+   ],
+   "dose": [
+    {
+     "k_ar": "البداية",
+     "k_en": "Start",
+     "v_ar": "20 نانوجرام/كجم/دقيقة، والتظبيط كل 5 دقايق بزيادات لحد 15 نانوجرام/كجم/دقيقة · (نشرة FDA، 4 يونيو 2025)",
+     "v_en": "Start at 20 ng/kg/min, titrating as often as every 5 minutes by increments of up to 15 ng/kg/min (FDA label, 4 Jun 2025)"
+    },
+    {
+     "k_ar": "الحدود",
+     "k_en": "Ceilings",
+     "v_ar": "في أول 3 ساعات الحد الأقصى 80 نانوجرام/كجم/دقيقة، وجرعة الصيانة ما تتعداش 40 نانوجرام/كجم/دقيقة · (النشرة)",
+     "v_en": "In the first 3 hours the maximum is 80 ng/kg/min; maintenance should not exceed 40 ng/kg/min (label)"
+    }
+   ],
+   "admin": [
+    {
+     "k_ar": "التخفيف",
+     "k_en": "Dilution",
+     "v_ar": "بيتخفف في ملح 0.9% قبل الاستخدام · (النشرة)",
+     "v_en": "Diluted in 0.9% sodium chloride before use (label)"
+    }
+   ],
+   "adjust": [],
+   "monitor": [],
+   "storage": [],
+   "src_ar": "نشرة FDA، آخر تحديث 4 يونيو 2025",
+   "src_en": "FDA label, last updated 4 Jun 2025"
+  }
+ },
+ "aprepitant": {
+  "INTRAVENOUS": {
+   "conc": [
+    {
+     "k_ar": "التركيز",
+     "k_en": "Strength",
+     "v_ar": "فيال 130 مجم أو 100 مجم محلول للحقن · (النشرة)",
+     "v_en": "130 mg or 100 mg injection vial (label)"
+    }
+   ],
+   "dose": [
+    {
+     "k_ar": "الجرعة",
+     "k_en": "Dose",
+     "v_ar": "130 مجم في اليوم الأول للأنظمة أحادية الجرعة، أو 100 مجم في اليوم الأول لنظام الـ3 أيام · (نشرة FDA، 1 أبريل 2026)",
+     "v_en": "130 mg on day 1 for single-dose regimens, or 100 mg on day 1 for the 3-day regimen (FDA label, 1 Apr 2026)"
+    }
+   ],
+   "admin": [
+    {
+     "k_ar": "الطريق",
+     "k_en": "Route",
+     "v_ar": "حقن وريدي على دقيقتين أو تسريب على 30 دقيقة، وينتهي قبل الكيماوي بحوالي 30 دقيقة · (النشرة)",
+     "v_en": "IV injection over 2 minutes or infusion over 30 minutes, finishing about 30 minutes before chemotherapy (label)"
+    }
+   ],
+   "adjust": [],
+   "monitor": [],
+   "storage": [],
+   "src_ar": "نشرة FDA، آخر تحديث 1 أبريل 2026",
+   "src_en": "FDA label, last updated 1 Apr 2026"
+  }
+ },
+ "bezlotoxumab": {
+  "INTRAVENOUS": {
+   "conc": [
+    [
+     "التركيز محتاج مراجعة — مش مثبت من ليبل صح للشكل الوريدي",
+     "Concentration needs review; not confirmed from a correct IV label"
+    ]
+   ],
+   "dose": [
+    {
+     "k_ar": "الجرعة",
+     "k_en": "Dose",
+     "v_ar": "10 مجم/كجم جرعة واحدة تسريب وريدي على 60 دقيقة · (نشرة FDA، 12 نوفمبر 2024)",
+     "v_en": "A single 10 mg/kg dose as an intravenous infusion over 60 minutes (FDA label, 12 Nov 2024)"
+    }
+   ],
+   "admin": [
+    {
+     "k_ar": "الطريق",
+     "k_en": "Route",
+     "v_ar": "تسريب وريدي بعد التخفيف، بفلتر 0.2 إلى 5 ميكرون · (النشرة)",
+     "v_en": "IV infusion after dilution, through a 0.2 to 5 micron filter (label)"
+    }
+   ],
+   "adjust": [],
+   "monitor": [],
+   "storage": [],
+   "src_ar": "نشرة FDA، آخر تحديث 12 نوفمبر 2024",
+   "src_en": "FDA label, last updated 12 Nov 2024"
+  }
  }
 }
