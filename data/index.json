@@ -1,6 +1,6 @@
 {
  "v": 1,
- "count": 479,
+ "count": 481,
  "letters": {
   "norepinephrine": "N",
   "epinephrine": "E",
@@ -480,6 +480,8 @@
   "teicoplanin": "T",
   "nalbuphine": "N",
   "hyoscine butylbromide": "H",
-  "metamizole": "M"
+  "metamizole": "M",
+  "lactated ringers": "L",
+  "chlorpromazine": "C"
  }
 }

@@ -1967,5 +1967,269 @@
    "src_ar": "نشرة FDA، آخر تحديث 26 أغسطس 2025",
    "src_en": "FDA label, last updated 26 Aug 2025"
   }
+ },
+ "lactated ringers": {
+  "INTRAVENOUS": {
+   "conc": [
+    {
+     "k_ar": "التركيب",
+     "k_en": "Composition",
+     "v_ar": "لكل لتر: صوديوم 130، بوتاسيوم 4، كالسيوم 2.7، كلوريد 109، لاكتات 28 مكافئ/لتر. الأسمولية 273 · (نشرة FDA، 16 أكتوبر 2024)",
+     "v_en": "Per litre: sodium 130, potassium 4, calcium 2.7, chloride 109, lactate 28 mEq/L; osmolarity 273 (FDA label, 16 Oct 2024)"
+    },
+    {
+     "k_ar": "الشكل",
+     "k_en": "Form",
+     "v_ar": "محلول جاهز للاستعمال في كيس — مفيش خلط",
+     "v_en": "Ready-to-use solution in a bag; no mixing"
+    }
+   ],
+   "dose": [
+    {
+     "k_ar": "الجرعة",
+     "k_en": "Dose",
+     "v_ar": "النشرة مكتوب فيها «حسب توجيه الطبيب» — الجرعة والمعدل والمدة بيتحددوا حسب الحالة والسن والوزن والتحاليل · (النشرة)",
+     "v_en": "The label states dosing, rate and duration are individualised to the indication, age, weight, laboratory results and clinical condition (label)"
+    }
+   ],
+   "admin": [
+    {
+     "k_ar": "الطريق",
+     "k_en": "Route",
+     "v_ar": "وريدي بمجموعة معقمة · (النشرة)",
+     "v_en": "Intravenous with sterile, nonpyrogenic equipment (label)"
+    },
+    {
+     "k_ar": "بعد الفتح",
+     "k_en": "After opening",
+     "v_ar": "الكيس بيتستعمل فورًا وما يتخزنش لتسريب تاني، وما يتوصلش كيس نصه مستعمل · (النشرة)",
+     "v_en": "Use the container immediately after opening; do not store for a later infusion or reconnect a partly used container (label)"
+    }
+   ],
+   "adjust": [
+    {
+     "k_ar": "التحاليل",
+     "k_en": "Labs",
+     "v_ar": "المعدل بيتظبط حسب التحاليل والحالة الإكلينيكية · (النشرة)",
+     "v_en": "Rate is adjusted to laboratory determinations and clinical condition (label)"
+    }
+   ],
+   "monitor": [
+    {
+     "k_ar": "قبل الاستعمال",
+     "k_en": "Before use",
+     "v_ar": "افحص المحلول بصريًا للتأكد إنه صافي ومفيهوش جزيئات · (النشرة)",
+     "v_en": "Inspect visually for particulate matter and discoloration before use (label)"
+    }
+   ],
+   "storage": [],
+   "src_ar": "نشرة FDA، آخر تحديث 16 أكتوبر 2024",
+   "src_en": "FDA label, last updated 16 Oct 2024"
+  }
+ },
+ "isoproterenol": {
+  "INTRAVENOUS": {
+   "conc": [
+    {
+     "k_ar": "التركيز",
+     "k_en": "Strength",
+     "v_ar": "0.2 مجم/مل (فيال 1 مل فيه 0.2 مجم، وفيال 5 مل فيه 1 مجم) · (نشرة FDA، 27 يونيو 2024)",
+     "v_en": "0.2 mg/mL (1 mL vial contains 0.2 mg; 5 mL vial contains 1 mg) (FDA label, 27 Jun 2024)"
+    },
+    {
+     "k_ar": "الشكل",
+     "k_en": "Appearance",
+     "v_ar": "لو المحلول وردي أو أغمق من أصفر فاتح أو فيه راسب ما يتستعملش · (النشرة)",
+     "v_en": "Do not use if pinkish or darker than slightly yellow, or if it contains a precipitate (label)"
+    }
+   ],
+   "dose": [
+    {
+     "k_ar": "الصدمة",
+     "k_en": "Shock",
+     "v_ar": "0.5 إلى 5 ميكروجرام/دقيقة تسريب وريدي · (النشرة)",
+     "v_en": "0.5 to 5 mcg per minute as an intravenous infusion (label)"
+    },
+    {
+     "k_ar": "تشنج الشعب",
+     "k_en": "Bronchospasm",
+     "v_ar": "10 إلى 20 ميكروجرام حقن وريدي · (النشرة)",
+     "v_en": "10 to 20 mcg intravenous injection (label)"
+    }
+   ],
+   "admin": [
+    {
+     "k_ar": "البداية",
+     "k_en": "Start",
+     "v_ar": "ابدأ بأقل جرعة واردة وارفع بالتدريج حسب استجابة المريض · (النشرة)",
+     "v_en": "Start at the lowest recommended dose and increase gradually by patient response (label)"
+    },
+    {
+     "k_ar": "التخفيف",
+     "k_en": "Dilution",
+     "v_ar": "المحلول المخفف بيتستعمل فورًا والباقي بيتشال · (النشرة)",
+     "v_en": "Diluted solution is used immediately and any unused material discarded (label)"
+    }
+   ],
+   "adjust": [
+    {
+     "k_ar": "التظبيط",
+     "k_en": "Titration",
+     "v_ar": "الزيادة بالتدريج حسب الاستجابة — مش جرعة واحدة ثابتة · (النشرة)",
+     "v_en": "Gradual increase guided by response; no fixed single dose (label)"
+    }
+   ],
+   "monitor": [
+    {
+     "k_ar": "القلب",
+     "k_en": "Heart",
+     "v_ar": "إيزوبروتيرينول بيزود النبض — لازم مراقبة القلب أثناء التسريب · (تحذيرات النشرة)",
+     "v_en": "Isoproterenol raises heart rate; monitor the heart during the infusion (label warnings)"
+    }
+   ],
+   "storage": [],
+   "src_ar": "نشرة FDA، آخر تحديث 27 يونيو 2024",
+   "src_en": "FDA label, last updated 27 Jun 2024"
+  }
+ },
+ "chlorpromazine": {
+  "INTRAMUSCULAR": {
+   "conc": [
+    {
+     "k_ar": "الأمبولة",
+     "k_en": "Ampoule",
+     "v_ar": "25 مجم/مل (1 مل = 25 مجم) · (نشرة FDA، 9 ديسمبر 2025)",
+     "v_en": "25 mg/mL (1 mL = 25 mg) (FDA label, 9 Dec 2025)"
+    },
+    {
+     "k_ar": "قبل الحقن الوريدي",
+     "k_en": "Before IV use",
+     "v_ar": "بيتخفف لـ1 مجم/مل: 1 مل (25 مجم) + 24 مل محلول ملح · (النشرة)",
+     "v_en": "Dilute to 1 mg/mL: 1 mL (25 mg) plus 24 mL saline (label)"
+    }
+   ],
+   "dose": [
+    {
+     "k_ar": "الغثيان والقيء — عضلي",
+     "k_en": "Nausea and vomiting, IM",
+     "v_ar": "25 مجم (1 مل)، ولو الضغط مش واقع ممكن 25 إلى 50 مجم كل 3-4 ساعات حسب الحاجة · (النشرة)",
+     "v_en": "25 mg (1 mL); if no hypotension, 25 to 50 mg every 3 to 4 hours as needed (label)"
+    },
+    {
+     "k_ar": "أثناء الجراحة — وريدي",
+     "k_en": "During surgery, IV",
+     "v_ar": "2 مجم لكل حقنة جزئية بفاصل دقيقتين، والحد 25 مجم · (النشرة)",
+     "v_en": "2 mg per fractional injection at 2-minute intervals, not exceeding 25 mg (label)"
+    },
+    {
+     "k_ar": "الاضطراب الذهاني الحاد — عضلي",
+     "k_en": "Acute psychotic states, IM",
+     "v_ar": "25 مجم، ولو لازم 25 إلى 50 مجم بعد ساعة · (النشرة)",
+     "v_en": "25 mg, with a further 25 to 50 mg after 1 hour if needed (label)"
+    }
+   ],
+   "admin": [
+    {
+     "k_ar": "الطريق",
+     "k_en": "Route",
+     "v_ar": "عضلي في الأغلب، ووريدي مخفف في حالات محددة · (النشرة)",
+     "v_en": "Mainly intramuscular; diluted IV in specific situations (label)"
+    },
+    {
+     "k_ar": "الضغط",
+     "k_en": "Blood pressure",
+     "v_ar": "ما تزيدش الجرعة الوريدية غير لو مفيش هبوط في الضغط · (النشرة)",
+     "v_en": "Increase the parenteral dose only if hypotension has not occurred (label)"
+    }
+   ],
+   "adjust": [
+    {
+     "k_ar": "كبار السن والضعفاء",
+     "k_en": "Elderly and debilitated",
+     "v_ar": "الزيادة بتكون أبطأ والجرعات أقل · (النشرة)",
+     "v_en": "Increase more gradually and use lower doses (label)"
+    }
+   ],
+   "monitor": [
+    {
+     "k_ar": "الضغط",
+     "k_en": "Blood pressure",
+     "v_ar": "هبوط الضغط هو اللي بيحدد الجرعة — راقبه بعد كل حقنة · (النشرة)",
+     "v_en": "Hypotension is the dose-limiting effect; check blood pressure after each injection (label)"
+    }
+   ],
+   "storage": [],
+   "src_ar": "نشرة FDA، آخر تحديث 9 ديسمبر 2025",
+   "src_en": "FDA label, last updated 9 Dec 2025"
+  },
+  "INTRAVENOUS": {
+   "conc": [
+    {
+     "k_ar": "الأمبولة",
+     "k_en": "Ampoule",
+     "v_ar": "25 مجم/مل (1 مل = 25 مجم) · (نشرة FDA، 9 ديسمبر 2025)",
+     "v_en": "25 mg/mL (1 mL = 25 mg) (FDA label, 9 Dec 2025)"
+    },
+    {
+     "k_ar": "قبل الحقن الوريدي",
+     "k_en": "Before IV use",
+     "v_ar": "بيتخفف لـ1 مجم/مل: 1 مل (25 مجم) + 24 مل محلول ملح · (النشرة)",
+     "v_en": "Dilute to 1 mg/mL: 1 mL (25 mg) plus 24 mL saline (label)"
+    }
+   ],
+   "dose": [
+    {
+     "k_ar": "الغثيان والقيء — عضلي",
+     "k_en": "Nausea and vomiting, IM",
+     "v_ar": "25 مجم (1 مل)، ولو الضغط مش واقع ممكن 25 إلى 50 مجم كل 3-4 ساعات حسب الحاجة · (النشرة)",
+     "v_en": "25 mg (1 mL); if no hypotension, 25 to 50 mg every 3 to 4 hours as needed (label)"
+    },
+    {
+     "k_ar": "أثناء الجراحة — وريدي",
+     "k_en": "During surgery, IV",
+     "v_ar": "2 مجم لكل حقنة جزئية بفاصل دقيقتين، والحد 25 مجم · (النشرة)",
+     "v_en": "2 mg per fractional injection at 2-minute intervals, not exceeding 25 mg (label)"
+    },
+    {
+     "k_ar": "الاضطراب الذهاني الحاد — عضلي",
+     "k_en": "Acute psychotic states, IM",
+     "v_ar": "25 مجم، ولو لازم 25 إلى 50 مجم بعد ساعة · (النشرة)",
+     "v_en": "25 mg, with a further 25 to 50 mg after 1 hour if needed (label)"
+    }
+   ],
+   "admin": [
+    {
+     "k_ar": "الطريق",
+     "k_en": "Route",
+     "v_ar": "عضلي في الأغلب، ووريدي مخفف في حالات محددة · (النشرة)",
+     "v_en": "Mainly intramuscular; diluted IV in specific situations (label)"
+    },
+    {
+     "k_ar": "الضغط",
+     "k_en": "Blood pressure",
+     "v_ar": "ما تزيدش الجرعة الوريدية غير لو مفيش هبوط في الضغط · (النشرة)",
+     "v_en": "Increase the parenteral dose only if hypotension has not occurred (label)"
+    }
+   ],
+   "adjust": [
+    {
+     "k_ar": "كبار السن والضعفاء",
+     "k_en": "Elderly and debilitated",
+     "v_ar": "الزيادة بتكون أبطأ والجرعات أقل · (النشرة)",
+     "v_en": "Increase more gradually and use lower doses (label)"
+    }
+   ],
+   "monitor": [
+    {
+     "k_ar": "الضغط",
+     "k_en": "Blood pressure",
+     "v_ar": "هبوط الضغط هو اللي بيحدد الجرعة — راقبه بعد كل حقنة · (النشرة)",
+     "v_en": "Hypotension is the dose-limiting effect; check blood pressure after each injection (label)"
+    }
+   ],
+   "storage": [],
+   "src_ar": "نشرة FDA، آخر تحديث 9 ديسمبر 2025",
+   "src_en": "FDA label, last updated 9 Dec 2025"
+  }
  }
 }
