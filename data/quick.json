@@ -3992,5 +3992,265 @@
    "src_ar": "نشرة FDA، آخر تحديث 17 يناير 2025",
    "src_en": "FDA label, last updated 17 Jan 2025"
   }
+ },
+ "gentamicin": {
+  "INTRAVENOUS": {
+   "conc": [
+    {
+     "k_ar": "التركيز",
+     "k_en": "Strength",
+     "v_ar": "اقرأ الشدة على الأمبولة/الفيال · (النشرة)",
+     "v_en": "Read the strength on the ampoule or vial (label)"
+    }
+   ],
+   "dose": [
+    {
+     "k_ar": "الجرعة اليومية",
+     "k_en": "Daily dose",
+     "v_ar": "3 مجم/كجم/يوم على 3 جرعات متساوية كل 8 ساعات في العدوى الشديدة مع كلى طبيعية · (نشرة FDA، 26 يناير 2023)",
+     "v_en": "3 mg/kg/day in three equal doses every 8 hours for serious infection with normal renal function (FDA label, 26 Jan 2023)"
+    },
+    {
+     "k_ar": "العدوى المهددة للحياة",
+     "k_en": "Life-threatening",
+     "v_ar": "ممكن تصل لـ5 مجم/كجم/يوم على 3 أو 4 جرعات، وترجع لـ3 مجم/كجم/يوم أول ما يبقى ممكن · (النشرة)",
+     "v_en": "Up to 5 mg/kg/day in three or four equal doses, reduced to 3 mg/kg/day as soon as clinically indicated (label)"
+    },
+    {
+     "k_ar": "السمنة",
+     "k_en": "Obesity",
+     "v_ar": "الجرعة بتتحسب على الوزن الخالي من الدهن · (النشرة)",
+     "v_en": "Dose based on estimated lean body mass (label)"
+    }
+   ],
+   "admin": [
+    {
+     "k_ar": "الطريق",
+     "k_en": "Route",
+     "v_ar": "وريدي في محلول ملح 0.9% · (النشرة)",
+     "v_en": "Intravenous in 0.9% sodium chloride (label)"
+    }
+   ],
+   "adjust": [],
+   "monitor": [
+    {
+     "k_ar": "المستويات",
+     "k_en": "Levels",
+     "v_ar": "قياس القمة والقاع في الدم ضروري لتحديد كفاية وأمان الجرعة · (النشرة)",
+     "v_en": "Measuring both peak and trough serum concentrations is desirable (label)"
+    }
+   ],
+   "storage": [],
+   "src_ar": "نشرة FDA، آخر تحديث 26 يناير 2023",
+   "src_en": "FDA label, last updated 26 Jan 2023"
+  }
+ },
+ "metronidazole": {
+  "INTRAVENOUS": {
+   "conc": [
+    {
+     "k_ar": "التركيز",
+     "k_en": "Strength",
+     "v_ar": "اقرأ الشدة على الأمبولة/الفيال · (النشرة)",
+     "v_en": "Read the strength on the ampoule or vial (label)"
+    }
+   ],
+   "dose": [
+    {
+     "k_ar": "جرعة التحميل",
+     "k_en": "Loading dose",
+     "v_ar": "15 مجم/كجم تسريب على ساعة (حوالي 1 جم لمريض 70 كجم) · (نشرة FDA، 2 نوفمبر 2026)",
+     "v_en": "15 mg/kg infused over one hour (about 1 g for a 70 kg adult) (FDA label, 2 Nov 2026)"
+    },
+    {
+     "k_ar": "الصيانة",
+     "k_en": "Maintenance",
+     "v_ar": "7.5 مجم/كجم تسريب على ساعة كل 6 ساعات (حوالي 500 مجم لمريض 70 كجم)، وأول جرعة صيانة بعد 6 ساعات من بداية التحميل · (النشرة)",
+     "v_en": "7.5 mg/kg over one hour every six hours (about 500 mg for 70 kg), the first dose six hours after the loading dose starts (label)"
+    }
+   ],
+   "admin": [
+    {
+     "k_ar": "الطريق",
+     "k_en": "Route",
+     "v_ar": "وريدي، ويتحول لفموي أول ما يبقى ممكن · (النشرة)",
+     "v_en": "Intravenous; switch to oral when possible (label)"
+    }
+   ],
+   "adjust": [],
+   "monitor": [],
+   "storage": [],
+   "src_ar": "نشرة FDA، آخر تحديث 2 نوفمبر 2026",
+   "src_en": "FDA label, last updated 2 Nov 2026"
+  }
+ },
+ "ciprofloxacin": {
+  "INTRAVENOUS": {
+   "conc": [
+    {
+     "k_ar": "التركيز",
+     "k_en": "Strength",
+     "v_ar": "اقرأ الشدة على الأمبولة/الفيال · (النشرة)",
+     "v_en": "Read the strength on the ampoule or vial (label)"
+    }
+   ],
+   "dose": [
+    {
+     "k_ar": "الجلد والأنسجة",
+     "k_en": "Skin and soft tissue",
+     "v_ar": "400 مجم كل 8 إلى 12 ساعة لمدة 7 إلى 14 يوم · (نشرة FDA، 19 سبتمبر 2022)",
+     "v_en": "400 mg every 8 to 12 hours for 7 to 14 days (FDA label, 19 Sep 2022)"
+    },
+    {
+     "k_ar": "العظام والمفاصل",
+     "k_en": "Bone and joint",
+     "v_ar": "400 مجم كل 8 إلى 12 ساعة لمدة 4 إلى 8 أسابيع · (النشرة)",
+     "v_en": "400 mg every 8 to 12 hours for 4 to 8 weeks (label)"
+    }
+   ],
+   "admin": [
+    {
+     "k_ar": "الطريق",
+     "k_en": "Route",
+     "v_ar": "تسريب وريدي · (النشرة)",
+     "v_en": "Intravenous infusion (label)"
+    }
+   ],
+   "adjust": [],
+   "monitor": [],
+   "storage": [],
+   "src_ar": "نشرة FDA، آخر تحديث 19 سبتمبر 2022",
+   "src_en": "FDA label, last updated 19 Sep 2022"
+  }
+ },
+ "levofloxacin": {
+  "INTRAVENOUS": {
+   "conc": [
+    {
+     "k_ar": "التركيز",
+     "k_en": "Strength",
+     "v_ar": "اقرأ الشدة على الأمبولة/الفيال · (النشرة)",
+     "v_en": "Read the strength on the ampoule or vial (label)"
+    }
+   ],
+   "dose": [
+    {
+     "k_ar": "الالتهاب الرئوي المكتسب من المستشفى",
+     "k_en": "Nosocomial pneumonia",
+     "v_ar": "750 مجم كل 24 ساعة لمدة 7 إلى 14 يوم · (نشرة FDA، 17 يونيو 2024)",
+     "v_en": "750 mg every 24 hours for 7 to 14 days (FDA label, 17 Jun 2024)"
+    },
+    {
+     "k_ar": "الالتهاب الرئوي المكتسب من المجتمع",
+     "k_en": "Community-acquired pneumonia",
+     "v_ar": "500 مجم لمدة 7 إلى 14 يوم، أو 750 مجم لمدة 5 أيام · (النشرة)",
+     "v_en": "500 mg for 7 to 14 days, or 750 mg for 5 days (label)"
+    }
+   ],
+   "admin": [
+    {
+     "k_ar": "الطريق",
+     "k_en": "Route",
+     "v_ar": "وريدي كل 24 ساعة · (النشرة)",
+     "v_en": "Intravenous every 24 hours (label)"
+    }
+   ],
+   "adjust": [
+    {
+     "k_ar": "الكلى",
+     "k_en": "Kidney",
+     "v_ar": "الجرعة بتتعدل حسب تصفية الكرياتينين — النشرة فيها الجدول",
+     "v_en": "Dose is adjusted to creatinine clearance; the label has the table"
+    }
+   ],
+   "monitor": [],
+   "storage": [],
+   "src_ar": "نشرة FDA، آخر تحديث 17 يونيو 2024",
+   "src_en": "FDA label, last updated 17 Jun 2024"
+  }
+ },
+ "azithromycin": {
+  "INTRAVENOUS": {
+   "conc": [
+    {
+     "k_ar": "التركيز",
+     "k_en": "Strength",
+     "v_ar": "اقرأ الشدة على الأمبولة/الفيال · (النشرة)",
+     "v_en": "Read the strength on the ampoule or vial (label)"
+    }
+   ],
+   "dose": [
+    {
+     "k_ar": "الالتهاب الرئوي المكتسب من المجتمع",
+     "k_en": "Community-acquired pneumonia",
+     "v_ar": "500 مجم مرة يوميًا وريد لمدة يومين على الأقل · (نشرة FDA، 28 يناير 2025)",
+     "v_en": "500 mg as a single daily IV dose for at least two days (FDA label, 28 Jan 2025)"
+    },
+    {
+     "k_ar": "التهاب الحوض",
+     "k_en": "Pelvic inflammatory disease",
+     "v_ar": "500 مجم مرة يوميًا وريد ليوم أو يومين · (النشرة)",
+     "v_en": "500 mg as a single daily IV dose for one or two days (label)"
+    }
+   ],
+   "admin": [
+    {
+     "k_ar": "الطريق",
+     "k_en": "Route",
+     "v_ar": "تسريب وريدي · (النشرة)",
+     "v_en": "Intravenous infusion (label)"
+    }
+   ],
+   "adjust": [],
+   "monitor": [],
+   "storage": [],
+   "src_ar": "نشرة FDA، آخر تحديث 28 يناير 2025",
+   "src_en": "FDA label, last updated 28 Jan 2025"
+  }
+ },
+ "aztreonam": {
+  "INTRAVENOUS": {
+   "conc": [
+    {
+     "k_ar": "التركيز",
+     "k_en": "Strength",
+     "v_ar": "اقرأ الشدة على الأمبولة/الفيال · (النشرة)",
+     "v_en": "Read the strength on the ampoule or vial (label)"
+    }
+   ],
+   "dose": [
+    {
+     "k_ar": "المسالك",
+     "k_en": "Urinary tract",
+     "v_ar": "500 مجم أو 1 جم كل 8 أو 12 ساعة · (نشرة FDA، 30 أبريل 2022)",
+     "v_en": "500 mg or 1 g every 8 or 12 hours (FDA label, 30 Apr 2022)"
+    },
+    {
+     "k_ar": "العدوى الجهازية",
+     "k_en": "Systemic infection",
+     "v_ar": "1 أو 2 جم كل 8 أو 12 ساعة، والحد الأقصى 8 جم/يوم · (النشرة)",
+     "v_en": "1 g or 2 g every 8 or 12 hours; maximum 8 g per day (label)"
+    },
+    {
+     "k_ar": "الزائفة",
+     "k_en": "Pseudomonas",
+     "v_ar": "2 جم كل 6 أو 8 ساعات على الأقل في بداية العلاج · (النشرة)",
+     "v_en": "2 g every six or eight hours, at least on initiation (label)"
+    }
+   ],
+   "admin": [
+    {
+     "k_ar": "الطريق",
+     "k_en": "Route",
+     "v_ar": "وريدي أو عضلي · (النشرة)",
+     "v_en": "Intravenous or intramuscular (label)"
+    }
+   ],
+   "adjust": [],
+   "monitor": [],
+   "storage": [],
+   "src_ar": "نشرة FDA، آخر تحديث 30 أبريل 2022",
+   "src_en": "FDA label, last updated 30 Apr 2022"
+  }
  }
 }
