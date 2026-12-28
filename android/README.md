@@ -46,3 +46,5 @@ newest release tag.
 <!-- rebuilt for {"version":"aef6bf19b615","builtAt":"2026-12-27T20:02:05Z"} -->
 
 Build 3e4f92a37fb1: 29 dose cards (28 phase-1 drugs plus metamizole), chart screen, trade-name route fix.
+
+Build 5bb5ba0b5437: Ringer's, isoprenaline and chlorpromazine pages; automatic offline download.
