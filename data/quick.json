@@ -2231,5 +2231,519 @@
    "src_ar": "نشرة FDA، آخر تحديث 9 ديسمبر 2025",
    "src_en": "FDA label, last updated 9 Dec 2025"
   }
+ },
+ "vasopressin": {
+  "INTRAVENOUS": {
+   "conc": [
+    {
+     "k_ar": "التركيز",
+     "k_en": "Strength",
+     "v_ar": "فيال 20 وحدة/مل بيتخفف بمحلول ملح أو دكستروز لـ0.1 أو 1 وحدة/مل. المخفف بيتشال بعد 18 ساعة في حرارة الغرفة أو 24 ساعة في التلاجة · (نشرة FDA، 15 فبراير 2025)",
+     "v_en": "20 units/mL vial diluted with saline or D5W to 0.1 or 1 unit/mL; discard diluted solution after 18 hours at room temperature or 24 hours refrigerated (FDA label, 15 Feb 2025)"
+    }
+   ],
+   "dose": [
+    {
+     "k_ar": "الصدمة الإنتانية",
+     "k_en": "Septic shock",
+     "v_ar": "0.01 إلى 0.07 وحدة/دقيقة · (النشرة)",
+     "v_en": "0.01 to 0.07 units/minute (label)"
+    },
+    {
+     "k_ar": "صدمة ما بعد جراحة القلب",
+     "k_en": "Post-cardiotomy shock",
+     "v_ar": "0.03 إلى 0.1 وحدة/دقيقة · (النشرة)",
+     "v_en": "0.03 to 0.1 units/minute (label)"
+    }
+   ],
+   "admin": [
+    {
+     "k_ar": "الطريق",
+     "k_en": "Route",
+     "v_ar": "تسريب وريدي مستمر",
+     "v_en": "Continuous intravenous infusion"
+    }
+   ],
+   "adjust": [],
+   "monitor": [
+    {
+     "k_ar": "المراقبة",
+     "k_en": "Monitoring",
+     "v_ar": "مراقبة الضغط والقلب أثناء التسريب · (النشرة)",
+     "v_en": "Monitor blood pressure and heart rhythm during the infusion (label)"
+    }
+   ],
+   "storage": [],
+   "src_ar": "نشرة FDA، آخر تحديث 15 فبراير 2025",
+   "src_en": "FDA label, last updated 15 Feb 2025"
+  }
+ },
+ "milrinone": {
+  "INTRAVENOUS": {
+   "conc": [
+    {
+     "k_ar": "التركيز",
+     "k_en": "Strength",
+     "v_ar": "1 مجم (قاعدة)/مل — بيتخفف قبل الصيانة بمحلول ملح 0.45% أو 0.9% أو دكستروز 5% · (نشرة FDA، 5 نوفمبر 2026)",
+     "v_en": "1 mg (base)/mL; dilute before maintenance with 0.45% or 0.9% saline or 5% dextrose (FDA label, 5 Nov 2026)"
+    }
+   ],
+   "dose": [
+    {
+     "k_ar": "التحميل",
+     "k_en": "Loading",
+     "v_ar": "50 ميكروجرام/كجم ببطء على 10 دقايق · (النشرة)",
+     "v_en": "50 mcg/kg slowly over 10 minutes (label)"
+    },
+    {
+     "k_ar": "الصيانة",
+     "k_en": "Maintenance",
+     "v_ar": "الحد الأدنى 0.375، والمعتاد 0.5، والأقصى 0.75 ميكروجرام/كجم/دقيقة تسريب مستمر · (النشرة)",
+     "v_en": "Minimum 0.375, standard 0.5, maximum 0.75 mcg/kg/min as a continuous infusion (label)"
+    }
+   ],
+   "admin": [
+    {
+     "k_ar": "الطريق",
+     "k_en": "Route",
+     "v_ar": "تسريب وريدي مستمر بعد التخفيف · (النشرة)",
+     "v_en": "Continuous IV infusion after dilution (label)"
+    }
+   ],
+   "adjust": [
+    {
+     "k_ar": "التظبيط",
+     "k_en": "Titration",
+     "v_ar": "حسب الاستجابة والضغط · (النشرة)",
+     "v_en": "Titrated to response and blood pressure (label)"
+    }
+   ],
+   "monitor": [
+    {
+     "k_ar": "القلب",
+     "k_en": "Heart",
+     "v_ar": "تحذير النشرة من اضطراب النظم وهبوط الضغط — مراقبة القلب مطلوبة · (النشرة)",
+     "v_en": "The label warns of arrhythmia and hypotension; cardiac monitoring is required (label)"
+    }
+   ],
+   "storage": [],
+   "src_ar": "نشرة FDA، آخر تحديث 5 نوفمبر 2026",
+   "src_en": "FDA label, last updated 5 Nov 2026"
+  }
+ },
+ "nitroprusside": {
+  "INTRAVENOUS": {
+   "conc": [
+    {
+     "k_ar": "التركيز",
+     "k_en": "Strength",
+     "v_ar": "فيال 50 مجم بيتخفف في 250 إلى 1000 مل دكستروز 5% ويتغطى عن الضوء · (نشرة FDA، 22 يوليو 2021)",
+     "v_en": "50 mg vial diluted in 250 to 1000 mL of 5% dextrose and protected from light (FDA label, 22 Jul 2021)"
+    }
+   ],
+   "dose": [
+    {
+     "k_ar": "البداية",
+     "k_en": "Start",
+     "v_ar": "0.3 ميكروجرام/كجم/دقيقة، وزيادة كل كام دقيقة لحد التأثير أو الحد الأقصى 10 ميكروجرام/كجم/دقيقة · (النشرة)",
+     "v_en": "Start at 0.3 mcg/kg/min, titrating every few minutes to effect or the maximum 10 mcg/kg/min (label)"
+    },
+    {
+     "k_ar": "المعدل الفعّال",
+     "k_en": "Effective rate",
+     "v_ar": "المعدل الفعّال المعتاد حوالي 3 ميكروجرام/كجم/دقيقة — وفيه مرضى بيهبط ضغطهم بشدة على المعدل ده · (النشرة)",
+     "v_en": "The average effective rate is about 3 mcg/kg/min, but some patients become dangerously hypotensive at it (label)"
+    }
+   ],
+   "admin": [
+    {
+     "k_ar": "الطريق",
+     "k_en": "Route",
+     "v_ar": "تسريب وريدي بمضخة، ومفيش أدوية تانية في نفس المحلول · (النشرة)",
+     "v_en": "IV infusion by pump; no other drugs in the same solution (label)"
+    }
+   ],
+   "adjust": [
+    {
+     "k_ar": "التظبيط",
+     "k_en": "Titration",
+     "v_ar": "زيادات صغيرة، لأن التأثير سريع البدء والانتهاء · (النشرة)",
+     "v_en": "Small increments, because onset and offset are rapid (label)"
+    }
+   ],
+   "monitor": [
+    {
+     "k_ar": "الضغط",
+     "k_en": "Blood pressure",
+     "v_ar": "مراقبة ضغط مستمرة — التغيرات الصغيرة في المعدل بتعمل تغيرات كبيرة في الضغط · (النشرة)",
+     "v_en": "Continuous blood pressure monitoring; small rate changes cause wide pressure swings (label)"
+    }
+   ],
+   "storage": [],
+   "src_ar": "نشرة FDA، آخر تحديث 22 يوليو 2021",
+   "src_en": "FDA label, last updated 22 Jul 2021"
+  }
+ },
+ "nitroglycerin": {
+  "INTRAVENOUS": {
+   "conc": [
+    {
+     "k_ar": "التركيز",
+     "k_en": "Strength",
+     "v_ar": "فيال 50 مجم بيتحول لـ500 مل دكستروز 5% أو ملح 0.9% — ممنوع الحقن المباشر وممنوع الخلط مع أدوية تانية · (نشرة FDA، 22 يوليو 2021)",
+     "v_en": "50 mg vial added to 500 mL of 5% dextrose or 0.9% saline; never undiluted and never mixed with other drugs (FDA label, 22 Jul 2021)"
+    }
+   ],
+   "dose": [
+    {
+     "k_ar": "البداية",
+     "k_en": "Start",
+     "v_ar": "الجرعة الابتدائية المعتادة في الدراسات 25 ميكروجرام/دقيقة أو أكثر، وتتظبط حسب الضغط · (النشرة)",
+     "v_en": "The usual starting adult dose reported in studies was 25 mcg/min or more, titrated to blood pressure (label)"
+    }
+   ],
+   "admin": [
+    {
+     "k_ar": "الطريق",
+     "k_en": "Route",
+     "v_ar": "تسريب وريدي بمضخة — الدوا مركز ولازم يتخفف · (النشرة)",
+     "v_en": "IV infusion by pump; the concentrate must be diluted (label)"
+    },
+    {
+     "k_ar": "الأنابيب",
+     "k_en": "Tubing",
+     "v_ar": "الجرعة بتتأثر بنوع الأنبوبة: الأنابيب اللي مش بتمتص الدوا محتاجة جرعات أقل · (النشرة)",
+     "v_en": "Dose depends on the giving set: non-absorbing tubing needs lower doses (label)"
+    }
+   ],
+   "adjust": [
+    {
+     "k_ar": "تغيير التركيز",
+     "k_en": "Changing concentration",
+     "v_ar": "لو التركيز اتغير لازم الخط يتغسل أو يتغير قبل التركيز الجديد · (النشرة)",
+     "v_en": "If the concentration changes, flush or replace the infusion set first (label)"
+    }
+   ],
+   "monitor": [
+    {
+     "k_ar": "الضغط",
+     "k_en": "Blood pressure",
+     "v_ar": "مراقبة الضغط والنبض أثناء التسريب · (النشرة)",
+     "v_en": "Monitor blood pressure and heart rate during the infusion (label)"
+    }
+   ],
+   "storage": [],
+   "src_ar": "نشرة FDA، آخر تحديث 22 يوليو 2021",
+   "src_en": "FDA label, last updated 22 Jul 2021"
+  }
+ },
+ "naloxone": {
+  "INTRAVENOUS": {
+   "conc": [
+    {
+     "k_ar": "التركيز",
+     "k_en": "Strength",
+     "v_ar": "أمبولات ومحاليل بتركيزات مختلفة — اقرأ التركيز على الأمبولة · (النشرة)",
+     "v_en": "Ampoules and solutions in different strengths; read the strength on the ampoule (label)"
+    }
+   ],
+   "dose": [
+    {
+     "k_ar": "جرعة الكبار",
+     "k_en": "Adult overdose",
+     "v_ar": "0.4 إلى 2 مجم وريد، وتتكرر كل 2 إلى 3 دقايق لو التنفس ما اتحسنش · (نشرة FDA، 31 يوليو 2025)",
+     "v_en": "0.4 mg to 2 mg IV, repeated every 2 to 3 minutes if breathing does not improve (FDA label, 31 Jul 2025)"
+    },
+    {
+     "k_ar": "سقف التشخيص",
+     "k_en": "Diagnostic ceiling",
+     "v_ar": "لو مفيش استجابة بعد 10 مجم، التشخيص مش أفيونات · (النشرة)",
+     "v_en": "If there is no response after 10 mg, opioid toxicity should be questioned (label)"
+    }
+   ],
+   "admin": [
+    {
+     "k_ar": "الطريق",
+     "k_en": "Route",
+     "v_ar": "وريدي هو الأسرع، وممكن عضلي أو تحت الجلد لو الوريد مش متاح · (النشرة)",
+     "v_en": "IV is fastest; IM or subcutaneous if IV is unavailable (label)"
+    }
+   ],
+   "adjust": [
+    {
+     "k_ar": "التسريب",
+     "k_en": "Infusion",
+     "v_ar": "ممكن يتخفف في ملح أو دكستروز للتسريب · (النشرة)",
+     "v_en": "May be diluted in saline or dextrose for infusion (label)"
+    }
+   ],
+   "monitor": [
+    {
+     "k_ar": "المراقبة",
+     "k_en": "Surveillance",
+     "v_ar": "مدة تأثير الأفيون ممكن تكون أطول من النالوكسون — مراقبة مستمرة وجرعات متكررة · (النشرة)",
+     "v_en": "Opioid effect may outlast naloxone; keep under surveillance and repeat doses (label)"
+    }
+   ],
+   "storage": [],
+   "src_ar": "نشرة FDA، آخر تحديث 31 يوليو 2025",
+   "src_en": "FDA label, last updated 31 Jul 2025"
+  }
+ },
+ "dexmedetomidine": {
+  "INTRAVENOUS": {
+   "conc": [
+    {
+     "k_ar": "التركيز",
+     "k_en": "Strength",
+     "v_ar": "200 ميكروجرام/50 مل و400 ميكروجرام/100 مل أكياس جاهزة مش محتاجة تخفيف؛ الفيال لازم يتخفف · (نشرة FDA، 2 يونيو 2026)",
+     "v_en": "200 mcg/50 mL and 400 mcg/100 mL bags need no dilution; the vial must be diluted (FDA label, 2 Jun 2026)"
+    }
+   ],
+   "dose": [
+    {
+     "k_ar": "تهدئة العناية",
+     "k_en": "ICU sedation",
+     "v_ar": "1 ميكروجرام/كجم على 10 دقايق، وبعدها صيانة 0.2 إلى 0.7 ميكروجرام/كجم/ساعة · (النشرة)",
+     "v_en": "1 mcg/kg over 10 minutes, then maintenance 0.2 to 0.7 mcg/kg/hour (label)"
+    },
+    {
+     "k_ar": "التهدئة الإجرائية",
+     "k_en": "Procedural sedation",
+     "v_ar": "1 ميكروجرام/كجم على 10 دقايق، وصيانة تبدأ 0.6 وتتظبط من 0.2 إلى 1 ميكروجرام/كجم/ساعة · (النشرة)",
+     "v_en": "1 mcg/kg over 10 minutes, then 0.6 mcg/kg/hour titrated between 0.2 and 1 mcg/kg/hour (label)"
+    }
+   ],
+   "admin": [
+    {
+     "k_ar": "الطريق",
+     "k_en": "Route",
+     "v_ar": "تسريب وريدي بمضخة معايرة · (النشرة)",
+     "v_en": "IV infusion with a controlled infusion device (label)"
+    },
+    {
+     "k_ar": "المدة",
+     "k_en": "Duration",
+     "v_ar": "مدة الإعطاء ما تزيدش عن 24 ساعة · (النشرة)",
+     "v_en": "Administration should not exceed 24 hours (label)"
+    }
+   ],
+   "adjust": [
+    {
+     "k_ar": "كبار السن",
+     "k_en": "Elderly",
+     "v_ar": "النشرة بتدي جرعات بديلة لمن فوق 65 سنة · (النشرة)",
+     "v_en": "The label gives alternative doses for patients over 65 (label)"
+    }
+   ],
+   "monitor": [
+    {
+     "k_ar": "المراقبة",
+     "k_en": "Monitoring",
+     "v_ar": "ضغط ونبض وأكسجين باستمرار · (النشرة)",
+     "v_en": "Continuous blood pressure, heart rate and oxygen monitoring (label)"
+    }
+   ],
+   "storage": [],
+   "src_ar": "نشرة FDA، آخر تحديث 2 يونيو 2026",
+   "src_en": "FDA label, last updated 2 Jun 2026"
+  }
+ },
+ "ketamine": {
+  "INTRAVENOUS": {
+   "conc": [
+    {
+     "k_ar": "التركيز",
+     "k_en": "Strength",
+     "v_ar": "اقرأ التركيز على الفيال · (النشرة)",
+     "v_en": "Read the strength on the vial (label)"
+    }
+   ],
+   "dose": [
+    {
+     "k_ar": "تحريض وريدي",
+     "k_en": "IV induction",
+     "v_ar": "1 إلى 4.5 مجم/كجم ببطء على 60 ثانية، أو 1 إلى 2 مجم/كجم بمعدل 0.5 مجم/كجم/دقيقة · (نشرة FDA، 27 مارس 2026)",
+     "v_en": "1 to 4.5 mg/kg slowly over 60 seconds, or 1 to 2 mg/kg at 0.5 mg/kg/min (FDA label, 27 Mar 2026)"
+    },
+    {
+     "k_ar": "عضلي",
+     "k_en": "Intramuscular",
+     "v_ar": "6.5 إلى 13 مجم/كجم للتحريض · (النشرة)",
+     "v_en": "6.5 to 13 mg/kg for induction (label)"
+    },
+    {
+     "k_ar": "الصيانة",
+     "k_en": "Maintenance",
+     "v_ar": "نصف إلى جرعة التحريض كاملة حسب الحاجة · (النشرة)",
+     "v_en": "One-half to the full induction dose as needed (label)"
+    }
+   ],
+   "admin": [
+    {
+     "k_ar": "الطريق",
+     "k_en": "Route",
+     "v_ar": "وريدي ببطء أو عضلي · (النشرة)",
+     "v_en": "Slow IV or intramuscular (label)"
+    }
+   ],
+   "adjust": [],
+   "monitor": [
+    {
+     "k_ar": "المراقبة",
+     "k_en": "Monitoring",
+     "v_ar": "بيأثر على التنفس والضغط — مراقبة أثناء الإعطاء · (تحذيرات النشرة)",
+     "v_en": "Affects breathing and blood pressure; monitor during administration (label warnings)"
+    }
+   ],
+   "storage": [],
+   "src_ar": "نشرة FDA، آخر تحديث 27 مارس 2026",
+   "src_en": "FDA label, last updated 27 Mar 2026"
+  }
+ },
+ "rocuronium": {
+  "INTRAVENOUS": {
+   "conc": [
+    {
+     "k_ar": "التركيز",
+     "k_en": "Strength",
+     "v_ar": "اقرأ التركيز على الفيال · (النشرة)",
+     "v_en": "Read the strength on the vial (label)"
+    }
+   ],
+   "dose": [
+    {
+     "k_ar": "التنبيب",
+     "k_en": "Tracheal intubation",
+     "v_ar": "0.6 مجم/كجم · (نشرة FDA، 22 سبتمبر 2026)",
+     "v_en": "0.6 mg/kg (FDA label, 22 Sep 2026)"
+    },
+    {
+     "k_ar": "التنبيب السريع",
+     "k_en": "Rapid sequence",
+     "v_ar": "0.6 إلى 1.2 مجم/كجم · (النشرة)",
+     "v_en": "0.6 to 1.2 mg/kg (label)"
+    },
+    {
+     "k_ar": "التسريب",
+     "k_en": "Infusion",
+     "v_ar": "10 إلى 12 ميكروجرام/كجم/دقيقة بدايةً، وبعد بداية التعافي من جرعة التنبيب · (النشرة)",
+     "v_en": "Initial 10 to 12 mcg/kg/min, only after early spontaneous recovery (label)"
+    }
+   ],
+   "admin": [
+    {
+     "k_ar": "مين يعطيه",
+     "k_en": "Who gives it",
+     "v_ar": "طبيب خبير أو متدرب تحت إشرافه · (النشرة)",
+     "v_en": "An experienced clinician, or a trained person supervised by one (label)"
+    }
+   ],
+   "adjust": [
+    {
+     "k_ar": "المراقبة",
+     "k_en": "Response",
+     "v_ar": "محفّز العصب المحيطي موصى به لتحديد الجرعات الإضافية والتعافي · (النشرة)",
+     "v_en": "A peripheral nerve stimulator is recommended for further doses and recovery (label)"
+    }
+   ],
+   "monitor": [
+    {
+     "k_ar": "التنفس",
+     "k_en": "Airway",
+     "v_ar": "بيرخي العضلات — لازم تأمين مجرى الهواء والتنفس · (تحذيرات النشرة)",
+     "v_en": "Paralyses muscles; the airway and ventilation must be secured (label warnings)"
+    }
+   ],
+   "storage": [],
+   "src_ar": "نشرة FDA، آخر تحديث 22 سبتمبر 2026",
+   "src_en": "FDA label, last updated 22 Sep 2026"
+  }
+ },
+ "atropine": {
+  "INTRAVENOUS": {
+   "conc": [
+    {
+     "k_ar": "التركيز",
+     "k_en": "Strength",
+     "v_ar": "أمبولات بتركيزات مختلفة — اقرأ التركيز على الأمبولة · (النشرة)",
+     "v_en": "Ampoules in different strengths; read the strength on the ampoule (label)"
+    }
+   ],
+   "dose": [
+    {
+     "k_ar": "الأطفال",
+     "k_en": "Children",
+     "v_ar": "الجرعة الأولية المعتادة 0.01 إلى 0.03 مجم/كجم · (نشرة FDA، 28 يناير 2024)",
+     "v_en": "Usual initial dose 0.01 to 0.03 mg/kg (FDA label, 28 Jan 2024)"
+    },
+    {
+     "k_ar": "مرضى الشرايين التاجية",
+     "k_en": "Coronary artery disease",
+     "v_ar": "الجرعة الكلية تتحدد بـ0.03 إلى 0.04 مجم/كجم · (النشرة)",
+     "v_en": "Limit the total dose to 0.03 to 0.04 mg/kg (label)"
+    }
+   ],
+   "admin": [
+    {
+     "k_ar": "الطريق",
+     "k_en": "Route",
+     "v_ar": "وريدي، والتظبيط حسب النبض وفاصل PR والضغط والأعراض · (النشرة)",
+     "v_en": "Intravenous; titrate to heart rate, PR interval, blood pressure and symptoms (label)"
+    }
+   ],
+   "adjust": [],
+   "monitor": [
+    {
+     "k_ar": "فراغ",
+     "k_en": "Gap",
+     "v_ar": "النص المحفوظ مش فيه رقم جرعة الكبار — لازم يتقري من النشرة كاملة قبل الاستخدام",
+     "v_en": "The stored text carries no clear adult dose; that number must be read from the full label before use"
+    }
+   ],
+   "storage": [],
+   "src_ar": "نشرة FDA، آخر تحديث 28 يناير 2024",
+   "src_en": "FDA label, last updated 28 Jan 2024"
+  }
+ },
+ "pantoprazole": {
+  "INTRAVENOUS": {
+   "conc": [
+    {
+     "k_ar": "التركيز",
+     "k_en": "Strength",
+     "v_ar": "فيال بودرة بيتحل للحقن — اقرأ الشدة على العلبة",
+     "v_en": "Powder for injection; read the strength on the vial"
+    }
+   ],
+   "dose": [
+    {
+     "k_ar": "الجرعة",
+     "k_en": "Dose",
+     "v_ar": "40 مجم مرة واحدة في اليوم، حقن وريدي على دقيقتين على الأقل أو تسريب على 15 دقيقة، لحد 10 أيام · (النشرة)",
+     "v_en": "40 mg once daily by IV injection over at least 2 minutes or infusion over 15 minutes, for up to 10 days (label)"
+    }
+   ],
+   "admin": [
+    {
+     "k_ar": "الطريق",
+     "k_en": "Route",
+     "v_ar": "وريدي، ويتحول لعلاج فموي أول ما المريض يقدر يبلع · (النشرة)",
+     "v_en": "Intravenous; switch to oral as soon as the patient can take it (label)"
+    }
+   ],
+   "adjust": [
+    {
+     "k_ar": "المدة",
+     "k_en": "Duration",
+     "v_ar": "ما يتعداش 10 أيام من الحقن قبل التحويل لعلاج فموي · (النشرة)",
+     "v_en": "Switch to oral within 10 days of starting the injection (label)"
+    }
+   ],
+   "monitor": [],
+   "storage": [],
+   "src_ar": "نشرة FDA، آخر تحديث 27 يونيو 2025",
+   "src_en": "FDA label, last updated 27 Jun 2025"
+  }
  }
 }
