@@ -2756,24 +2756,24 @@
   "INTRAVENOUS": {
    "conc": [
     {
-     "k_ar": "التركيز",
-     "k_en": "Strength",
-     "v_ar": "اقرأ التركيز على الأمبولة · (النشرة)",
-     "v_en": "Read the strength on the ampoule (label)"
+     "k_ar": "الأمبولة",
+     "k_en": "Ampoule",
+     "v_ar": "1,000 مجم في 10 مل، يعني 100 مجم/مل · (نشرة FDA). والسوق المصري فيه أمبولة 500 مجم · (بيانات السوق المصري)",
+     "v_en": "1,000 mg in 10 mL, i.e. 100 mg/mL (FDA label). The Egyptian market also lists a 500 mg ampoule (Egyptian market data)"
     }
    ],
    "dose": [
     {
-     "k_ar": "قبل الخلع",
-     "k_en": "Before extraction",
-     "v_ar": "10 مجم/كجم من الوزن الفعلي وريد مع العلاج البديل · (نشرة FDA، 15 مارس 2024)",
-     "v_en": "10 mg/kg actual body weight IV with replacement therapy (FDA label, 15 Mar 2024)"
+     "k_ar": "النزف الرضحي — ده استخدام العناية",
+     "k_en": "Trauma haemorrhage, the ICU use",
+     "v_ar": "1 جم على 10 دقايق، وبعدها 1 جم تسريب على 8 ساعات، ويبدأ خلال 8 ساعات من الإصابة · (CRASH-2، لانسيت 2010)",
+     "v_en": "1 g over 10 minutes, then 1 g infused over 8 hours, started within 8 hours of injury (CRASH-2, Lancet 2010)"
     },
     {
-     "k_ar": "بعد الخلع",
-     "k_en": "After extraction",
-     "v_ar": "10 مجم/كجم من 3 إلى 4 مرات يوميًا لمدة 2 إلى 8 أيام · (النشرة)",
-     "v_en": "10 mg/kg 3 to 4 times daily for 2 to 8 days (label)"
+     "k_ar": "النشرة — استطباب تاني",
+     "k_en": "Label dose, a different indication",
+     "v_ar": "10 مجم/كجم قبل الخلع و10 مجم/كجم من 3 إلى 4 مرات يوميًا بعده لمدة 2 إلى 8 أيام — ده استطباب خلع الأسنان، مش النزف الرضحي · (نشرة FDA، 15 مارس 2024)",
+     "v_en": "10 mg/kg before dental extraction and 10 mg/kg 3 to 4 times daily after it for 2 to 8 days; this is the dental extraction indication, not trauma (FDA label, 15 Mar 2024)"
     }
    ],
    "admin": [
