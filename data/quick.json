@@ -1173,5 +1173,363 @@
    "src_ar": "نشرة FDA، آخر تحديث 12 أغسطس 2026",
    "src_en": "FDA label, last updated 12 Aug 2026"
   }
+ },
+ "dopamine": {
+  "INTRAVENOUS": {
+   "conc": [
+    {
+     "k_ar": "التركيز",
+     "k_en": "Strength",
+     "v_ar": "اقرأ التركيز على الأمبولة — التركيزات مختلفة بين الشركات",
+     "v_en": "Read the strength on the ampoule; it differs between products"
+    }
+   ],
+   "dose": [
+    {
+     "k_ar": "البداية",
+     "k_en": "Start",
+     "v_ar": "2 إلى 5 ميكروجرام/كجم/دقيقة تسريب وريدي مستمر · (نشرة FDA، 15 أبريل 2024)",
+     "v_en": "2 to 5 mcg/kg/min as a continuous IV infusion (FDA label, 15 Apr 2024)"
+    },
+    {
+     "k_ar": "الزيادة",
+     "k_en": "Titration",
+     "v_ar": "زيادة 5 إلى 10 ميكروجرام/كجم/دقيقة حسب الاستجابة، والحد الأقصى 50 ميكروجرام/كجم/دقيقة · (النشرة)",
+     "v_en": "Increase by 5 to 10 mcg/kg/min by haemodynamic response, not above 50 mcg/kg/min (label)"
+    }
+   ],
+   "admin": [
+    {
+     "k_ar": "الطريق",
+     "k_en": "Route",
+     "v_ar": "وريد كبير بمضخة، ويفضل في العناية · (النشرة)",
+     "v_en": "Large vein with an infusion pump, preferably in intensive care (label)"
+    },
+    {
+     "k_ar": "قبل البدء",
+     "k_en": "Before starting",
+     "v_ar": "صحّح نقص الحجم والحماض ونقص الأكسجين الأول · (النشرة)",
+     "v_en": "Correct hypovolaemia, acidosis and hypoxia first (label)"
+    }
+   ],
+   "adjust": [
+    {
+     "k_ar": "الاستجابة",
+     "k_en": "Response",
+     "v_ar": "التظبيط حسب الضغط والاستجابة — ولو مفيش استجابة شك في نقص حجم مخفي · (النشرة)",
+     "v_en": "Titrate to pressure and response; if no response, suspect occult hypovolaemia (label)"
+    }
+   ],
+   "monitor": [
+    {
+     "k_ar": "الضغط والقلب",
+     "k_en": "Pressure and heart",
+     "v_ar": "مراقبة مستمرة للضغط والنبض أثناء التسريب · (النشرة)",
+     "v_en": "Continuous blood pressure and heart rate monitoring during the infusion (label)"
+    }
+   ],
+   "storage": [],
+   "src_ar": "نشرة FDA، آخر تحديث 15 أبريل 2024",
+   "src_en": "FDA label, last updated 15 Apr 2024"
+  }
+ },
+ "dobutamine": {
+  "INTRAVENOUS": {
+   "conc": [
+    {
+     "k_ar": "التركيز",
+     "k_en": "Strength",
+     "v_ar": "اقرأ التركيز على الأمبولة — التركيزات مختلفة بين الشركات",
+     "v_en": "Read the strength on the ampoule; it differs between products"
+    }
+   ],
+   "dose": [
+    {
+     "k_ar": "البداية",
+     "k_en": "Start",
+     "v_ar": "0.5 إلى 1 ميكروجرام/كجم/دقيقة · (نشرة FDA، 6 يناير 2026)",
+     "v_en": "0.5 to 1 mcg/kg/min (FDA label, 6 Jan 2026)"
+    },
+    {
+     "k_ar": "المدى المعتاد",
+     "k_en": "Usual range",
+     "v_ar": "غالبًا 2 إلى 20 ميكروجرام/كجم/دقيقة، ونادرًا لحد 40 · (النشرة)",
+     "v_en": "Usually 2 to 20 mcg/kg/min, rarely up to 40 (label)"
+    }
+   ],
+   "admin": [
+    {
+     "k_ar": "الطريق",
+     "k_en": "Route",
+     "v_ar": "وريدي بمضخة معايرة (مل/ساعة أو نقطة/دقيقة) · (النشرة)",
+     "v_en": "IV with a calibrated infusion device (mL/hour or drops/minute) (label)"
+    }
+   ],
+   "adjust": [
+    {
+     "k_ar": "التظبيط",
+     "k_en": "Titration",
+     "v_ar": "كل كام دقيقة حسب الضغط والبول والنبض وضربات القلب الشاذة، ولو متاح: النتاج القلبي والضغط الوريدي المركزي · (النشرة)",
+     "v_en": "Every few minutes by pressure, urine output, heart rate and ectopy, and where available cardiac output and central venous pressure (label)"
+    }
+   ],
+   "monitor": [
+    {
+     "k_ar": "القلب",
+     "k_en": "Heart",
+     "v_ar": "متابعة النبض وضربات القلب الشاذة أثناء التسريب · (النشرة)",
+     "v_en": "Watch heart rate and ectopic activity during the infusion (label)"
+    }
+   ],
+   "storage": [],
+   "src_ar": "نشرة FDA، آخر تحديث 6 يناير 2026",
+   "src_en": "FDA label, last updated 6 Jan 2026"
+  }
+ },
+ "phenytoin": {
+  "INTRAVENOUS": {
+   "conc": [
+    {
+     "k_ar": "التركيز",
+     "k_en": "Strength",
+     "v_ar": "اقرأ الشدة المكتوبة على الأمبولة",
+     "v_en": "Read the strength printed on the vial"
+    },
+    {
+     "k_ar": "التخفيف",
+     "k_en": "Dilution",
+     "v_ar": "بيتخفف في محلول ملح عادي. ما يتضافش لمحاليل فيها دكستروز لعدم الذوبان وحدوث ترسيب · (نشرة FDA، 9 أبريل 2024)",
+     "v_en": "Dilute with normal saline. Do not add to dextrose or dextrose-containing solutions because of lack of solubility and resultant precipitation (FDA label, 9 Apr 2024)"
+    }
+   ],
+   "dose": [
+    {
+     "k_ar": "تحميل الكبار",
+     "k_en": "Adult loading",
+     "v_ar": "10 إلى 15 مجم/كجم، بسرعة ما تزيدش عن 50 مجم/دقيقة · (نشرة FDA، 9 أبريل 2024)",
+     "v_en": "10 to 15 mg/kg at a rate not exceeding 50 mg/min (FDA label, 9 Apr 2024)"
+    },
+    {
+     "k_ar": "تحميل الأطفال",
+     "k_en": "Paediatric loading",
+     "v_ar": "15 إلى 20 مجم/كجم، بسرعة 1-3 مجم/كجم/دقيقة أو 50 مجم/دقيقة أيهما أبطأ · (النشرة)",
+     "v_en": "15 to 20 mg/kg at 1-3 mg/kg/min or 50 mg/min, whichever is slower (label)"
+    },
+    {
+     "k_ar": "الصيانة",
+     "k_en": "Maintenance",
+     "v_ar": "بعد التحميل: جرعات صيانة كل 6 إلى 8 ساعات · (النشرة)",
+     "v_en": "After loading: maintenance doses every 6 to 8 hours (label)"
+    }
+   ],
+   "admin": [
+    {
+     "k_ar": "الطريق",
+     "k_en": "Route",
+     "v_ar": "وريدي ببطء — السرعة الزيادة بترفع خطر تفاعلات القلب · (النشرة)",
+     "v_en": "Slow IV; faster rates raise cardiovascular reactions (label)"
+    },
+    {
+     "k_ar": "العضلي",
+     "k_en": "Intramuscular",
+     "v_ar": "ما يتعطاش عضلي عادةً: امتصاص غير منتظم وسمية موضعية · (النشرة)",
+     "v_en": "Ordinarily not intramuscular: erratic absorption and local toxicity (label)"
+    }
+   ],
+   "adjust": [
+    {
+     "k_ar": "المراقبة أثناء الحقن",
+     "k_en": "During the dose",
+     "v_ar": "رسم قلب وضغط وتنفس لازم يكونوا تحت المراقبة طول الحقن · (النشرة)",
+     "v_en": "ECG, blood pressure and respiratory function must be monitored throughout (label)"
+    }
+   ],
+   "monitor": [
+    {
+     "k_ar": "القلب",
+     "k_en": "Cardiac",
+     "v_ar": "هبوط ضغط واضطراب نظم القلب ممكن يحصلوا لو الحقن سريع · (النشرة)",
+     "v_en": "Hypotension and arrhythmia can occur with rapid infusion (label)"
+    }
+   ],
+   "storage": [],
+   "src_ar": "نشرة FDA، آخر تحديث 9 أبريل 2024",
+   "src_en": "FDA label, last updated 9 Apr 2024"
+  }
+ },
+ "hydrocortisone": {
+  "INTRAVENOUS": {
+   "conc": [
+    {
+     "k_ar": "الفيال",
+     "k_en": "Vial",
+     "v_ar": "هيدروكورتيزون سوديوم ساكسينيت بودرة للحل — الشدة على العلبة",
+     "v_en": "Hydrocortisone sodium succinate powder; strength on the vial"
+    },
+    {
+     "k_ar": "الخلط",
+     "k_en": "Mixing",
+     "v_ar": "ما يتخففش وما يتخلطش مع محاليل تانية لاحتمال عدم التوافق · (نشرة FDA، 8 مايو 2026)",
+     "v_en": "Not diluted or mixed with other solutions because of possible incompatibility (FDA label, 8 May 2026)"
+    }
+   ],
+   "dose": [
+    {
+     "k_ar": "البداية",
+     "k_en": "Initiation",
+     "v_ar": "الحقن الوريدي المباشر من 30 ثانية (مثلًا 100 مجم) إلى 10 دقايق (مثلًا 500 مجم أو أكثر) · (النشرة)",
+     "v_en": "Direct IV over 30 seconds (e.g. 100 mg) up to 10 minutes (e.g. 500 mg or more) (label)"
+    },
+    {
+     "k_ar": "المدة",
+     "k_en": "Duration",
+     "v_ar": "الجرعات العالية تتكمل لحد استقرار الحالة، وغالبًا مش أكتر من 48 إلى 72 ساعة · (النشرة)",
+     "v_en": "High-dose therapy continues until the patient stabilises, usually not beyond 48 to 72 hours (label)"
+    }
+   ],
+   "admin": [
+    {
+     "k_ar": "الطريق",
+     "k_en": "Route",
+     "v_ar": "وريدي مباشر أو تسريب أو عضلي — الوريدي المباشر هو المفضل في الطوارئ · (النشرة)",
+     "v_en": "IV injection, IV infusion or IM; direct IV is preferred for initial emergency use (label)"
+    }
+   ],
+   "adjust": [
+    {
+     "k_ar": "بعد 48-72 ساعة",
+     "k_en": "Beyond 48-72 hours",
+     "v_ar": "لو الجرعات العالية هتتكمل، ممكن يحصل فرط صوديوم ويحتاج تغيير التحضير · (النشرة)",
+     "v_en": "If high doses continue, hypernatraemia may occur and a change of preparation may be needed (label)"
+    }
+   ],
+   "monitor": [
+    {
+     "k_ar": "الصوديوم",
+     "k_en": "Sodium",
+     "v_ar": "راقب الصوديوم في الاستخدام المطول بالجرعات العالية · (النشرة)",
+     "v_en": "Watch sodium with prolonged high-dose use (label)"
+    }
+   ],
+   "storage": [],
+   "src_ar": "نشرة FDA، آخر تحديث 8 مايو 2026",
+   "src_en": "FDA label, last updated 8 May 2026"
+  }
+ },
+ "enoxaparin": {
+  "SUBCUTANEOUS": {
+   "conc": [
+    {
+     "k_ar": "السرنجة",
+     "k_en": "Syringe",
+     "v_ar": "سرنجات جاهزة بتركيزات مختلفة — اقرأ التركيز على السرنجة",
+     "v_en": "Pre-filled syringes in different strengths; read the strength"
+    },
+    {
+     "k_ar": "الحقن",
+     "k_en": "Injection",
+     "v_ar": "ما تتشالش فقاعة الهوا من السرنجة قبل الحقن عشان الدوا ما يضيعش، وما تتشالش في جلد فيه كدمات أو جروح · (النشرة)",
+     "v_en": "Do not expel the air bubble from the prefilled syringe before injecting, to avoid loss of drug; do not inject into bruised or scarred skin (label)"
+    }
+   ],
+   "dose": [
+    {
+     "k_ar": "علاج الجلطة",
+     "k_en": "DVT treatment",
+     "v_ar": "1 مجم/كجم كل 12 ساعة تحت الجلد، أو 1.5 مجم/كجم مرة واحدة يوميًا في حالة العلاج بالمستشفى · (نشرة FDA، 4 فبراير 2026)",
+     "v_en": "1 mg/kg every 12 hours subcutaneously, or 1.5 mg/kg once daily for inpatient treatment (FDA label, 4 Feb 2026)"
+    },
+    {
+     "k_ar": "الوقاية الجراحية",
+     "k_en": "Surgical prophylaxis",
+     "v_ar": "40 مجم تحت الجلد مرة يوميًا (قبل العملية بساعتين) أو 30 مجم كل 12 ساعة حسب نوع العملية · (النشرة)",
+     "v_en": "40 mg subcutaneously once daily (starting 2 hours before surgery) or 30 mg every 12 hours depending on the surgery (label)"
+    }
+   ],
+   "admin": [
+    {
+     "k_ar": "الطريق",
+     "k_en": "Route",
+     "v_ar": "تحت الجلد بعمق في البطن — الطريق الأساسي في الجلطة والوقاية · (النشرة)",
+     "v_en": "Deep subcutaneous in the abdomen; the main route for treatment and prophylaxis (label)"
+    }
+   ],
+   "adjust": [
+    {
+     "k_ar": "الكلى",
+     "k_en": "Kidney",
+     "v_ar": "قلة الكلى الشديدة (تصفية الكرياتينين أقل من 30 مل/دقيقة) ليها جرعات مخفّضة في جدول في النشرة · (النشرة، بند 2.3)",
+     "v_en": "Severe renal impairment (creatinine clearance under 30 mL/min) has reduced regimens in the label's Table 1 (label, section 2.3)"
+    }
+   ],
+   "monitor": [
+    {
+     "k_ar": "النزيف",
+     "k_en": "Bleeding",
+     "v_ar": "اتأكد من مفيش اضطراب نزيف قبل البدء، وراقب علامات النزيف · (النشرة، بند 2.1)",
+     "v_en": "Assess for a bleeding disorder before starting and watch for bleeding (label, section 2.1)"
+    }
+   ],
+   "storage": [],
+   "src_ar": "نشرة FDA، آخر تحديث 4 فبراير 2026",
+   "src_en": "FDA label, last updated 4 Feb 2026"
+  },
+  "INTRAVENOUS,SUBCUTANEOUS": {
+   "conc": [
+    {
+     "k_ar": "السرنجة",
+     "k_en": "Syringe",
+     "v_ar": "سرنجات جاهزة بتركيزات مختلفة — اقرأ التركيز على السرنجة",
+     "v_en": "Pre-filled syringes in different strengths; read the strength"
+    },
+    {
+     "k_ar": "الحقن",
+     "k_en": "Injection",
+     "v_ar": "تحت الجلد، وممنوع تتشال فقاعة الهوا قبل الحقن",
+     "v_en": "Subcutaneous; do not expel the air bubble before injecting"
+    }
+   ],
+   "dose": [
+    {
+     "k_ar": "علاج الجلطة",
+     "k_en": "DVT treatment",
+     "v_ar": "1 مجم/كجم كل 12 ساعة تحت الجلد، أو 1.5 مجم/كجم مرة واحدة يوميًا في حالة العلاج بالمستشفى · (نشرة FDA، 4 فبراير 2026)",
+     "v_en": "1 mg/kg every 12 hours subcutaneously, or 1.5 mg/kg once daily for inpatient treatment (FDA label, 4 Feb 2026)"
+    },
+    {
+     "k_ar": "الوقاية الجراحية",
+     "k_en": "Surgical prophylaxis",
+     "v_ar": "40 مجم تحت الجلد مرة يوميًا (قبل العملية بساعتين) أو 30 مجم كل 12 ساعة حسب نوع العملية · (النشرة)",
+     "v_en": "40 mg subcutaneously once daily (starting 2 hours before surgery) or 30 mg every 12 hours depending on the surgery (label)"
+    }
+   ],
+   "admin": [
+    {
+     "k_ar": "الطريق",
+     "k_en": "Route",
+     "v_ar": "تحت الجلد في البطن — وريدي في حالات محددة بس · (النشرة)",
+     "v_en": "Subcutaneous in the abdomen; IV only in specific situations (label)"
+    }
+   ],
+   "adjust": [
+    {
+     "k_ar": "الكلى",
+     "k_en": "Kidney",
+     "v_ar": "قلة الكلى الشديدة (CrCl أقل من 30) محتاجة تعديل جرعة — راجع قسم الجرعات في النشرة",
+     "v_en": "Severe renal impairment (CrCl under 30) needs dose adjustment; see the label's dosing section"
+    }
+   ],
+   "monitor": [
+    {
+     "k_ar": "النزيف",
+     "k_en": "Bleeding",
+     "v_ar": "اتأكد من مفيش اضطراب نزيف قبل البدء، وراقب علامات النزيف · (النشرة، بند 2.1)",
+     "v_en": "Assess for a bleeding disorder before starting and watch for bleeding (label, section 2.1)"
+    }
+   ],
+   "storage": [],
+   "src_ar": "نشرة FDA، آخر تحديث 4 فبراير 2026",
+   "src_en": "FDA label, last updated 4 Feb 2026"
+  }
  }
 }
