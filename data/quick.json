@@ -2817,10 +2817,16 @@
    ],
    "dose": [
     {
-     "k_ar": "فراغ",
-     "k_en": "Gap",
-     "v_ar": "النص المحفوظ مش فيه رقم جرعة واضح — الرقم لازم يتقري من النشرة كاملة قبل الاستخدام",
-     "v_en": "The stored text carries no clear dose number; read the full label before use"
+     "k_ar": "عكس الوارفارين في الكبار",
+     "k_en": "Warfarin reversal in adults",
+     "v_ar": "لتصحيح زمن البروثرومبين المطول بسبب مضاد تخثر فموي: 2.5 إلى 10 مجم، أو لحد 25 مجم كجرعة أولى، ونادرًا 50 مجم. ولو الزمن ما اتقصّرش كفاية بعد 6 إلى 8 ساعات تتكرر الجرعة · (نشرة FDA، 17 أبريل 2025)",
+     "v_en": "To correct an excessively prolonged prothrombin time from oral anticoagulant therapy: 2.5 to 10 mg, or up to 25 mg initially; rarely 50 mg. Repeat if the prothrombin time is not satisfactorily shortened after 6 to 8 hours (FDA label, 17 Apr 2025)"
+    },
+    {
+     "k_ar": "حديثي الولادة",
+     "k_en": "Newborns",
+     "v_ar": "للوقاية من مرض النزف عند حديثي الولادة: 0.5 إلى 1 مجم عضلي خلال ساعة من الولادة · (النشرة)",
+     "v_en": "Prophylaxis of haemorrhagic disease of the newborn: 0.5 to 1 mg intramuscularly within one hour of birth (label)"
     }
    ],
    "admin": [
@@ -2853,8 +2859,8 @@
    ],
    "monitor": [],
    "storage": [],
-   "src_ar": "نشرة FDA، آخر تحديث 30 مايو 2019",
-   "src_en": "FDA label, last updated 30 May 2019"
+   "src_ar": "نشرة FDA، آخر تحديث 17 أبريل 2025 (والنص المحفوظ في التطبيق نسخة 30 مايو 2019)",
+   "src_en": "FDA label, last updated 17 Apr 2025 (the text stored in the app is the 30 May 2019 version)"
   }
  },
  "protamine": {
@@ -3267,6 +3273,724 @@
    "storage": [],
    "src_ar": "نشرة FDA، آخر تحديث 17 أغسطس 2026",
    "src_en": "FDA label, last updated 17 Aug 2026"
+  }
+ },
+ "dexamethasone": {
+  "INTRAVENOUS": {
+   "conc": [
+    {
+     "k_ar": "التركيز",
+     "k_en": "Strength",
+     "v_ar": "اقرأ الشدة على الأمبولة/الفيال · (النشرة)",
+     "v_en": "Read the strength on the ampoule or vial (label)"
+    }
+   ],
+   "dose": [
+    {
+     "k_ar": "الجرعة",
+     "k_en": "Dose",
+     "v_ar": "من 0.5 إلى 9 مجم في اليوم وريد أو عضلي حسب المرض، والجرعات الأقل بتكفي في الحالات الأخف · (نشرة FDA، 22 يناير 2026)",
+     "v_en": "0.50 mg/day to 9.0 mg/day IV or IM depending on the disease; lower doses suffice in less severe situations (FDA label, 22 Jan 2026)"
+    }
+   ],
+   "admin": [
+    {
+     "k_ar": "الطريق",
+     "k_en": "Route",
+     "v_ar": "وريدي أو عضلي · (النشرة)",
+     "v_en": "Intravenous or intramuscular (label)"
+    }
+   ],
+   "adjust": [],
+   "monitor": [],
+   "storage": [],
+   "src_ar": "نشرة FDA، آخر تحديث 22 يناير 2026",
+   "src_en": "FDA label, last updated 22 Jan 2026"
+  }
+ },
+ "methylprednisolone": {
+  "INTRAVENOUS": {
+   "conc": [
+    {
+     "k_ar": "التركيز",
+     "k_en": "Strength",
+     "v_ar": "اقرأ الشدة على الأمبولة/الفيال · (النشرة)",
+     "v_en": "Read the strength on the ampoule or vial (label)"
+    }
+   ],
+   "dose": [
+    {
+     "k_ar": "الجرعة العالية",
+     "k_en": "High dose",
+     "v_ar": "30 مجم/كجم وريد على 30 دقيقة على الأقل، وتتكرر كل 4 إلى 6 ساعات لمدة 48 ساعة · (نشرة FDA، 13 فبراير 2026)",
+     "v_en": "30 mg/kg IV over at least 30 minutes, repeated every 4 to 6 hours for 48 hours (FDA label, 13 Feb 2026)"
+    },
+    {
+     "k_ar": "جرعات أخرى",
+     "k_en": "Other indications",
+     "v_ar": "من 10 إلى 40 مجم كجرعة أولى حسب المرض · (النشرة)",
+     "v_en": "10 to 40 mg initial dose depending on the disease (label)"
+    }
+   ],
+   "admin": [
+    {
+     "k_ar": "الطريق",
+     "k_en": "Route",
+     "v_ar": "وريدي — والمحلول ما يتخففش ولا يتخلط مع محاليل تانية · (النشرة)",
+     "v_en": "Intravenous; do not dilute or mix with other solutions (label)"
+    }
+   ],
+   "adjust": [
+    {
+     "k_ar": "المدة",
+     "k_en": "Duration",
+     "v_ar": "الجرعات العالية تتكمل لحد استقرار الحالة، وغالبًا مش أكتر من 48 إلى 72 ساعة · (النشرة)",
+     "v_en": "High-dose therapy continues until the condition stabilises, usually not beyond 48 to 72 hours (label)"
+    }
+   ],
+   "monitor": [
+    {
+     "k_ar": "القلب",
+     "k_en": "Heart",
+     "v_ar": "بطء القلب اتسجل مع الجرعات العالية · (النشرة)",
+     "v_en": "Bradycardia has been reported with large doses (label)"
+    }
+   ],
+   "storage": [],
+   "src_ar": "نشرة FDA، آخر تحديث 13 فبراير 2026",
+   "src_en": "FDA label, last updated 13 Feb 2026"
+  }
+ },
+ "labetalol": {
+  "INTRAVENOUS": {
+   "conc": [
+    {
+     "k_ar": "التركيز",
+     "k_en": "Strength",
+     "v_ar": "اقرأ الشدة على الأمبولة/الفيال · (النشرة)",
+     "v_en": "Read the strength on the ampoule or vial (label)"
+    }
+   ],
+   "dose": [
+    {
+     "k_ar": "الحقن المتكرر",
+     "k_en": "Repeated injection",
+     "v_ar": "20 مجم وريد ببطء على دقيقتين، وبعدها 40 أو 80 مجم كل 10 دقايق لحد الاستجابة، والحد الأقصى 300 مجم · (نشرة FDA، 3 يونيو 2026)",
+     "v_en": "20 mg IV slowly over 2 minutes, then 40 or 80 mg at 10-minute intervals to response, to a maximum of 300 mg (FDA label, 3 Jun 2026)"
+    },
+    {
+     "k_ar": "التسريب",
+     "k_en": "Infusion",
+     "v_ar": "ممكن تسريب وريدي بطيء مستمر بدل الحقن المتكرر · (النشرة)",
+     "v_en": "Slow continuous infusion may be used instead of repeated injections (label)"
+    }
+   ],
+   "admin": [
+    {
+     "k_ar": "الوضع",
+     "k_en": "Position",
+     "v_ar": "المريض لازم يكون مستلقي أثناء الإعطاء · (النشرة)",
+     "v_en": "The patient must stay supine during administration (label)"
+    },
+    {
+     "k_ar": "الضغط",
+     "k_en": "Blood pressure",
+     "v_ar": "قياس الضغط قبل الحقن وبعده بـ5 و10 دقايق · (النشرة)",
+     "v_en": "Measure supine blood pressure before and at 5 and 10 minutes after each injection (label)"
+    }
+   ],
+   "adjust": [],
+   "monitor": [],
+   "storage": [],
+   "src_ar": "نشرة FDA، آخر تحديث 3 يونيو 2026",
+   "src_en": "FDA label, last updated 3 Jun 2026"
+  }
+ },
+ "hydralazine": {
+  "INTRAVENOUS": {
+   "conc": [
+    {
+     "k_ar": "التركيز",
+     "k_en": "Strength",
+     "v_ar": "اقرأ الشدة على الأمبولة/الفيال · (النشرة)",
+     "v_en": "Read the strength on the ampoule or vial (label)"
+    }
+   ],
+   "dose": [
+    {
+     "k_ar": "الجرعة",
+     "k_en": "Dose",
+     "v_ar": "20 إلى 40 مجم، وتتكرر حسب الحاجة · (نشرة FDA، 9 أبريل 2024)",
+     "v_en": "20 to 40 mg, repeated as necessary (FDA label, 9 Apr 2024)"
+    },
+    {
+     "k_ar": "جرعة أقل",
+     "k_en": "Lower dose",
+     "v_ar": "بعض المرضى، خصوصًا مع قصور كلوي شديد، محتاجين جرعة أقل · (النشرة)",
+     "v_en": "Some patients, especially with marked renal damage, need a lower dose (label)"
+    }
+   ],
+   "admin": [
+    {
+     "k_ar": "الطريق",
+     "k_en": "Route",
+     "v_ar": "عضلي أو بولس وريدي سريع في الحالات الطارئة · (النشرة)",
+     "v_en": "Intramuscular, or rapid IV bolus when urgent (label)"
+    },
+    {
+     "k_ar": "الاستخدام",
+     "k_en": "Use",
+     "v_ar": "يتعطى بس لما الدوا الفموي ما ينفعش · (النشرة)",
+     "v_en": "Only when the drug cannot be given orally (label)"
+    }
+   ],
+   "adjust": [],
+   "monitor": [],
+   "storage": [],
+   "src_ar": "نشرة FDA، آخر تحديث 9 أبريل 2024",
+   "src_en": "FDA label, last updated 9 Apr 2024"
+  }
+ },
+ "nicardipine": {
+  "INTRAVENOUS": {
+   "conc": [
+    {
+     "k_ar": "التركيز",
+     "k_en": "Strength",
+     "v_ar": "اقرأ الشدة على الأمبولة/الفيال · (النشرة)",
+     "v_en": "Read the strength on the ampoule or vial (label)"
+    }
+   ],
+   "dose": [
+    {
+     "k_ar": "البداية",
+     "k_en": "Start",
+     "v_ar": "5 مجم/ساعة في مريض مش على أدوية، وزيادة 2.5 مجم/ساعة لحد 15 مجم/ساعة كحد أقصى · (نشرة FDA، 12 ديسمبر 2018)",
+     "v_en": "Start at 5 mg/hr in a drug-free patient, increasing by 2.5 mg/hr to a maximum of 15 mg/hr (FDA label, 12 Dec 2018)"
+    },
+    {
+     "k_ar": "سرعة الزيادة",
+     "k_en": "Rate of increase",
+     "v_ar": "كل 15 دقيقة للخفض التدريجي، أو كل 5 دقايق للخفض السريع · (النشرة)",
+     "v_en": "Every 15 minutes for gradual reduction, every 5 minutes for rapid reduction (label)"
+    }
+   ],
+   "admin": [
+    {
+     "k_ar": "الطريق",
+     "k_en": "Route",
+     "v_ar": "تسريب وريدي — الفيال لازم يتخفف قبل الاستخدام · (النشرة)",
+     "v_en": "IV infusion; single-dose vials must be diluted before use (label)"
+    }
+   ],
+   "adjust": [],
+   "monitor": [],
+   "storage": [],
+   "src_ar": "نشرة FDA، آخر تحديث 12 ديسمبر 2018",
+   "src_en": "FDA label, last updated 12 Dec 2018"
+  }
+ },
+ "esmolol": {
+  "INTRAVENOUS": {
+   "conc": [
+    {
+     "k_ar": "التركيز",
+     "k_en": "Strength",
+     "v_ar": "اقرأ الشدة على الأمبولة/الفيال · (النشرة)",
+     "v_en": "Read the strength on the ampoule or vial (label)"
+    }
+   ],
+   "dose": [
+    {
+     "k_ar": "التحميل",
+     "k_en": "Loading",
+     "v_ar": "500 ميكروجرام/كجم على دقيقة (اختياري)، وبعدها 50 ميكروجرام/كجم/دقيقة لمدة 4 دقايق · (النشرة)",
+     "v_en": "Optional loading 500 mcg/kg over 1 minute, then 50 mcg/kg/min for the next 4 minutes (label)"
+    },
+    {
+     "k_ar": "الحد الأقصى",
+     "k_en": "Maximum",
+     "v_ar": "التظبيط لحد 200 ميكروجرام/كجم/دقيقة · (النشرة)",
+     "v_en": "Adjust to a maximum of 200 mcg/kg/min (label)"
+    }
+   ],
+   "admin": [
+    {
+     "k_ar": "التظبيط",
+     "k_en": "Titration",
+     "v_ar": "بمعدل النبض أو الضغط، وبفاصل 4 دقايق على الأقل · (النشرة)",
+     "v_en": "Titrate by ventricular rate or blood pressure at intervals of at least 4 minutes (label)"
+    }
+   ],
+   "adjust": [],
+   "monitor": [],
+   "storage": [],
+   "src_ar": "نشرة FDA، آخر تحديث 23 يونيو 2023",
+   "src_en": "FDA label, last updated 23 Jun 2023"
+  }
+ },
+ "metoclopramide": {
+  "INTRAVENOUS": {
+   "conc": [
+    {
+     "k_ar": "التركيز",
+     "k_en": "Strength",
+     "v_ar": "اقرأ الشدة على الأمبولة/الفيال · (النشرة)",
+     "v_en": "Read the strength on the ampoule or vial (label)"
+    }
+   ],
+   "dose": [
+    {
+     "k_ar": "الجرعة",
+     "k_en": "Dose",
+     "v_ar": "10 مجم وريد ببطء على 1 إلى 2 دقيقة · (النشرة)",
+     "v_en": "10 mg slowly by the IV route over 1 to 2 minutes (label)"
+    },
+    {
+     "k_ar": "المدة",
+     "k_en": "Duration",
+     "v_ar": "ممكن يحتاج لحد 10 أيام قبل ما الأعراض تهدأ، وبعدها يتحول لعلاج فموي · (النشرة)",
+     "v_en": "Up to 10 days may be needed before symptoms subside, then switch to oral (label)"
+    }
+   ],
+   "admin": [
+    {
+     "k_ar": "الطريق",
+     "k_en": "Route",
+     "v_ar": "وريدي أو عضلي · (النشرة)",
+     "v_en": "Intravenous or intramuscular (label)"
+    }
+   ],
+   "adjust": [],
+   "monitor": [],
+   "storage": [],
+   "src_ar": "نشرة FDA، آخر تحديث 20 مايو 2026",
+   "src_en": "FDA label, last updated 20 May 2026"
+  }
+ },
+ "cisatracurium": {
+  "INTRAVENOUS": {
+   "conc": [
+    {
+     "k_ar": "التركيز",
+     "k_en": "Strength",
+     "v_ar": "اقرأ الشدة على الأمبولة/الفيال · (النشرة)",
+     "v_en": "Read the strength on the ampoule or vial (label)"
+    }
+   ],
+   "dose": [
+    {
+     "k_ar": "التنبيب",
+     "k_en": "Intubation",
+     "v_ar": "0.15 إلى 0.2 مجم/كجم بولس وريد، وجرعات لحد 0.4 مجم/كجم اتستخدمت بأمان · (النشرة)",
+     "v_en": "0.15 to 0.2 mg/kg IV bolus; doses up to 0.4 mg/kg have been given safely (label)"
+    },
+    {
+     "k_ar": "مرضى العضلات",
+     "k_en": "Neuromuscular disease",
+     "v_ar": "الحد الأقصى للجرعة الأولى 0.02 مجم/كجم · (النشرة)",
+     "v_en": "Maximum initial bolus 0.02 mg/kg (label)"
+    }
+   ],
+   "admin": [
+    {
+     "k_ar": "مين يعطيه",
+     "k_en": "Who gives it",
+     "v_ar": "لازم متخصص عارف الدوا ومضاعفاته، ومكان فيه تجهيزات إنعاش · (النشرة)",
+     "v_en": "Only by clinicians familiar with the drug and its complications, with resuscitation facilities (label)"
+    }
+   ],
+   "adjust": [],
+   "monitor": [],
+   "storage": [],
+   "src_ar": "نشرة FDA، آخر تحديث 4 أبريل 2025",
+   "src_en": "FDA label, last updated 4 Apr 2025"
+  }
+ },
+ "levosimendan": {
+  "INTRAVENOUS": {
+   "conc": [
+    {
+     "k_ar": "التركيز",
+     "k_en": "Strength",
+     "v_ar": "اقرأ الشدة على الأمبولة/الفيال · (النشرة)",
+     "v_en": "Read the strength on the ampoule or vial (label)"
+    }
+   ],
+   "dose": [
+    {
+     "k_ar": "التحميل",
+     "k_en": "Loading",
+     "v_ar": "6 إلى 12 ميكروجرام/كجم على 10 دقايق · (النشرة)",
+     "v_en": "6 to 12 micrograms/kg over 10 minutes (label)"
+    },
+    {
+     "k_ar": "الصيانة",
+     "k_en": "Infusion",
+     "v_ar": "0.1 ميكروجرام/كجم/دقيقة تسريب مستمر · (النشرة)",
+     "v_en": "Continuous infusion of 0.1 microgram/kg/min (label)"
+    },
+    {
+     "k_ar": "الجرعة الأقل",
+     "k_en": "Lower loading",
+     "v_ar": "6 ميكروجرام/كجم تفضل للمرضى اللي بياخدوا موسعات أو مقويات عضلة قلب وريدية · (النشرة)",
+     "v_en": "6 micrograms/kg is preferred in patients already on IV vasodilators or inotropes (label)"
+    }
+   ],
+   "admin": [
+    {
+     "k_ar": "الطريق",
+     "k_en": "Route",
+     "v_ar": "في المستشفى بس، في مكان فيه مراقبة وخبرة بمقويات عضلة القلب · (النشرة)",
+     "v_en": "Hospital use only, where monitoring and inotrope expertise are available (label)"
+    }
+   ],
+   "adjust": [],
+   "monitor": [],
+   "storage": [],
+   "src_ar": "نشرة FDA، آخر تحديث 10 يوليو 2026",
+   "src_en": "FDA label, last updated 10 Jul 2026"
+  }
+ },
+ "neostigmine": {
+  "INTRAVENOUS": {
+   "conc": [
+    {
+     "k_ar": "التركيز",
+     "k_en": "Strength",
+     "v_ar": "اقرأ الشدة على الأمبولة/الفيال · (النشرة)",
+     "v_en": "Read the strength on the ampoule or vial (label)"
+    }
+   ],
+   "dose": [
+    {
+     "k_ar": "عكس الإرخاء",
+     "k_en": "Reversal of block",
+     "v_ar": "0.03 إلى 0.07 مجم/كجم لعكس إرخاء غير مستقطب · (النشرة)",
+     "v_en": "0.03 mg/kg to 0.07 mg/kg for reversing non-depolarising block (label)"
+    }
+   ],
+   "admin": [
+    {
+     "k_ar": "المراقبة",
+     "k_en": "Monitoring",
+     "v_ar": "محفّز العصب المحيطي موصى به لتحديد الجرعة ومتابعة التعافي · (النشرة)",
+     "v_en": "A peripheral nerve stimulator is recommended to judge the dose and monitor recovery (label)"
+    }
+   ],
+   "adjust": [],
+   "monitor": [],
+   "storage": [],
+   "src_ar": "نشرة FDA، آخر تحديث 22 يناير 2024",
+   "src_en": "FDA label, last updated 22 Jan 2024"
+  }
+ },
+ "adenosine": {
+  "INTRAVENOUS": {
+   "conc": [
+    {
+     "k_ar": "التركيز",
+     "k_en": "Strength",
+     "v_ar": "اقرأ الشدة على الأمبولة/الفيال · (النشرة)",
+     "v_en": "Read the strength on the ampoule or vial (label)"
+    }
+   ],
+   "dose": [
+    {
+     "k_ar": "الجرعة الأولى",
+     "k_en": "First dose",
+     "v_ar": "6 مجم بولس وريدي سريع على 1 إلى 2 ثانية · (النشرة)",
+     "v_en": "6 mg as a rapid IV bolus over 1 to 2 seconds (label)"
+    },
+    {
+     "k_ar": "التكرار",
+     "k_en": "Repeat",
+     "v_ar": "لو ما انتهتش التسارع خلال 1 إلى 2 دقيقة: 12 مجم بولس سريع، وممكن تتكرر مرة تانية · (النشرة)",
+     "v_en": "If the tachycardia persists after 1 to 2 minutes: 12 mg rapid bolus, which may be repeated once (label)"
+    }
+   ],
+   "admin": [
+    {
+     "k_ar": "الطريق",
+     "k_en": "Route",
+     "v_ar": "بولس وريدي طرفي سريع، ومعه غسل بمحلول ملح · (النشرة)",
+     "v_en": "Rapid peripheral IV bolus, followed by a saline flush (label)"
+    }
+   ],
+   "adjust": [],
+   "monitor": [],
+   "storage": [],
+   "src_ar": "نشرة FDA، آخر تحديث 9 مايو 2024",
+   "src_en": "FDA label, last updated 9 May 2024"
+  }
+ },
+ "digoxin": {
+  "INTRAVENOUS": {
+   "conc": [
+    {
+     "k_ar": "التركيز",
+     "k_en": "Strength",
+     "v_ar": "اقرأ الشدة على الأمبولة/الفيال · (النشرة)",
+     "v_en": "Read the strength on the ampoule or vial (label)"
+    }
+   ],
+   "dose": [
+    {
+     "k_ar": "الجرعة",
+     "k_en": "Dose",
+     "v_ar": "الجرعة بتتحسب على عوامل المريض: السن والوزن الخالي من الدهن ووظيفة الكلى · (النشرة)",
+     "v_en": "The dose is based on age, lean body weight and renal function (label)"
+    }
+   ],
+   "admin": [
+    {
+     "k_ar": "الطريق",
+     "k_en": "Route",
+     "v_ar": "وريدي أفضل من العضلي، وتتجنب البولس · (النشرة)",
+     "v_en": "Intravenous is preferred to intramuscular, and bolus administration is avoided (label)"
+    }
+   ],
+   "adjust": [
+    {
+     "k_ar": "الكلى",
+     "k_en": "Kidney",
+     "v_ar": "النشرة فيها جدول جرعات حسب تصفية الكرياتينين — راجعه قبل كل جرعة",
+     "v_en": "The label has a creatinine-clearance dosing table; check it before each dose"
+    }
+   ],
+   "monitor": [
+    {
+     "k_ar": "السمية",
+     "k_en": "Toxicity",
+     "v_ar": "مراقبة السمية والتأثير العلاجي مطلوبة · (النشرة)",
+     "v_en": "Monitor for toxicity and therapeutic effect (label)"
+    }
+   ],
+   "storage": [],
+   "src_ar": "نشرة FDA، آخر تحديث 10 ديسمبر 2024",
+   "src_en": "FDA label, last updated 10 Dec 2024"
+  }
+ },
+ "calcium gluconate": {
+  "INTRAVENOUS": {
+   "conc": [
+    {
+     "k_ar": "التركيز",
+     "k_en": "Strength",
+     "v_ar": "كل 1 مل = 100 مجم جلوكونات كالسيوم (9.3 مجم كالسيوم عنصري) · (النشرة)",
+     "v_en": "Each mL = 100 mg calcium gluconate (9.3 mg elemental calcium) (label)"
+    }
+   ],
+   "dose": [
+    {
+     "k_ar": "التركيب",
+     "k_en": "Composition",
+     "v_ar": "كل 1 مل فيه 100 مجم جلوكونات كالسيوم، يعني 9.3 مجم (0.465 مكافئ) كالسيوم عنصري · (النشرة)",
+     "v_en": "Each mL contains 100 mg calcium gluconate, i.e. 9.3 mg (0.465 mEq) elemental calcium (label)"
+    }
+   ],
+   "admin": [
+    {
+     "k_ar": "الطريق",
+     "k_en": "Route",
+     "v_ar": "وريدي بولس أو تسريب مستمر عبر خط وريدي مضمون · (النشرة)",
+     "v_en": "IV bolus or continuous infusion through a secure line (label)"
+    }
+   ],
+   "adjust": [],
+   "monitor": [],
+   "storage": [],
+   "src_ar": "نشرة FDA، آخر تحديث 12 مايو 2026",
+   "src_en": "FDA label, last updated 12 May 2026"
+  }
+ },
+ "albumin human": {
+  "INTRAVENOUS": {
+   "conc": [
+    {
+     "k_ar": "التركيز",
+     "k_en": "Strength",
+     "v_ar": "اقرأ الشدة على الأمبولة/الفيال · (النشرة)",
+     "v_en": "Read the strength on the ampoule or vial (label)"
+    }
+   ],
+   "dose": [
+    {
+     "k_ar": "نقص الحجم",
+     "k_en": "Hypovolaemia",
+     "v_ar": "جرعة أولى 25 جم للكبار · (النشرة)",
+     "v_en": "Initial dose of 25 g in adults (label)"
+    },
+    {
+     "k_ar": "التظبيط",
+     "k_en": "Adjustment",
+     "v_ar": "الجرعة ومعدل التسريب بيتظبطوا حسب احتياج المريض · (النشرة)",
+     "v_en": "Dose and infusion rate are adjusted to individual requirements (label)"
+    }
+   ],
+   "admin": [
+    {
+     "k_ar": "الطريق",
+     "k_en": "Route",
+     "v_ar": "وريدي فقط، و25% ممكن يتخفف بمحلول ملح 0.9% أو دكستروز 5% · (النشرة)",
+     "v_en": "Intravenous only; the 25% product may be diluted with 0.9% saline or 5% dextrose (label)"
+    }
+   ],
+   "adjust": [],
+   "monitor": [],
+   "storage": [],
+   "src_ar": "نشرة FDA، آخر تحديث 31 ديسمبر 2024",
+   "src_en": "FDA label, last updated 31 Dec 2024"
+  }
+ },
+ "dextrose": {
+  "INTRAVENOUS": {
+   "conc": [
+    {
+     "k_ar": "التركيز",
+     "k_en": "Strength",
+     "v_ar": "اقرأ الشدة على الأمبولة/الفيال · (النشرة)",
+     "v_en": "Read the strength on the ampoule or vial (label)"
+    }
+   ],
+   "dose": [
+    {
+     "k_ar": "الجرعة الأولية",
+     "k_en": "Initial dose",
+     "v_ar": "250 إلى 500 مجم/كجم (1 إلى 2 مل/كجم)، وممكن جرعات إضافية بنفس المقدار لو لازم · (النشرة)",
+     "v_en": "250 mg/kg to 500 mg/kg (1 to 2 mL/kg), with further single doses of the same size if clinically indicated (label)"
+    }
+   ],
+   "admin": [
+    {
+     "k_ar": "الطريق",
+     "k_en": "Route",
+     "v_ar": "تسريب وريدي فقط — ممنوع تحت الجلد أو العضل · (النشرة)",
+     "v_en": "Intravenous infusion only; not subcutaneous or intramuscular (label)"
+    }
+   ],
+   "adjust": [],
+   "monitor": [],
+   "storage": [],
+   "src_ar": "نشرة FDA، آخر تحديث 24 يونيو 2026",
+   "src_en": "FDA label, last updated 24 Jun 2026"
+  }
+ },
+ "sodium chloride": {
+  "INTRAVENOUS": {
+   "conc": [
+    {
+     "k_ar": "التركيز",
+     "k_en": "Strength",
+     "v_ar": "اقرأ الشدة على الأمبولة/الفيال · (النشرة)",
+     "v_en": "Read the strength on the ampoule or vial (label)"
+    }
+   ],
+   "dose": [
+    {
+     "k_ar": "الجرعة",
+     "k_en": "Dose",
+     "v_ar": "النشرة مكتوب فيها «حسب توجيه الطبيب» — حسب السن والوزن والحالة والتحاليل · (النشرة)",
+     "v_en": "The label states dosage is directed by a physician, depending on age, weight, condition and laboratory results (label)"
+    }
+   ],
+   "admin": [
+    {
+     "k_ar": "الطريق",
+     "k_en": "Route",
+     "v_ar": "وريدي فقط · (النشرة)",
+     "v_en": "Intravenous use only (label)"
+    },
+    {
+     "k_ar": "المراقبة",
+     "k_en": "Monitoring",
+     "v_ar": "تحاليل متكررة وتقييم إكلينيكي ضروريين لمتابعة السكر والأملاح · (النشرة)",
+     "v_en": "Frequent laboratory determinations and clinical evaluation are essential (label)"
+    }
+   ],
+   "adjust": [],
+   "monitor": [],
+   "storage": [],
+   "src_ar": "نشرة FDA، آخر تحديث 14 مارس 2022",
+   "src_en": "FDA label, last updated 14 Mar 2022"
+  }
+ },
+ "glycopyrrolate": {
+  "INTRAVENOUS": {
+   "conc": [
+    {
+     "k_ar": "التركيز",
+     "k_en": "Strength",
+     "v_ar": "اقرأ الشدة على الأمبولة/الفيال · (النشرة)",
+     "v_en": "Read the strength on the ampoule or vial (label)"
+    }
+   ],
+   "dose": [
+    {
+     "k_ar": "قبل التخدير",
+     "k_en": "Pre-anaesthetic",
+     "v_ar": "0.004 مجم/كجم عضلي، قبل التخدير بـ30 إلى 60 دقيقة · (النشرة)",
+     "v_en": "0.004 mg/kg IM, 30 to 60 minutes before induction (label)"
+    },
+    {
+     "k_ar": "أثناء العملية",
+     "k_en": "Intraoperative",
+     "v_ar": "جرعات مفردة 0.1 مجم وريد · (النشرة)",
+     "v_en": "Single doses of 0.1 mg IV (label)"
+    }
+   ],
+   "admin": [
+    {
+     "k_ar": "الطريق",
+     "k_en": "Route",
+     "v_ar": "عضلي أو وريدي من غير تخفيف · (النشرة)",
+     "v_en": "IM or IV without dilution (label)"
+    }
+   ],
+   "adjust": [],
+   "monitor": [],
+   "storage": [],
+   "src_ar": "نشرة FDA، آخر تحديث 19 أكتوبر 2026",
+   "src_en": "FDA label, last updated 19 Oct 2026"
+  }
+ },
+ "vecuronium": {
+  "INTRAVENOUS": {
+   "conc": [
+    {
+     "k_ar": "التركيز",
+     "k_en": "Strength",
+     "v_ar": "اقرأ الشدة على الأمبولة/الفيال · (النشرة)",
+     "v_en": "Read the strength on the ampoule or vial (label)"
+    }
+   ],
+   "dose": [
+    {
+     "k_ar": "الجرعة الأولى",
+     "k_en": "Initial dose",
+     "v_ar": "0.08 إلى 0.1 مجم/كجم بولس وريد · (النشرة)",
+     "v_en": "0.08 to 0.1 mg/kg as an IV bolus (label)"
+    },
+    {
+     "k_ar": "بداية التأثير",
+     "k_en": "Onset",
+     "v_ar": "ظروف تنبيب جيدة أو ممتازة بعد 2.5 إلى 3 دقايق، والإرخاء الإكلينيكي بيدوم حوالي 25 إلى 30 دقيقة · (النشرة)",
+     "v_en": "Good or excellent intubating conditions in 2.5 to 3 minutes; clinical block lasts about 25 to 30 minutes (label)"
+    }
+   ],
+   "admin": [
+    {
+     "k_ar": "المراقبة",
+     "k_en": "Monitoring",
+     "v_ar": "مراقبة استجابة العضلة لمحفّز العصب المحيطي موصى بها · (النشرة)",
+     "v_en": "Monitoring the muscle twitch response to peripheral nerve stimulation is advised (label)"
+    }
+   ],
+   "adjust": [],
+   "monitor": [],
+   "storage": [],
+   "src_ar": "نشرة FDA، آخر تحديث 17 يناير 2025",
+   "src_en": "FDA label, last updated 17 Jan 2025"
   }
  }
 }
