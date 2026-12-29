@@ -4203,14 +4203,24 @@ function CoverageChart(props){
     (0,c.jsx)("div",{className:"aware-box",children:(0,c.jsx)("img",{src:"img/aware-classification.svg",alt:"WHO AWaRe classification",className:"chart-img"})})
   ]});
 }
+function NoCard(props){
+  var st=K.useState(null),N=st[0],setN=st[1];
+  K.useEffect(function(){ if(N!==null)return; fetch("data/nocard.json?v="+sg).then(function(r){return r.json()}).then(function(j){setN((j&&j.reasons)||{})}).catch(function(){setN(false)}); },[]);
+  if(!N) return null;
+  var r=N[props.g]; if(!r) return null;
+  return (0,c.jsxs)("div",{className:"qc-none",children:[
+    (0,c.jsx)("p",{className:"qc-none-h",children:props.en?"No dose card for this drug":"مفيش كارت جرعة للدوا ده"}),
+    (0,c.jsx)("p",{className:"qc-none-b",children:props.en?r.en:r.ar})
+  ]});
+}
 function QuickCard(props){
   var st=K.useState(null),Q=st[0],setQ=st[1];
   var rs=K.useState(null),RES=rs[0],setRES=rs[1];
   K.useEffect(function(){ if(Q!==null)return; fetch("data/quick.json?v="+sg).then(function(r){return r.json()}).then(function(j){setQ(j||{})}).catch(function(){setQ(false)}); },[]);
   var en=!!(window.__I18N&&window.__I18N.get&&window.__I18N.get()==="en");
-  if(!Q) return null;
-  var dg=Q[props.g]; if(!dg) return null;
-  var rr=dg[props.route]||dg.INTRAVENOUS||null; if(!rr) return null;
+  if(!Q) return (0,c.jsx)(NoCard,{g:props.g,en:en});
+  var dg=Q[props.g]; if(!dg) return (0,c.jsx)(NoCard,{g:props.g,en:en});
+  var rr=dg[props.route]||dg.INTRAVENOUS||null; if(!rr) return (0,c.jsx)(NoCard,{g:props.g,en:en});
   function r0(x){ return Math.round(x); }
   function r1(x){ return Math.round(x*10)/10; }
   var secs=[["conc",en?"Concentration":"التركيز"],["dose",en?"Dose":"الجرعة"],["admin",en?"How it is given":"طريقة الإعطاء"],["monitor",en?"Monitoring":"المراقبة"],["adjust",en?"Adjustment":"التعديل"]];

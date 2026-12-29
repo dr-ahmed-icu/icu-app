@@ -5772,3 +5772,8 @@ details.abx-row{border-top:1px solid rgba(120,90,60,.18);padding:6px 0}
 .dr-empty-btn{display:inline-flex;align-items:center;gap:8px;padding:10px 20px;border-radius:999px;border:1px solid var(--accent,#3f6e57);background:var(--accent,#3f6e57);color:var(--surface,#fffdfb);font-size:var(--fs-meta,12.5px);font-weight:700;cursor:pointer}
 .aware-box{border:1px solid var(--line,#eaddd6);border-radius:10px;background:#fff;overflow:hidden;margin-top:6px}
 .aware-box .chart-img{display:block;width:100%;height:auto}
+
+/* a drug with no dose card says why, instead of an empty space */
+.qc-none{margin:10px 0 0;padding:12px 14px;border:1px dashed var(--line-2,#ded0c8);border-radius:12px;background:var(--surface-2,#f8f2ee)}
+.qc-none-h{margin:0 0 6px;font-size:var(--fs-meta,12.5px);font-weight:700;color:var(--ink,#2f2422)}
+.qc-none-b{margin:0;font-size:var(--fs-meta,12.5px);line-height:1.6;opacity:.85}
