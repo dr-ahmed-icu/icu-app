@@ -2217,7 +2217,7 @@ function RadAtlas({onBack:a}){
  var list=RAD_ATLAS.filter(function(o){return o.sec===sec});
  var cur=null,i;
  for(i=0;i<RAD_ATLAS.length;i++){if(RAD_ATLAS[i].key===sel){cur=RAD_ATLAS[i];break}}
- var sect=function(o){var on=o[0]===sec;return (0,c.jsx)("button",{type:"button",className:on?"dr-chip on":"dr-chip",style:on?{background:"#7a1f2b",color:"#fff",borderColor:"#7a1f2b",fontWeight:"700"}:{opacity:"0.85"},onClick:function(){setSec(o[0]);setSel("")},children:EN?o[2]:o[1]},o[0])};
+ var sect=function(o){var on=o[0]===sec;return (0,c.jsx)("button",{type:"button",className:on?"dr-chip on":"dr-chip",style:on?{fontWeight:"700"}:{opacity:"0.85"},onClick:function(){setSec(o[0]);setSel("")},children:EN?o[2]:o[1]},o[0])};
  var chip=function(o){var on=o.key===sel;return (0,c.jsx)("button",{type:"button",className:on?"dr-chip on":"dr-chip",onClick:function(){setSel(on?"":o.key)},children:EN?o.en:o.ar},o.key)};
  var body=null;
  if(cur){body=(0,c.jsxs)("div",{className:"abx-card",children:[

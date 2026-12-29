@@ -5711,3 +5711,56 @@ details.abx-row{border-top:1px solid rgba(120,90,60,.18);padding:6px 0}
 .trd-tag { background: var(--surface-2); color: var(--ink-2); border-color: var(--line); }
 .ivp { background: var(--surface-2); color: var(--ink); border-color: var(--line); }
 .eu-back { background: var(--surface-2); color: var(--ink-2); border-color: var(--line); }
+
+
+/* ── Palette B «فاتح دافي» = الشكل الأساسي، وPalette A «غامق» = وضع الليل ─────────
+   نفس التخطيط والخطوط والأحجام بالحرف: قيم ألوان بس. */
+/* B: light, default */
+:root {
+    --ink: #262c26;
+    --ink-2: #49544a;
+    --ink-3: #5b675c;
+    --surface: #fcf9f2;
+    --surface-2: #f5f0e4;
+    --surface-3: #ece6d7;
+    --line: #ddd5c4;
+    --line-2: #cbc1ad;
+    --accent: #3f6e57;
+    --accent-ink: #345a48;
+    --accent-soft: #e6efe7;
+    --gold: #77591a;
+    --gold-soft: #f7edd8;
+    --warn-bg: #faf1e2;
+    --warn-line: #e8d6b7;
+    --warn-ink: #6a4a2a;
+    --danger-bg: #f9e9e3;
+    --danger-line: #ecd1c6;
+    --danger-ink: #8a3a26;
+}
+
+/* A: dark, night mode */
+[data-theme='dark'] {
+    color-scheme: dark;
+    --ink: #eaf3f5;
+    --ink-2: #b9cbcf;
+    --ink-3: #93a7ac;
+    --surface: #0b1215;
+    --surface-2: #121b1f;
+    --surface-3: #192429;
+    --line: #223036;
+    --line-2: #2e4047;
+    --accent: #2ed3c1;
+    --accent-ink: #8ceadd;
+    --accent-soft: #10312e;
+    --gold: #f2cd83;
+    --gold-soft: #2a2313;
+    --warn-bg: #2b2315;
+    --warn-line: #4b3c1f;
+    --warn-ink: #f3d9a9;
+    --danger-bg: #2e1a17;
+    --danger-line: #542f29;
+    --danger-ink: #f7c0b4;
+}
+
+/* atlas section chips: selected state follows the palette accent (B light / A dark), same as the search and copy-dose buttons */
+.dr-chip.on { color: #fff; background: var(--accent); border-color: var(--accent); font-weight: 700; }
