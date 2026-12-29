@@ -5531,3 +5531,9 @@ button.cov-drug:active {
     line-height: 1.7;
     color: var(--ink);
 }
+
+/* collapsible rows on the ABG screen */
+details.abx-card>summary.abx-sec,details.abx-row>summary.abx-sec{cursor:pointer}
+details.abx-card>summary.abx-sec::after,details.abx-row>summary.abx-sec::after{content:" \25BE";font-size:12px}
+details.abx-card[open]>summary.abx-sec::after,details.abx-row[open]>summary.abx-sec::after{content:" \25B4";font-size:12px}
+details.abx-row{border-top:1px solid rgba(120,90,60,.18);padding:6px 0}
