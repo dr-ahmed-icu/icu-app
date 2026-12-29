@@ -1,4 +1,4 @@
-const VERSION = '6a44e3baf6d9';
+const VERSION = '6682b8a77bf3';
 const DATA_V = '21706f17cf85';
 const CACHE = 'drug-ref-' + VERSION;
 /* Drug data lives in its own cache keyed on the DATA version, not the build: a new build
@@ -7,9 +7,10 @@ const DATA_CACHE = 'drug-data-' + DATA_V;
 const EU_IMGS = ["./img/a2c-diagram.png","./img/a4c-diagram.png","./img/a4c-real.jpg","./img/body_a2c.svg","./img/body_a4c.svg","./img/body_airway.svg","./img/body_dvt.svg","./img/body_eye.svg","./img/body_fast.svg","./img/body_gastric.svg","./img/body_ij.svg","./img/body_ivc.svg","./img/body_lung_front.svg","./img/body_nerve.svg","./img/body_plax.svg","./img/body_psax.svg","./img/body_renal.svg","./img/body_shock.svg","./img/body_subcostal.svg","./img/body_suprasternal.svg","./img/effusion.jpg","./img/grip-cardiac.jpg","./img/grip-real.jpg","./img/grip_convex.svg","./img/grip_linear.svg","./img/grip_phased.svg","./img/lus-blines.jpg","./img/lus-seashore.jpg","./img/map_echo_ar.svg","./img/map_echo_en.svg","./img/plasx-diagram.jpg","./img/plasx-mmode.jpg","./img/plasx-real.jpg","./img/probe_types.svg","./img/psax-real.jpg","./img/screen_a3c.svg","./img/screen_airway.svg","./img/screen_artefacts.svg","./img/screen_dshape.svg","./img/screen_dvt.svg","./img/screen_effusion.svg","./img/screen_fast.svg","./img/screen_gastric.svg","./img/screen_ivc.svg","./img/screen_lvfn.svg","./img/screen_needle.svg","./img/screen_nerve.svg","./img/screen_onsd.svg","./img/screen_pneumo.svg","./img/screen_probe_beam.svg","./img/screen_probe_marker.svg","./img/screen_renal.svg","./img/screen_subcostal.svg","./img/screen_suprasternal.svg","./img/screen_tamponade.svg","./img/screen_valves.svg","./img/screen_valves_veg.svg","./img/still-a4c.svg","./img/still-plax.svg","./img/still-psax.svg","./img/tapse-mmode.jpg","./img/tte-views.jpg"];
 const CVL_IMGS = ['./img/cvl/t1.png','./img/cvl/t2.png','./img/cvl/t3.png','./img/cvl/t4.png','./img/cvl/t5.png','./img/cvl/t6.png','./img/cvl/t7.png'];
 const ABX_IMG = ['./img/abx-chart.jpg','./img/aware-poster.jpg'];
+const ECG_IMGS = ["./assets/ecg/normal1.webp","./assets/ecg/af1.webp","./assets/ecg/svt1.webp","./assets/ecg/vt1.webp","./assets/ecg/vf2.webp","./assets/ecg/asys_crop.webp","./assets/ecg/avb1b.webp","./assets/ecg/wen2.webp","./assets/ecg/mob2b.webp","./assets/ecg/avb3.webp","./assets/ecg/antlat.webp","./assets/ecg/inf1.webp","./assets/ecg/khigh.webp","./assets/ecg/klow.webp","./assets/ecg/tors.webp","./assets/ecg/wpw1.webp","./assets/ecg/lvh1.webp","./assets/ecg/peri1.webp","./assets/ecg/pe2.webp"];
 const ASSETS = [
-  './', './index.html', './app.6a44e3baf6d9.js?v=6a44e3baf6d9', './assets/app.css?v=6a44e3baf6d9',
-  './assets/preview.js?v=6a44e3baf6d9', ...EU_IMGS, ...CVL_IMGS, ...ABX_IMG, './manifest.webmanifest', './icons/icon-192.png', './icons/icon-512.png', './icons/icon-maskable-512.png',
+  './', './index.html', './app.6682b8a77bf3.js?v=6682b8a77bf3', './assets/app.css?v=6682b8a77bf3',
+  './assets/preview.js?v=6682b8a77bf3', ...EU_IMGS, ...CVL_IMGS, ...ABX_IMG, ...ECG_IMGS, './manifest.webmanifest', './icons/icon-192.png', './icons/icon-512.png', './icons/icon-maskable-512.png',
 ];
 
 self.addEventListener('install', (event) => {
