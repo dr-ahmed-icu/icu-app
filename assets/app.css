@@ -2737,67 +2737,67 @@ button {
    these tokens; the values are exactly the colours that were hard-coded before, so nothing
    changes on screen. A palette only has to override this block. */
 :root {
-    --dp-01: #12100c;
-    --dp-02: #2b2321;
-    --dp-03: #3f6b52;
-    --dp-04: #4a2e2a;
-    --dp-05: #4a3f3b;
-    --dp-06: #4c473d;
-    --dp-07: #5c3a30;
-    --dp-08: #5c4a45;
-    --dp-09: #641620;
-    --dp-10: #6b4a3f;
-    --dp-11: #6b5b57;
-    --dp-12: #7a2f1e;
-    --dp-13: #7a4a34;
-    --dp-14: #7c1f2b;
-    --dp-15: #8a3b28;
-    --dp-16: #8a4b3a;
-    --dp-17: #8f8877;
-    --dp-18: #9a8b85;
-    --dp-19: #b3261e;
-    --dp-20: #b9a9a3;
-    --dp-21: #c9836b;
-    --dp-22: #c9a227;
-    --dp-23: #cfc7ea;
-    --dp-24: #cfe3c4;
-    --dp-25: #cfe3d5;
-    --dp-26: #cfe3f0;
-    --dp-27: #d3cbb9;
-    --dp-28: #d8d2c4;
-    --dp-29: #d9e6e6;
-    --dp-30: #dba7a7;
-    --dp-31: #dcdcd6;
-    --dp-32: #ded7ef;
-    --dp-33: #e2cdbf;
-    --dp-34: #e3c3d8;
-    --dp-35: #e3ddcf;
-    --dp-36: #e6ddca;
-    --dp-37: #e8c9b8;
-    --dp-38: #ecd9cd;
-    --dp-39: #ecdcbf;
-    --dp-40: #efe6e0;
-    --dp-41: #f0d5da;
-    --dp-42: #f0dfc4;
-    --dp-43: #f0e3d9;
-    --dp-44: #f1e6de;
-    --dp-45: #f2ecb6;
-    --dp-46: #f2f8f3;
-    --dp-47: #f3d2b0;
-    --dp-48: #f3e7de;
-    --dp-49: #f4efe4;
-    --dp-50: #f6e9c9;
-    --dp-51: #f6e9e6;
-    --dp-52: #f6ece5;
-    --dp-53: #faf7f5;
-    --dp-54: #fbf8f1;
-    --dp-55: #fdfcf8;
-    --dp-56: #fff2ec;
-    --dp-57: #fff4ee;
-    --dp-58: #fff7f2;
-    --dp-59: #fffaf2;
-    --dp-60: #fffaf6;
-    --dp-61: #fffdf8;
+    --dp-01: #8c1d2c;
+    --dp-02: #14243c;
+    --dp-03: #8c1d2c;
+    --dp-04: #8c1d2c;
+    --dp-05: #3d4f68;
+    --dp-06: #3d4f68;
+    --dp-07: #8c1d2c;
+    --dp-08: #3d4f68;
+    --dp-09: #8c1d2c;
+    --dp-10: #8c1d2c;
+    --dp-11: #4a5c72;
+    --dp-12: #8c1d2c;
+    --dp-13: #8c1d2c;
+    --dp-14: #8c1d2c;
+    --dp-15: #8c1d2c;
+    --dp-16: #8c1d2c;
+    --dp-17: #4a5c72;
+    --dp-18: #4a5c72;
+    --dp-19: #8c1d2c;
+    --dp-20: #c2b498;
+    --dp-21: #8c1d2c;
+    --dp-22: #8c1d2c;
+    --dp-23: #d5cab2;
+    --dp-24: #e5dcc6;
+    --dp-25: #e5dcc6;
+    --dp-26: #e5dcc6;
+    --dp-27: #d5cab2;
+    --dp-28: #d5cab2;
+    --dp-29: #efe8d6;
+    --dp-30: #c2b498;
+    --dp-31: #e5dcc6;
+    --dp-32: #e5dcc6;
+    --dp-33: #d5cab2;
+    --dp-34: #d5cab2;
+    --dp-35: #e5dcc6;
+    --dp-36: #e5dcc6;
+    --dp-37: #d5cab2;
+    --dp-38: #e5dcc6;
+    --dp-39: #e5dcc6;
+    --dp-40: #efe8d6;
+    --dp-41: #e5dcc6;
+    --dp-42: #e5dcc6;
+    --dp-43: #efe8d6;
+    --dp-44: #efe8d6;
+    --dp-45: #f0e2dd;
+    --dp-46: #f7f2e4;
+    --dp-47: #e5dcc6;
+    --dp-48: #efe8d6;
+    --dp-49: #f7f2e4;
+    --dp-50: #efe8d6;
+    --dp-51: #efe8d6;
+    --dp-52: #f7f2e4;
+    --dp-53: #f7f2e4;
+    --dp-54: #f7f2e4;
+    --dp-55: #f7f2e4;
+    --dp-56: #f7f2e4;
+    --dp-57: #f7f2e4;
+    --dp-58: #f7f2e4;
+    --dp-59: #f7f2e4;
+    --dp-60: #f7f2e4;
+    --dp-61: #f7f2e4;
 }
 /* ── Direction B, "the sourced brief" ─────────────────────────────────────────────
    Paper, one oxblood accent, a serif for every number and for label text, a Naskh
@@ -2815,6 +2815,14 @@ button {
     --accent: var(--dp-14);
     --accent-ink: var(--dp-09);
     --accent-soft: var(--dp-51);
+    --gold: #7a5a18;
+    --gold-soft: #f5ead2;
+    --warn-bg: #f7edd6;
+    --warn-line: #e2d2ae;
+    --warn-ink: #6a4a1f;
+    --danger-bg: #f6e3e0;
+    --danger-line: #e6c9c4;
+    --danger-ink: #8c1d2c;
 }
 
 body, .app {
@@ -5604,3 +5612,102 @@ details.abx-card>summary.abx-sec,details.abx-row>summary.abx-sec{cursor:pointer}
 details.abx-card>summary.abx-sec::after,details.abx-row>summary.abx-sec::after{content:" \25BE";font-size:12px}
 details.abx-card[open]>summary.abx-sec::after,details.abx-row[open]>summary.abx-sec::after{content:" \25B4";font-size:12px}
 details.abx-row{border-top:1px solid rgba(120,90,60,.18);padding:6px 0}
+
+/* Night mode for the paper-chart palette: same navy ink and claret identity on dark
+   graphite surfaces. Values chosen to keep every text/surface pair above 5:1. */
+[data-theme='dark'] {
+    color-scheme: dark;
+    --ink: #eceff5;
+    --ink-2: #c2cbdb;
+    --ink-3: #a7b2c4;
+    --surface: #14161c;
+    --surface-2: #1b1e26;
+    --surface-3: #232733;
+    --line: #2f3542;
+    --line-2: #3d4553;
+    --accent: #e0747f;
+    --accent-ink: #f0a2a9;
+    --accent-soft: #2b1b20;
+    --gold: #e3bd77;
+    --gold-soft: #2c2415;
+    --warn-bg: #2b2415;
+    --warn-line: #4a3d20;
+    --warn-ink: #eed7a6;
+    --danger-bg: #2e1a1c;
+    --danger-line: #533033;
+    --danger-ink: #f4b3b7;
+    --dp-01: #e0747f;
+    --dp-02: #232733;
+    --dp-03: #e0747f;
+    --dp-04: #e0747f;
+    --dp-05: #3d4553;
+    --dp-06: #3d4553;
+    --dp-07: #e0747f;
+    --dp-08: #3d4553;
+    --dp-09: #e0747f;
+    --dp-10: #e0747f;
+    --dp-11: #3d4553;
+    --dp-12: #e0747f;
+    --dp-13: #e0747f;
+    --dp-14: #e0747f;
+    --dp-15: #e0747f;
+    --dp-16: #e0747f;
+    --dp-17: #3d4553;
+    --dp-18: #a7b2c4;
+    --dp-19: #e0747f;
+    --dp-20: #a7b2c4;
+    --dp-21: #e0747f;
+    --dp-22: #e0747f;
+    --dp-23: #c2cbdb;
+    --dp-24: #c2cbdb;
+    --dp-25: #eceff5;
+    --dp-26: #eceff5;
+    --dp-27: #c2cbdb;
+    --dp-28: #c2cbdb;
+    --dp-29: #eceff5;
+    --dp-30: #a7b2c4;
+    --dp-31: #c2cbdb;
+    --dp-32: #c2cbdb;
+    --dp-33: #c2cbdb;
+    --dp-34: #c2cbdb;
+    --dp-35: #c2cbdb;
+    --dp-36: #eceff5;
+    --dp-37: #c2cbdb;
+    --dp-38: #c2cbdb;
+    --dp-39: #eceff5;
+    --dp-40: #eceff5;
+    --dp-41: #c2cbdb;
+    --dp-42: #eceff5;
+    --dp-43: #eceff5;
+    --dp-44: #eceff5;
+    --dp-45: #2b1b20;
+    --dp-46: #eceff5;
+    --dp-47: #c2cbdb;
+    --dp-48: #eceff5;
+    --dp-49: #eceff5;
+    --dp-50: #eceff5;
+    --dp-51: #eceff5;
+    --dp-52: #eceff5;
+    --dp-53: #eceff5;
+    --dp-54: #eceff5;
+    --dp-55: #eceff5;
+    --dp-56: #eceff5;
+    --dp-57: #eceff5;
+    --dp-58: #eceff5;
+    --dp-59: #eceff5;
+    --dp-60: #eceff5;
+    --dp-61: #eceff5;
+}
+
+/* Semantic overrides for components that were painted from a token whose role is not
+   obvious from its value (chips, the warning strip, the white pills). They read from the
+   palette's own semantic tokens so both day and night stay correct. */
+.set { background: var(--surface-2); color: var(--ink); }
+.strip { background: var(--warn-bg); border: 1px solid var(--warn-line); color: var(--warn-ink); }
+.strip svg { color: var(--warn-ink); }
+.pv-oneline { background: var(--surface-2); color: var(--ink); }
+.pv-oneline .pv-w { color: var(--ink-2); }
+.pv-oneline .pv-k { color: var(--ink-3); }
+.trd-tag { background: var(--surface-2); color: var(--ink-2); border-color: var(--line); }
+.ivp { background: var(--surface-2); color: var(--ink); border-color: var(--line); }
+.eu-back { background: var(--surface-2); color: var(--ink-2); border-color: var(--line); }
