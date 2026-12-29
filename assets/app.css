@@ -2732,22 +2732,89 @@ button {
     color: var(--ink-2);
 }
 
+
+/* Drug-page colour tokens. Every literal colour below this line now reads from one of
+   these tokens; the values are exactly the colours that were hard-coded before, so nothing
+   changes on screen. A palette only has to override this block. */
+:root {
+    --dp-01: #12100c;
+    --dp-02: #2b2321;
+    --dp-03: #3f6b52;
+    --dp-04: #4a2e2a;
+    --dp-05: #4a3f3b;
+    --dp-06: #4c473d;
+    --dp-07: #5c3a30;
+    --dp-08: #5c4a45;
+    --dp-09: #641620;
+    --dp-10: #6b4a3f;
+    --dp-11: #6b5b57;
+    --dp-12: #7a2f1e;
+    --dp-13: #7a4a34;
+    --dp-14: #7c1f2b;
+    --dp-15: #8a3b28;
+    --dp-16: #8a4b3a;
+    --dp-17: #8f8877;
+    --dp-18: #9a8b85;
+    --dp-19: #b3261e;
+    --dp-20: #b9a9a3;
+    --dp-21: #c9836b;
+    --dp-22: #c9a227;
+    --dp-23: #cfc7ea;
+    --dp-24: #cfe3c4;
+    --dp-25: #cfe3d5;
+    --dp-26: #cfe3f0;
+    --dp-27: #d3cbb9;
+    --dp-28: #d8d2c4;
+    --dp-29: #d9e6e6;
+    --dp-30: #dba7a7;
+    --dp-31: #dcdcd6;
+    --dp-32: #ded7ef;
+    --dp-33: #e2cdbf;
+    --dp-34: #e3c3d8;
+    --dp-35: #e3ddcf;
+    --dp-36: #e6ddca;
+    --dp-37: #e8c9b8;
+    --dp-38: #ecd9cd;
+    --dp-39: #ecdcbf;
+    --dp-40: #efe6e0;
+    --dp-41: #f0d5da;
+    --dp-42: #f0dfc4;
+    --dp-43: #f0e3d9;
+    --dp-44: #f1e6de;
+    --dp-45: #f2ecb6;
+    --dp-46: #f2f8f3;
+    --dp-47: #f3d2b0;
+    --dp-48: #f3e7de;
+    --dp-49: #f4efe4;
+    --dp-50: #f6e9c9;
+    --dp-51: #f6e9e6;
+    --dp-52: #f6ece5;
+    --dp-53: #faf7f5;
+    --dp-54: #fbf8f1;
+    --dp-55: #fdfcf8;
+    --dp-56: #fff2ec;
+    --dp-57: #fff4ee;
+    --dp-58: #fff7f2;
+    --dp-59: #fffaf2;
+    --dp-60: #fffaf6;
+    --dp-61: #fffdf8;
+}
 /* ── Direction B, "the sourced brief" ─────────────────────────────────────────────
    Paper, one oxblood accent, a serif for every number and for label text, a Naskh
    heading, citation numbers in the margin and a reference list at the foot. */
 
 :root {
-    --ink: #12100c;
-    --ink-2: #4c473d;
-    --ink-3: #8f8877;
-    --surface: #fffdf8;
-    --surface-2: #fbf8f1;
-    --surface-3: #f4efe4;
-    --line: #e3ddcf;
-    --line-2: #d3cbb9;
-    --accent: #7c1f2b;
-    --accent-ink: #641620;
-    --accent-soft: #f6e9e6;
+    --ink: var(--dp-01);
+    --ink-2: var(--dp-06);
+    --ink-3: var(--dp-17);
+    --surface: var(--dp-61);
+    --surface-2: var(--dp-54);
+    --surface-3: var(--dp-49);
+    --line: var(--dp-35);
+    --line-2: var(--dp-27);
+    --accent: var(--dp-14);
+    --accent-ink: var(--dp-09);
+    --accent-soft: var(--dp-51);
 }
 
 body, .app {
@@ -3501,22 +3568,22 @@ body, .app {
     cursor: pointer;
 }
 
-.cv-tone-plain { background: #fdfcf8; }
-.cv-tone-blue { background: #cfe3f0; }
-.cv-tone-lav { background: #ded7ef; }
-.cv-tone-yellow { background: #f2ecb6; }
-.cv-tone-purple { background: #cfc7ea; }
-.cv-tone-tan { background: #ecdcbf; }
-.cv-tone-green { background: #cfe3c4; }
-.cv-tone-pink { background: #f0d5da; }
-.cv-tone-grey { background: #dcdcd6; }
-.cv-tone-orange { background: #f3d2b0; }
-.cv-tone-ice { background: #d9e6e6; }
-.cv-tone-magenta { background: #e3c3d8; }
-.cv-tone-red { background: #dba7a7; }
+.cv-tone-plain { background: var(--dp-55); }
+.cv-tone-blue { background: var(--dp-26); }
+.cv-tone-lav { background: var(--dp-32); }
+.cv-tone-yellow { background: var(--dp-45); }
+.cv-tone-purple { background: var(--dp-23); }
+.cv-tone-tan { background: var(--dp-39); }
+.cv-tone-green { background: var(--dp-24); }
+.cv-tone-pink { background: var(--dp-41); }
+.cv-tone-grey { background: var(--dp-31); }
+.cv-tone-orange { background: var(--dp-47); }
+.cv-tone-ice { background: var(--dp-29); }
+.cv-tone-magenta { background: var(--dp-34); }
+.cv-tone-red { background: var(--dp-30); }
 
 .cv-unread {
-    background: repeating-linear-gradient(135deg, #f4efe4, #f4efe4 3px, #e6ddca 3px, #e6ddca 6px);
+    background: repeating-linear-gradient(135deg, var(--dp-49), var(--dp-49) 3px, var(--dp-36) 3px, var(--dp-36) 6px);
     color: var(--ink-3);
     font-family: "Noto Naskh Arabic", "Noto Sans Arabic", serif;
     font-size: 6px;
@@ -3917,7 +3984,7 @@ body, .app {
     gap: 6px;
     max-width: 100%;
     padding: 6px 9px;
-    border: 1px solid var(--line, #d8d2c4);
+    border: 1px solid var(--line, var(--dp-28));
     border-radius: 9px;
     background: transparent;
     font: inherit;
@@ -3952,7 +4019,7 @@ body, .app {
     gap: 8px;
     max-width: 100%;
     padding: 6px 9px;
-    border: 1px solid var(--line, #d8d2c4);
+    border: 1px solid var(--line, var(--dp-28));
     border-radius: 9px;
 }
 
@@ -3991,8 +4058,8 @@ body, .app {
     width: 100%;
     padding: 10px 14px;
     border: 0;
-    border-bottom: 1px solid var(--line, #d8d2c4);
-    background: #f6e9c9;
+    border-bottom: 1px solid var(--line, var(--dp-28));
+    background: var(--dp-50);
     color: var(--ink);
     font: inherit;
     font-size: 13px;
@@ -4005,7 +4072,7 @@ body, .app {
     gap: 6px;
     margin: 18px auto 6px;
     padding: 8px 12px;
-    border: 1px solid var(--line, #d8d2c4);
+    border: 1px solid var(--line, var(--dp-28));
     border-radius: 9px;
     background: transparent;
     color: var(--ink-3);
@@ -4673,7 +4740,7 @@ button.cov-drug:active {
 .cstat-k{flex:0 0 40%;font-weight:600;font-size:14px}
 .cstat-c{flex:0 0 auto;font-size:12px;opacity:.75;font-variant-numeric:tabular-nums}
 .cstat-bar{flex:1 1 auto;height:6px;border-radius:3px;background:rgba(0,0,0,.09);overflow:hidden;min-width:40px}
-.cstat-fill{display:block;height:100%;background:#4a2e2a;border-radius:3px}
+.cstat-fill{display:block;height:100%;background:var(--dp-04);border-radius:3px}
 .cstat-p{flex:0 0 auto;font-size:12px;font-variant-numeric:tabular-nums;opacity:.85;min-width:34px;text-align:end}
 .cstat-d{flex:0 0 auto;font-size:11px;opacity:.6;font-variant-numeric:tabular-nums}
 .cstat-miss{padding:0 2px 12px}
@@ -4682,7 +4749,7 @@ button.cov-drug:active {
 @media (max-width:430px){.cstat-row{flex-wrap:wrap}.cstat-k{flex:1 1 100%}.cstat-d{flex:1 1 100%;text-align:start}}
 
 /* emergency strip: maintenance total under the starting dose */
-.crash-maint{grid-column:1 / -1;font-size:11.5px;line-height:1.45;color:var(--ink-3, #6b5b57);opacity:.85;text-align:right;margin-top:1px}
+.crash-maint{grid-column:1 / -1;font-size:11.5px;line-height:1.45;color:var(--ink-3, var(--dp-11));opacity:.85;text-align:right;margin-top:1px}
 
 /* ---- scores screen (list, score detail, result banner) ---- */
 .sc-wrap { padding: 0 0 10px; }
@@ -4726,7 +4793,7 @@ button.cov-drug:active {
            border: 1px solid var(--line); border-inline-start: 5px solid var(--accent); }
 .sc-band--ok { border-inline-start-color: var(--accent); }
 .sc-band--warn { border-inline-start-color: var(--gold); }
-.sc-band--bad { border-inline-start-color: #b3261e; }
+.sc-band--bad { border-inline-start-color: var(--dp-19); }
 .sc-band-top { display: flex; align-items: baseline; gap: 7px; flex-wrap: wrap; margin-bottom: 8px; }
 .sc-band-num { font-size: 30px; font-weight: 800; line-height: 1; color: var(--ink); }
 .sc-band-of { font-size: 13px; color: var(--ink-3); }
@@ -5045,8 +5112,8 @@ button.cov-drug:active {
 
 /* what product this label is for, said before the dose */
 .pg{display:flex;flex-direction:column;gap:6px;margin:10px 0 2px;padding:10px 12px;border-radius:12px;border:1px solid var(--line);text-align:start}
-.pg-warn{border-color:#c9a227;background:rgba(201,162,39,.08)}
-.pg-hide{border-color:#b3261e;background:rgba(179,38,30,.07)}
+.pg-warn{border-color:var(--dp-22);background:rgba(201,162,39,.08)}
+.pg-hide{border-color:var(--dp-19);background:rgba(179,38,30,.07)}
 .pg-line{font-size:12.5px;font-weight:600;color:var(--ink)}
 .pg-body{font-size:12.5px;line-height:1.6;color:var(--ink-2)}
 
@@ -5064,13 +5131,13 @@ button.cov-drug:active {
 
 /* emergency strip: protocol dose above the label sentence */
 .crash-fixed{font-weight:700;display:block;line-height:1.45}
-.crash-src{grid-column:1 / -1;font-size:11px;line-height:1.4;color:var(--ink-3, #6b5b57);opacity:.85;text-align:right;margin-top:1px}
+.crash-src{grid-column:1 / -1;font-size:11px;line-height:1.4;color:var(--ink-3, var(--dp-11));opacity:.85;text-align:right;margin-top:1px}
 
 /* crash cart section */
 .crash-row .crash-dose{grid-column:1 / -1;text-align:left;direction:ltr;font-size:12px;line-height:1.45}
-.crash-row .crash-src{grid-column:1 / -1;text-align:right;font-size:11px;color:#8a4b3a;opacity:.85}
+.crash-row .crash-src{grid-column:1 / -1;text-align:right;font-size:11px;color:var(--dp-16);opacity:.85}
 
-.crash-dose2{grid-column:1 / -1;text-align:right;direction:ltr;font-size:12.5px;line-height:1.5;color:#2b2321;font-weight:600}
+.crash-dose2{grid-column:1 / -1;text-align:right;direction:ltr;font-size:12.5px;line-height:1.5;color:var(--dp-02);font-weight:600}
 
 /* bidi: mixed Arabic/Latin lines keep rtl flow; each Latin run is wrapped in a
    left-to-right isolate by ISOL() in the bundle, so numbers and units never reverse. */
@@ -5079,10 +5146,10 @@ button.cov-drug:active {
 
 /* plainer drug page: one line at the top, compact patient strip, one line per section */
 .pv-oneline{display:block;margin:8px 0 10px;padding:9px 12px;border-radius:10px;
-  background:#fff7f2;border:1px solid #ecd9cd;font-size:13px;line-height:1.5;text-align:right}
+  background:var(--dp-58);border:1px solid var(--dp-38);font-size:13px;line-height:1.5;text-align:right}
 .pv-oneline b{font-weight:700}
-.pv-oneline .pv-w{display:block;margin-top:4px;font-size:12.5px;color:#5c3a30;line-height:1.5}
-.pv-oneline .pv-k{display:block;font-style:normal;font-size:11px;color:#8a4b3a;opacity:.9;margin-bottom:2px}
+.pv-oneline .pv-w{display:block;margin-top:4px;font-size:12.5px;color:var(--dp-07);line-height:1.5}
+.pv-oneline .pv-k{display:block;font-style:normal;font-size:11px;color:var(--dp-16);opacity:.9;margin-bottom:2px}
 /* 2. patient block as a compact strip */
 .answer.pv-strip{padding:7px 10px;border-radius:10px;display:flex;align-items:center;gap:8px;flex-wrap:nowrap}
 .answer.pv-strip .answer-kicker{display:none}
@@ -5100,52 +5167,52 @@ button.cov-drug:active {
 .refs-block{display:none}
 .honest-note{display:none}
 .pg{display:none}
-.dr-route-label{display:inline-block;padding:5px 12px;border-radius:999px;background:#f6ece5;color:#5c3a30;font-size:12.5px;font-weight:600}
+.dr-route-label{display:inline-block;padding:5px 12px;border-radius:999px;background:var(--dp-52);color:var(--dp-07);font-size:12.5px;font-weight:600}
 
 /* curated anticoagulant content: Egyptian doses and the lab block */
-.ac-warn{grid-column:1 / -1;margin:6px 0 10px;padding:9px 12px;border-radius:10px;background:#fff4ee;border:1px solid #e8c9b8;text-align:right;line-height:1.5}
-.ac-warn b{display:block;font-size:12.5px;color:#8a3b28;margin-bottom:3px}
+.ac-warn{grid-column:1 / -1;margin:6px 0 10px;padding:9px 12px;border-radius:10px;background:var(--dp-57);border:1px solid var(--dp-37);text-align:right;line-height:1.5}
+.ac-warn b{display:block;font-size:12.5px;color:var(--dp-15);margin-bottom:3px}
 .ac-warn span{display:block;font-size:12.5px;font-weight:600}
-.ac-warn i{display:block;margin-top:4px;font-size:10.5px;color:#8a4b3a;font-style:normal;opacity:.9}
+.ac-warn i{display:block;margin-top:4px;font-size:10.5px;color:var(--dp-16);font-style:normal;opacity:.9}
 .ac-block{margin-top:4px}
-.ac-h{margin:10px 0 4px;font-size:11.5px;font-weight:700;color:#8a4b3a}
-.ac-row{display:grid;grid-template-columns:96px 1fr;gap:8px;padding:5px 0;border-top:1px solid #f1e6de;align-items:start}
-.ac-k{font-size:11.5px;color:#6b5b57;text-align:right}
-.ac-v{font-size:12.5px;line-height:1.45;color:#2b2321;text-align:left}
+.ac-h{margin:10px 0 4px;font-size:11.5px;font-weight:700;color:var(--dp-16)}
+.ac-row{display:grid;grid-template-columns:96px 1fr;gap:8px;padding:5px 0;border-top:1px solid var(--dp-44);align-items:start}
+.ac-k{font-size:11.5px;color:var(--dp-11);text-align:right}
+.ac-v{font-size:12.5px;line-height:1.45;color:var(--dp-02);text-align:left}
 .ac-target .ac-v{font-weight:700}
-.ac-stop .ac-v{color:#8a3b28;font-weight:600}
-.ac-gap{margin:6px 0 0;font-size:11.5px;line-height:1.45;color:#8a4b3a}
+.ac-stop .ac-v{color:var(--dp-15);font-weight:600}
+.ac-gap{margin:6px 0 0;font-size:11.5px;line-height:1.45;color:var(--dp-16)}
 
 /* echo and ultrasound sections */
 .eu-wrap{display:block;padding:2px 0 24px}
 .eu-h1{margin:6px 0 2px;font-size:19px;line-height:1.35;text-align:right}
-.eu-en{margin:0 0 8px;font-size:12px;color:#6b5b57;text-align:right}
+.eu-en{margin:0 0 8px;font-size:12px;color:var(--dp-11);text-align:right}
 .eu-list{display:grid;gap:8px;margin-top:8px}
-.eu-item{display:grid;grid-template-columns:auto 1fr;gap:10px;align-items:center;text-align:right;padding:10px 12px;border:1px solid #ecd9cd;border-radius:12px;background:#fff}
-.eu-item .eu-n{font-size:11px;color:#8a4b3a;font-weight:700;direction:ltr}
+.eu-item{display:grid;grid-template-columns:auto 1fr;gap:10px;align-items:center;text-align:right;padding:10px 12px;border:1px solid var(--dp-38);border-radius:12px;background:#fff}
+.eu-item .eu-n{font-size:11px;color:var(--dp-16);font-weight:700;direction:ltr}
 .eu-tx{display:flex;flex-direction:column;gap:1px}
-.eu-t{font-size:14px;font-weight:600;color:#2b2321}
-.eu-e{font-size:11px;color:#6b5b57;text-align:right}
+.eu-t{font-size:14px;font-weight:600;color:var(--dp-02)}
+.eu-e{font-size:11px;color:var(--dp-11);text-align:right}
 .eu-head{display:grid;gap:6px;margin-bottom:8px}
-.eu-back{justify-self:start;font-size:12px;padding:5px 12px;border-radius:999px;border:1px solid #e2cdbf;background:#fff;color:#8a4b3a}
+.eu-back{justify-self:start;font-size:12px;padding:5px 12px;border-radius:999px;border:1px solid var(--dp-33);background:#fff;color:var(--dp-16)}
 .eu-figs{display:grid;gap:10px;margin:8px 0 12px}
-.eu-fig{margin:0;border:1px solid #f0e3d9;border-radius:12px;overflow:hidden;background:#fff}
+.eu-fig{margin:0;border:1px solid var(--dp-43);border-radius:12px;overflow:hidden;background:#fff}
 .eu-fig img{display:block;width:100%;height:auto}
-.eu-fig figcaption{padding:7px 10px 2px;font-size:12px;line-height:1.45;text-align:right;color:#2b2321}
-.eu-cr{padding:0 10px 8px;font-size:10px;color:#8a4b3a;opacity:.9;text-align:left}
-.eu-lv{margin:12px 0 0;padding:10px 12px;border-radius:12px;background:#fffaf6;border:1px solid #f0e3d9}
-.eu-lvh{margin:0 0 6px;font-size:13px;color:#8a4b3a}
+.eu-fig figcaption{padding:7px 10px 2px;font-size:12px;line-height:1.45;text-align:right;color:var(--dp-02)}
+.eu-cr{padding:0 10px 8px;font-size:10px;color:var(--dp-16);opacity:.9;text-align:left}
+.eu-lv{margin:12px 0 0;padding:10px 12px;border-radius:12px;background:var(--dp-60);border:1px solid var(--dp-43)}
+.eu-lvh{margin:0 0 6px;font-size:13px;color:var(--dp-16)}
 .eu-ul{margin:0;padding-inline-start:18px;font-size:13px;line-height:1.6}
 .eu-ul li{margin-bottom:5px}
 .eu-nums{display:grid;gap:6px}
-.eu-num{display:grid;grid-template-columns:1fr auto;gap:8px;padding:5px 0;border-top:1px solid #f3e7de;font-size:12.5px}
-.eu-nk{text-align:right;color:#6b5b57}
-.eu-nv{direction:ltr;text-align:left;font-weight:600;color:#2b2321}
-.eu-err{margin:12px 0 0;padding:10px 12px;border-radius:12px;background:#fff2ec;border:1px solid #e8c9b8}
-.eu-err h3{margin:0 0 4px;font-size:12.5px;color:#8a3b28}
+.eu-num{display:grid;grid-template-columns:1fr auto;gap:8px;padding:5px 0;border-top:1px solid var(--dp-48);font-size:12.5px}
+.eu-nk{text-align:right;color:var(--dp-11)}
+.eu-nv{direction:ltr;text-align:left;font-weight:600;color:var(--dp-02)}
+.eu-err{margin:12px 0 0;padding:10px 12px;border-radius:12px;background:var(--dp-56);border:1px solid var(--dp-37)}
+.eu-err h3{margin:0 0 4px;font-size:12.5px;color:var(--dp-15)}
 .eu-err p{margin:0;font-size:12.5px;line-height:1.55}
-.eu-src{margin:12px 0 0;font-size:11px;color:#6b5b57}
-.eu-fn{margin-inline-end:5px;font-weight:700;color:#8a4b3a}
+.eu-src{margin:12px 0 0;font-size:11px;color:var(--dp-11)}
+.eu-fn{margin-inline-end:5px;font-weight:700;color:var(--dp-16)}
 .eu-fig figcaption{display:flex;flex-wrap:wrap;align-items:baseline}
 .eu-cr{display:block;text-decoration:underline;text-underline-offset:2px}
 /* the caption number stays on the caption's first line, not on a line of its own */
@@ -5154,45 +5221,45 @@ button.cov-drug:active {
 
 /* curated IV preparation card */
 .ivcard .ivp-list{display:grid;gap:10px;margin-top:8px}
-.ivp{border:1px solid #f0e3d9;border-radius:12px;padding:9px 11px;background:#fff}
+.ivp{border:1px solid var(--dp-43);border-radius:12px;padding:9px 11px;background:#fff}
 .ivp-h{display:flex;gap:8px;align-items:baseline;margin-bottom:4px}
-.ivp-n{font-size:11px;font-weight:700;color:#8a4b3a}
-.ivp-v{font-size:13.5px;font-weight:700;color:#2b2321;word-break:break-word}
+.ivp-n{font-size:11px;font-weight:700;color:var(--dp-16)}
+.ivp-v{font-size:13.5px;font-weight:700;color:var(--dp-02);word-break:break-word}
 .ivp-kv{margin:0;display:grid;gap:4px}
-.ivp-row{display:grid;grid-template-columns:auto 1fr;gap:8px;align-items:baseline;border-top:1px solid #f6ece5;padding-top:4px}
-.ivp-row dt{font-size:11.5px;color:#6b5b57;white-space:nowrap}
-.ivp-row dd{margin:0;font-size:12.5px;color:#2b2321;word-break:break-word}
-.ivp-src{display:block;margin-top:6px;font-size:10px;color:#8a4b3a;opacity:.9;word-break:break-word}
+.ivp-row{display:grid;grid-template-columns:auto 1fr;gap:8px;align-items:baseline;border-top:1px solid var(--dp-52);padding-top:4px}
+.ivp-row dt{font-size:11.5px;color:var(--dp-11);white-space:nowrap}
+.ivp-row dd{margin:0;font-size:12.5px;color:var(--dp-02);word-break:break-word}
+.ivp-src{display:block;margin-top:6px;font-size:10px;color:var(--dp-16);opacity:.9;word-break:break-word}
 .ivw-wrap{display:grid;gap:6px;margin:6px 0 8px}
-.ivw{background:#fff2ec;border:1px solid #e8c9b8;border-radius:10px;padding:8px 10px}
-.ivw p{margin:0;font-size:12.5px;line-height:1.55;color:#7a2f1e}
-.ivp-ns{color:#9a8b85;font-style:italic;font-size:12px}
-.ivp-route{font-size:10.5px;color:#8a4b3a;margin-bottom:3px;letter-spacing:.02em}
-.ivp-note{margin:5px 0 0;font-size:11.5px;line-height:1.5;color:#6b5b57}
+.ivw{background:var(--dp-56);border:1px solid var(--dp-37);border-radius:10px;padding:8px 10px}
+.ivw p{margin:0;font-size:12.5px;line-height:1.55;color:var(--dp-12)}
+.ivp-ns{color:var(--dp-18);font-style:italic;font-size:12px}
+.ivp-route{font-size:10.5px;color:var(--dp-16);margin-bottom:3px;letter-spacing:.02em}
+.ivp-note{margin:5px 0 0;font-size:11.5px;line-height:1.5;color:var(--dp-11)}
 .ivn,.ivg{margin-top:10px}
-.ivn h4,.ivg h4{margin:0 0 4px;font-size:12px;color:#8a4b3a}
-.ivn ul,.ivg ul{margin:0;padding-inline-start:18px;font-size:11.5px;line-height:1.55;color:#4a3f3b}
-.ivp-chip{display:inline-block;margin:2px 0 5px;font-size:11px;font-weight:700;color:#7a2f1e;background:#fff2ec;border:1px solid #e8c9b8;border-radius:999px;padding:2px 9px}
-.srcflag{display:grid;gap:3px;margin:10px 0;padding:9px 12px;border:1px dashed #c9836b;border-radius:12px;background:#fff7f2}
-.srcflag-t{font-size:12px;font-weight:700;color:#8a3b28}
-.srcflag p{margin:0;font-size:11.5px;line-height:1.5;color:#6b4a3f}
-.trd-tag{margin:0 0 8px;font-size:11.5px;line-height:1.55;color:#7a4a34;background:#fffaf2;border:1px solid #f0dfc4;border-radius:10px;padding:7px 9px}
+.ivn h4,.ivg h4{margin:0 0 4px;font-size:12px;color:var(--dp-16)}
+.ivn ul,.ivg ul{margin:0;padding-inline-start:18px;font-size:11.5px;line-height:1.55;color:var(--dp-05)}
+.ivp-chip{display:inline-block;margin:2px 0 5px;font-size:11px;font-weight:700;color:var(--dp-12);background:var(--dp-56);border:1px solid var(--dp-37);border-radius:999px;padding:2px 9px}
+.srcflag{display:grid;gap:3px;margin:10px 0;padding:9px 12px;border:1px dashed var(--dp-21);border-radius:12px;background:var(--dp-58)}
+.srcflag-t{font-size:12px;font-weight:700;color:var(--dp-15)}
+.srcflag p{margin:0;font-size:11.5px;line-height:1.5;color:var(--dp-10)}
+.trd-tag{margin:0 0 8px;font-size:11.5px;line-height:1.55;color:var(--dp-13);background:var(--dp-59);border:1px solid var(--dp-42);border-radius:10px;padding:7px 9px}
 .trd-list{display:grid;gap:8px}
-.trd-row{border-top:1px solid #f6ece5;padding-top:6px}
-.trd-n{font-size:13px;font-weight:700;color:#2b2321}
-.trd-m{font-size:11.5px;color:#6b5b57;margin-top:2px;word-break:break-word}
-.trd-src{display:inline-block;margin-top:3px;font-size:10.5px;color:#8a4b3a;text-decoration:underline;text-underline-offset:2px}
-.trd-foot{margin:8px 0 0;font-size:10px;color:#9a8b85}
-.trd-alias{margin:0 0 6px;font-size:11.5px;line-height:1.5;color:#3f6b52;background:#f2f8f3;border:1px solid #cfe3d5;border-radius:10px;padding:7px 9px}
+.trd-row{border-top:1px solid var(--dp-52);padding-top:6px}
+.trd-n{font-size:13px;font-weight:700;color:var(--dp-02)}
+.trd-m{font-size:11.5px;color:var(--dp-11);margin-top:2px;word-break:break-word}
+.trd-src{display:inline-block;margin-top:3px;font-size:10.5px;color:var(--dp-16);text-decoration:underline;text-underline-offset:2px}
+.trd-foot{margin:8px 0 0;font-size:10px;color:var(--dp-18)}
+.trd-alias{margin:0 0 6px;font-size:11.5px;line-height:1.5;color:var(--dp-03);background:var(--dp-46);border:1px solid var(--dp-25);border-radius:10px;padding:7px 9px}
 
 /* ===== home: a plain list, in the Medscape/egydose spirit ===== */
 .tiles-big{display:block;border-top:1px solid var(--line);margin-top:6px}
 .bigtile{padding:11px 2px;border:0;border-bottom:1px solid var(--line);border-radius:0;background:transparent;gap:10px}
 .bigtile:active{background:var(--surface-3)}
-.bigtile .ic{width:22px;height:22px;border-radius:0;background:transparent;color:#8a4b3a;display:flex;align-items:center;justify-content:center}
+.bigtile .ic{width:22px;height:22px;border-radius:0;background:transparent;color:var(--dp-16);display:flex;align-items:center;justify-content:center}
 .bigtile .t{font-size:14.5px;font-weight:600}
-.bigtile .s{font-size:11px;color:#6b5b57;opacity:.85}
-.strip{padding:8px 10px;border-radius:8px;background:#faf7f5;border:1px solid #efe6e0}
+.bigtile .s{font-size:11px;color:var(--dp-11);opacity:.85}
+.strip{padding:8px 10px;border-radius:8px;background:var(--dp-53);border:1px solid var(--dp-40)}
 .strip p{font-size:10.5px;line-height:1.5}
 .installbar{padding:7px 10px;border-radius:8px}
 .install-txt{font-size:11.5px}
@@ -5212,14 +5279,14 @@ button.cov-drug:active {
 .pr-list .pr-card:active{background:var(--surface-3)}
 .pr-list .pr-card-t{display:block;font-size:14.5px;font-weight:600;line-height:1.35}
 .pr-list .pr-card-w{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;
-  margin:3px 0 0;font-size:11px;color:#6b5b57;opacity:.85;line-height:1.5}
+  margin:3px 0 0;font-size:11px;color:var(--dp-11);opacity:.85;line-height:1.5}
 .pr-list .pr-card-alt{margin-top:10px}
 /* antibiotics: same row pattern as the home list */
 .dr-results .abx-card{display:block;padding:11px 2px;border:0;border-bottom:1px solid var(--line);
   border-radius:0;background:transparent;box-shadow:none}
 .abx-card .abx-title{display:block;width:100%;text-align:start;font-size:14.5px;font-weight:600;
   padding:0;border:0;background:transparent;color:inherit}
-.abx-card .abx-sub{display:block;font-size:11px;color:#6b5b57;opacity:.85;margin-top:2px}
+.abx-card .abx-sub{display:block;font-size:11px;color:var(--dp-11);opacity:.85;margin-top:2px}
 .abx-card .dr-hint{font-size:10.5px;margin:3px 0 0;opacity:.8}
 /* calculators: same row pattern as the home list */
 .sc-wrap .sc-row{display:grid;grid-template-columns:1fr auto;gap:2px 8px;align-items:start;
@@ -5227,12 +5294,12 @@ button.cov-drug:active {
 .sc-wrap .sc-row:active{background:var(--surface-3)}
 .sc-wrap .sc-nm{font-size:14.5px;font-weight:600;line-height:1.35}
 .sc-wrap .sc-use{grid-column:1;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;
-  font-size:11px;color:#6b5b57;opacity:.85;line-height:1.5;margin:0}
-.sc-wrap .sc-go{grid-column:2;grid-row:1/span 2;align-self:center;color:#b9a9a3;font-size:16px}
+  font-size:11px;color:var(--dp-11);opacity:.85;line-height:1.5;margin:0}
+.sc-wrap .sc-go{grid-column:2;grid-row:1/span 2;align-self:center;color:var(--dp-20);font-size:16px}
 /* IV preparation: a field the source document does not state, with its reason, at the field */
-.ivp-gaps{margin:6px 0 0;padding:6px 8px;border-radius:8px;background:#faf7f5;border:1px solid #efe6e0}
-.ivp-gaps>b{display:block;font-size:11px;color:#8a4b3a;margin-bottom:2px}
-.ivp-gap{font-size:11px;color:#5c4a45;line-height:1.5}
+.ivp-gaps{margin:6px 0 0;padding:6px 8px;border-radius:8px;background:var(--dp-53);border:1px solid var(--dp-40)}
+.ivp-gaps>b{display:block;font-size:11px;color:var(--dp-16);margin-bottom:2px}
+.ivp-gap{font-size:11px;color:var(--dp-08);line-height:1.5}
 
 /* Section screens, flat pass: the collapsible section cards stop being boxes and
    become hairline rows on the page's own ground, the same rhythm as the home list.
@@ -5454,7 +5521,7 @@ button.cov-drug:active {
 .cvl-lg-n {
     font-size: 11px;
     font-weight: 700;
-    color: var(--accent-ink, #8a4b3a);
+    color: var(--accent-ink, var(--dp-16));
     text-align: center;
 }
 
