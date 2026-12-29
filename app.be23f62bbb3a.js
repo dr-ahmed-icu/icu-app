@@ -2111,7 +2111,7 @@ function WC({onBack:a,onRef:e}){
    (0,c.jsx)("input",{type:"checkbox",style:{accentColor:"var(--accent)"},checked:s[k]==="1",onChange:function(ev){upd(k,ev.target.checked?"1":"")}}),
    (0,c.jsx)("span",{children:txt})]})};
  var inp=function(k,txt,unit){return (0,c.jsxs)("span",{className:"abx-line",children:[txt+(unit?" ("+unit+")":"")+":",
-   (0,c.jsx)("input",{className:"dr-input",inputMode:"decimal",value:s[k],onChange:function(ev){upd(k,ev.target.value)}})]})};
+   (0,c.jsx)("input",{className:"dr-input",dir:"ltr",inputMode:"decimal",value:s[k],onChange:function(ev){upd(k,ev.target.value)}})]})};
  var C=[
   {n:"السبب اتحل",got:s.cause==="1"?null:"مش متشيّك",ok:s.cause==="1",cut:"شرط أساسي",src:"ISCCM 2024"},
   {n:"كحة كويسة وإفرازات مش كتير",got:s.cough==="1"?null:"مش متشيّك",ok:s.cough==="1",cut:"شرط أساسي",src:"ISCCM 2024"},
