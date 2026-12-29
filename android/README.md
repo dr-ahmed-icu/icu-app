@@ -52,3 +52,5 @@ Build 5bb5ba0b5437: Ringer's, isoprenaline and chlorpromazine pages; automatic o
 Build 6cfda74d1779: 441 dose cards.
 
 <!-- apk rebuild for f8b02b602334 -->
+
+<!-- apk rebuild for f73638079f13 -->
