@@ -2,73 +2,14 @@
  "v": 1,
  "note": "أسباب إن مفيش كارت جرعة لكل دوا في الكتالوج. كل سبب محسوب من ملفات data/ نفسها: وجود نشرة، وجود قسم جرعة فيها، ونوع المنتج اللي النشرة بتاعته. الأسباب مكتوبة مش مستنتجة.",
  "total": 481,
- "cards": 459,
- "noCard": 22,
+ "cards": 475,
+ "noCard": 6,
  "reasons": {
   "ethanol": {
    "code": "nolabel",
    "ar": "مفيش نشرة محفوظة للدوا ده في التطبيق، فمفيش كارت جرعة.",
    "en": "No label is stored for this drug, so there is no dose card.",
    "routes": []
-  },
-  "gatifloxacin": {
-   "code": "pending",
-   "ar": "لسه مفيش كارت جرعة مكتوب للدوا ده. طريقة الاستخدام المحفوظة في التطبيق: OPHTHALMIC.",
-   "en": "No dose card has been written for this drug yet. Route stored in the app: OPHTHALMIC.",
-   "routes": [
-    "OPHTHALMIC"
-   ]
-  },
-  "hydroxyurea": {
-   "code": "pending",
-   "ar": "لسه مفيش كارت جرعة مكتوب للدوا ده. طريقة الاستخدام المحفوظة في التطبيق: ORAL.",
-   "en": "No dose card has been written for this drug yet. Route stored in the app: ORAL.",
-   "routes": [
-    "ORAL"
-   ]
-  },
-  "isoflurane": {
-   "code": "pending",
-   "ar": "لسه مفيش كارت جرعة مكتوب للدوا ده. طريقة الاستخدام المحفوظة في التطبيق: RESPIRATORY (INHALATION).",
-   "en": "No dose card has been written for this drug yet. Route stored in the app: RESPIRATORY (INHALATION).",
-   "routes": [
-    "RESPIRATORY (INHALATION)"
-   ]
-  },
-  "ketotifen": {
-   "code": "pending",
-   "ar": "لسه مفيش كارت جرعة مكتوب للدوا ده. طريقة الاستخدام المحفوظة في التطبيق: OPHTHALMIC.",
-   "en": "No dose card has been written for this drug yet. Route stored in the app: OPHTHALMIC.",
-   "routes": [
-    "OPHTHALMIC"
-   ]
-  },
-  "levalbuterol": {
-   "code": "pending",
-   "ar": "لسه مفيش كارت جرعة مكتوب للدوا ده. طريقة الاستخدام المحفوظة في التطبيق: ORAL, RESPIRATORY (INHALATION).",
-   "en": "No dose card has been written for this drug yet. Route stored in the app: ORAL, RESPIRATORY (INHALATION).",
-   "routes": [
-    "ORAL",
-    "RESPIRATORY (INHALATION)"
-   ]
-  },
-  "miconazole": {
-   "code": "pending",
-   "ar": "لسه مفيش كارت جرعة مكتوب للدوا ده. طريقة الاستخدام المحفوظة في التطبيق: TOPICAL, VAGINAL.",
-   "en": "No dose card has been written for this drug yet. Route stored in the app: TOPICAL, VAGINAL.",
-   "routes": [
-    "TOPICAL",
-    "VAGINAL"
-   ]
-  },
-  "mometasone furoate": {
-   "code": "pending",
-   "ar": "لسه مفيش كارت جرعة مكتوب للدوا ده. طريقة الاستخدام المحفوظة في التطبيق: RESPIRATORY (INHALATION), TOPICAL.",
-   "en": "No dose card has been written for this drug yet. Route stored in the app: RESPIRATORY (INHALATION), TOPICAL.",
-   "routes": [
-    "RESPIRATORY (INHALATION)",
-    "TOPICAL"
-   ]
   },
   "multiple vitamins injection": {
    "code": "paed",
@@ -84,94 +25,17 @@
     "ORAL"
    ]
   },
-  "ofloxacin": {
-   "code": "pending",
-   "ar": "لسه مفيش كارت جرعة مكتوب للدوا ده. طريقة الاستخدام المحفوظة في التطبيق: AURICULAR (OTIC), OPHTHALMIC.",
-   "en": "No dose card has been written for this drug yet. Route stored in the app: AURICULAR (OTIC), OPHTHALMIC.",
-   "routes": [
-    "AURICULAR (OTIC)",
-    "OPHTHALMIC"
-   ]
-  },
-  "olmesartan": {
-   "code": "pending",
-   "ar": "لسه مفيش كارت جرعة مكتوب للدوا ده. طريقة الاستخدام المحفوظة في التطبيق: ORAL.",
-   "en": "No dose card has been written for this drug yet. Route stored in the app: ORAL.",
-   "routes": [
-    "ORAL"
-   ]
-  },
-  "olopatadine": {
-   "code": "pending",
-   "ar": "لسه مفيش كارت جرعة مكتوب للدوا ده. طريقة الاستخدام المحفوظة في التطبيق: NASAL.",
-   "en": "No dose card has been written for this drug yet. Route stored in the app: NASAL.",
-   "routes": [
-    "NASAL"
-   ]
-  },
   "phentolamine": {
    "code": "nolabel",
    "ar": "مفيش نشرة محفوظة للدوا ده في التطبيق، فمفيش كارت جرعة.",
    "en": "No label is stored for this drug, so there is no dose card.",
    "routes": []
   },
-  "povidone-iodine": {
-   "code": "pending",
-   "ar": "لسه مفيش كارت جرعة مكتوب للدوا ده. طريقة الاستخدام المحفوظة في التطبيق: OPHTHALMIC, TOPICAL.",
-   "en": "No dose card has been written for this drug yet. Route stored in the app: OPHTHALMIC, TOPICAL.",
-   "routes": [
-    "OPHTHALMIC",
-    "TOPICAL"
-   ]
-  },
   "pyridoxine": {
    "code": "nolabel",
    "ar": "مفيش نشرة محفوظة للدوا ده في التطبيق، فمفيش كارت جرعة.",
    "en": "No label is stored for this drug, so there is no dose card.",
    "routes": []
-  },
-  "ropivacaine": {
-   "code": "pending",
-   "ar": "لسه مفيش كارت جرعة مكتوب للدوا ده. طريقة الاستخدام المحفوظة في التطبيق: EPIDURAL,INFILTRATION, EPIDURAL,INFILTRATION,PERINEURAL.",
-   "en": "No dose card has been written for this drug yet. Route stored in the app: EPIDURAL,INFILTRATION, EPIDURAL,INFILTRATION,PERINEURAL.",
-   "routes": [
-    "EPIDURAL,INFILTRATION",
-    "EPIDURAL,INFILTRATION,PERINEURAL"
-   ]
-  },
-  "silver sulfadiazine": {
-   "code": "pending",
-   "ar": "لسه مفيش كارت جرعة مكتوب للدوا ده. طريقة الاستخدام المحفوظة في التطبيق: TOPICAL.",
-   "en": "No dose card has been written for this drug yet. Route stored in the app: TOPICAL.",
-   "routes": [
-    "TOPICAL"
-   ]
-  },
-  "sitagliptin": {
-   "code": "pending",
-   "ar": "لسه مفيش كارت جرعة مكتوب للدوا ده. طريقة الاستخدام المحفوظة في التطبيق: ORAL.",
-   "en": "No dose card has been written for this drug yet. Route stored in the app: ORAL.",
-   "routes": [
-    "ORAL"
-   ]
-  },
-  "tioconazole": {
-   "code": "pending",
-   "ar": "لسه مفيش كارت جرعة مكتوب للدوا ده. طريقة الاستخدام المحفوظة في التطبيق: TOPICAL, VAGINAL.",
-   "en": "No dose card has been written for this drug yet. Route stored in the app: TOPICAL, VAGINAL.",
-   "routes": [
-    "TOPICAL",
-    "VAGINAL"
-   ]
-  },
-  "tiotropium": {
-   "code": "pending",
-   "ar": "لسه مفيش كارت جرعة مكتوب للدوا ده. طريقة الاستخدام المحفوظة في التطبيق: ORAL,RESPIRATORY (INHALATION), RESPIRATORY (INHALATION).",
-   "en": "No dose card has been written for this drug yet. Route stored in the app: ORAL,RESPIRATORY (INHALATION), RESPIRATORY (INHALATION).",
-   "routes": [
-    "ORAL,RESPIRATORY (INHALATION)",
-    "RESPIRATORY (INHALATION)"
-   ]
   },
   "zinc": {
    "code": "nolabel",
