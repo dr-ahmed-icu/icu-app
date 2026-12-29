@@ -2229,8 +2229,8 @@ function RadScreen({onBack:a}){
    (0,c.jsx)("span",{className:"abx-note",children:"«اسأل» بيفتح شير الصورة مع القراءة للشات بتاعك. لو المتصفح مش بيدعم شير الملفات، الصورة بتتنزّل والقراءة بتتنسخ."})]}),
   (0,c.jsxs)("details",{className:"abx-card",children:[
    (0,c.jsx)("summary",{className:"abx-sec",children:"الأنماط الأساسية والفرق بينها"}),
-   (0,c.jsx)("span",{className:"abx-line",children:"التكثيف (consolidation): مادة بتملأ الحويصلات، فبتشيل الهوا وبتخفي حدود الأوعية والشعب المجاورة."}),
-   (0,c.jsx)("span",{className:"abx-line",children:"علامة القصبة الهوائية (air bronchogram): شعب فيها هوا جوه منطقة فاقدة الهوا — معناها إن الشعب القريبة مفتوحة، وبتحصل في الالتهاب والانخماص والورم."}),
+   (0,c.jsx)("span",{className:"abx-line",children:"التكثيف (consolidation): مادة بتملأ الحويصلات، فبيشيل الهوا وبيخفي حدود الأوعية والشعب المجاورة."}),
+   (0,c.jsx)("span",{className:"abx-line",children:"علامة القصبات الممتلئة بالهواء (air bronchogram): شعب فيها هوا جوه منطقة فاقدة الهوا — معناها إن الشعب القريبة مفتوحة، وبيحصل في الالتهاب والانخماص والورم."}),
    (0,c.jsx)("span",{className:"abx-line",children:"الانخماص (atelectasis): التمييز عن الالتهاب بعلامات فقد الحجم — تقارب الأوعية، انزياح الشقوق، انحراف المنصف."}),
    (0,c.jsx)("span",{className:"abx-line",children:"علامة الظل (silhouette sign): اختفاء الحد الطبيعي بين الرئة والنسيج المجاور بيدل على مكان المرض."}),
    (0,c.jsx)("span",{className:"abx-line",children:"العقيدة (nodule) أقل من 3 سم، والكتلة (mass) أكبر من 3 سم."}),
