@@ -2107,8 +2107,8 @@ function WC({onBack:a,onRef:e}){
  var num=function(k){var t=(s[k]||"").trim();return t===""?null:Number(t)};
  var pf=(num("pao2")!==null&&num("fio2"))?num("pao2")/(num("fio2")/100):null;
  var rsbi=(num("rr")!==null&&num("vt"))?num("rr")/(num("vt")/1000):null;
- var box=function(k,txt){return (0,c.jsxs)("label",{className:"abx-line",style:{display:"flex",gap:"8px",alignItems:"center"},children:[
-   (0,c.jsx)("input",{type:"checkbox",style:{accentColor:"var(--accent)",flex:1,minWidth:0},checked:s[k]==="1",onChange:function(ev){upd(k,ev.target.checked?"1":"")}}),
+ var box=function(k,txt){return (0,c.jsxs)("label",{className:"abx-line",style:{display:"flex",gap:"8px",alignItems:"center",justifyContent:"flex-start"},children:[
+   (0,c.jsx)("input",{type:"checkbox",style:{accentColor:"var(--accent)",flex:"0 0 auto",margin:0,width:"20px",height:"20px"},checked:s[k]==="1",onChange:function(ev){upd(k,ev.target.checked?"1":"")}}),
    (0,c.jsx)("span",{children:txt})]})};
  var inp=function(k,txt,unit){return (0,c.jsxs)("span",{className:"abx-line",children:[txt+(unit?" ("+unit+")":"")+":",
    (0,c.jsx)("input",{className:"dr-input",dir:"ltr",inputMode:"decimal",value:s[k],onChange:function(ev){upd(k,ev.target.value)}})]})};

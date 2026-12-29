@@ -1,4 +1,4 @@
-const VERSION = '6682b8a77bf3';
+const VERSION = 'c57a4ec94601';
 const DATA_V = '21706f17cf85';
 const CACHE = 'drug-ref-' + VERSION;
 /* Drug data lives in its own cache keyed on the DATA version, not the build: a new build
@@ -9,8 +9,8 @@ const CVL_IMGS = ['./img/cvl/t1.png','./img/cvl/t2.png','./img/cvl/t3.png','./im
 const ABX_IMG = ['./img/abx-chart.jpg','./img/aware-poster.jpg'];
 const ECG_IMGS = ["./assets/ecg/normal1.webp","./assets/ecg/af1.webp","./assets/ecg/svt1.webp","./assets/ecg/vt1.webp","./assets/ecg/vf2.webp","./assets/ecg/asys_crop.webp","./assets/ecg/avb1b.webp","./assets/ecg/wen2.webp","./assets/ecg/mob2b.webp","./assets/ecg/avb3.webp","./assets/ecg/antlat.webp","./assets/ecg/inf1.webp","./assets/ecg/khigh.webp","./assets/ecg/klow.webp","./assets/ecg/tors.webp","./assets/ecg/wpw1.webp","./assets/ecg/lvh1.webp","./assets/ecg/peri1.webp","./assets/ecg/pe2.webp"];
 const ASSETS = [
-  './', './index.html', './app.6682b8a77bf3.js?v=6682b8a77bf3', './assets/app.css?v=6682b8a77bf3',
-  './assets/preview.js?v=6682b8a77bf3', ...EU_IMGS, ...CVL_IMGS, ...ABX_IMG, ...ECG_IMGS, './manifest.webmanifest', './icons/icon-192.png', './icons/icon-512.png', './icons/icon-maskable-512.png',
+  './', './index.html', './app.c57a4ec94601.js?v=c57a4ec94601', './assets/app.css?v=c57a4ec94601',
+  './assets/preview.js?v=c57a4ec94601', ...EU_IMGS, ...CVL_IMGS, ...ABX_IMG, ...ECG_IMGS, './manifest.webmanifest', './icons/icon-192.png', './icons/icon-512.png', './icons/icon-maskable-512.png',
 ];
 
 self.addEventListener('install', (event) => {
