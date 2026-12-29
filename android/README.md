@@ -50,3 +50,5 @@ Build 3e4f92a37fb1: 29 dose cards (28 phase-1 drugs plus metamizole), chart scre
 Build 5bb5ba0b5437: Ringer's, isoprenaline and chlorpromazine pages; automatic offline download.
 
 Build 6cfda74d1779: 441 dose cards.
+
+<!-- apk rebuild for f8b02b602334 -->
