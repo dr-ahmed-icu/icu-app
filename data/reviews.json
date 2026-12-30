@@ -1,0 +1,2004 @@
+{
+ "generated": "2026-12-30",
+ "note": "Per-drug review date = the last commit that changed the drug's data file; the text is that commit's own subject. Generated from git history, not typed by hand.",
+ "drugs": {
+  "norepinephrine": {
+   "d": "2026-12-29",
+   "c": "441 dose cards: three agent batches merged after review, route keys aligned, tenecteplase route fixed"
+  },
+  "epinephrine": {
+   "d": "2026-12-26",
+   "c": "Build a8d29e6f1efc: the national cart strengths now have their own documents (epinephrine, dopamine, heparin, midazolam, calcium gluconate, albuterol, dextrose 25%)"
+  },
+  "dopamine": {
+   "d": "2026-12-26",
+   "c": "Build a8d29e6f1efc: the national cart strengths now have their own documents (epinephrine, dopamine, heparin, midazolam, calcium gluconate, albuterol, dextrose 25%)"
+  },
+  "dobutamine": {
+   "d": "2026-12-26",
+   "c": "Build a8d29e6f1efc: the national cart strengths now have their own documents (epinephrine, dopamine, heparin, midazolam, calcium gluconate, albuterol, dextrose 25%)"
+  },
+  "vasopressin": {
+   "d": "2026-12-26",
+   "c": "Build 4fcc7efe6e8a: alteplase, the IV antimicrobials and the rest of the nine now open on the right document"
+  },
+  "phenylephrine": {
+   "d": "2026-12-26",
+   "c": "Build f798f10ebc0d: nitroglycerin, hydralazine and phytonadione open on the intravenous product"
+  },
+  "milrinone": {
+   "d": "2026-12-28",
+   "c": "Metamizole page from the EMA SmPC (Article 31 referral 2018); ceftriaxone calcium wording corrected"
+  },
+  "midazolam": {
+   "d": "2026-12-28",
+   "c": "Metamizole page from the EMA SmPC (Article 31 referral 2018); ceftriaxone calcium wording corrected"
+  },
+  "propofol": {
+   "d": "2026-12-26",
+   "c": "Build f798f10ebc0d: nitroglycerin, hydralazine and phytonadione open on the intravenous product"
+  },
+  "dexmedetomidine": {
+   "d": "2026-12-26",
+   "c": "Build a8d29e6f1efc: the national cart strengths now have their own documents (epinephrine, dopamine, heparin, midazolam, calcium gluconate, albuterol, dextrose 25%)"
+  },
+  "fentanyl": {
+   "d": "2026-12-26",
+   "c": "Build 4fcc7efe6e8a: alteplase, the IV antimicrobials and the rest of the nine now open on the right document"
+  },
+  "morphine": {
+   "d": "2026-12-28",
+   "c": "Metamizole page from the EMA SmPC (Article 31 referral 2018); ceftriaxone calcium wording corrected"
+  },
+  "hydromorphone": {
+   "d": "2026-12-26",
+   "c": "Nalbuphine and hyoscine butylbromide as drug entries, with their Egyptian products"
+  },
+  "remifentanil": {
+   "d": "2026-12-22",
+   "c": "Build 7424f1fad81b: full warnings text, cyanocobalamin, ammonium chloride, ABG compensation, route labels, S34, cleanup"
+  },
+  "ketamine": {
+   "d": "2026-12-29",
+   "c": "441 dose cards: three agent batches merged after review, route keys aligned, tenecteplase route fixed"
+  },
+  "etomidate": {
+   "d": "2026-12-26",
+   "c": "Build a8d29e6f1efc: the national cart strengths now have their own documents (epinephrine, dopamine, heparin, midazolam, calcium gluconate, albuterol, dextrose 25%)"
+  },
+  "lorazepam": {
+   "d": "2026-12-28",
+   "c": "Ringer's lactate, isoprenaline and chlorpromazine pages with cards; the offline download now starts by itself on the first online run, with a progress bar"
+  },
+  "diazepam": {
+   "d": "2026-12-26",
+   "c": "Build a8d29e6f1efc: the national cart strengths now have their own documents (epinephrine, dopamine, heparin, midazolam, calcium gluconate, albuterol, dextrose 25%)"
+  },
+  "haloperidol": {
+   "d": "2026-12-26",
+   "c": "Nalbuphine and hyoscine butylbromide as drug entries, with their Egyptian products"
+  },
+  "quetiapine": {
+   "d": "2026-12-22",
+   "c": "Build 7424f1fad81b: full warnings text, cyanocobalamin, ammonium chloride, ABG compensation, route labels, S34, cleanup"
+  },
+  "rocuronium": {
+   "d": "2026-12-22",
+   "c": "Build 7424f1fad81b: full warnings text, cyanocobalamin, ammonium chloride, ABG compensation, route labels, S34, cleanup"
+  },
+  "vecuronium": {
+   "d": "2026-12-26",
+   "c": "Build 4fcc7efe6e8a: alteplase, the IV antimicrobials and the rest of the nine now open on the right document"
+  },
+  "cisatracurium": {
+   "d": "2026-12-29",
+   "c": "441 dose cards: three agent batches merged after review, route keys aligned, tenecteplase route fixed"
+  },
+  "atracurium": {
+   "d": "2026-12-29",
+   "c": "441 dose cards: three agent batches merged after review, route keys aligned, tenecteplase route fixed"
+  },
+  "succinylcholine": {
+   "d": "2026-12-26",
+   "c": "SmofKabiven and Aminoleban closed out from their own documents"
+  },
+  "neostigmine": {
+   "d": "2026-12-29",
+   "c": "441 dose cards: three agent batches merged after review, route keys aligned, tenecteplase route fixed"
+  },
+  "sugammadex": {
+   "d": "2026-12-26",
+   "c": "SmofKabiven and Aminoleban closed out from their own documents"
+  },
+  "vancomycin": {
+   "d": "2026-12-26",
+   "c": "Build 4fcc7efe6e8a: alteplase, the IV antimicrobials and the rest of the nine now open on the right document"
+  },
+  "meropenem": {
+   "d": "2026-12-28",
+   "c": "Metamizole page from the EMA SmPC (Article 31 referral 2018); ceftriaxone calcium wording corrected"
+  },
+  "imipenem": {
+   "d": "2026-12-28",
+   "c": "Ringer's lactate, isoprenaline and chlorpromazine pages with cards; the offline download now starts by itself on the first online run, with a progress bar"
+  },
+  "ertapenem": {
+   "d": "2026-12-26",
+   "c": "Build a8d29e6f1efc: the national cart strengths now have their own documents (epinephrine, dopamine, heparin, midazolam, calcium gluconate, albuterol, dextrose 25%)"
+  },
+  "piperacillin": {
+   "d": "2026-12-26",
+   "c": "Build f798f10ebc0d: nitroglycerin, hydralazine and phytonadione open on the intravenous product"
+  },
+  "cefepime": {
+   "d": "2026-12-29",
+   "c": "441 dose cards: three agent batches merged after review, route keys aligned, tenecteplase route fixed"
+  },
+  "ceftriaxone": {
+   "d": "2026-12-29",
+   "c": "441 dose cards: three agent batches merged after review, route keys aligned, tenecteplase route fixed"
+  },
+  "ceftazidime": {
+   "d": "2026-12-29",
+   "c": "441 dose cards: three agent batches merged after review, route keys aligned, tenecteplase route fixed"
+  },
+  "cefazolin": {
+   "d": "2026-12-29",
+   "c": "441 dose cards: three agent batches merged after review, route keys aligned, tenecteplase route fixed"
+  },
+  "amoxicillin": {
+   "d": "2026-12-29",
+   "c": "441 dose cards: three agent batches merged after review, route keys aligned, tenecteplase route fixed"
+  },
+  "azithromycin": {
+   "d": "2026-12-29",
+   "c": "441 dose cards: three agent batches merged after review, route keys aligned, tenecteplase route fixed"
+  },
+  "levofloxacin": {
+   "d": "2026-12-28",
+   "c": "Ringer's lactate, isoprenaline and chlorpromazine pages with cards; the offline download now starts by itself on the first online run, with a progress bar"
+  },
+  "ciprofloxacin": {
+   "d": "2026-12-29",
+   "c": "441 dose cards: three agent batches merged after review, route keys aligned, tenecteplase route fixed"
+  },
+  "gentamicin": {
+   "d": "2026-12-22",
+   "c": "Build 7424f1fad81b: full warnings text, cyanocobalamin, ammonium chloride, ABG compensation, route labels, S34, cleanup"
+  },
+  "amikacin": {
+   "d": "2026-12-29",
+   "c": "441 dose cards: three agent batches merged after review, route keys aligned, tenecteplase route fixed"
+  },
+  "colistimethate": {
+   "d": "2026-12-29",
+   "c": "441 dose cards: three agent batches merged after review, route keys aligned, tenecteplase route fixed"
+  },
+  "tigecycline": {
+   "d": "2026-12-29",
+   "c": "441 dose cards: three agent batches merged after review, route keys aligned, tenecteplase route fixed"
+  },
+  "linezolid": {
+   "d": "2026-12-28",
+   "c": "Ringer's lactate, isoprenaline and chlorpromazine pages with cards; the offline download now starts by itself on the first online run, with a progress bar"
+  },
+  "daptomycin": {
+   "d": "2026-12-26",
+   "c": "Build a8d29e6f1efc: the national cart strengths now have their own documents (epinephrine, dopamine, heparin, midazolam, calcium gluconate, albuterol, dextrose 25%)"
+  },
+  "metronidazole": {
+   "d": "2026-12-28",
+   "c": "Metamizole page from the EMA SmPC (Article 31 referral 2018); ceftriaxone calcium wording corrected"
+  },
+  "clindamycin": {
+   "d": "2026-12-29",
+   "c": "441 dose cards: three agent batches merged after review, route keys aligned, tenecteplase route fixed"
+  },
+  "sulfamethoxazole": {
+   "d": "2026-12-26",
+   "c": "SmofKabiven and Aminoleban closed out from their own documents"
+  },
+  "fluconazole": {
+   "d": "2026-12-26",
+   "c": "Build 4fcc7efe6e8a: alteplase, the IV antimicrobials and the rest of the nine now open on the right document"
+  },
+  "caspofungin": {
+   "d": "2026-12-29",
+   "c": "441 dose cards: three agent batches merged after review, route keys aligned, tenecteplase route fixed"
+  },
+  "micafungin": {
+   "d": "2026-12-28",
+   "c": "Metamizole page from the EMA SmPC (Article 31 referral 2018); ceftriaxone calcium wording corrected"
+  },
+  "amphotericin b": {
+   "d": "2026-12-29",
+   "c": "441 dose cards: three agent batches merged after review, route keys aligned, tenecteplase route fixed"
+  },
+  "voriconazole": {
+   "d": "2026-12-26",
+   "c": "Build 4fcc7efe6e8a: alteplase, the IV antimicrobials and the rest of the nine now open on the right document"
+  },
+  "acyclovir": {
+   "d": "2026-12-29",
+   "c": "441 dose cards: three agent batches merged after review, route keys aligned, tenecteplase route fixed"
+  },
+  "oseltamivir": {
+   "d": "2026-12-26",
+   "c": "Build e8b0ccccfd5c: ondansetron opens on the IV injection, data stamp back in step"
+  },
+  "heparin": {
+   "d": "2026-12-26",
+   "c": "Nalbuphine and hyoscine butylbromide as drug entries, with their Egyptian products"
+  },
+  "enoxaparin": {
+   "d": "2026-12-26",
+   "c": "Build a8d29e6f1efc: the national cart strengths now have their own documents (epinephrine, dopamine, heparin, midazolam, calcium gluconate, albuterol, dextrose 25%)"
+  },
+  "warfarin": {
+   "d": "2026-12-22",
+   "c": "Build 7424f1fad81b: full warnings text, cyanocobalamin, ammonium chloride, ABG compensation, route labels, S34, cleanup"
+  },
+  "clopidogrel": {
+   "d": "2026-12-29",
+   "c": "441 dose cards: three agent batches merged after review, route keys aligned, tenecteplase route fixed"
+  },
+  "aspirin": {
+   "d": "2026-12-29",
+   "c": "441 dose cards: three agent batches merged after review, route keys aligned, tenecteplase route fixed"
+  },
+  "alteplase": {
+   "d": "2026-12-29",
+   "c": "441 dose cards: three agent batches merged after review, route keys aligned, tenecteplase route fixed"
+  },
+  "tranexamic acid": {
+   "d": "2026-12-29",
+   "c": "441 dose cards: three agent batches merged after review, route keys aligned, tenecteplase route fixed"
+  },
+  "amiodarone": {
+   "d": "2026-12-29",
+   "c": "441 dose cards: three agent batches merged after review, route keys aligned, tenecteplase route fixed"
+  },
+  "lidocaine": {
+   "d": "2026-12-28",
+   "c": "Ringer's lactate, isoprenaline and chlorpromazine pages with cards; the offline download now starts by itself on the first online run, with a progress bar"
+  },
+  "adenosine": {
+   "d": "2026-12-29",
+   "c": "441 dose cards: three agent batches merged after review, route keys aligned, tenecteplase route fixed"
+  },
+  "atropine": {
+   "d": "2026-12-29",
+   "c": "441 dose cards: three agent batches merged after review, route keys aligned, tenecteplase route fixed"
+  },
+  "diltiazem": {
+   "d": "2026-12-26",
+   "c": "Build a8d29e6f1efc: the national cart strengths now have their own documents (epinephrine, dopamine, heparin, midazolam, calcium gluconate, albuterol, dextrose 25%)"
+  },
+  "metoprolol": {
+   "d": "2026-12-28",
+   "c": "Metamizole page from the EMA SmPC (Article 31 referral 2018); ceftriaxone calcium wording corrected"
+  },
+  "esmolol": {
+   "d": "2026-12-26",
+   "c": "Build a8d29e6f1efc: the national cart strengths now have their own documents (epinephrine, dopamine, heparin, midazolam, calcium gluconate, albuterol, dextrose 25%)"
+  },
+  "digoxin": {
+   "d": "2026-12-26",
+   "c": "Build a8d29e6f1efc: the national cart strengths now have their own documents (epinephrine, dopamine, heparin, midazolam, calcium gluconate, albuterol, dextrose 25%)"
+  },
+  "nitroglycerin": {
+   "d": "2026-12-29",
+   "c": "441 dose cards: three agent batches merged after review, route keys aligned, tenecteplase route fixed"
+  },
+  "nitroprusside": {
+   "d": "2026-12-29",
+   "c": "441 dose cards: three agent batches merged after review, route keys aligned, tenecteplase route fixed"
+  },
+  "furosemide": {
+   "d": "2026-12-26",
+   "c": "Build 4fcc7efe6e8a: alteplase, the IV antimicrobials and the rest of the nine now open on the right document"
+  },
+  "spironolactone": {
+   "d": "2026-12-26",
+   "c": "SmofKabiven and Aminoleban closed out from their own documents"
+  },
+  "mannitol": {
+   "d": "2026-12-28",
+   "c": "Metamizole page from the EMA SmPC (Article 31 referral 2018); ceftriaxone calcium wording corrected"
+  },
+  "potassium chloride": {
+   "d": "2026-12-26",
+   "c": "Build f798f10ebc0d: nitroglycerin, hydralazine and phytonadione open on the intravenous product"
+  },
+  "magnesium sulfate": {
+   "d": "2026-12-28",
+   "c": "Metamizole page from the EMA SmPC (Article 31 referral 2018); ceftriaxone calcium wording corrected"
+  },
+  "calcium gluconate": {
+   "d": "2026-12-29",
+   "c": "441 dose cards: three agent batches merged after review, route keys aligned, tenecteplase route fixed"
+  },
+  "sodium bicarbonate": {
+   "d": "2026-12-26",
+   "c": "SmofKabiven and Aminoleban closed out from their own documents"
+  },
+  "sodium chloride": {
+   "d": "2026-12-26",
+   "c": "SmofKabiven and Aminoleban closed out from their own documents"
+  },
+  "dextrose": {
+   "d": "2026-12-26",
+   "c": "Build a8d29e6f1efc: the national cart strengths now have their own documents (epinephrine, dopamine, heparin, midazolam, calcium gluconate, albuterol, dextrose 25%)"
+  },
+  "albumin human": {
+   "d": "2026-12-29",
+   "c": "441 dose cards: three agent batches merged after review, route keys aligned, tenecteplase route fixed"
+  },
+  "hydrocortisone": {
+   "d": "2026-12-26",
+   "c": "Nalbuphine and hyoscine butylbromide as drug entries, with their Egyptian products"
+  },
+  "methylprednisolone": {
+   "d": "2026-12-28",
+   "c": "Metamizole page from the EMA SmPC (Article 31 referral 2018); ceftriaxone calcium wording corrected"
+  },
+  "dexamethasone": {
+   "d": "2026-12-26",
+   "c": "Build a8d29e6f1efc: the national cart strengths now have their own documents (epinephrine, dopamine, heparin, midazolam, calcium gluconate, albuterol, dextrose 25%)"
+  },
+  "prednisone": {
+   "d": "2026-12-26",
+   "c": "Build f798f10ebc0d: nitroglycerin, hydralazine and phytonadione open on the intravenous product"
+  },
+  "albuterol": {
+   "d": "2026-12-29",
+   "c": "441 dose cards: three agent batches merged after review, route keys aligned, tenecteplase route fixed"
+  },
+  "ipratropium": {
+   "d": "2026-12-28",
+   "c": "Ringer's lactate, isoprenaline and chlorpromazine pages with cards; the offline download now starts by itself on the first online run, with a progress bar"
+  },
+  "pantoprazole": {
+   "d": "2026-12-26",
+   "c": "Build f798f10ebc0d: nitroglycerin, hydralazine and phytonadione open on the intravenous product"
+  },
+  "ondansetron": {
+   "d": "2026-12-26",
+   "c": "Build e8b0ccccfd5c: ondansetron opens on the IV injection, data stamp back in step"
+  },
+  "metoclopramide": {
+   "d": "2026-12-28",
+   "c": "Metamizole page from the EMA SmPC (Article 31 referral 2018); ceftriaxone calcium wording corrected"
+  },
+  "acetaminophen": {
+   "d": "2026-12-29",
+   "c": "441 dose cards: three agent batches merged after review, route keys aligned, tenecteplase route fixed"
+  },
+  "naloxone": {
+   "d": "2026-12-29",
+   "c": "441 dose cards: three agent batches merged after review, route keys aligned, tenecteplase route fixed"
+  },
+  "flumazenil": {
+   "d": "2026-12-26",
+   "c": "Build 4fcc7efe6e8a: alteplase, the IV antimicrobials and the rest of the nine now open on the right document"
+  },
+  "phenytoin": {
+   "d": "2026-12-26",
+   "c": "Build f798f10ebc0d: nitroglycerin, hydralazine and phytonadione open on the intravenous product"
+  },
+  "levetiracetam": {
+   "d": "2026-12-28",
+   "c": "Ringer's lactate, isoprenaline and chlorpromazine pages with cards; the offline download now starts by itself on the first online run, with a progress bar"
+  },
+  "valproic acid": {
+   "d": "2026-12-26",
+   "c": "Build 4fcc7efe6e8a: alteplase, the IV antimicrobials and the rest of the nine now open on the right document"
+  },
+  "thiamine": {
+   "d": "2026-12-29",
+   "c": "441 dose cards: three agent batches merged after review, route keys aligned, tenecteplase route fixed"
+  },
+  "folic acid": {
+   "d": "2026-12-26",
+   "c": "Build 4fcc7efe6e8a: alteplase, the IV antimicrobials and the rest of the nine now open on the right document"
+  },
+  "phytonadione": {
+   "d": "2026-12-26",
+   "c": "Build f798f10ebc0d: nitroglycerin, hydralazine and phytonadione open on the intravenous product"
+  },
+  "levothyroxine": {
+   "d": "2026-12-28",
+   "c": "Ringer's lactate, isoprenaline and chlorpromazine pages with cards; the offline download now starts by itself on the first online run, with a progress bar"
+  },
+  "ketorolac": {
+   "d": "2026-12-29",
+   "c": "441 dose cards: three agent batches merged after review, route keys aligned, tenecteplase route fixed"
+  },
+  "esomeprazole": {
+   "d": "2026-12-26",
+   "c": "Build a8d29e6f1efc: the national cart strengths now have their own documents (epinephrine, dopamine, heparin, midazolam, calcium gluconate, albuterol, dextrose 25%)"
+  },
+  "rosuvastatin": {
+   "d": "2026-12-22",
+   "c": "Build 7424f1fad81b: full warnings text, cyanocobalamin, ammonium chloride, ABG compensation, route labels, S34, cleanup"
+  },
+  "pregabalin": {
+   "d": "2026-12-26",
+   "c": "Build f798f10ebc0d: nitroglycerin, hydralazine and phytonadione open on the intravenous product"
+  },
+  "ibuprofen": {
+   "d": "2026-12-28",
+   "c": "Ringer's lactate, isoprenaline and chlorpromazine pages with cards; the offline download now starts by itself on the first online run, with a progress bar"
+  },
+  "gabapentin": {
+   "d": "2026-12-22",
+   "c": "Build 7424f1fad81b: full warnings text, cyanocobalamin, ammonium chloride, ABG compensation, route labels, S34, cleanup"
+  },
+  "sildenafil": {
+   "d": "2026-12-26",
+   "c": "SmofKabiven and Aminoleban closed out from their own documents"
+  },
+  "ketoprofen": {
+   "d": "2026-12-29",
+   "c": "441 dose cards: three agent batches merged after review, route keys aligned, tenecteplase route fixed"
+  },
+  "moxifloxacin": {
+   "d": "2026-12-28",
+   "c": "Metamizole page from the EMA SmPC (Article 31 referral 2018); ceftriaxone calcium wording corrected"
+  },
+  "atorvastatin": {
+   "d": "2026-12-29",
+   "c": "441 dose cards: three agent batches merged after review, route keys aligned, tenecteplase route fixed"
+  },
+  "tadalafil": {
+   "d": "2026-12-29",
+   "c": "441 dose cards: three agent batches merged after review, route keys aligned, tenecteplase route fixed"
+  },
+  "iron": {
+   "d": "2026-12-28",
+   "c": "Ringer's lactate, isoprenaline and chlorpromazine pages with cards; the offline download now starts by itself on the first online run, with a progress bar"
+  },
+  "montelukast": {
+   "d": "2026-12-28",
+   "c": "Metamizole page from the EMA SmPC (Article 31 referral 2018); ceftriaxone calcium wording corrected"
+  },
+  "cefotaxime": {
+   "d": "2026-12-29",
+   "c": "441 dose cards: three agent batches merged after review, route keys aligned, tenecteplase route fixed"
+  },
+  "glimepiride": {
+   "d": "2026-12-22",
+   "c": "Build 7424f1fad81b: full warnings text, cyanocobalamin, ammonium chloride, ABG compensation, route labels, S34, cleanup"
+  },
+  "rivaroxaban": {
+   "d": "2026-12-22",
+   "c": "Build 7424f1fad81b: full warnings text, cyanocobalamin, ammonium chloride, ABG compensation, route labels, S34, cleanup"
+  },
+  "escitalopram": {
+   "d": "2026-12-26",
+   "c": "Build a8d29e6f1efc: the national cart strengths now have their own documents (epinephrine, dopamine, heparin, midazolam, calcium gluconate, albuterol, dextrose 25%)"
+  },
+  "omeprazole": {
+   "d": "2026-12-26",
+   "c": "Build e8b0ccccfd5c: ondansetron opens on the IV injection, data stamp back in step"
+  },
+  "vardenafil": {
+   "d": "2026-12-26",
+   "c": "Build 4fcc7efe6e8a: alteplase, the IV antimicrobials and the rest of the nine now open on the right document"
+  },
+  "aripiprazole": {
+   "d": "2026-12-29",
+   "c": "441 dose cards: three agent batches merged after review, route keys aligned, tenecteplase route fixed"
+  },
+  "vonoprazan": {
+   "d": "2026-12-26",
+   "c": "Build 4fcc7efe6e8a: alteplase, the IV antimicrobials and the rest of the nine now open on the right document"
+  },
+  "risperidone": {
+   "d": "2026-12-22",
+   "c": "Build 7424f1fad81b: full warnings text, cyanocobalamin, ammonium chloride, ABG compensation, route labels, S34, cleanup"
+  },
+  "fexofenadine": {
+   "d": "2026-12-26",
+   "c": "Build 4fcc7efe6e8a: alteplase, the IV antimicrobials and the rest of the nine now open on the right document"
+  },
+  "cefadroxil": {
+   "d": "2026-12-29",
+   "c": "441 dose cards: three agent batches merged after review, route keys aligned, tenecteplase route fixed"
+  },
+  "prednisolone": {
+   "d": "2026-12-26",
+   "c": "Build f798f10ebc0d: nitroglycerin, hydralazine and phytonadione open on the intravenous product"
+  },
+  "desloratadine": {
+   "d": "2026-12-26",
+   "c": "Build a8d29e6f1efc: the national cart strengths now have their own documents (epinephrine, dopamine, heparin, midazolam, calcium gluconate, albuterol, dextrose 25%)"
+  },
+  "paclitaxel": {
+   "d": "2026-12-26",
+   "c": "Build f798f10ebc0d: nitroglycerin, hydralazine and phytonadione open on the intravenous product"
+  },
+  "olanzapine": {
+   "d": "2026-12-26",
+   "c": "Build e8b0ccccfd5c: ondansetron opens on the IV injection, data stamp back in step"
+  },
+  "apixaban": {
+   "d": "2026-12-29",
+   "c": "441 dose cards: three agent batches merged after review, route keys aligned, tenecteplase route fixed"
+  },
+  "miconazole": {
+   "d": "2026-12-28",
+   "c": "Metamizole page from the EMA SmPC (Article 31 referral 2018); ceftriaxone calcium wording corrected"
+  },
+  "methotrexate": {
+   "d": "2026-12-28",
+   "c": "Metamizole page from the EMA SmPC (Article 31 referral 2018); ceftriaxone calcium wording corrected"
+  },
+  "meloxicam": {
+   "d": "2026-12-28",
+   "c": "Metamizole page from the EMA SmPC (Article 31 referral 2018); ceftriaxone calcium wording corrected"
+  },
+  "ramipril": {
+   "d": "2026-12-22",
+   "c": "Build 7424f1fad81b: full warnings text, cyanocobalamin, ammonium chloride, ABG compensation, route labels, S34, cleanup"
+  },
+  "levocetirizine": {
+   "d": "2026-12-28",
+   "c": "Ringer's lactate, isoprenaline and chlorpromazine pages with cards; the offline download now starts by itself on the first online run, with a progress bar"
+  },
+  "piroxicam": {
+   "d": "2026-12-26",
+   "c": "Build f798f10ebc0d: nitroglycerin, hydralazine and phytonadione open on the intravenous product"
+  },
+  "carbamazepine": {
+   "d": "2026-12-29",
+   "c": "441 dose cards: three agent batches merged after review, route keys aligned, tenecteplase route fixed"
+  },
+  "ampicillin": {
+   "d": "2026-12-29",
+   "c": "441 dose cards: three agent batches merged after review, route keys aligned, tenecteplase route fixed"
+  },
+  "terbinafine": {
+   "d": "2026-12-29",
+   "c": "441 dose cards: three agent batches merged after review, route keys aligned, tenecteplase route fixed"
+  },
+  "atomoxetine": {
+   "d": "2026-12-29",
+   "c": "441 dose cards: three agent batches merged after review, route keys aligned, tenecteplase route fixed"
+  },
+  "cefdinir": {
+   "d": "2026-12-29",
+   "c": "441 dose cards: three agent batches merged after review, route keys aligned, tenecteplase route fixed"
+  },
+  "alprazolam": {
+   "d": "2026-12-29",
+   "c": "441 dose cards: three agent batches merged after review, route keys aligned, tenecteplase route fixed"
+  },
+  "empagliflozin": {
+   "d": "2026-12-26",
+   "c": "Build a8d29e6f1efc: the national cart strengths now have their own documents (epinephrine, dopamine, heparin, midazolam, calcium gluconate, albuterol, dextrose 25%)"
+  },
+  "valsartan": {
+   "d": "2026-12-26",
+   "c": "Build 4fcc7efe6e8a: alteplase, the IV antimicrobials and the rest of the nine now open on the right document"
+  },
+  "amlodipine": {
+   "d": "2026-12-29",
+   "c": "441 dose cards: three agent batches merged after review, route keys aligned, tenecteplase route fixed"
+  },
+  "febuxostat": {
+   "d": "2026-12-26",
+   "c": "Build 4fcc7efe6e8a: alteplase, the IV antimicrobials and the rest of the nine now open on the right document"
+  },
+  "clarithromycin": {
+   "d": "2026-12-29",
+   "c": "441 dose cards: three agent batches merged after review, route keys aligned, tenecteplase route fixed"
+  },
+  "duloxetine": {
+   "d": "2026-12-26",
+   "c": "Build a8d29e6f1efc: the national cart strengths now have their own documents (epinephrine, dopamine, heparin, midazolam, calcium gluconate, albuterol, dextrose 25%)"
+  },
+  "venlafaxine": {
+   "d": "2026-12-26",
+   "c": "Build 4fcc7efe6e8a: alteplase, the IV antimicrobials and the rest of the nine now open on the right document"
+  },
+  "acetylcysteine": {
+   "d": "2026-12-29",
+   "c": "441 dose cards: three agent batches merged after review, route keys aligned, tenecteplase route fixed"
+  },
+  "minoxidil": {
+   "d": "2026-12-28",
+   "c": "Metamizole page from the EMA SmPC (Article 31 referral 2018); ceftriaxone calcium wording corrected"
+  },
+  "cetirizine": {
+   "d": "2026-12-29",
+   "c": "441 dose cards: three agent batches merged after review, route keys aligned, tenecteplase route fixed"
+  },
+  "nitazoxanide": {
+   "d": "2026-12-29",
+   "c": "441 dose cards: three agent batches merged after review, route keys aligned, tenecteplase route fixed"
+  },
+  "famotidine": {
+   "d": "2026-12-26",
+   "c": "Build 4fcc7efe6e8a: alteplase, the IV antimicrobials and the rest of the nine now open on the right document"
+  },
+  "dapagliflozin": {
+   "d": "2026-12-26",
+   "c": "Build a8d29e6f1efc: the national cart strengths now have their own documents (epinephrine, dopamine, heparin, midazolam, calcium gluconate, albuterol, dextrose 25%)"
+  },
+  "ofloxacin": {
+   "d": "2026-12-26",
+   "c": "Build e8b0ccccfd5c: ondansetron opens on the IV injection, data stamp back in step"
+  },
+  "mometasone furoate": {
+   "d": "2026-12-28",
+   "c": "Metamizole page from the EMA SmPC (Article 31 referral 2018); ceftriaxone calcium wording corrected"
+  },
+  "tramadol": {
+   "d": "2026-12-29",
+   "c": "441 dose cards: three agent batches merged after review, route keys aligned, tenecteplase route fixed"
+  },
+  "rifaximin": {
+   "d": "2026-12-22",
+   "c": "Build 7424f1fad81b: full warnings text, cyanocobalamin, ammonium chloride, ABG compensation, route labels, S34, cleanup"
+  },
+  "zinc": {
+   "d": "2026-12-26",
+   "c": "Build 6219e8986ee7: the twelve wrong-product drugs now open on the product an ICU doctor means, or on nothing"
+  },
+  "loratadine": {
+   "d": "2026-12-28",
+   "c": "Ringer's lactate, isoprenaline and chlorpromazine pages with cards; the offline download now starts by itself on the first online run, with a progress bar"
+  },
+  "ribavirin": {
+   "d": "2026-12-22",
+   "c": "Build 7424f1fad81b: full warnings text, cyanocobalamin, ammonium chloride, ABG compensation, route labels, S34, cleanup"
+  },
+  "lacosamide": {
+   "d": "2026-12-28",
+   "c": "Ringer's lactate, isoprenaline and chlorpromazine pages with cards; the offline download now starts by itself on the first online run, with a progress bar"
+  },
+  "clotrimazole": {
+   "d": "2026-12-29",
+   "c": "441 dose cards: three agent batches merged after review, route keys aligned, tenecteplase route fixed"
+  },
+  "cefixime": {
+   "d": "2026-12-29",
+   "c": "441 dose cards: three agent batches merged after review, route keys aligned, tenecteplase route fixed"
+  },
+  "budesonide": {
+   "d": "2026-12-22",
+   "c": "Build 7424f1fad81b: full warnings text, cyanocobalamin, ammonium chloride, ABG compensation, route labels, S34, cleanup"
+  },
+  "topiramate": {
+   "d": "2026-12-29",
+   "c": "441 dose cards: three agent batches merged after review, route keys aligned, tenecteplase route fixed"
+  },
+  "carvedilol": {
+   "d": "2026-12-29",
+   "c": "441 dose cards: three agent batches merged after review, route keys aligned, tenecteplase route fixed"
+  },
+  "torsemide": {
+   "d": "2026-12-29",
+   "c": "441 dose cards: three agent batches merged after review, route keys aligned, tenecteplase route fixed"
+  },
+  "cilostazol": {
+   "d": "2026-12-29",
+   "c": "441 dose cards: three agent batches merged after review, route keys aligned, tenecteplase route fixed"
+  },
+  "donepezil": {
+   "d": "2026-12-26",
+   "c": "Build a8d29e6f1efc: the national cart strengths now have their own documents (epinephrine, dopamine, heparin, midazolam, calcium gluconate, albuterol, dextrose 25%)"
+  },
+  "memantine": {
+   "d": "2026-12-28",
+   "c": "Metamizole page from the EMA SmPC (Article 31 referral 2018); ceftriaxone calcium wording corrected"
+  },
+  "irbesartan": {
+   "d": "2026-12-28",
+   "c": "Ringer's lactate, isoprenaline and chlorpromazine pages with cards; the offline download now starts by itself on the first online run, with a progress bar"
+  },
+  "cefuroxime": {
+   "d": "2026-12-29",
+   "c": "441 dose cards: three agent batches merged after review, route keys aligned, tenecteplase route fixed"
+  },
+  "lamotrigine": {
+   "d": "2026-12-28",
+   "c": "Ringer's lactate, isoprenaline and chlorpromazine pages with cards; the offline download now starts by itself on the first online run, with a progress bar"
+  },
+  "repaglinide": {
+   "d": "2026-12-22",
+   "c": "Build 7424f1fad81b: full warnings text, cyanocobalamin, ammonium chloride, ABG compensation, route labels, S34, cleanup"
+  },
+  "rivastigmine": {
+   "d": "2026-12-22",
+   "c": "Build 7424f1fad81b: full warnings text, cyanocobalamin, ammonium chloride, ABG compensation, route labels, S34, cleanup"
+  },
+  "ketotifen": {
+   "d": "2026-12-29",
+   "c": "441 dose cards: three agent batches merged after review, route keys aligned, tenecteplase route fixed"
+  },
+  "tobramycin": {
+   "d": "2026-12-29",
+   "c": "441 dose cards: three agent batches merged after review, route keys aligned, tenecteplase route fixed"
+  },
+  "cefaclor": {
+   "d": "2026-12-29",
+   "c": "441 dose cards: three agent batches merged after review, route keys aligned, tenecteplase route fixed"
+  },
+  "citalopram": {
+   "d": "2026-12-29",
+   "c": "441 dose cards: three agent batches merged after review, route keys aligned, tenecteplase route fixed"
+  },
+  "progesterone": {
+   "d": "2026-12-26",
+   "c": "Build f798f10ebc0d: nitroglycerin, hydralazine and phytonadione open on the intravenous product"
+  },
+  "lansoprazole": {
+   "d": "2026-12-28",
+   "c": "Ringer's lactate, isoprenaline and chlorpromazine pages with cards; the offline download now starts by itself on the first online run, with a progress bar"
+  },
+  "simvastatin": {
+   "d": "2026-12-26",
+   "c": "SmofKabiven and Aminoleban closed out from their own documents"
+  },
+  "isotretinoin": {
+   "d": "2026-12-28",
+   "c": "Ringer's lactate, isoprenaline and chlorpromazine pages with cards; the offline download now starts by itself on the first online run, with a progress bar"
+  },
+  "rabeprazole sodium": {
+   "d": "2026-12-22",
+   "c": "Build 7424f1fad81b: full warnings text, cyanocobalamin, ammonium chloride, ABG compensation, route labels, S34, cleanup"
+  },
+  "indomethacin": {
+   "d": "2026-12-28",
+   "c": "Ringer's lactate, isoprenaline and chlorpromazine pages with cards; the offline download now starts by itself on the first online run, with a progress bar"
+  },
+  "doxazosin": {
+   "d": "2026-12-26",
+   "c": "Build a8d29e6f1efc: the national cart strengths now have their own documents (epinephrine, dopamine, heparin, midazolam, calcium gluconate, albuterol, dextrose 25%)"
+  },
+  "solifenacin succinate": {
+   "d": "2026-12-26",
+   "c": "SmofKabiven and Aminoleban closed out from their own documents"
+  },
+  "orlistat": {
+   "d": "2026-12-26",
+   "c": "Build e8b0ccccfd5c: ondansetron opens on the IV injection, data stamp back in step"
+  },
+  "sertraline": {
+   "d": "2026-12-26",
+   "c": "SmofKabiven and Aminoleban closed out from their own documents"
+  },
+  "tacrolimus": {
+   "d": "2026-12-29",
+   "c": "441 dose cards: three agent batches merged after review, route keys aligned, tenecteplase route fixed"
+  },
+  "pioglitazone": {
+   "d": "2026-12-26",
+   "c": "Build f798f10ebc0d: nitroglycerin, hydralazine and phytonadione open on the intravenous product"
+  },
+  "theophylline": {
+   "d": "2026-12-29",
+   "c": "441 dose cards: three agent batches merged after review, route keys aligned, tenecteplase route fixed"
+  },
+  "carboplatin": {
+   "d": "2026-12-29",
+   "c": "441 dose cards: three agent batches merged after review, route keys aligned, tenecteplase route fixed"
+  },
+  "verapamil": {
+   "d": "2026-12-26",
+   "c": "Build 4fcc7efe6e8a: alteplase, the IV antimicrobials and the rest of the nine now open on the right document"
+  },
+  "brivaracetam": {
+   "d": "2026-12-22",
+   "c": "Build 7424f1fad81b: full warnings text, cyanocobalamin, ammonium chloride, ABG compensation, route labels, S34, cleanup"
+  },
+  "tioconazole": {
+   "d": "2026-12-29",
+   "c": "441 dose cards: three agent batches merged after review, route keys aligned, tenecteplase route fixed"
+  },
+  "sofosbuvir": {
+   "d": "2026-12-26",
+   "c": "SmofKabiven and Aminoleban closed out from their own documents"
+  },
+  "alendronate": {
+   "d": "2026-12-29",
+   "c": "441 dose cards: three agent batches merged after review, route keys aligned, tenecteplase route fixed"
+  },
+  "tamsulosin": {
+   "d": "2026-12-29",
+   "c": "441 dose cards: three agent batches merged after review, route keys aligned, tenecteplase route fixed"
+  },
+  "itraconazole": {
+   "d": "2026-12-28",
+   "c": "Ringer's lactate, isoprenaline and chlorpromazine pages with cards; the offline download now starts by itself on the first online run, with a progress bar"
+  },
+  "atenolol": {
+   "d": "2026-12-29",
+   "c": "441 dose cards: three agent batches merged after review, route keys aligned, tenecteplase route fixed"
+  },
+  "betamethasone": {
+   "d": "2026-12-22",
+   "c": "Build 7424f1fad81b: full warnings text, cyanocobalamin, ammonium chloride, ABG compensation, route labels, S34, cleanup"
+  },
+  "cabergoline": {
+   "d": "2026-12-29",
+   "c": "441 dose cards: three agent batches merged after review, route keys aligned, tenecteplase route fixed"
+  },
+  "entecavir": {
+   "d": "2026-12-26",
+   "c": "Build a8d29e6f1efc: the national cart strengths now have their own documents (epinephrine, dopamine, heparin, midazolam, calcium gluconate, albuterol, dextrose 25%)"
+  },
+  "oxybutynin": {
+   "d": "2026-12-26",
+   "c": "Build e8b0ccccfd5c: ondansetron opens on the IV injection, data stamp back in step"
+  },
+  "fluoxetine": {
+   "d": "2026-12-26",
+   "c": "Build 4fcc7efe6e8a: alteplase, the IV antimicrobials and the rest of the nine now open on the right document"
+  },
+  "eszopiclone": {
+   "d": "2026-12-26",
+   "c": "Build a8d29e6f1efc: the national cart strengths now have their own documents (epinephrine, dopamine, heparin, midazolam, calcium gluconate, albuterol, dextrose 25%)"
+  },
+  "paroxetine": {
+   "d": "2026-12-26",
+   "c": "Build f798f10ebc0d: nitroglycerin, hydralazine and phytonadione open on the intravenous product"
+  },
+  "vortioxetine": {
+   "d": "2026-12-26",
+   "c": "Build 4fcc7efe6e8a: alteplase, the IV antimicrobials and the rest of the nine now open on the right document"
+  },
+  "olmesartan": {
+   "d": "2026-12-26",
+   "c": "Build e8b0ccccfd5c: ondansetron opens on the IV injection, data stamp back in step"
+  },
+  "celecoxib": {
+   "d": "2026-12-29",
+   "c": "441 dose cards: three agent batches merged after review, route keys aligned, tenecteplase route fixed"
+  },
+  "clobetasol propionate": {
+   "d": "2026-12-29",
+   "c": "441 dose cards: three agent batches merged after review, route keys aligned, tenecteplase route fixed"
+  },
+  "granisetron": {
+   "d": "2026-12-22",
+   "c": "Build 7424f1fad81b: full warnings text, cyanocobalamin, ammonium chloride, ABG compensation, route labels, S34, cleanup"
+  },
+  "pentoxifylline": {
+   "d": "2026-12-26",
+   "c": "Build f798f10ebc0d: nitroglycerin, hydralazine and phytonadione open on the intravenous product"
+  },
+  "leflunomide": {
+   "d": "2026-12-28",
+   "c": "Ringer's lactate, isoprenaline and chlorpromazine pages with cards; the offline download now starts by itself on the first online run, with a progress bar"
+  },
+  "olopatadine": {
+   "d": "2026-12-26",
+   "c": "Build e8b0ccccfd5c: ondansetron opens on the IV injection, data stamp back in step"
+  },
+  "ketoconazole": {
+   "d": "2026-12-29",
+   "c": "441 dose cards: three agent batches merged after review, route keys aligned, tenecteplase route fixed"
+  },
+  "cyclobenzaprine": {
+   "d": "2026-12-29",
+   "c": "441 dose cards: three agent batches merged after review, route keys aligned, tenecteplase route fixed"
+  },
+  "gatifloxacin": {
+   "d": "2026-12-22",
+   "c": "Build 7424f1fad81b: full warnings text, cyanocobalamin, ammonium chloride, ABG compensation, route labels, S34, cleanup"
+  },
+  "oxaliplatin": {
+   "d": "2026-12-26",
+   "c": "Build e8b0ccccfd5c: ondansetron opens on the IV injection, data stamp back in step"
+  },
+  "cefpodoxime": {
+   "d": "2026-12-29",
+   "c": "441 dose cards: three agent batches merged after review, route keys aligned, tenecteplase route fixed"
+  },
+  "lactulose": {
+   "d": "2026-12-28",
+   "c": "Ringer's lactate, isoprenaline and chlorpromazine pages with cards; the offline download now starts by itself on the first online run, with a progress bar"
+  },
+  "nebivolol hydrochloride": {
+   "d": "2026-12-29",
+   "c": "441 dose cards: three agent batches merged after review, route keys aligned, tenecteplase route fixed"
+  },
+  "tretinoin": {
+   "d": "2026-12-29",
+   "c": "441 dose cards: three agent batches merged after review, route keys aligned, tenecteplase route fixed"
+  },
+  "erythromycin": {
+   "d": "2026-12-26",
+   "c": "Build a8d29e6f1efc: the national cart strengths now have their own documents (epinephrine, dopamine, heparin, midazolam, calcium gluconate, albuterol, dextrose 25%)"
+  },
+  "doxorubicin": {
+   "d": "2026-12-26",
+   "c": "Build a8d29e6f1efc: the national cart strengths now have their own documents (epinephrine, dopamine, heparin, midazolam, calcium gluconate, albuterol, dextrose 25%)"
+  },
+  "clonazepam": {
+   "d": "2026-12-29",
+   "c": "441 dose cards: three agent batches merged after review, route keys aligned, tenecteplase route fixed"
+  },
+  "isoproterenol": {
+   "d": "2026-12-28",
+   "c": "Ringer's lactate, isoprenaline and chlorpromazine pages with cards; the offline download now starts by itself on the first online run, with a progress bar"
+  },
+  "angiotensin ii": {
+   "d": "2026-12-29",
+   "c": "441 dose cards: three agent batches merged after review, route keys aligned, tenecteplase route fixed"
+  },
+  "propranolol": {
+   "d": "2026-12-26",
+   "c": "Build f798f10ebc0d: nitroglycerin, hydralazine and phytonadione open on the intravenous product"
+  },
+  "bisoprolol": {
+   "d": "2026-12-22",
+   "c": "Build 7424f1fad81b: full warnings text, cyanocobalamin, ammonium chloride, ABG compensation, route labels, S34, cleanup"
+  },
+  "labetalol": {
+   "d": "2026-12-28",
+   "c": "Ringer's lactate, isoprenaline and chlorpromazine pages with cards; the offline download now starts by itself on the first online run, with a progress bar"
+  },
+  "sotalol": {
+   "d": "2026-12-26",
+   "c": "SmofKabiven and Aminoleban closed out from their own documents"
+  },
+  "procainamide": {
+   "d": "2026-12-26",
+   "c": "Build f798f10ebc0d: nitroglycerin, hydralazine and phytonadione open on the intravenous product"
+  },
+  "flecainide": {
+   "d": "2026-12-26",
+   "c": "Build 4fcc7efe6e8a: alteplase, the IV antimicrobials and the rest of the nine now open on the right document"
+  },
+  "propafenone": {
+   "d": "2026-12-26",
+   "c": "Build f798f10ebc0d: nitroglycerin, hydralazine and phytonadione open on the intravenous product"
+  },
+  "ibutilide": {
+   "d": "2026-12-28",
+   "c": "Ringer's lactate, isoprenaline and chlorpromazine pages with cards; the offline download now starts by itself on the first online run, with a progress bar"
+  },
+  "dofetilide": {
+   "d": "2026-12-26",
+   "c": "Build a8d29e6f1efc: the national cart strengths now have their own documents (epinephrine, dopamine, heparin, midazolam, calcium gluconate, albuterol, dextrose 25%)"
+  },
+  "quinidine": {
+   "d": "2026-12-22",
+   "c": "Build 7424f1fad81b: full warnings text, cyanocobalamin, ammonium chloride, ABG compensation, route labels, S34, cleanup"
+  },
+  "disopyramide": {
+   "d": "2026-12-26",
+   "c": "Build a8d29e6f1efc: the national cart strengths now have their own documents (epinephrine, dopamine, heparin, midazolam, calcium gluconate, albuterol, dextrose 25%)"
+  },
+  "ranolazine": {
+   "d": "2026-12-22",
+   "c": "Build 7424f1fad81b: full warnings text, cyanocobalamin, ammonium chloride, ABG compensation, route labels, S34, cleanup"
+  },
+  "ivabradine": {
+   "d": "2026-12-28",
+   "c": "Ringer's lactate, isoprenaline and chlorpromazine pages with cards; the offline download now starts by itself on the first online run, with a progress bar"
+  },
+  "calcium chloride": {
+   "d": "2026-12-29",
+   "c": "441 dose cards: three agent batches merged after review, route keys aligned, tenecteplase route fixed"
+  },
+  "nicardipine": {
+   "d": "2026-12-29",
+   "c": "441 dose cards: three agent batches merged after review, route keys aligned, tenecteplase route fixed"
+  },
+  "clevidipine": {
+   "d": "2026-12-29",
+   "c": "441 dose cards: three agent batches merged after review, route keys aligned, tenecteplase route fixed"
+  },
+  "hydralazine": {
+   "d": "2026-12-26",
+   "c": "Nalbuphine and hyoscine butylbromide as drug entries, with their Egyptian products"
+  },
+  "enalaprilat": {
+   "d": "2026-12-26",
+   "c": "Build a8d29e6f1efc: the national cart strengths now have their own documents (epinephrine, dopamine, heparin, midazolam, calcium gluconate, albuterol, dextrose 25%)"
+  },
+  "phentolamine": {
+   "d": "2026-12-26",
+   "c": "Build f798f10ebc0d: nitroglycerin, hydralazine and phytonadione open on the intravenous product"
+  },
+  "captopril": {
+   "d": "2026-12-29",
+   "c": "441 dose cards: three agent batches merged after review, route keys aligned, tenecteplase route fixed"
+  },
+  "clonidine": {
+   "d": "2026-12-29",
+   "c": "441 dose cards: three agent batches merged after review, route keys aligned, tenecteplase route fixed"
+  },
+  "methyldopa": {
+   "d": "2026-12-28",
+   "c": "Metamizole page from the EMA SmPC (Article 31 referral 2018); ceftriaxone calcium wording corrected"
+  },
+  "diazoxide": {
+   "d": "2026-12-26",
+   "c": "Build a8d29e6f1efc: the national cart strengths now have their own documents (epinephrine, dopamine, heparin, midazolam, calcium gluconate, albuterol, dextrose 25%)"
+  },
+  "isosorbide dinitrate": {
+   "d": "2026-12-28",
+   "c": "Ringer's lactate, isoprenaline and chlorpromazine pages with cards; the offline download now starts by itself on the first online run, with a progress bar"
+  },
+  "isosorbide mononitrate": {
+   "d": "2026-12-28",
+   "c": "Ringer's lactate, isoprenaline and chlorpromazine pages with cards; the offline download now starts by itself on the first online run, with a progress bar"
+  },
+  "epoprostenol": {
+   "d": "2026-12-26",
+   "c": "Build a8d29e6f1efc: the national cart strengths now have their own documents (epinephrine, dopamine, heparin, midazolam, calcium gluconate, albuterol, dextrose 25%)"
+  },
+  "dalteparin": {
+   "d": "2026-12-26",
+   "c": "Build a8d29e6f1efc: the national cart strengths now have their own documents (epinephrine, dopamine, heparin, midazolam, calcium gluconate, albuterol, dextrose 25%)"
+  },
+  "fondaparinux": {
+   "d": "2026-12-26",
+   "c": "Build 4fcc7efe6e8a: alteplase, the IV antimicrobials and the rest of the nine now open on the right document"
+  },
+  "argatroban": {
+   "d": "2026-12-29",
+   "c": "441 dose cards: three agent batches merged after review, route keys aligned, tenecteplase route fixed"
+  },
+  "bivalirudin": {
+   "d": "2026-12-22",
+   "c": "Build 7424f1fad81b: full warnings text, cyanocobalamin, ammonium chloride, ABG compensation, route labels, S34, cleanup"
+  },
+  "dabigatran": {
+   "d": "2026-12-26",
+   "c": "Build a8d29e6f1efc: the national cart strengths now have their own documents (epinephrine, dopamine, heparin, midazolam, calcium gluconate, albuterol, dextrose 25%)"
+  },
+  "edoxaban": {
+   "d": "2026-12-26",
+   "c": "Build a8d29e6f1efc: the national cart strengths now have their own documents (epinephrine, dopamine, heparin, midazolam, calcium gluconate, albuterol, dextrose 25%)"
+  },
+  "ticagrelor": {
+   "d": "2026-12-29",
+   "c": "441 dose cards: three agent batches merged after review, route keys aligned, tenecteplase route fixed"
+  },
+  "prasugrel": {
+   "d": "2026-12-26",
+   "c": "Build f798f10ebc0d: nitroglycerin, hydralazine and phytonadione open on the intravenous product"
+  },
+  "dipyridamole": {
+   "d": "2026-12-26",
+   "c": "Build a8d29e6f1efc: the national cart strengths now have their own documents (epinephrine, dopamine, heparin, midazolam, calcium gluconate, albuterol, dextrose 25%)"
+  },
+  "eptifibatide": {
+   "d": "2026-12-26",
+   "c": "Build a8d29e6f1efc: the national cart strengths now have their own documents (epinephrine, dopamine, heparin, midazolam, calcium gluconate, albuterol, dextrose 25%)"
+  },
+  "tirofiban": {
+   "d": "2026-12-29",
+   "c": "441 dose cards: three agent batches merged after review, route keys aligned, tenecteplase route fixed"
+  },
+  "tenecteplase": {
+   "d": "2026-12-29",
+   "c": "441 dose cards: three agent batches merged after review, route keys aligned, tenecteplase route fixed"
+  },
+  "protamine": {
+   "d": "2026-12-26",
+   "c": "Build f798f10ebc0d: nitroglycerin, hydralazine and phytonadione open on the intravenous product"
+  },
+  "idarucizumab": {
+   "d": "2026-12-28",
+   "c": "Ringer's lactate, isoprenaline and chlorpromazine pages with cards; the offline download now starts by itself on the first online run, with a progress bar"
+  },
+  "andexanet alfa": {
+   "d": "2026-12-29",
+   "c": "441 dose cards: three agent batches merged after review, route keys aligned, tenecteplase route fixed"
+  },
+  "aminocaproic acid": {
+   "d": "2026-12-29",
+   "c": "441 dose cards: three agent batches merged after review, route keys aligned, tenecteplase route fixed"
+  },
+  "sufentanil": {
+   "d": "2026-12-26",
+   "c": "SmofKabiven and Aminoleban closed out from their own documents"
+  },
+  "oxycodone": {
+   "d": "2026-12-26",
+   "c": "Build e8b0ccccfd5c: ondansetron opens on the IV injection, data stamp back in step"
+  },
+  "methadone": {
+   "d": "2026-12-28",
+   "c": "Metamizole page from the EMA SmPC (Article 31 referral 2018); ceftriaxone calcium wording corrected"
+  },
+  "diclofenac": {
+   "d": "2026-12-26",
+   "c": "Build a8d29e6f1efc: the national cart strengths now have their own documents (epinephrine, dopamine, heparin, midazolam, calcium gluconate, albuterol, dextrose 25%)"
+  },
+  "naproxen": {
+   "d": "2026-12-29",
+   "c": "441 dose cards: three agent batches merged after review, route keys aligned, tenecteplase route fixed"
+  },
+  "glycopyrrolate": {
+   "d": "2026-12-22",
+   "c": "Build 7424f1fad81b: full warnings text, cyanocobalamin, ammonium chloride, ABG compensation, route labels, S34, cleanup"
+  },
+  "naltrexone": {
+   "d": "2026-12-29",
+   "c": "441 dose cards: three agent batches merged after review, route keys aligned, tenecteplase route fixed"
+  },
+  "buprenorphine": {
+   "d": "2026-12-22",
+   "c": "Build 7424f1fad81b: full warnings text, cyanocobalamin, ammonium chloride, ABG compensation, route labels, S34, cleanup"
+  },
+  "meperidine": {
+   "d": "2026-12-28",
+   "c": "Metamizole page from the EMA SmPC (Article 31 referral 2018); ceftriaxone calcium wording corrected"
+  },
+  "ceftaroline": {
+   "d": "2026-12-29",
+   "c": "441 dose cards: three agent batches merged after review, route keys aligned, tenecteplase route fixed"
+  },
+  "dalbavancin": {
+   "d": "2026-12-26",
+   "c": "Build a8d29e6f1efc: the national cart strengths now have their own documents (epinephrine, dopamine, heparin, midazolam, calcium gluconate, albuterol, dextrose 25%)"
+  },
+  "oritavancin": {
+   "d": "2026-12-26",
+   "c": "Build e8b0ccccfd5c: ondansetron opens on the IV injection, data stamp back in step"
+  },
+  "cefoxitin": {
+   "d": "2026-12-29",
+   "c": "441 dose cards: three agent batches merged after review, route keys aligned, tenecteplase route fixed"
+  },
+  "ceftolozane": {
+   "d": "2026-12-29",
+   "c": "441 dose cards: three agent batches merged after review, route keys aligned, tenecteplase route fixed"
+  },
+  "ceftazidime avibactam": {
+   "d": "2026-12-29",
+   "c": "441 dose cards: three agent batches merged after review, route keys aligned, tenecteplase route fixed"
+  },
+  "meropenem vaborbactam": {
+   "d": "2026-12-28",
+   "c": "Metamizole page from the EMA SmPC (Article 31 referral 2018); ceftriaxone calcium wording corrected"
+  },
+  "penicillin g": {
+   "d": "2026-12-26",
+   "c": "Build f798f10ebc0d: nitroglycerin, hydralazine and phytonadione open on the intravenous product"
+  },
+  "penicillin v": {
+   "d": "2026-12-26",
+   "c": "Build f798f10ebc0d: nitroglycerin, hydralazine and phytonadione open on the intravenous product"
+  },
+  "nafcillin": {
+   "d": "2026-12-29",
+   "c": "441 dose cards: three agent batches merged after review, route keys aligned, tenecteplase route fixed"
+  },
+  "oxacillin": {
+   "d": "2026-12-26",
+   "c": "Build e8b0ccccfd5c: ondansetron opens on the IV injection, data stamp back in step"
+  },
+  "doxycycline": {
+   "d": "2026-12-26",
+   "c": "Build a8d29e6f1efc: the national cart strengths now have their own documents (epinephrine, dopamine, heparin, midazolam, calcium gluconate, albuterol, dextrose 25%)"
+  },
+  "minocycline": {
+   "d": "2026-12-28",
+   "c": "Metamizole page from the EMA SmPC (Article 31 referral 2018); ceftriaxone calcium wording corrected"
+  },
+  "tetracycline": {
+   "d": "2026-12-29",
+   "c": "441 dose cards: three agent batches merged after review, route keys aligned, tenecteplase route fixed"
+  },
+  "eravacycline": {
+   "d": "2026-12-26",
+   "c": "Build a8d29e6f1efc: the national cart strengths now have their own documents (epinephrine, dopamine, heparin, midazolam, calcium gluconate, albuterol, dextrose 25%)"
+  },
+  "plazomicin": {
+   "d": "2026-12-26",
+   "c": "Build f798f10ebc0d: nitroglycerin, hydralazine and phytonadione open on the intravenous product"
+  },
+  "polymyxin b": {
+   "d": "2026-12-26",
+   "c": "Build f798f10ebc0d: nitroglycerin, hydralazine and phytonadione open on the intravenous product"
+  },
+  "tinidazole": {
+   "d": "2026-12-29",
+   "c": "441 dose cards: three agent batches merged after review, route keys aligned, tenecteplase route fixed"
+  },
+  "nitrofurantoin": {
+   "d": "2026-12-29",
+   "c": "441 dose cards: three agent batches merged after review, route keys aligned, tenecteplase route fixed"
+  },
+  "fosfomycin": {
+   "d": "2026-12-26",
+   "c": "Build 4fcc7efe6e8a: alteplase, the IV antimicrobials and the rest of the nine now open on the right document"
+  },
+  "posaconazole": {
+   "d": "2026-12-26",
+   "c": "Build f798f10ebc0d: nitroglycerin, hydralazine and phytonadione open on the intravenous product"
+  },
+  "anidulafungin": {
+   "d": "2026-12-29",
+   "c": "441 dose cards: three agent batches merged after review, route keys aligned, tenecteplase route fixed"
+  },
+  "flucytosine": {
+   "d": "2026-12-26",
+   "c": "Build 4fcc7efe6e8a: alteplase, the IV antimicrobials and the rest of the nine now open on the right document"
+  },
+  "valacyclovir": {
+   "d": "2026-12-26",
+   "c": "Build 4fcc7efe6e8a: alteplase, the IV antimicrobials and the rest of the nine now open on the right document"
+  },
+  "ganciclovir": {
+   "d": "2026-12-22",
+   "c": "Build 7424f1fad81b: full warnings text, cyanocobalamin, ammonium chloride, ABG compensation, route labels, S34, cleanup"
+  },
+  "valganciclovir": {
+   "d": "2026-12-26",
+   "c": "Build 4fcc7efe6e8a: alteplase, the IV antimicrobials and the rest of the nine now open on the right document"
+  },
+  "foscarnet": {
+   "d": "2026-12-26",
+   "c": "Build 4fcc7efe6e8a: alteplase, the IV antimicrobials and the rest of the nine now open on the right document"
+  },
+  "cidofovir": {
+   "d": "2026-12-29",
+   "c": "441 dose cards: three agent batches merged after review, route keys aligned, tenecteplase route fixed"
+  },
+  "remdesivir": {
+   "d": "2026-12-22",
+   "c": "Build 7424f1fad81b: full warnings text, cyanocobalamin, ammonium chloride, ABG compensation, route labels, S34, cleanup"
+  },
+  "nirmatrelvir": {
+   "d": "2026-12-29",
+   "c": "441 dose cards: three agent batches merged after review, route keys aligned, tenecteplase route fixed"
+  },
+  "rifampin": {
+   "d": "2026-12-22",
+   "c": "Build 7424f1fad81b: full warnings text, cyanocobalamin, ammonium chloride, ABG compensation, route labels, S34, cleanup"
+  },
+  "isoniazid": {
+   "d": "2026-12-28",
+   "c": "Ringer's lactate, isoprenaline and chlorpromazine pages with cards; the offline download now starts by itself on the first online run, with a progress bar"
+  },
+  "pyrazinamide": {
+   "d": "2026-12-26",
+   "c": "Build f798f10ebc0d: nitroglycerin, hydralazine and phytonadione open on the intravenous product"
+  },
+  "ethambutol": {
+   "d": "2026-12-26",
+   "c": "Build a8d29e6f1efc: the national cart strengths now have their own documents (epinephrine, dopamine, heparin, midazolam, calcium gluconate, albuterol, dextrose 25%)"
+  },
+  "bedaquiline": {
+   "d": "2026-12-22",
+   "c": "Build 7424f1fad81b: full warnings text, cyanocobalamin, ammonium chloride, ABG compensation, route labels, S34, cleanup"
+  },
+  "pretomanid": {
+   "d": "2026-12-26",
+   "c": "Build f798f10ebc0d: nitroglycerin, hydralazine and phytonadione open on the intravenous product"
+  },
+  "dapsone": {
+   "d": "2026-12-26",
+   "c": "Build a8d29e6f1efc: the national cart strengths now have their own documents (epinephrine, dopamine, heparin, midazolam, calcium gluconate, albuterol, dextrose 25%)"
+  },
+  "atovaquone": {
+   "d": "2026-12-29",
+   "c": "441 dose cards: three agent batches merged after review, route keys aligned, tenecteplase route fixed"
+  },
+  "pentamidine": {
+   "d": "2026-12-26",
+   "c": "Build f798f10ebc0d: nitroglycerin, hydralazine and phytonadione open on the intravenous product"
+  },
+  "trimethoprim": {
+   "d": "2026-12-29",
+   "c": "441 dose cards: three agent batches merged after review, route keys aligned, tenecteplase route fixed"
+  },
+  "bumetanide": {
+   "d": "2026-12-22",
+   "c": "Build 7424f1fad81b: full warnings text, cyanocobalamin, ammonium chloride, ABG compensation, route labels, S34, cleanup"
+  },
+  "ethacrynic acid": {
+   "d": "2026-12-26",
+   "c": "Build a8d29e6f1efc: the national cart strengths now have their own documents (epinephrine, dopamine, heparin, midazolam, calcium gluconate, albuterol, dextrose 25%)"
+  },
+  "hydrochlorothiazide": {
+   "d": "2026-12-26",
+   "c": "Nalbuphine and hyoscine butylbromide as drug entries, with their Egyptian products"
+  },
+  "chlorthalidone": {
+   "d": "2026-12-29",
+   "c": "441 dose cards: three agent batches merged after review, route keys aligned, tenecteplase route fixed"
+  },
+  "metolazone": {
+   "d": "2026-12-28",
+   "c": "Metamizole page from the EMA SmPC (Article 31 referral 2018); ceftriaxone calcium wording corrected"
+  },
+  "eplerenone": {
+   "d": "2026-12-26",
+   "c": "Build a8d29e6f1efc: the national cart strengths now have their own documents (epinephrine, dopamine, heparin, midazolam, calcium gluconate, albuterol, dextrose 25%)"
+  },
+  "acetazolamide": {
+   "d": "2026-12-29",
+   "c": "441 dose cards: three agent batches merged after review, route keys aligned, tenecteplase route fixed"
+  },
+  "sodium phosphate": {
+   "d": "2026-12-26",
+   "c": "SmofKabiven and Aminoleban closed out from their own documents"
+  },
+  "potassium phosphate": {
+   "d": "2026-12-26",
+   "c": "Build f798f10ebc0d: nitroglycerin, hydralazine and phytonadione open on the intravenous product"
+  },
+  "sodium polystyrene sulfonate": {
+   "d": "2026-12-26",
+   "c": "SmofKabiven and Aminoleban closed out from their own documents"
+  },
+  "patiromer": {
+   "d": "2026-12-26",
+   "c": "Build f798f10ebc0d: nitroglycerin, hydralazine and phytonadione open on the intravenous product"
+  },
+  "sevelamer": {
+   "d": "2026-12-26",
+   "c": "SmofKabiven and Aminoleban closed out from their own documents"
+  },
+  "desmopressin": {
+   "d": "2026-12-26",
+   "c": "Build a8d29e6f1efc: the national cart strengths now have their own documents (epinephrine, dopamine, heparin, midazolam, calcium gluconate, albuterol, dextrose 25%)"
+  },
+  "fludrocortisone": {
+   "d": "2026-12-26",
+   "c": "Build 4fcc7efe6e8a: alteplase, the IV antimicrobials and the rest of the nine now open on the right document"
+  },
+  "insulin human": {
+   "d": "2026-12-28",
+   "c": "Ringer's lactate, isoprenaline and chlorpromazine pages with cards; the offline download now starts by itself on the first online run, with a progress bar"
+  },
+  "insulin lispro": {
+   "d": "2026-12-28",
+   "c": "Ringer's lactate, isoprenaline and chlorpromazine pages with cards; the offline download now starts by itself on the first online run, with a progress bar"
+  },
+  "insulin aspart": {
+   "d": "2026-12-28",
+   "c": "Ringer's lactate, isoprenaline and chlorpromazine pages with cards; the offline download now starts by itself on the first online run, with a progress bar"
+  },
+  "insulin glargine": {
+   "d": "2026-12-28",
+   "c": "Ringer's lactate, isoprenaline and chlorpromazine pages with cards; the offline download now starts by itself on the first online run, with a progress bar"
+  },
+  "insulin detemir": {
+   "d": "2026-12-28",
+   "c": "Ringer's lactate, isoprenaline and chlorpromazine pages with cards; the offline download now starts by itself on the first online run, with a progress bar"
+  },
+  "insulin degludec": {
+   "d": "2026-12-28",
+   "c": "Ringer's lactate, isoprenaline and chlorpromazine pages with cards; the offline download now starts by itself on the first online run, with a progress bar"
+  },
+  "metformin": {
+   "d": "2026-12-28",
+   "c": "Metamizole page from the EMA SmPC (Article 31 referral 2018); ceftriaxone calcium wording corrected"
+  },
+  "glipizide": {
+   "d": "2026-12-22",
+   "c": "Build 7424f1fad81b: full warnings text, cyanocobalamin, ammonium chloride, ABG compensation, route labels, S34, cleanup"
+  },
+  "sitagliptin": {
+   "d": "2026-12-26",
+   "c": "SmofKabiven and Aminoleban closed out from their own documents"
+  },
+  "semaglutide": {
+   "d": "2026-12-26",
+   "c": "SmofKabiven and Aminoleban closed out from their own documents"
+  },
+  "liraglutide": {
+   "d": "2026-12-28",
+   "c": "Ringer's lactate, isoprenaline and chlorpromazine pages with cards; the offline download now starts by itself on the first online run, with a progress bar"
+  },
+  "dulaglutide": {
+   "d": "2026-12-26",
+   "c": "Build a8d29e6f1efc: the national cart strengths now have their own documents (epinephrine, dopamine, heparin, midazolam, calcium gluconate, albuterol, dextrose 25%)"
+  },
+  "glucagon": {
+   "d": "2026-12-22",
+   "c": "Build 7424f1fad81b: full warnings text, cyanocobalamin, ammonium chloride, ABG compensation, route labels, S34, cleanup"
+  },
+  "octreotide": {
+   "d": "2026-12-26",
+   "c": "Build e8b0ccccfd5c: ondansetron opens on the IV injection, data stamp back in step"
+  },
+  "fluticasone": {
+   "d": "2026-12-26",
+   "c": "Build 4fcc7efe6e8a: alteplase, the IV antimicrobials and the rest of the nine now open on the right document"
+  },
+  "levalbuterol": {
+   "d": "2026-12-28",
+   "c": "Ringer's lactate, isoprenaline and chlorpromazine pages with cards; the offline download now starts by itself on the first online run, with a progress bar"
+  },
+  "tiotropium": {
+   "d": "2026-12-29",
+   "c": "441 dose cards: three agent batches merged after review, route keys aligned, tenecteplase route fixed"
+  },
+  "umeclidinium": {
+   "d": "2026-12-22",
+   "c": "Build 7424f1fad81b: full warnings text, cyanocobalamin, ammonium chloride, ABG compensation, route labels, S34, cleanup"
+  },
+  "formoterol": {
+   "d": "2026-12-26",
+   "c": "Build 4fcc7efe6e8a: alteplase, the IV antimicrobials and the rest of the nine now open on the right document"
+  },
+  "salmeterol": {
+   "d": "2026-12-26",
+   "c": "SmofKabiven and Aminoleban closed out from their own documents"
+  },
+  "aminophylline": {
+   "d": "2026-12-29",
+   "c": "441 dose cards: three agent batches merged after review, route keys aligned, tenecteplase route fixed"
+  },
+  "terbutaline": {
+   "d": "2026-12-29",
+   "c": "441 dose cards: three agent batches merged after review, route keys aligned, tenecteplase route fixed"
+  },
+  "palonosetron": {
+   "d": "2026-12-26",
+   "c": "Build f798f10ebc0d: nitroglycerin, hydralazine and phytonadione open on the intravenous product"
+  },
+  "prochlorperazine": {
+   "d": "2026-12-26",
+   "c": "Build f798f10ebc0d: nitroglycerin, hydralazine and phytonadione open on the intravenous product"
+  },
+  "promethazine": {
+   "d": "2026-12-26",
+   "c": "Build f798f10ebc0d: nitroglycerin, hydralazine and phytonadione open on the intravenous product"
+  },
+  "aprepitant": {
+   "d": "2026-12-29",
+   "c": "441 dose cards: three agent batches merged after review, route keys aligned, tenecteplase route fixed"
+  },
+  "sucralfate": {
+   "d": "2026-12-26",
+   "c": "SmofKabiven and Aminoleban closed out from their own documents"
+  },
+  "misoprostol": {
+   "d": "2026-12-28",
+   "c": "Metamizole page from the EMA SmPC (Article 31 referral 2018); ceftriaxone calcium wording corrected"
+  },
+  "polyethylene glycol": {
+   "d": "2026-12-26",
+   "c": "Build f798f10ebc0d: nitroglycerin, hydralazine and phytonadione open on the intravenous product"
+  },
+  "bisacodyl": {
+   "d": "2026-12-22",
+   "c": "Build 7424f1fad81b: full warnings text, cyanocobalamin, ammonium chloride, ABG compensation, route labels, S34, cleanup"
+  },
+  "loperamide": {
+   "d": "2026-12-28",
+   "c": "Ringer's lactate, isoprenaline and chlorpromazine pages with cards; the offline download now starts by itself on the first online run, with a progress bar"
+  },
+  "ursodiol": {
+   "d": "2026-12-22",
+   "c": "Build 7424f1fad81b: full warnings text, cyanocobalamin, ammonium chloride, ABG compensation, route labels, S34, cleanup"
+  },
+  "fosphenytoin": {
+   "d": "2026-12-26",
+   "c": "Build 4fcc7efe6e8a: alteplase, the IV antimicrobials and the rest of the nine now open on the right document"
+  },
+  "phenobarbital": {
+   "d": "2026-12-26",
+   "c": "Build f798f10ebc0d: nitroglycerin, hydralazine and phytonadione open on the intravenous product"
+  },
+  "ziprasidone": {
+   "d": "2026-12-26",
+   "c": "Build 6219e8986ee7: the twelve wrong-product drugs now open on the product an ICU doctor means, or on nothing"
+  },
+  "droperidol": {
+   "d": "2026-12-26",
+   "c": "Build a8d29e6f1efc: the national cart strengths now have their own documents (epinephrine, dopamine, heparin, midazolam, calcium gluconate, albuterol, dextrose 25%)"
+  },
+  "sumatriptan": {
+   "d": "2026-12-26",
+   "c": "SmofKabiven and Aminoleban closed out from their own documents"
+  },
+  "fomepizole": {
+   "d": "2026-12-26",
+   "c": "Build 4fcc7efe6e8a: alteplase, the IV antimicrobials and the rest of the nine now open on the right document"
+  },
+  "hydroxocobalamin": {
+   "d": "2026-12-26",
+   "c": "Nalbuphine and hyoscine butylbromide as drug entries, with their Egyptian products"
+  },
+  "pralidoxime": {
+   "d": "2026-12-26",
+   "c": "Build f798f10ebc0d: nitroglycerin, hydralazine and phytonadione open on the intravenous product"
+  },
+  "deferoxamine": {
+   "d": "2026-12-26",
+   "c": "Build a8d29e6f1efc: the national cart strengths now have their own documents (epinephrine, dopamine, heparin, midazolam, calcium gluconate, albuterol, dextrose 25%)"
+  },
+  "methylene blue": {
+   "d": "2026-12-28",
+   "c": "Metamizole page from the EMA SmPC (Article 31 referral 2018); ceftriaxone calcium wording corrected"
+  },
+  "physostigmine": {
+   "d": "2026-12-26",
+   "c": "Build f798f10ebc0d: nitroglycerin, hydralazine and phytonadione open on the intravenous product"
+  },
+  "digoxin immune fab": {
+   "d": "2026-12-26",
+   "c": "Build a8d29e6f1efc: the national cart strengths now have their own documents (epinephrine, dopamine, heparin, midazolam, calcium gluconate, albuterol, dextrose 25%)"
+  },
+  "cyanocobalamin": {
+   "d": "2026-12-29",
+   "c": "441 dose cards: three agent batches merged after review, route keys aligned, tenecteplase route fixed"
+  },
+  "leucovorin": {
+   "d": "2026-12-28",
+   "c": "Ringer's lactate, isoprenaline and chlorpromazine pages with cards; the offline download now starts by itself on the first online run, with a progress bar"
+  },
+  "sodium nitrite": {
+   "d": "2026-12-26",
+   "c": "SmofKabiven and Aminoleban closed out from their own documents"
+  },
+  "sodium thiosulfate": {
+   "d": "2026-12-26",
+   "c": "SmofKabiven and Aminoleban closed out from their own documents"
+  },
+  "ethanol": {
+   "d": "2026-12-26",
+   "c": "Build a8d29e6f1efc: the national cart strengths now have their own documents (epinephrine, dopamine, heparin, midazolam, calcium gluconate, albuterol, dextrose 25%)"
+  },
+  "pravastatin": {
+   "d": "2026-12-26",
+   "c": "Build f798f10ebc0d: nitroglycerin, hydralazine and phytonadione open on the intravenous product"
+  },
+  "lovastatin": {
+   "d": "2026-12-28",
+   "c": "Ringer's lactate, isoprenaline and chlorpromazine pages with cards; the offline download now starts by itself on the first online run, with a progress bar"
+  },
+  "ezetimibe": {
+   "d": "2026-12-26",
+   "c": "Build a8d29e6f1efc: the national cart strengths now have their own documents (epinephrine, dopamine, heparin, midazolam, calcium gluconate, albuterol, dextrose 25%)"
+  },
+  "evolocumab": {
+   "d": "2026-12-26",
+   "c": "Build a8d29e6f1efc: the national cart strengths now have their own documents (epinephrine, dopamine, heparin, midazolam, calcium gluconate, albuterol, dextrose 25%)"
+  },
+  "alirocumab": {
+   "d": "2026-12-29",
+   "c": "441 dose cards: three agent batches merged after review, route keys aligned, tenecteplase route fixed"
+  },
+  "lisinopril": {
+   "d": "2026-12-28",
+   "c": "Ringer's lactate, isoprenaline and chlorpromazine pages with cards; the offline download now starts by itself on the first online run, with a progress bar"
+  },
+  "enalapril": {
+   "d": "2026-12-26",
+   "c": "Build a8d29e6f1efc: the national cart strengths now have their own documents (epinephrine, dopamine, heparin, midazolam, calcium gluconate, albuterol, dextrose 25%)"
+  },
+  "benazepril": {
+   "d": "2026-12-22",
+   "c": "Build 7424f1fad81b: full warnings text, cyanocobalamin, ammonium chloride, ABG compensation, route labels, S34, cleanup"
+  },
+  "losartan": {
+   "d": "2026-12-28",
+   "c": "Ringer's lactate, isoprenaline and chlorpromazine pages with cards; the offline download now starts by itself on the first online run, with a progress bar"
+  },
+  "candesartan": {
+   "d": "2026-12-29",
+   "c": "441 dose cards: three agent batches merged after review, route keys aligned, tenecteplase route fixed"
+  },
+  "telmisartan": {
+   "d": "2026-12-29",
+   "c": "441 dose cards: three agent batches merged after review, route keys aligned, tenecteplase route fixed"
+  },
+  "sacubitril": {
+   "d": "2026-12-26",
+   "c": "SmofKabiven and Aminoleban closed out from their own documents"
+  },
+  "vericiguat": {
+   "d": "2026-12-26",
+   "c": "Build 4fcc7efe6e8a: alteplase, the IV antimicrobials and the rest of the nine now open on the right document"
+  },
+  "colchicine": {
+   "d": "2026-12-29",
+   "c": "441 dose cards: three agent batches merged after review, route keys aligned, tenecteplase route fixed"
+  },
+  "allopurinol": {
+   "d": "2026-12-29",
+   "c": "441 dose cards: three agent batches merged after review, route keys aligned, tenecteplase route fixed"
+  },
+  "imipenem cilastatin relebactam": {
+   "d": "2026-12-28",
+   "c": "Ringer's lactate, isoprenaline and chlorpromazine pages with cards; the offline download now starts by itself on the first online run, with a progress bar"
+  },
+  "ampicillin sulbactam": {
+   "d": "2026-12-29",
+   "c": "441 dose cards: three agent batches merged after review, route keys aligned, tenecteplase route fixed"
+  },
+  "povidone-iodine": {
+   "d": "2026-12-26",
+   "c": "Build f798f10ebc0d: nitroglycerin, hydralazine and phytonadione open on the intravenous product"
+  },
+  "nifedipine": {
+   "d": "2026-12-29",
+   "c": "441 dose cards: three agent batches merged after review, route keys aligned, tenecteplase route fixed"
+  },
+  "perindopril": {
+   "d": "2026-12-26",
+   "c": "Build f798f10ebc0d: nitroglycerin, hydralazine and phytonadione open on the intravenous product"
+  },
+  "indapamide": {
+   "d": "2026-12-28",
+   "c": "Ringer's lactate, isoprenaline and chlorpromazine pages with cards; the offline download now starts by itself on the first online run, with a progress bar"
+  },
+  "codeine": {
+   "d": "2026-12-29",
+   "c": "441 dose cards: three agent batches merged after review, route keys aligned, tenecteplase route fixed"
+  },
+  "amitriptyline": {
+   "d": "2026-12-29",
+   "c": "441 dose cards: three agent batches merged after review, route keys aligned, tenecteplase route fixed"
+  },
+  "penicillamine": {
+   "d": "2026-12-26",
+   "c": "Build f798f10ebc0d: nitroglycerin, hydralazine and phytonadione open on the intravenous product"
+  },
+  "activated charcoal": {
+   "d": "2026-12-29",
+   "c": "441 dose cards: three agent batches merged after review, route keys aligned, tenecteplase route fixed"
+  },
+  "potassium iodide": {
+   "d": "2026-12-26",
+   "c": "Build f798f10ebc0d: nitroglycerin, hydralazine and phytonadione open on the intravenous product"
+  },
+  "propylthiouracil": {
+   "d": "2026-12-26",
+   "c": "Build f798f10ebc0d: nitroglycerin, hydralazine and phytonadione open on the intravenous product"
+  },
+  "hydroxyurea": {
+   "d": "2026-12-26",
+   "c": "Nalbuphine and hyoscine butylbromide as drug entries, with their Egyptian products"
+  },
+  "emicizumab": {
+   "d": "2026-12-26",
+   "c": "Build a8d29e6f1efc: the national cart strengths now have their own documents (epinephrine, dopamine, heparin, midazolam, calcium gluconate, albuterol, dextrose 25%)"
+  },
+  "isoflurane": {
+   "d": "2026-12-28",
+   "c": "Ringer's lactate, isoprenaline and chlorpromazine pages with cards; the offline download now starts by itself on the first online run, with a progress bar"
+  },
+  "sevoflurane": {
+   "d": "2026-12-26",
+   "c": "SmofKabiven and Aminoleban closed out from their own documents"
+  },
+  "bupivacaine": {
+   "d": "2026-12-22",
+   "c": "Build 7424f1fad81b: full warnings text, cyanocobalamin, ammonium chloride, ABG compensation, route labels, S34, cleanup"
+  },
+  "ropivacaine": {
+   "d": "2026-12-22",
+   "c": "Build 7424f1fad81b: full warnings text, cyanocobalamin, ammonium chloride, ABG compensation, route labels, S34, cleanup"
+  },
+  "alprostadil": {
+   "d": "2026-12-29",
+   "c": "441 dose cards: three agent batches merged after review, route keys aligned, tenecteplase route fixed"
+  },
+  "cefiderocol": {
+   "d": "2026-12-29",
+   "c": "441 dose cards: three agent batches merged after review, route keys aligned, tenecteplase route fixed"
+  },
+  "epoetin alfa": {
+   "d": "2026-12-26",
+   "c": "Build a8d29e6f1efc: the national cart strengths now have their own documents (epinephrine, dopamine, heparin, midazolam, calcium gluconate, albuterol, dextrose 25%)"
+  },
+  "dantrolene": {
+   "d": "2026-12-26",
+   "c": "Build a8d29e6f1efc: the national cart strengths now have their own documents (epinephrine, dopamine, heparin, midazolam, calcium gluconate, albuterol, dextrose 25%)"
+  },
+  "midodrine": {
+   "d": "2026-12-28",
+   "c": "Metamizole page from the EMA SmPC (Article 31 referral 2018); ceftriaxone calcium wording corrected"
+  },
+  "cangrelor": {
+   "d": "2026-12-29",
+   "c": "441 dose cards: three agent batches merged after review, route keys aligned, tenecteplase route fixed"
+  },
+  "dronedarone": {
+   "d": "2026-12-26",
+   "c": "Build a8d29e6f1efc: the national cart strengths now have their own documents (epinephrine, dopamine, heparin, midazolam, calcium gluconate, albuterol, dextrose 25%)"
+  },
+  "treprostinil": {
+   "d": "2026-12-29",
+   "c": "441 dose cards: three agent batches merged after review, route keys aligned, tenecteplase route fixed"
+  },
+  "bosentan": {
+   "d": "2026-12-22",
+   "c": "Build 7424f1fad81b: full warnings text, cyanocobalamin, ammonium chloride, ABG compensation, route labels, S34, cleanup"
+  },
+  "riociguat": {
+   "d": "2026-12-22",
+   "c": "Build 7424f1fad81b: full warnings text, cyanocobalamin, ammonium chloride, ABG compensation, route labels, S34, cleanup"
+  },
+  "liothyronine": {
+   "d": "2026-12-28",
+   "c": "Ringer's lactate, isoprenaline and chlorpromazine pages with cards; the offline download now starts by itself on the first online run, with a progress bar"
+  },
+  "immune globulin": {
+   "d": "2026-12-28",
+   "c": "Ringer's lactate, isoprenaline and chlorpromazine pages with cards; the offline download now starts by itself on the first online run, with a progress bar"
+  },
+  "ferric carboxymaltose": {
+   "d": "2026-12-26",
+   "c": "Build 4fcc7efe6e8a: alteplase, the IV antimicrobials and the rest of the nine now open on the right document"
+  },
+  "telavancin": {
+   "d": "2026-12-29",
+   "c": "441 dose cards: three agent batches merged after review, route keys aligned, tenecteplase route fixed"
+  },
+  "lefamulin": {
+   "d": "2026-12-28",
+   "c": "Ringer's lactate, isoprenaline and chlorpromazine pages with cards; the offline download now starts by itself on the first online run, with a progress bar"
+  },
+  "baloxavir": {
+   "d": "2026-12-22",
+   "c": "Build 7424f1fad81b: full warnings text, cyanocobalamin, ammonium chloride, ABG compensation, route labels, S34, cleanup"
+  },
+  "nitric oxide": {
+   "d": "2026-12-29",
+   "c": "441 dose cards: three agent batches merged after review, route keys aligned, tenecteplase route fixed"
+  },
+  "prothrombin complex concentrate": {
+   "d": "2026-12-26",
+   "c": "Build f798f10ebc0d: nitroglycerin, hydralazine and phytonadione open on the intravenous product"
+  },
+  "coagulation factor viia": {
+   "d": "2026-12-29",
+   "c": "441 dose cards: three agent batches merged after review, route keys aligned, tenecteplase route fixed"
+  },
+  "macitentan": {
+   "d": "2026-12-28",
+   "c": "Metamizole page from the EMA SmPC (Article 31 referral 2018); ceftriaxone calcium wording corrected"
+  },
+  "ambrisentan": {
+   "d": "2026-12-29",
+   "c": "441 dose cards: three agent batches merged after review, route keys aligned, tenecteplase route fixed"
+  },
+  "iloprost": {
+   "d": "2026-12-28",
+   "c": "Ringer's lactate, isoprenaline and chlorpromazine pages with cards; the offline download now starts by itself on the first online run, with a progress bar"
+  },
+  "pyridostigmine": {
+   "d": "2026-12-26",
+   "c": "Build f798f10ebc0d: nitroglycerin, hydralazine and phytonadione open on the intravenous product"
+  },
+  "caffeine citrate": {
+   "d": "2026-12-29",
+   "c": "441 dose cards: three agent batches merged after review, route keys aligned, tenecteplase route fixed"
+  },
+  "iron sucrose": {
+   "d": "2026-12-28",
+   "c": "Ringer's lactate, isoprenaline and chlorpromazine pages with cards; the offline download now starts by itself on the first online run, with a progress bar"
+  },
+  "isavuconazole": {
+   "d": "2026-12-28",
+   "c": "Ringer's lactate, isoprenaline and chlorpromazine pages with cards; the offline download now starts by itself on the first online run, with a progress bar"
+  },
+  "lipid emulsion": {
+   "d": "2026-12-28",
+   "c": "Ringer's lactate, isoprenaline and chlorpromazine pages with cards; the offline download now starts by itself on the first online run, with a progress bar"
+  },
+  "fidaxomicin": {
+   "d": "2026-12-26",
+   "c": "Build 4fcc7efe6e8a: alteplase, the IV antimicrobials and the rest of the nine now open on the right document"
+  },
+  "bezlotoxumab": {
+   "d": "2026-12-22",
+   "c": "Build 7424f1fad81b: full warnings text, cyanocobalamin, ammonium chloride, ABG compensation, route labels, S34, cleanup"
+  },
+  "aztreonam": {
+   "d": "2026-12-29",
+   "c": "441 dose cards: three agent batches merged after review, route keys aligned, tenecteplase route fixed"
+  },
+  "cephalexin": {
+   "d": "2026-12-29",
+   "c": "441 dose cards: three agent batches merged after review, route keys aligned, tenecteplase route fixed"
+  },
+  "amoxicillin clavulanate": {
+   "d": "2026-12-29",
+   "c": "441 dose cards: three agent batches merged after review, route keys aligned, tenecteplase route fixed"
+  },
+  "sulfamethoxazole trimethoprim": {
+   "d": "2026-12-26",
+   "c": "SmofKabiven and Aminoleban closed out from their own documents"
+  },
+  "oxytocin": {
+   "d": "2026-12-26",
+   "c": "Build e8b0ccccfd5c: ondansetron opens on the IV injection, data stamp back in step"
+  },
+  "diphenhydramine": {
+   "d": "2026-12-26",
+   "c": "Build a8d29e6f1efc: the national cart strengths now have their own documents (epinephrine, dopamine, heparin, midazolam, calcium gluconate, albuterol, dextrose 25%)"
+  },
+  "ephedrine": {
+   "d": "2026-12-26",
+   "c": "Build a8d29e6f1efc: the national cart strengths now have their own documents (epinephrine, dopamine, heparin, midazolam, calcium gluconate, albuterol, dextrose 25%)"
+  },
+  "pyridoxine": {
+   "d": "2026-12-26",
+   "c": "Build f798f10ebc0d: nitroglycerin, hydralazine and phytonadione open on the intravenous product"
+  },
+  "amino acids": {
+   "d": "2026-12-29",
+   "c": "441 dose cards: three agent batches merged after review, route keys aligned, tenecteplase route fixed"
+  },
+  "amino acids dextrose": {
+   "d": "2026-12-29",
+   "c": "441 dose cards: three agent batches merged after review, route keys aligned, tenecteplase route fixed"
+  },
+  "smoflipid": {
+   "d": "2026-12-26",
+   "c": "SmofKabiven and Aminoleban closed out from their own documents"
+  },
+  "olive oil soybean oil emulsion": {
+   "d": "2026-12-26",
+   "c": "Build e8b0ccccfd5c: ondansetron opens on the IV injection, data stamp back in step"
+  },
+  "multiple vitamins injection": {
+   "d": "2026-12-28",
+   "c": "Metamizole page from the EMA SmPC (Article 31 referral 2018); ceftriaxone calcium wording corrected"
+  },
+  "trace elements injection": {
+   "d": "2026-12-29",
+   "c": "441 dose cards: three agent batches merged after review, route keys aligned, tenecteplase route fixed"
+  },
+  "aminoleban": {
+   "d": "2026-12-29",
+   "c": "441 dose cards: three agent batches merged after review, route keys aligned, tenecteplase route fixed"
+  },
+  "nephromed advance": {
+   "d": "2026-12-29",
+   "c": "441 dose cards: three agent batches merged after review, route keys aligned, tenecteplase route fixed"
+  },
+  "fresubin 2 kcal hp": {
+   "d": "2026-12-26",
+   "c": "Build 4fcc7efe6e8a: alteplase, the IV antimicrobials and the rest of the nine now open on the right document"
+  },
+  "smofkabiven": {
+   "d": "2026-12-26",
+   "c": "SmofKabiven and Aminoleban closed out from their own documents"
+  },
+  "sodium zirconium cyclosilicate": {
+   "d": "2026-12-26",
+   "c": "SmofKabiven and Aminoleban closed out from their own documents"
+  },
+  "sodium chloride 3%": {
+   "d": "2026-12-26",
+   "c": "SmofKabiven and Aminoleban closed out from their own documents"
+  },
+  "terlipressin": {
+   "d": "2026-12-29",
+   "c": "441 dose cards: three agent batches merged after review, route keys aligned, tenecteplase route fixed"
+  },
+  "levosimendan": {
+   "d": "2026-12-28",
+   "c": "Ringer's lactate, isoprenaline and chlorpromazine pages with cards; the offline download now starts by itself on the first online run, with a progress bar"
+  },
+  "pancuronium": {
+   "d": "2026-12-26",
+   "c": "Build f798f10ebc0d: nitroglycerin, hydralazine and phytonadione open on the intravenous product"
+  },
+  "ammonium chloride": {
+   "d": "2026-12-29",
+   "c": "441 dose cards: three agent batches merged after review, route keys aligned, tenecteplase route fixed"
+  },
+  "domperidone": {
+   "d": "2026-12-26",
+   "c": "Build a8d29e6f1efc: the national cart strengths now have their own documents (epinephrine, dopamine, heparin, midazolam, calcium gluconate, albuterol, dextrose 25%)"
+  },
+  "silver sulfadiazine": {
+   "d": "2026-12-26",
+   "c": "SmofKabiven and Aminoleban closed out from their own documents"
+  },
+  "colistin": {
+   "d": "2026-12-29",
+   "c": "441 dose cards: three agent batches merged after review, route keys aligned, tenecteplase route fixed"
+  },
+  "teicoplanin": {
+   "d": "2026-12-29",
+   "c": "441 dose cards: three agent batches merged after review, route keys aligned, tenecteplase route fixed"
+  },
+  "nalbuphine": {
+   "d": "2026-12-29",
+   "c": "441 dose cards: three agent batches merged after review, route keys aligned, tenecteplase route fixed"
+  },
+  "hyoscine butylbromide": {
+   "d": "2026-12-26",
+   "c": "Nalbuphine and hyoscine butylbromide as drug entries, with their Egyptian products"
+  },
+  "metamizole": {
+   "d": "2026-12-28",
+   "c": "Metamizole page from the EMA SmPC (Article 31 referral 2018); ceftriaxone calcium wording corrected"
+  },
+  "lactated ringers": {
+   "d": "2026-12-28",
+   "c": "Ringer's lactate, isoprenaline and chlorpromazine pages with cards; the offline download now starts by itself on the first online run, with a progress bar"
+  },
+  "chlorpromazine": {
+   "d": "2026-12-29",
+   "c": "441 dose cards: three agent batches merged after review, route keys aligned, tenecteplase route fixed"
+  }
+ },
+ "changelog": [
+  {
+   "d": "2026-12-30",
+   "c": "Dose cards for 16 more drugs (isoflurane, ropivacaine, tiotropium, levalbuterol, gatifloxacin, ketotifen, ofloxacin, olopatadine, mometasone, hydroxyurea, olmesartan, sitagliptin, miconazole, povidone-iodine, silver sulfadiazine, tioconazole); 475 of 481 drugs now have a card"
+  },
+  {
+   "d": "2026-12-30",
+   "c": "Calculated dose on the drug card: 5 drugs with the label sentence quoted, weight/creatinine/CrCl shown, BMI guard with ideal body weight where the label names it, and not-calculated states for dialysis, paediatrics, pregnancy and obesity"
+  },
+  {
+   "d": "2026-12-30",
+   "c": "Egyptian trade names: 8 generics filled from the pharonline catalogue (meperidine/pethidine, penicillin V, phytonadione, nirmatrelvir, polyethylene glycol, smofkabiven, smoflipid, aminoleban), each with its form and maker"
+  },
+  {
+   "d": "2026-12-29",
+   "c": "441 dose cards: three agent batches merged after review, route keys aligned, tenecteplase route fixed"
+  },
+  {
+   "d": "2026-12-28",
+   "c": "Ringer's lactate, isoprenaline and chlorpromazine pages with cards; the offline download now starts by itself on the first online run, with a progress bar"
+  },
+  {
+   "d": "2026-12-28",
+   "c": "Metamizole page from the EMA SmPC (Article 31 referral 2018); ceftriaxone calcium wording corrected"
+  },
+  {
+   "d": "2026-12-27",
+   "c": "Central lines: own section next to echo and ultrasound, one page per type, English drawings"
+  },
+  {
+   "d": "2026-12-27",
+   "c": "Dextrose 50%: the label's ceiling is a rate, not a maximum concentration"
+  },
+  {
+   "d": "2026-12-26",
+   "c": "Build a8d29e6f1efc: the national cart strengths now have their own documents (epinephrine, dopamine, heparin, midazolam, calcium gluconate, albuterol, dextrose 25%)"
+  },
+  {
+   "d": "2026-12-26",
+   "c": "Build 4fcc7efe6e8a: alteplase, the IV antimicrobials and the rest of the nine now open on the right document"
+  },
+  {
+   "d": "2026-12-26",
+   "c": "Nalbuphine and hyoscine butylbromide as drug entries, with their Egyptian products"
+  },
+  {
+   "d": "2026-12-26",
+   "c": "Build e8b0ccccfd5c: ondansetron opens on the IV injection, data stamp back in step"
+  },
+  {
+   "d": "2026-12-26",
+   "c": "Build f798f10ebc0d: nitroglycerin, hydralazine and phytonadione open on the intravenous product"
+  },
+  {
+   "d": "2026-12-26",
+   "c": "SmofKabiven and Aminoleban closed out from their own documents"
+  },
+  {
+   "d": "2026-12-26",
+   "c": "Build 6219e8986ee7: the twelve wrong-product drugs now open on the product an ICU doctor means, or on nothing"
+  },
+  {
+   "d": "2026-12-26",
+   "c": "echo and ultrasound sections: ported into the app's own screens"
+  },
+  {
+   "d": "2026-12-26",
+   "c": "Drop the stale not-sourced flag: levosimendan and pancuronium checked against their SmPCs"
+  },
+  {
+   "d": "2026-12-22",
+   "c": "Build 7424f1fad81b: full warnings text, cyanocobalamin, ammonium chloride, ABG compensation, route labels, S34, cleanup"
+  }
+ ]
+}
