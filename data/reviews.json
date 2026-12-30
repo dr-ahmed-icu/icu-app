@@ -160,7 +160,6 @@
     "pediatric_use",
     "pregnancy",
     "route",
-    "warnings",
     "warnings_and_cautions"
    ]
   },
@@ -317,7 +316,6 @@
   "vancomycin": {
    "d": "2026-12-22",
    "s": [
-    "warnings",
     "warnings_and_cautions"
    ]
   },
@@ -605,7 +603,6 @@
     "pediatric_use",
     "pregnancy",
     "route",
-    "warnings",
     "warnings_and_cautions"
    ]
   },
@@ -704,7 +701,6 @@
     "pediatric_use",
     "pregnancy",
     "route",
-    "warnings",
     "warnings_and_cautions"
    ]
   },
@@ -744,7 +740,6 @@
     "pediatric_use",
     "pregnancy",
     "route",
-    "warnings",
     "warnings_and_cautions"
    ]
   },
@@ -765,7 +760,6 @@
     "pediatric_use",
     "pregnancy",
     "route",
-    "warnings",
     "warnings_and_cautions"
    ]
   },
@@ -810,7 +804,6 @@
     "pediatric_use",
     "pregnancy",
     "route",
-    "warnings",
     "warnings_and_cautions"
    ]
   },
@@ -830,7 +823,6 @@
     "pediatric_use",
     "pregnancy",
     "route",
-    "warnings",
     "warnings_and_cautions"
    ]
   },
@@ -864,7 +856,6 @@
     "pediatric_use",
     "pregnancy",
     "route",
-    "warnings",
     "warnings_and_cautions"
    ]
   },
@@ -897,7 +888,6 @@
     "pediatric_use",
     "pregnancy",
     "route",
-    "warnings",
     "warnings_and_cautions"
    ]
   },
@@ -918,7 +908,6 @@
     "pediatric_use",
     "pregnancy",
     "route",
-    "warnings",
     "warnings_and_cautions"
    ]
   },
@@ -974,7 +963,6 @@
     "pediatric_use",
     "pregnancy",
     "route",
-    "warnings",
     "warnings_and_cautions"
    ]
   },
@@ -1374,7 +1362,6 @@
     "pediatric_use",
     "pregnancy",
     "route",
-    "warnings",
     "warnings_and_cautions"
    ]
   },
@@ -1656,7 +1643,6 @@
   "betamethasone": {
    "d": "2026-12-22",
    "s": [
-    "warnings",
     "warnings_and_cautions"
    ]
   },
@@ -2091,14 +2077,12 @@
    "d": "2026-12-22",
    "s": [
     "boxed_warning",
-    "warnings",
     "warnings_and_cautions"
    ]
   },
   "diclofenac": {
    "d": "2026-12-22",
    "s": [
-    "warnings",
     "warnings_and_cautions"
    ]
   },
@@ -3037,7 +3021,6 @@
     "indications_and_usage",
     "overdosage",
     "pediatric_use",
-    "warnings",
     "warnings_and_cautions"
    ]
   },
@@ -3148,7 +3131,6 @@
     "pediatric_use",
     "pregnancy",
     "route",
-    "warnings",
     "warnings_and_cautions"
    ]
   },
