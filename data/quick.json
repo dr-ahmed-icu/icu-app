@@ -268,7 +268,15 @@
     }
    ],
    "src_ar": "نشرة FDA — Meropenem for Injection · محدَّثة 10/07/2024 · الجرعة من النشرة",
-   "src_en": "FDA label, meropenem for injection, effective 10 Jul 2024 - dose from the label"
+   "src_en": "FDA label, meropenem for injection, effective 10 Jul 2024 - dose from the label",
+   "dial": [
+    {
+     "k_ar": "الغسيل",
+     "k_en": "Dialysis",
+     "v_ar": "النشرة بتقول صريح: المعلومات غير كافية عن استخدام ميروبينيم في مرضى الغسيل الدموي أو البريتوني، فمفيش جرعة غسيل منشورة هنا (نشرة FDA).",
+     "v_en": "There is inadequate information regarding the use of meropenem in patients on hemodialysis or peritoneal dialysis, so the label gives no dialysis dose (FDA label)."
+    }
+   ]
   }
  },
  "norepinephrine": {
@@ -1623,7 +1631,15 @@
    ],
    "storage": [],
    "src_ar": "نشرة FDA، آخر تحديث 7 أبريل 2026",
-   "src_en": "FDA label, last updated 7 Apr 2026"
+   "src_en": "FDA label, last updated 7 Apr 2026",
+   "dial": [
+    {
+     "k_ar": "الغسيل",
+     "k_en": "Dialysis",
+     "v_ar": "الغسيل البريتوني (CAPD): 500 مجم أو 1 جم أو 2 جم كل 48 ساعة، حسب الجرعة المعتادة للحالة. وفي الغسيل الدموي النشرة بتقول الجرعة الأولية زي جرعة التصفية فوق 60 مل/دقيقة (نشرة FDA).",
+     "v_en": "CAPD: 500 mg every 48 hours, 1 g every 48 hours or 2 g every 48 hours depending on the usual dose; in patients undergoing hemodialysis the recommended initial dose is the same as for creatinine clearance above 60 mL/min (FDA label)."
+    }
+   ]
   }
  },
  "mannitol": {
@@ -3098,7 +3114,15 @@
    ],
    "storage": [],
    "src_ar": "نشرة FDA، آخر تحديث 17 يوليو 2024",
-   "src_en": "FDA label, last updated 17 Jul 2024"
+   "src_en": "FDA label, last updated 17 Jul 2024",
+   "dial": [
+    {
+     "k_ar": "الغسيل",
+     "k_en": "Dialysis",
+     "v_ar": "النشرة: حوالي 30% من الجرعة بتتشال في جلسة غسيل 3 ساعات — النشرة مش بتدي جرعة إضافية بعد الغسيل.",
+     "v_en": "Approximately 30% of a linezolid dose was removed during a 3-hour hemodialysis session; the label gives no supplemental dose (FDA label)."
+    }
+   ]
   }
  },
  "colistin": {
@@ -4334,7 +4358,15 @@
    "monitor": [],
    "storage": [],
    "src_ar": "نشرة FDA، آخر تحديث 30 أبريل 2022",
-   "src_en": "FDA label, last updated 30 Apr 2022"
+   "src_en": "FDA label, last updated 30 Apr 2022",
+   "dial": [
+    {
+     "k_ar": "الغسيل",
+     "k_en": "Dialysis",
+     "v_ar": "المرضى اللي على الغسيل الدموي: الجرعة الأولية المعتادة 500 مجم أو 1 جم أو 2 جم، وبعدها الجرعات بتتظبط على جدول التصفية الكلوية (نشرة FDA).",
+     "v_en": "In patients with renal impairment such as those supported by hemodialysis, the usual dose of 500 mg, 1 g, or 2 g should be given initially, with subsequent dosing per the renal impairment schedule (FDA label)."
+    }
+   ]
   }
  },
  "acetazolamide": {
@@ -18284,7 +18316,15 @@
    ],
    "storage": [],
    "src_ar": "نشرة FDA، آخر تحديث 15 ديسمبر 2024",
-   "src_en": "FDA label, last updated 15 Dec 2024"
+   "src_en": "FDA label, last updated 15 Dec 2024",
+   "dial": [
+    {
+     "k_ar": "الغسيل",
+     "k_en": "Dialysis",
+     "v_ar": "النشرة: الغسيل الدموي بينزّل تركيز الفالبروات بحوالي 20% — مفيش جرعة غسيل منشورة.",
+     "v_en": "Haemodialysis typically reduces valproate concentrations by about 20%; the label gives no dialysis dose (FDA label)."
+    }
+   ]
   },
   "ORAL": {
    "conc": [
@@ -19847,7 +19887,15 @@
    "monitor": [],
    "storage": [],
    "src_ar": "نشرة FDA، آخر تحديث 21 أغسطس 2024",
-   "src_en": "FDA label, last updated 21 Aug 2024"
+   "src_en": "FDA label, last updated 21 Aug 2024",
+   "dial": [
+    {
+     "k_ar": "الغسيل",
+     "k_en": "Dialysis",
+     "v_ar": "في حالة الشك في حماض لاكتيكي، النشرة بتوصي بغسيل دموي فوري لتصحيح الحماض وشيل الميتفورمين المتراكم (نشرة FDA).",
+     "v_en": "In patients with a diagnosis or strong suspicion of lactic acidosis, prompt hemodialysis is recommended to correct the acidosis and remove accumulated metformin (FDA label)."
+    }
+   ]
   }
  },
  "meropenem vaborbactam": {
