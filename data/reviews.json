@@ -77,6 +77,10 @@
   "trades": [
    "الأسماء التجارية المصرية",
    "Egyptian trade names"
+  ],
+  "dial": [
+   "الغسيل",
+   "Dialysis"
   ]
  },
  "drugs": {
@@ -320,9 +324,9 @@
    ]
   },
   "meropenem": {
-   "d": "2026-12-22",
+   "d": "2026-12-30",
    "s": [
-    "warnings_and_cautions"
+    "dial"
    ]
   },
   "imipenem": {
@@ -332,21 +336,21 @@
    ]
   },
   "ertapenem": {
-   "d": "2026-12-22",
+   "d": "2026-12-30",
    "s": [
-    "warnings_and_cautions"
+    "dial"
    ]
   },
   "piperacillin": {
-   "d": "2026-12-26",
+   "d": "2026-12-30",
    "s": [
-    "trades"
+    "dial"
    ]
   },
   "cefepime": {
-   "d": "2026-12-22",
+   "d": "2026-12-30",
    "s": [
-    "warnings_and_cautions"
+    "dial"
    ]
   },
   "ceftriaxone": {
@@ -364,8 +368,10 @@
    "s": []
   },
   "amoxicillin": {
-   "d": "2026-12-22",
-   "s": []
+   "d": "2026-12-30",
+   "s": [
+    "dial"
+   ]
   },
   "azithromycin": {
    "d": "2026-12-26",
@@ -408,24 +414,9 @@
    ]
   },
   "ciprofloxacin": {
-   "d": "2026-12-26",
+   "d": "2026-12-30",
    "s": [
-    "adverse_reactions",
-    "boxed_warning",
-    "clinical_pharmacology",
-    "contraindications",
-    "description",
-    "dosage_and_administration",
-    "drug_interactions",
-    "geriatric_use",
-    "how_supplied",
-    "indications_and_usage",
-    "nursing_mothers",
-    "overdosage",
-    "pediatric_use",
-    "pregnancy",
-    "route",
-    "warnings_and_cautions"
+    "dial"
    ]
   },
   "gentamicin": {
@@ -449,9 +440,9 @@
    ]
   },
   "linezolid": {
-   "d": "2026-12-26",
+   "d": "2026-12-30",
    "s": [
-    "trades"
+    "dial"
    ]
   },
   "daptomycin": {
@@ -509,9 +500,9 @@
    ]
   },
   "fluconazole": {
-   "d": "2026-12-22",
+   "d": "2026-12-30",
    "s": [
-    "warnings"
+    "dial"
    ]
   },
   "caspofungin": {
@@ -543,9 +534,9 @@
    ]
   },
   "oseltamivir": {
-   "d": "2026-12-22",
+   "d": "2026-12-30",
    "s": [
-    "warnings_and_cautions"
+    "dial"
    ]
   },
   "heparin": {
@@ -979,29 +970,15 @@
    ]
   },
   "levetiracetam": {
-   "d": "2026-12-22",
+   "d": "2026-12-30",
    "s": [
-    "warnings_and_cautions"
+    "dial"
    ]
   },
   "valproic acid": {
-   "d": "2026-12-26",
+   "d": "2026-12-30",
    "s": [
-    "adverse_reactions",
-    "boxed_warning",
-    "clinical_pharmacology",
-    "contraindications",
-    "description",
-    "dosage_and_administration",
-    "drug_interactions",
-    "geriatric_use",
-    "how_supplied",
-    "indications_and_usage",
-    "overdosage",
-    "pediatric_use",
-    "pregnancy",
-    "route",
-    "warnings_and_cautions"
+    "dial"
    ]
   },
   "thiamine": {
@@ -1100,9 +1077,9 @@
    ]
   },
   "tadalafil": {
-   "d": "2026-12-22",
+   "d": "2026-12-30",
    "s": [
-    "warnings_and_cautions"
+    "dial"
    ]
   },
   "iron": {
@@ -1173,8 +1150,10 @@
    "s": []
   },
   "cefadroxil": {
-   "d": "2026-12-29",
-   "s": []
+   "d": "2026-12-30",
+   "s": [
+    "dial"
+   ]
   },
   "prednisolone": {
    "d": "2026-12-26",
@@ -1213,9 +1192,9 @@
    ]
   },
   "apixaban": {
-   "d": "2026-12-22",
+   "d": "2026-12-30",
    "s": [
-    "warnings_and_cautions"
+    "dial"
    ]
   },
   "miconazole": {
@@ -1277,8 +1256,10 @@
    ]
   },
   "cefdinir": {
-   "d": "2026-12-29",
-   "s": []
+   "d": "2026-12-30",
+   "s": [
+    "dial"
+   ]
   },
   "alprazolam": {
    "d": "2026-12-22",
@@ -1423,9 +1404,9 @@
    "s": []
   },
   "cefixime": {
-   "d": "2026-12-22",
+   "d": "2026-12-30",
    "s": [
-    "warnings_and_cautions"
+    "dial"
    ]
   },
   "budesonide": {
@@ -1469,9 +1450,9 @@
    "s": []
   },
   "cefuroxime": {
-   "d": "2026-12-22",
+   "d": "2026-12-30",
    "s": [
-    "warnings_and_cautions"
+    "dial"
    ]
   },
   "lamotrigine": {
@@ -1635,9 +1616,9 @@
    ]
   },
   "atenolol": {
-   "d": "2026-12-22",
+   "d": "2026-12-30",
    "s": [
-    "warnings"
+    "dial"
    ]
   },
   "betamethasone": {
@@ -1653,9 +1634,9 @@
    ]
   },
   "entecavir": {
-   "d": "2026-12-22",
+   "d": "2026-12-30",
    "s": [
-    "warnings_and_cautions"
+    "dial"
    ]
   },
   "oxybutynin": {
@@ -1985,9 +1966,9 @@
    ]
   },
   "argatroban": {
-   "d": "2026-12-22",
+   "d": "2026-12-30",
    "s": [
-    "warnings_and_cautions"
+    "dial"
    ]
   },
   "bivalirudin": {
@@ -1995,9 +1976,9 @@
    "s": []
   },
   "dabigatran": {
-   "d": "2026-12-22",
+   "d": "2026-12-30",
    "s": [
-    "warnings_and_cautions"
+    "dial"
    ]
   },
   "edoxaban": {
@@ -2124,9 +2105,9 @@
    ]
   },
   "dalbavancin": {
-   "d": "2026-12-22",
+   "d": "2026-12-30",
    "s": [
-    "warnings_and_cautions"
+    "dial"
    ]
   },
   "oritavancin": {
@@ -2140,9 +2121,9 @@
    "s": []
   },
   "ceftolozane": {
-   "d": "2026-12-26",
+   "d": "2026-12-30",
    "s": [
-    "trades"
+    "dial"
    ]
   },
   "ceftazidime avibactam": {
@@ -2460,8 +2441,10 @@
    "s": []
   },
   "metformin": {
-   "d": "2026-12-22",
-   "s": []
+   "d": "2026-12-30",
+   "s": [
+    "dial"
+   ]
   },
   "glipizide": {
    "d": "2026-12-22",
@@ -2644,8 +2627,10 @@
    ]
   },
   "fomepizole": {
-   "d": "2026-12-26",
-   "s": []
+   "d": "2026-12-30",
+   "s": [
+    "dial"
+   ]
   },
   "hydroxocobalamin": {
    "d": "2026-12-22",
@@ -2758,9 +2743,9 @@
    "s": []
   },
   "enalapril": {
-   "d": "2026-12-22",
+   "d": "2026-12-30",
    "s": [
-    "warnings"
+    "dial"
    ]
   },
   "benazepril": {
@@ -2802,9 +2787,9 @@
    ]
   },
   "allopurinol": {
-   "d": "2026-12-28",
+   "d": "2026-12-30",
    "s": [
-    "route"
+    "dial"
    ]
   },
   "imipenem cilastatin relebactam": {
@@ -2992,9 +2977,9 @@
    ]
   },
   "telavancin": {
-   "d": "2026-12-22",
+   "d": "2026-12-30",
    "s": [
-    "warnings_and_cautions"
+    "dial"
    ]
   },
   "lefamulin": {
@@ -3099,14 +3084,16 @@
    ]
   },
   "aztreonam": {
-   "d": "2026-12-29",
+   "d": "2026-12-30",
    "s": [
-    "route"
+    "dial"
    ]
   },
   "cephalexin": {
-   "d": "2026-12-29",
-   "s": []
+   "d": "2026-12-30",
+   "s": [
+    "dial"
+   ]
   },
   "amoxicillin clavulanate": {
    "d": "2026-12-26",
@@ -3224,8 +3211,10 @@
    ]
   },
   "sodium zirconium cyclosilicate": {
-   "d": "2026-12-26",
-   "s": []
+   "d": "2026-12-30",
+   "s": [
+    "dial"
+   ]
   },
   "sodium chloride 3%": {
    "d": "2026-12-26",
@@ -3287,6 +3276,18 @@
   }
  },
  "changelog": [
+  {
+   "d": "2026-12-30",
+   "c": "Review line dedupe: when one changed section contains another, only the wider one is named"
+  },
+  {
+   "d": "2026-12-30",
+   "c": "Trade names: 8 Egyptian brand names added from pharonline (meperidine, penicillin V, phytonadione, nirmatrelvir, polyethylene glycol, smofkabiven, smoflipid, aminoleban)"
+  },
+  {
+   "d": "2026-12-30",
+   "c": "Dialysis rows on 25 drugs: each carries the label's own sentence, starting dose and timing around the session, or says the label has insufficient data"
+  },
   {
    "d": "2026-12-30",
    "c": "Dose cards for 16 more drugs (isoflurane, ropivacaine, tiotropium, levalbuterol, gatifloxacin, ketotifen, ofloxacin, olopatadine, mometasone, hydroxyurea, olmesartan, sitagliptin, miconazole, povidone-iodine, silver sulfadiazine, tioconazole); 475 of 481 drugs now have a card"
