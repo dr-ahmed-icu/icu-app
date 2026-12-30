@@ -3322,7 +3322,15 @@
    "monitor": [],
    "storage": [],
    "src_ar": "نشرة FDA، آخر تحديث 17 أغسطس 2026",
-   "src_en": "FDA label, last updated 17 Aug 2026"
+   "src_en": "FDA label, last updated 17 Aug 2026",
+   "dial": [
+    {
+     "k_ar": "الغسيل",
+     "k_en": "Dialysis",
+     "v_ar": "المرضى على الغسيل: 100% من الجرعة الموصى بها بعد كل جلسة غسيل، وفي الأيام اللي مفيهاش غسيل جرعة أقل حسب التصفية (نشرة FDA).",
+     "v_en": "Patients on hemodialysis should receive 100% of the recommended dose after each hemodialysis; on non-dialysis days a reduced dose according to creatinine clearance (FDA label)."
+    }
+   ]
   }
  },
  "dexamethasone": {
@@ -4188,7 +4196,15 @@
    "monitor": [],
    "storage": [],
    "src_ar": "نشرة FDA، آخر تحديث 19 سبتمبر 2022",
-   "src_en": "FDA label, last updated 19 Sep 2022"
+   "src_en": "FDA label, last updated 19 Sep 2022",
+   "dial": [
+    {
+     "k_ar": "الغسيل",
+     "k_en": "Dialysis",
+     "v_ar": "المرضى على الغسيل الدموي أو البريتوني: 250 إلى 500 مجم كل 24 ساعة، بعد جلسة الغسيل (نشرة FDA).",
+     "v_en": "Patients on hemodialysis or peritoneal dialysis: 250 to 500 mg every 24 hours, after dialysis (FDA label)."
+    }
+   ]
   }
  },
  "levofloxacin": {
@@ -4951,7 +4967,15 @@
    "monitor": [],
    "storage": [],
    "src_ar": "نشرة FDA، آخر تحديث 1 مايو 2025",
-   "src_en": "FDA label, last updated 1 May 2025"
+   "src_en": "FDA label, last updated 1 May 2025",
+   "dial": [
+    {
+     "k_ar": "الغسيل",
+     "k_en": "Dialysis",
+     "v_ar": "المرضى على الغسيل: 500 إلى 1000 مجم كل 24 ساعة، وبعد كل جلسة غسيل جرعة إضافية 250 إلى 500 مجم (نشرة FDA).",
+     "v_en": "ESRD patients using dialysis: 500 to 1,000 mg every 24 hours; following dialysis, a 250 to 500 mg supplemental dose is recommended (FDA label)."
+    }
+   ]
   }
  },
  "fosphenytoin": {
@@ -5233,7 +5257,15 @@
    "monitor": [],
    "storage": [],
    "src_ar": "نشرة FDA، آخر تحديث 18 فبراير 2022",
-   "src_en": "FDA label, last updated 18 Feb 2022"
+   "src_en": "FDA label, last updated 18 Feb 2022",
+   "dial": [
+    {
+     "k_ar": "الغسيل",
+     "k_en": "Dialysis",
+     "v_ar": "على الغسيل: 50 مجم كل 12 ساعة، أو 100 مجم كل 24 ساعة (نشرة FDA).",
+     "v_en": "On dialysis: 50 mg every 12 hours, or 100 mg every 24 hours (FDA label)."
+    }
+   ]
   }
  },
  "amino acids": {
@@ -6628,7 +6660,15 @@
    "monitor": [],
    "storage": [],
    "src_ar": "نشرة FDA، آخر تحديث 18 ديسمبر 2023",
-   "src_en": "FDA label, last updated 18 Dec 2023"
+   "src_en": "FDA label, last updated 18 Dec 2023",
+   "dial": [
+    {
+     "k_ar": "الغسيل",
+     "k_en": "Dialysis",
+     "v_ar": "الغسيل الدموي: 500 أو 250 مجم كل 24 ساعة حسب شدة العدوى، مع جرعة إضافية أثناء الجلسة وبعدها (نشرة FDA).",
+     "v_en": "Hemodialysis: 500 mg or 250 mg every 24 hours depending on severity; administer an additional dose both during and at the end of dialysis (FDA label)."
+    }
+   ]
   }
  },
  "amoxicillin clavulanate": {
@@ -6910,7 +6950,15 @@
    "monitor": [],
    "storage": [],
    "src_ar": "نشرة FDA، آخر تحديث 26 نوفمبر 2024",
-   "src_en": "FDA label, last updated 26 Nov 2024"
+   "src_en": "FDA label, last updated 26 Nov 2024",
+   "dial": [
+    {
+     "k_ar": "الغسيل",
+     "k_en": "Dialysis",
+     "v_ar": "المرضى على الغسيل: 25 أو 50 مجم بعد كل جلسة غسيل، وتحت إشراف المستشفى (نشرة FDA).",
+     "v_en": "Patients on hemodialysis should be given 25 mg or 50 mg after each dialysis, under hospital supervision (FDA label)."
+    }
+   ]
   }
  },
  "atomoxetine": {
