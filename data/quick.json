@@ -8129,7 +8129,15 @@
    "monitor": [],
    "storage": [],
    "src_ar": "نشرة FDA، آخر تحديث 26 يونيو 2024",
-   "src_en": "FDA label, last updated 26 Jun 2024"
+   "src_en": "FDA label, last updated 26 Jun 2024",
+   "dial": [
+    {
+     "k_ar": "الغسيل",
+     "k_en": "Dialysis",
+     "v_ar": "النشرة: في 5 مرضى انيوريين، حوالي 63% من جرعة 1 جم فموي بتتشال في جلسة غسيل من 6 إلى 8 ساعات (نشرة FDA).",
+     "v_en": "In five anuric patients, an average of 63% of a 1 g oral dose was extracted during a 6 to 8 hour hemodialysis session (FDA label)."
+    }
+   ]
   }
  },
  "cefdinir": {
@@ -8247,7 +8255,15 @@
    "monitor": [],
    "storage": [],
    "src_ar": "نشرة FDA، آخر تحديث 2 ديسمبر 2026",
-   "src_en": "FDA label, last updated 2 Dec 2026"
+   "src_en": "FDA label, last updated 2 Dec 2026",
+   "dial": [
+    {
+     "k_ar": "الغسيل",
+     "k_en": "Dialysis",
+     "v_ar": "النشرة: الغسيل الدموي ولا البريتوني بيشيلوا كمية معتبرة من الدوا (نشرة FDA).",
+     "v_en": "Neither hemodialysis nor peritoneal dialysis removes significant amounts of cefixime from the body (FDA label)."
+    }
+   ]
   }
  },
  "cefpodoxime": {
@@ -8375,7 +8391,15 @@
    "monitor": [],
    "storage": [],
    "src_ar": "نشرة FDA، آخر تحديث 12 مايو 2026",
-   "src_en": "FDA label, last updated 12 May 2026"
+   "src_en": "FDA label, last updated 12 May 2026",
+   "dial": [
+    {
+     "k_ar": "الغسيل",
+     "k_en": "Dialysis",
+     "v_ar": "على غسيل دموي متقطع: جرعة تحميل واحدة 750 مجم، وبعدها 150 مجم كل 8 ساعات، وفي أيام الغسيل تتاخد بعد انتهاء الجلسة على طول (نشرة FDA).",
+     "v_en": "Receiving intermittent hemodialysis: a single loading dose of 750 mg followed by a 150 mg maintenance dose every 8 hours; on hemodialysis days give the dose at the earliest possible time after dialysis (FDA label)."
+    }
+   ]
   }
  },
  "cefuroxime": {
@@ -8636,7 +8660,15 @@
    "monitor": [],
    "storage": [],
    "src_ar": "نشرة FDA، آخر تحديث 11 فبراير 2025",
-   "src_en": "FDA label, last updated 11 Feb 2025"
+   "src_en": "FDA label, last updated 11 Feb 2025",
+   "dial": [
+    {
+     "k_ar": "الغسيل",
+     "k_en": "Dialysis",
+     "v_ar": "النشرة: المعلومات غير كافية لوضع توصية بتعديل الجرعة في مرضى الغسيل الدموي (نشرة FDA).",
+     "v_en": "There is insufficient information to make dose adjustment recommendations in patients on hemodialysis (FDA label)."
+    }
+   ]
   }
  },
  "cetirizine": {
@@ -9500,7 +9532,15 @@
    "monitor": [],
    "storage": [],
    "src_ar": "نشرة FDA، آخر تحديث 20 نوفمبر 2025",
-   "src_en": "FDA label, last updated 20 Nov 2025"
+   "src_en": "FDA label, last updated 20 Nov 2025",
+   "dial": [
+    {
+     "k_ar": "الغسيل",
+     "k_en": "Dialysis",
+     "v_ar": "النشرة: تصفية أقل من 15 مل/دقيقة أو على غسيل — مفيش توصية جرعة ممكن تتقدم (نشرة FDA).",
+     "v_en": "CrCl below 15 mL/min or on dialysis: dosing recommendations cannot be provided (FDA label)."
+    }
+   ]
   }
  },
  "dalbavancin": {
@@ -12111,7 +12151,15 @@
    "monitor": [],
    "storage": [],
    "src_ar": "نشرة FDA، آخر تحديث 26 أكتوبر 2023",
-   "src_en": "FDA label, last updated 26 Oct 2023"
+   "src_en": "FDA label, last updated 26 Oct 2023",
+   "dial": [
+    {
+     "k_ar": "الغسيل",
+     "k_en": "Dialysis",
+     "v_ar": "النشرة: في التركيزات العالية أو الحماض الاستقلابي أو الفشل الكلوي، لازم التفكير في الغسيل الدموي لشيل الإيثيلين جليكول أو الميثانول (نشرة FDA).",
+     "v_en": "With high ethylene glycol or methanol concentrations, significant metabolic acidosis, or renal failure, hemodialysis should be considered to remove the alcohol and its toxic metabolites (FDA label)."
+    }
+   ]
   }
  },
  "fondaparinux": {
