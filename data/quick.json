@@ -4764,7 +4764,15 @@
    "monitor": [],
    "storage": [],
    "src_ar": "نشرة FDA، آخر تحديث 3 مايو 2026",
-   "src_en": "FDA label, last updated 3 May 2026"
+   "src_en": "FDA label, last updated 3 May 2026",
+   "dial": [
+    {
+     "k_ar": "الغسيل",
+     "k_en": "Dialysis",
+     "v_ar": "النشرة: حوالي 20% من الأرجاتروبان بيتشال في جلسة غسيل 4 ساعات (نشرة FDA).",
+     "v_en": "Approximately 20% of argatroban was cleared through a 4-hour hemodialysis session (FDA label)."
+    }
+   ]
   }
  },
  "atracurium": {
@@ -6828,7 +6836,15 @@
    "monitor": [],
    "storage": [],
    "src_ar": "نشرة FDA، آخر تحديث 15 يونيو 2021",
-   "src_en": "FDA label, last updated 15 Jun 2021"
+   "src_en": "FDA label, last updated 15 Jun 2021",
+   "dial": [
+    {
+     "k_ar": "الغسيل",
+     "k_en": "Dialysis",
+     "v_ar": "النشرة: دراسات الفعالية والأمان مدخلتش مرضى فشل كلوي في مرحلة أخيرة على غسيل، والجرعة المعتادة بتستخدم فيهم لكن مفيش دليل من الدراسة (نشرة FDA).",
+     "v_en": "Clinical efficacy and safety studies did not enroll patients with end-stage renal disease on dialysis; the usually recommended dose is used, but there is no trial evidence in that group (FDA label)."
+    }
+   ]
   }
  },
  "aripiprazole": {
@@ -8171,7 +8187,15 @@
    "monitor": [],
    "storage": [],
    "src_ar": "نشرة FDA، آخر تحديث 14 فبراير 2024",
-   "src_en": "FDA label, last updated 14 Feb 2024"
+   "src_en": "FDA label, last updated 14 Feb 2024",
+   "dial": [
+    {
+     "k_ar": "الغسيل",
+     "k_en": "Dialysis",
+     "v_ar": "المرضى على غسيل مزمن: الجرعة الأولية 300 مجم أو 7 مجم/كجم يوم بعد يوم، وفي نهاية كل جلسة غسيل تتاخد 300 مجم أو 7 مجم/كجم (نشرة FDA).",
+     "v_en": "In patients maintained on chronic hemodialysis the recommended initial regimen is 300 mg or 7 mg/kg every other day; at the conclusion of each hemodialysis session 300 mg (or 7 mg/kg) should be given (FDA label)."
+    }
+   ]
   }
  },
  "cefixime": {
@@ -8409,7 +8433,15 @@
    "monitor": [],
    "storage": [],
    "src_ar": "نشرة FDA، آخر تحديث 5 ديسمبر 2020",
-   "src_en": "FDA label, last updated 5 Dec 2020"
+   "src_en": "FDA label, last updated 5 Dec 2020",
+   "dial": [
+    {
+     "k_ar": "الغسيل",
+     "k_en": "Dialysis",
+     "v_ar": "النشرة: جرعة إضافية واحدة بالجرعة المعتادة تتاخد في نهاية كل جلسة غسيل (نشرة FDA).",
+     "v_en": "A single additional standard dose should be given at the end of each dialysis session (FDA label)."
+    }
+   ]
   },
   "ORAL": {
    "conc": [
@@ -9514,7 +9546,15 @@
    "monitor": [],
    "storage": [],
    "src_ar": "نشرة FDA، آخر تحديث 6 أكتوبر 2025",
-   "src_en": "FDA label, last updated 6 Oct 2025"
+   "src_en": "FDA label, last updated 6 Oct 2025",
+   "dial": [
+    {
+     "k_ar": "الغسيل",
+     "k_en": "Dialysis",
+     "v_ar": "مفيش تعديل جرعة للمرضى على غسيل منتظم: جرعة واحدة 1500 مجم، وينفع تتاخد في أي وقت بالنسبة للجلسة (نشرة FDA).",
+     "v_en": "No dosage adjustment is recommended for adult patients receiving regularly scheduled hemodialysis: a single 1,500 mg dose, which can be given without regard to the timing of hemodialysis (FDA label)."
+    }
+   ]
   }
  },
  "dalteparin": {
@@ -10689,7 +10729,15 @@
    "monitor": [],
    "storage": [],
    "src_ar": "نشرة FDA، آخر تحديث 28 يوليو 2026",
-   "src_en": "FDA label, last updated 28 Jul 2026"
+   "src_en": "FDA label, last updated 28 Jul 2026",
+   "dial": [
+    {
+     "k_ar": "الغسيل",
+     "k_en": "Dialysis",
+     "v_ar": "المرضى على الغسيل: 2.5 مجم في أيام الغسيل، والجرعة في الأيام التانية بتتظبط على ضغط الدم (نشرة FDA). وخد بالك من تحذير النشرة من تفاعلات تأقّية مع أغشية الغسيل.",
+     "v_en": "Dialysis patients: 2.5 mg on dialysis days, with the non-dialysis-day dose adjusted to blood pressure response (FDA label); the label also warns of anaphylactoid reactions with high-flux membranes."
+    }
+   ]
   }
  },
  "enalaprilat": {
@@ -11052,7 +11100,15 @@
    "monitor": [],
    "storage": [],
    "src_ar": "نشرة FDA، آخر تحديث 9 يناير 2026",
-   "src_en": "FDA label, last updated 9 Jan 2026"
+   "src_en": "FDA label, last updated 9 Jan 2026",
+   "dial": [
+    {
+     "k_ar": "الغسيل",
+     "k_en": "Dialysis",
+     "v_ar": "لو الجرعة اليومية 500 مجم اتاخدت في أقل من 6 ساعات قبل جلسة الغسيل، النشرة بتوصي بجرعة إضافية 150 مجم بعد الجلسة (نشرة FDA).",
+     "v_en": "When adult patients on hemodialysis are given the recommended daily dose of 500 mg within 6 hours prior to hemodialysis, a supplementary dose of 150 mg is recommended following the hemodialysis session (FDA label)."
+    }
+   ]
   }
  },
  "erythromycin": {
