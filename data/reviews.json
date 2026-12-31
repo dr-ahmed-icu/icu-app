@@ -527,22 +527,9 @@
    ]
   },
   "heparin": {
-   "d": "2026-12-26",
+   "d": "2026-12-31",
    "s": [
-    "adverse_reactions",
-    "clinical_pharmacology",
-    "contraindications",
-    "description",
-    "dosage_and_administration",
-    "drug_interactions",
-    "geriatric_use",
-    "how_supplied",
-    "indications_and_usage",
-    "overdosage",
-    "pediatric_use",
-    "pregnancy",
-    "route",
-    "warnings_and_cautions"
+    "dial"
    ]
   },
   "enoxaparin": {
@@ -1001,9 +988,9 @@
    ]
   },
   "rosuvastatin": {
-   "d": "2026-12-22",
+   "d": "2026-12-31",
    "s": [
-    "warnings_and_cautions"
+    "dial"
    ]
   },
   "pregabalin": {
@@ -2170,9 +2157,9 @@
    ]
   },
   "plazomicin": {
-   "d": "2026-12-22",
+   "d": "2026-12-31",
    "s": [
-    "warnings_and_cautions"
+    "dial"
    ]
   },
   "polymyxin b": {
@@ -2367,8 +2354,10 @@
    "s": []
   },
   "sevelamer": {
-   "d": "2026-12-26",
-   "s": []
+   "d": "2026-12-31",
+   "s": [
+    "dial"
+   ]
   },
   "desmopressin": {
    "d": "2026-12-22",
@@ -3032,9 +3021,9 @@
    "s": []
   },
   "iron sucrose": {
-   "d": "2026-12-22",
+   "d": "2026-12-31",
    "s": [
-    "warnings_and_cautions"
+    "dial"
    ]
   },
   "isavuconazole": {
@@ -3250,6 +3239,10 @@
   }
  },
  "changelog": [
+  {
+   "d": "2026-12-31",
+   "c": "Dialysis batch 8: plazomicin, iron sucrose, sevelamer, heparin, rosuvastatin"
+  },
   {
    "d": "2026-12-30",
    "c": "Dialysis batch 7: levofloxacin, valacyclovir, ceftazidime, ceftazidime-avibactam, ceftaroline, imipenem-cilastatin-relebactam"
