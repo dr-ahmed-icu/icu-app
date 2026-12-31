@@ -950,7 +950,7 @@
    ]
   },
   "valproic acid": {
-   "d": "2026-12-30",
+   "d": "2026-12-31",
    "s": [
     "dial"
    ]
@@ -1424,7 +1424,7 @@
    "s": []
   },
   "cefuroxime": {
-   "d": "2026-12-30",
+   "d": "2026-12-31",
    "s": [
     "dial"
    ]
@@ -3239,6 +3239,10 @@
   }
  },
  "changelog": [
+  {
+   "d": "2026-12-31",
+   "c": "Dialysis row now on the oral tab too for valproate and cefuroxime (it was only on the intravenous tab)"
+  },
   {
    "d": "2026-12-31",
    "c": "Dialysis batch 8: plazomicin, iron sucrose, sevelamer, heparin, rosuvastatin"
