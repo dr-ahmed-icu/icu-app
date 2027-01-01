@@ -5775,6 +5775,213 @@
    ]
   },
   {
+   "id": "ecgdanger",
+   "ar": "أنماط ⁦ECG⁩ الخطرة",
+   "en": "Dangerous ECG patterns",
+   "topics": [
+    {
+     "id": "ecg-brugada",
+     "ar": "نمط ⁦Brugada⁩ من النوع 1",
+     "en": "Brugada type 1 pattern",
+     "level1": {
+      "ar": [
+       "النوع 1 = ارتفاع نقطة ⁦J⁩ بمقدار 2 مم أو أكثر (⁦0.2 mV⁩) مع ارتفاع ⁦ST⁩ محدّب وموجة ⁦T⁩ مقلوبة، في ليد واحد على الأقل من ⁦V1⁩ أو ⁦V2⁩ محطوط في المسافة الوربية الثانية أو الثالثة أو الرابعة (⁦ESC 2022⁩)",
+       "بيظهر تلقائي، أو بيتحرّض بمضاد قنوات الصوديوم أو بالحمى؛ ولازم تستبعد الحالات التانية اللي بتقلّد النمط (⁦phenocopy⁩) قبل ما تحكم (⁦ESC 2022⁩)",
+       "التشخيص: مريض من غير مرض قلبي تاني وعنده النوع 1 تلقائي = متلازمة ⁦Brugada⁩، بأعراض أو من غيرها، لأن النمط نادر في الناس العادية ومرتبط بخطر (⁦ESC 2022⁩)",
+       "نمط النوع 1 المستحضر بالدوا لوحده مش تشخيص: بيتلاقى في 2٪ إلى 4٪ من الأصحاء، ومحتاج معاه حاجة تانية — ⁦VT⁩ أو ⁦VF⁩ موثّق، أو إغماءة اضطراب نظم، أو تاريخ عائلي (⁦ESC 2022⁩)",
+       "اسأل عن المحرّضات: أدوية نفسية، مضادات اضطراب نظم مختارة، مخدرات، كوكايين، كحول بزيادة، وحمى (⁦ESC 2022⁩)",
+       "التسمم بالأميتريبتيلين وثلاثية الحلقات ممكن يطلّع نمط ⁦Brugada⁩ — لو النمط ظهر في مريض تسمم، فكّر في الدوا قبل المتلازمة (⁦StatPearls 2026⁩)"
+      ],
+      "en": [
+       "Type 1 is J-point elevation of 2 mm or more (0.2 mV) with coved ST elevation and an inverted T wave, in at least one of leads V1 or V2 placed in the second, third or fourth intercostal space. (ESC 2022)",
+       "It appears spontaneously, or is provoked by a sodium channel blocker or by fever; phenocopies must be excluded before the pattern is judged. (ESC 2022)",
+       "Diagnosis: a patient with no other heart disease and a spontaneous type 1 pattern has Brugada syndrome, with or without symptoms, because the pattern is rare in the general population and carries risk. (ESC 2022)",
+       "A drug-induced type 1 pattern alone is not a diagnosis: it occurs in 2% to 4% of healthy subjects and needs a second feature - documented VT or VF, arrhythmic syncope, or a relevant family history. (ESC 2022)",
+       "Ask about triggers: psychotropic drugs, selected antiarrhythmics, anaesthetic agents, cocaine, heavy alcohol, and fever. (ESC 2022)",
+       "Amitriptyline and tricyclic overdose can produce a Brugada pattern - when the pattern appears in a poisoned patient, think of the drug before the syndrome. (StatPearls 2026)"
+      ]
+     },
+     "level2": {
+      "ar": [
+       "الخطر: تكرار ⁦VF⁩ في المريض اللي وقف قلبه 48٪ على 10 سنين، والـ⁦ICD⁩ مُشار ليه في المريض اللي عنده أعراض (⁦ESC 2022⁩)",
+       "الفحص الجيني بيلاقي سبب في حوالي 20٪ بس، و⁦SCN5A⁩ هو الجين الوحيد اللي ليه دليل (⁦ESC 2022⁩)",
+       "الحمى من المحرّضات اللي بتزوّد النمط وتفتح ⁦VF⁩، فمريض ⁦Brugada⁩ معروف مع حمى = خطر أعلى (⁦ESC 2022⁩)"
+      ],
+      "en": [
+       "Risk: recurrent VF in a patient who has been resuscitated is 48% at 10 years, and an ICD is indicated in the symptomatic patient. (ESC 2022)",
+       "Genetic testing finds a cause in only about 20%, and SCN5A is the only gene with evidence. (ESC 2022)",
+       "Fever is one of the triggers that increase the pattern and can open VF, so a known Brugada patient with fever carries higher risk. (ESC 2022)"
+      ]
+     },
+     "numbers": [
+      {
+       "ar": "ارتفاع نقطة ⁦J⁩",
+       "en": "J-point elevation",
+       "value": "2 مم أو أكثر (0.2 ⁦mV⁩)",
+       "value_en": "2 mm or more (0.2 mV)"
+      },
+      {
+       "ar": "النمط المستحضر في الأصحاء",
+       "en": "Provoked pattern in healthy subjects",
+       "value": "من 2٪ إلى 4٪",
+       "value_en": "2% to 4%"
+      },
+      {
+       "ar": "تكرار ⁦VF⁩ بعد 10 سنين",
+       "en": "Recurrent VF at 10 years",
+       "value": "48٪",
+       "value_en": "48%"
+      },
+      {
+       "ar": "نتيجة الفحص الجيني",
+       "en": "Genetic testing yield",
+       "value": "حوالي 20٪",
+       "value_en": "about 20%"
+      }
+     ],
+     "error": {
+      "ar": "أشهر غلطة: تشخّص متلازمة ⁦Brugada⁩ من نمط ظهر بعد دوا أو حمى لوحده، أو من غير ما تستبعد اللي بيقلّده — النمط المستحضر لوحده مش تشخيص.",
+      "en": "Commonest error: diagnosing Brugada syndrome from a pattern provoked by a drug or fever alone, or without excluding a phenocopy - a provoked pattern alone is not a diagnosis."
+     },
+     "sources": [
+      "escva22",
+      "sptca26"
+     ],
+     "figures": []
+    },
+    {
+     "id": "ecg-tca",
+     "ar": "تسمم ثلاثية الحلقات على الـ⁦ECG⁩",
+     "en": "Tricyclic overdose on the ECG",
+     "level1": {
+      "ar": [
+       "⁦QRS⁩ أطول من 100 مللي ثانية معناه حصار قنوات الصوديوم، وبيتنبأ بالتشنجات (⁦StatPearls 2026⁩)",
+       "⁦QRS⁩ أطول من 160 مللي ثانية = خطر أعلى لاضطراب نظم مهدد للحياة (⁦StatPearls 2026⁩)",
+       "نسبة ⁦R/S⁩ في ⁦aVR 0.7⁩ أو أكثر، أو موجة ⁦R⁩ في ⁦aVR⁩ أكبر من 3 مم — الاتنين مرتبطين بقوة بالتشنجات واضطراب النظم (⁦StatPearls 2026⁩)",
+       "موجة ⁦S⁩ عميقة في ليد ⁦I⁩ شائعة كمان (⁦StatPearls 2026⁩)",
+       "إطالة ⁦QT⁩ من حصار قنوات البوتاسيوم، وهي اللي بتحكم خطر ⁦torsades (StatPearls 2026⁩)",
+       "نمط ⁦Brugada⁩ اتسجل بعد جرعة أميتريبتيلين زايدة (⁦StatPearls 2026⁩)"
+      ],
+      "en": [
+       "A QRS longer than 100 ms means sodium channel blockade and predicts seizures. (StatPearls 2026)",
+       "A QRS longer than 160 ms carries a higher risk of life-threatening dysrhythmia. (StatPearls 2026)",
+       "An R/S ratio in aVR of 0.7 or more, or an R wave in aVR greater than 3 mm - both are strongly associated with seizures and arrhythmias. (StatPearls 2026)",
+       "A deep S wave in lead I is also common. (StatPearls 2026)",
+       "QT prolongation comes from potassium channel blockade, and that is what governs the risk of torsades. (StatPearls 2026)",
+       "A Brugada pattern has been reported after an increased amitriptyline dose. (StatPearls 2026)"
+      ]
+     },
+     "level2": {
+      "ar": [
+       "الـ⁦ECG⁩ يتعمل بدري في أي شك تسمم، لأن علامة حصار الصوديوم أو البوتاسيوم معناها إن المريض محتاج علاج فورًا (⁦StatPearls 2026⁩)",
+       "العلاج مش على الصفحة دي: بيكربونات الصوديوم والماغنيسيوم بجرعاتهم ومصادرهم في صفحات الأدوية",
+       "الهدف من بيكربونات الصوديوم تضييق ⁦QRS⁩، فضيق الـ⁦QRS⁩ هو اللي بتتابعه (⁦StatPearls 2026⁩)"
+      ],
+      "en": [
+       "The ECG is done early in any suspected overdose, because a sign of sodium or potassium channel blockade means the patient needs treatment immediately. (StatPearls 2026)",
+       "Treatment is not on this page: sodium bicarbonate and magnesium are on their drug pages with their doses and sources.",
+       "The aim of sodium bicarbonate is to narrow the QRS, so QRS width is what you follow. (StatPearls 2026)"
+      ]
+     },
+     "numbers": [
+      {
+       "ar": "⁦QRS⁩ والتشنجات",
+       "en": "QRS and seizures",
+       "value": "أطول من 100 مللي ثانية",
+       "value_en": "longer than 100 ms"
+      },
+      {
+       "ar": "⁦QRS⁩ واضطراب النظم",
+       "en": "QRS and arrhythmia",
+       "value": "أطول من 160 مللي ثانية",
+       "value_en": "longer than 160 ms"
+      },
+      {
+       "ar": "موجة ⁦R⁩ في ⁦aVR⁩",
+       "en": "R wave in aVR",
+       "value": "أكبر من 3 مم",
+       "value_en": "greater than 3 mm"
+      },
+      {
+       "ar": "نسبة ⁦R/S⁩ في ⁦aVR⁩",
+       "en": "R/S ratio in aVR",
+       "value": "0.7 أو أكثر",
+       "value_en": "0.7 or more"
+      }
+     ],
+     "error": {
+      "ar": "أشهر غلطة: تبص على ⁦QT⁩ وتنسى ⁦QRS⁩ — في التسمم ده اللي بيقول الخطر الحاد هو عرض ⁦QRS⁩ والـ⁦aVR⁩، والـ⁦QT⁩ بتحكم خطر ⁦torsades⁩ اللي بعد كده.",
+      "en": "Commonest error: watching the QT and forgetting the QRS - in this poisoning the acute risk is told by QRS width and aVR, while the QT governs the later risk of torsades."
+     },
+     "sources": [
+      "sptca26"
+     ],
+     "figures": []
+    },
+    {
+     "id": "ecg-hyperk",
+     "ar": "فرط البوتاسيوم على الـ⁦ECG⁩: من ⁦T⁩ المدببة للموجة الجيبية",
+     "en": "Hyperkalaemia on the ECG: peaked T to sine wave",
+     "level1": {
+      "ar": [
+       "أشهر علامة ⁦T⁩ مدببة عالية بقاعدة ضيقة وقمة مدببة، وبتظهر في حوالي التلت بس من مرضى فرط البوتاسيوم المتوسط والشديد — فغيابها مش نفي (⁦UKKA 2026⁩)",
+       "التغييرات بتتقدّم مع الشدة: ⁦T⁩ مدببة، بعدها إطالة ⁦PR⁩، بعدها تسطّح الموجة ⁦P⁩، بعدها ⁦QRS⁩ عريض، بعدها الموجة الجيبية (⁦sine wave⁩) — بس مش لازم بالترتيب ده، وممكن أكتر من تغيير يظهر مع بعض (⁦UKKA 2026⁩)",
+       "الموجة الجيبية نمط ما قبل التوقف القلبي: موجة عريضة متموّجة من غير ⁦P⁩ ولا ⁦QRS⁩ واضحين (⁦UKKA 2026⁩)",
+       "العلامات الأقرب لحدث ضار: إطالة ⁦QRS⁩، وبطء القلب أقل من 50، والنظم الوصلي (⁦UKKA 2026⁩)",
+       "العلاج مش هنا: قسم فرط البوتاسيوم الحاد فيه الكالسيوم والإنسولين والسالبوتامول بجرعاتهم (⁦UKKA 2026⁩)"
+      ],
+      "en": [
+       "The best-known sign is a tall peaked T wave with a narrow base and a sharp apex, and it appears in only about one third of patients with moderate to severe hyperkalaemia - so its absence proves nothing. (UKKA 2026)",
+       "The changes progress with severity: peaked T, then PR prolongation, then a flattened P wave, then a wide QRS, then the sine wave - but they do not have to follow that order, and more than one change can appear at once. (UKKA 2026)",
+       "The sine wave is a pre-arrest pattern: a broad undulating wave with no clear P wave or QRS complex. (UKKA 2026)",
+       "The signs closest to an adverse event are QRS prolongation, bradycardia below 50, and a junctional rhythm. (UKKA 2026)",
+       "Treatment is not here: the acute hyperkalaemia section carries calcium, insulin and salbutamol with their doses. (UKKA 2026)"
+      ]
+     },
+     "level2": {
+      "ar": [
+       "الموجة الجيبية اتسجلت في الإرشاد عند بوتاسيوم 9.3 و8.4 ملي مول/لتر، وبطء القلب مع ⁦QRS⁩ عريض عند ⁦9.6 (UKKA 2026⁩)",
+       "البطء والحصار الكامل في فرط البوتاسيوم الشديد ممكن ما يستجيبوش للأتروبين، وحتى التنظيم المؤقت ممكن يفشل أو يحرّض اضطراب نظم (⁦UKKA 2026⁩)",
+       "التغييرات مش بتتماشى مع رقم البوتاسيوم بالضرورة، فمريض بتغيرات شديدة بيتعالج كطوارئ مهما كان الرقم (⁦UKKA 2026⁩)"
+      ],
+      "en": [
+       "The guideline's recordings show a sine wave at a potassium of 9.3 and 8.4 mmol/L, and bradycardia with a wide QRS at 9.6. (UKKA 2026)",
+       "Bradycardia and complete heart block in severe hyperkalaemia may not respond to atropine, and even temporary pacing can fail or provoke arrhythmia. (UKKA 2026)",
+       "The changes do not necessarily track the potassium number, so a patient with severe changes is treated as an emergency whatever the number. (UKKA 2026)"
+      ]
+     },
+     "numbers": [
+      {
+       "ar": "تكرار ⁦T⁩ المدببة",
+       "en": "Frequency of peaked T",
+       "value": "حوالي التلت",
+       "value_en": "about one third"
+      },
+      {
+       "ar": "بطء القلب الخطر",
+       "en": "Dangerous bradycardia",
+       "value": "أقل من 50",
+       "value_en": "below 50"
+      },
+      {
+       "ar": "الموجة الجيبية في الإرشاد",
+       "en": "Sine wave in the guideline",
+       "value": "عند 9.3 و8.4 ملي مول/لتر",
+       "value_en": "at 9.3 and 8.4 mmol/L"
+      }
+     ],
+     "error": {
+      "ar": "أشهر غلطة: تستنى ⁦T⁩ المدببة عشان تصدّق البوتاسيوم — هي موجودة في تلت المرضى بس، واللي بيقول الخطر فعلًا هو ⁦QRS⁩ العريض والبطء والنظم الوصلي.",
+      "en": "Commonest error: waiting for a peaked T wave before believing the potassium - it is present in only one third of patients, and the real danger signs are a wide QRS, bradycardia and a junctional rhythm."
+     },
+     "sources": [
+      "ukka26"
+     ],
+     "figures": []
+    }
+   ]
+  },
+  {
    "id": "stroke",
    "ar": "السكتة الإقفارية الحادة (⁦AHA/ASA 2026)⁩",
    "en": "Acute ischaemic stroke (AHA/ASA 2026)",
@@ -9629,6 +9836,16 @@
    "en": "Monnet X, Marik PE, Teboul JL. Prediction of fluid responsiveness: an update. Ann Intensive Care. 2016;6:111",
    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5114218/",
    "rev": "Ann Intensive Care 2016;6:111"
+  },
+  "escva22": {
+   "ar": "⁦Zeppenfeld K⁩ وآخرون، إرشاد ⁦ESC 2022⁩ لاضطرابات النظم البطينية ومنع الموت القلبي المفاجئ، ⁦Eur Heart J 2022⁩;43(40):3997-4126",
+   "en": "Zeppenfeld K, et al. 2022 ESC Guidelines for the management of patients with ventricular arrhythmias and the prevention of sudden cardiac death. Eur Heart J 2022;43(40):3997-4126",
+   "url": "https://academic.oup.com/eurheartj/article/43/40/3997/6675633"
+  },
+  "sptca26": {
+   "ar": "⁦Waseem M⁩ و⁦Khalid MM⁩ و⁦Schaffer DH⁩، ⁦StatPearls⁩ — تسمم مضادات الاكتئاب ثلاثية الحلقات، آخر تحديث 14 سبتمبر 2026",
+   "en": "Waseem M, Khalid MM, Schaffer DH. Tricyclic Antidepressant Toxicity. StatPearls, last updated 14 September 2026",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK430931/"
   }
  },
  "probe_types": [
