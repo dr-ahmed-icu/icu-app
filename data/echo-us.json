@@ -6064,6 +6064,108 @@
       "ais26"
      ],
      "figures": []
+    },
+    {
+     "id": "strk-swelling",
+     "ar": "تورّم المخ بعد السكتة: الدوا والجراحة",
+     "en": "Brain swelling after stroke: drugs and surgery",
+     "level1": {
+      "ar": [
+       "التورّم بيحصل في أول أسبوع من السكتة، وأكتر مع الاحتشاءات الكبيرة في المخ والمخيخ — فالمناقشة المبكرة مع المريض والأهل والمراقبة العصبية القريبة في أول أيام موصى بيها (AHA/ASA 2026)",
+       "المريض المعرّض لتورّم خبيث بيتنقل بدري لمكان فيه جراحة أعصاب وعناية مركزة عشان العلاج يلحق (AHA/ASA 2026)",
+       "الدوا الأسموزي (مانيتول أو محلول ملحي مرتفع التوتر) بيرتبط بانخفاض الضغط داخل القحف في دراسات غير عشوائية، ومفيش مقارنة بين الاتنين (AHA/ASA 2026)",
+       "جليبينكلاميد وريدي: تجربة CHARM على 535 مريض ما لقتش تحسّن في النتيجة الوظيفية بعد 90 يوم ولا في الوفيات (AHA/ASA 2026)",
+       "باربيتورات وهايبوثيرميا وكورتيزون: بيانات محدودة — الهايبوثيرميا مش بتحسّن النتيجة وبتزوّد الالتهاب الرئوي، والكورتيزون مفيش فايدة وزوّد العدوى (AHA/ASA 2026)",
+       "فوق الخيمة: نقص الوعي بسبب التورّم مؤشر معقول لاختيار فتح القحف الضاغط؛ وأقل من أو يساوي 60 سنة مع تدهور عصبي في أول 48 ساعة رغم العلاج الطبي → فتح قحف مع توسيع الأم الجافية مفيد لتقليل الوفيات وتحسين النتيجة (توصية قوية، دليل عالي) (AHA/ASA 2026)",
+       "أكبر من 60 سنة: فتح القحف ممكن يُعتبر لتقليل الوفيات (توصية أضعف، دليل متوسط)؛ وبعد ألتيبلاز وريدي مع وذمة خبيثة → فتح قحف بدري في أول 48 ساعة ممكن يُعتبر من غير قلق سلامة إضافي (AHA/ASA 2026)",
+       "المخيخ: استسقاء انسدادي → تحويلة بطينية موصى بيها؛ وتدهور من ضغط جذع المخ أو حجم احتشاء 35 مل أو أكثر → فتح قحف تحت القذال مع توسيع الأم الجافية (توصية قوية) (AHA/ASA 2026)"
+      ],
+      "en": [
+       "Swelling happens in the first week after stroke and is more likely with large cerebral and cerebellar infarcts - so an early discussion with the patient and family and close neurological monitoring in the first days are recommended (AHA/ASA 2026)",
+       "A patient at risk of malignant swelling is transferred early to a centre with neurosurgical and critical care expertise so treatment is not delayed (AHA/ASA 2026)",
+       "Osmotic therapy (mannitol or hypertonic saline) is associated with a fall in intracranial pressure in non-randomised studies, and the two have not been compared against each other (AHA/ASA 2026)",
+       "Intravenous glibenclamide: the CHARM trial in 535 patients found no improvement in functional outcome at 90 days and no mortality benefit (AHA/ASA 2026)",
+       "Barbiturates, hypothermia and corticosteroids: limited data - hypothermia does not improve outcome and increases pneumonia, and corticosteroids give no benefit while increasing infection (AHA/ASA 2026)",
+       "Supratentorial: a reduced level of consciousness from swelling is a reasonable trigger for choosing decompressive hemicraniectomy; and at 60 years of age or younger with neurological deterioration within 48 hours despite medical therapy, decompressive craniectomy with dural expansion is beneficial for mortality and functional outcome (strong recommendation, high-quality evidence) (AHA/ASA 2026)",
+       "Older than 60: craniectomy may be considered to reduce mortality (weaker recommendation, moderate evidence); and after intravenous alteplase with malignant oedema, early craniectomy within 48 hours may still be considered without additional safety concerns (AHA/ASA 2026)",
+       "Cerebellum: obstructive hydrocephalus means a ventriculostomy is recommended; and deterioration from brainstem compression or an infarct volume of 35 mL or more means a suboccipital craniectomy with dural expansion (strong recommendation) (AHA/ASA 2026)"
+      ]
+     },
+     "level2": {
+      "ar": [
+       "السن بيفرق في نوع الفايدة: في اللي 60 سنة أو أقل الجراحة البدريّة قللت الوفيات وحسّنت النتيجة الوظيفية بعد 12 شهر، وفي اللي أكبر من 60 الوفيات قلت لكن النتيجة الوظيفية ما اتحسّنتش (AHA/ASA 2026)",
+       "الفايدة بتفضل حتى لو المريض واخد ألتيبلاز وريدي قبل كده (AHA/ASA 2026)",
+       "باربيتورات: خفّضت الضغط داخل القحف في حوالي 80% من المرضى، لكن البقاء كان 6%، وهبوط محتاج رافعات ضغط في 33% والالتهاب الرئوي في 17% (AHA/ASA 2026)",
+       "في احتشاء المخيخ: إزالة النسيج الميت كانت أحسن من فتح القحف لوحده في دراسة بأثر رجعي — 65.3% مقابل 27.9% نتيجة وظيفية أحسن (AHA/ASA 2026)"
+      ],
+      "en": [
+       "Age changes the kind of benefit: at 60 or younger early surgery reduced mortality and improved functional outcome at 12 months, while above 60 mortality fell but functional outcome did not improve (AHA/ASA 2026)",
+       "The benefit holds even if the patient already received intravenous alteplase (AHA/ASA 2026)",
+       "Barbiturates: intracranial pressure fell in about 80% of patients, but survival was 6%, with hypotension needing pressors in 33% and pneumonia in 17% (AHA/ASA 2026)",
+       "In cerebellar infarction: necrosectomy beat craniectomy alone in a retrospective study - 65.3% versus 27.9% with a better functional outcome (AHA/ASA 2026)"
+      ]
+     },
+     "numbers": [
+      {
+       "ar": "وقت التورّم",
+       "en": "Timing of swelling",
+       "value": "أول أسبوع من السكتة",
+       "value_en": "first week after stroke"
+      },
+      {
+       "ar": "فتح القحف فوق الخيمة — السن",
+       "en": "Supratentorial craniectomy - age",
+       "value": "60 سنة أو أقل: فايدة واضحة · أكبر من 60: ممكن يُعتبر",
+       "value_en": "60 or younger: clear benefit; older than 60: may be considered"
+      },
+      {
+       "ar": "نافذة الجراحة بعد التدهور",
+       "en": "Surgical window after deterioration",
+       "value": "خلال 48 ساعة",
+       "value_en": "within 48 hours"
+      },
+      {
+       "ar": "حجم الاحتشاء المخيخي الموجب للجراحة",
+       "en": "Cerebellar infarct volume that warrants surgery",
+       "value": "35 مل أو أكثر",
+       "value_en": "35 mL or more"
+      },
+      {
+       "ar": "CHARM — عدد المرضى",
+       "en": "CHARM - number of patients",
+       "value": "535 مريض",
+       "value_en": "535 patients"
+      },
+      {
+       "ar": "CHARM — النتيجة",
+       "en": "CHARM - result",
+       "value": "مفيش تحسّن في النتيجة الوظيفية بعد 90 يوم ولا في الوفيات",
+       "value_en": "no improvement in 90-day functional outcome and no mortality benefit"
+      },
+      {
+       "ar": "إزالة النسيج الميت مقابل فتح القحف لوحده",
+       "en": "Necrosectomy versus craniectomy alone",
+       "value": "65.3% مقابل 27.9% نتيجة وظيفية أحسن",
+       "value_en": "65.3% versus 27.9% with a better functional outcome"
+      },
+      {
+       "ar": "باربيتورات — انخفاض الضغط داخل القحف",
+       "en": "Barbiturates - fall in intracranial pressure",
+       "value": "حوالي 80% من المرضى، والبقاء 6%",
+       "value_en": "about 80% of patients, with 6% survival"
+      }
+     ],
+     "note": {
+      "ar": "مفيش جرعات على الصفحة دي: الإرشاد بيذكر مانيتول ومحلول ملحي مرتفع التوتر من غير جرعات، ومش بنحط رقم من عندنا. وجانب التنفس الصناعي والاحتياج للأنبوبة في سكشن الفصل من الجهاز التنفسي — مش مكرر هنا.",
+      "en": "There are no doses on this page: the guideline names mannitol and hypertonic saline without doses, and no number is added from our side. The ventilation and extubation side sits in the weaning section and is not repeated here."
+     },
+     "error": {
+      "ar": "أشهر غلطة: تتعامل مع فتح القحف كأنه «آخر حل» وتستنى الغيبوبة الكاملة — الإرشاد بيقول نقص الوعي بسبب التورّم هو المؤشر، والنافذة 48 ساعة. وغلطة تانية: تنسى إن احتشاء المخيخ بيعمل استسقاء انسدادي وضغط على جذع المخ، والتحويلة البطينية لوحدها ممكن متكفيش. وغلطة تالتة: تستنى فايدة من الكورتيزون أو الهايبوثيرميا — الاتنين اتجربوا ومفيش فايدة، وفيهم ضرر.",
+      "en": "Commonest error: treating craniectomy as a last resort and waiting for full coma - the guideline says a reduced level of consciousness from swelling is the trigger, and the window is 48 hours. Second error: forgetting that cerebellar infarction causes obstructive hydrocephalus and brainstem compression, and a ventriculostomy alone may not be enough. Third error: expecting benefit from corticosteroids or hypothermia - both were tested, neither helps, and both cause harm."
+     },
+     "sources": [
+      "ais26"
+     ]
     }
    ]
   },
