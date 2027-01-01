@@ -6005,11 +6005,11 @@
      },
      "level2": {
       "ar": [
-       "⁦Sgarbossa⁩ الأصلية بتوزّع نقاط: ارتفاع ⁦ST⁩ متوافق 1 مللي متر أو أكتر (5 نقاط)، هبوط ⁦ST⁩ متوافق 1 مللي متر أو أكتر في ⁦V1⁩ إلى ⁦V3 (3⁩ نقاط)، وارتفاع ⁦ST⁩ متعاكس 5 مللي متر أو أكتر (نقطتين) — و3 نقاط أو أكتر معناها احتشاء (⁦StatPearls 2024⁩)",
+       "⁦Sgarbossa⁩ الأصلية بتوزّع نقاط: ارتفاع ⁦ST⁩ متوافق 1 مللي متر أو أكتر (5 نقاط)، هبوط ⁦ST⁩ متوافق 1 مللي متر أو أكتر في ⁦V1⁩ إلى ⁦V3 (3⁩ نقاط)، وارتفاع ⁦ST⁩ متعاكس 5 مللي متر أو أكتر (نقطتين)، و3 نقاط أو أكتر معناها احتشاء (⁦StatPearls 2024⁩)",
        "⁦Sgarbossa⁩ الأصلية حساسيتها 49% بس ونوعيتها فوق 90%، وعشان كده اتعدّلت (⁦StatPearls 2024⁩)",
-       "التعديل: المعيار التالت بقى نسبة — ارتفاع ⁦ST⁩ متعاكس أكتر من 25% من عمق ⁦QRS⁩ السالب، والحساسية بتطلع 80% من غير ما النوعية تقل (⁦StatPearls 2024⁩)",
-       "النسخة المنشورة من التعديل بتشترط ارتفاع ⁦ST 1⁩ مللي متر على الأقل مع نسبة ⁦ST/S⁩ من -0.25 أو أقل، وأي معيار واحد من التلاتة يكفي (⁦Ann Emerg Med 2012⁩)",
-       "⁦ESC 2021⁩ بتشترط شق أو تدريج في التلت الأوسط من ⁦QRS⁩ في اتنين على الأقل من ⁦V1⁩ و⁦V2⁩ و⁦V5⁩ و⁦V6⁩ و⁦I⁩ و⁦aVL⁩، مع زمن ذروة ⁦R 60⁩ مللي ثانية في ⁦V5⁩ أو ⁦V6⁩ — يعني تفاصيل الشكل مختلفة عن ⁦ACC/AHA/HRS (StatPearls 2024⁩)"
+       "التعديل: المعيار التالت بقى نسبة: ارتفاع ⁦ST⁩ متعاكس أكتر من 25% من عمق ⁦QRS⁩ السالب، والحساسية بتطلع 80% من غير ما النوعية تقل (⁦StatPearls 2024⁩)",
+       "النسخة المنشورة من التعديل بتشترط ارتفاع ⁦ST 1⁩ مللي متر على الأقل مع نسبة ⁦ST/S⁩ من ⁦-0.25⁩ أو أقل، وأي معيار واحد من التلاتة يكفي (⁦Ann Emerg Med 2012⁩)",
+       "⁦ESC 2021⁩ بتشترط شق أو تدريج في التلت الأوسط من ⁦QRS⁩ في اتنين على الأقل من ⁦V1⁩ و⁦V2⁩ و⁦V5⁩ و⁦V6⁩ و⁦I⁩ و⁦aVL⁩، مع زمن ذروة ⁦R 60⁩ مللي ثانية في ⁦V5⁩ أو ⁦V6⁩، يعني تفاصيل الشكل مختلفة عن ⁦ACC/AHA/HRS (StatPearls 2024⁩)"
       ],
       "en": [
        "The original Sgarbossa rule scores points: concordant ST elevation of 1 mm or more (5 points), concordant ST depression of 1 mm or more in V1 to V3 (3 points), and discordant ST elevation of 5 mm or more (2 points); 3 points or more means infarction. (StatPearls 2024)",
@@ -6041,7 +6041,7 @@
       {
        "ar": "نسبة ⁦ST/S⁩ في ⁦Sgarbossa⁩ المعدلة",
        "en": "ST/S ratio in modified Sgarbossa",
-       "value": "-0.25 أو أقل، أو 25% من عمق ⁦QRS⁩",
+       "value": "⁦-0.25⁩ أو أقل، أو 25% من عمق ⁦QRS⁩",
        "value_en": "-0.25 or less, or 25% of the QRS depth"
       },
       {
@@ -6052,7 +6052,7 @@
       }
      ],
      "error": {
-      "ar": "أشهر غلطة: تقرا التعاكس الطبيعي بين ⁦ST-T⁩ و⁦QRS⁩ في ⁦LBBB⁩ على إنه إسكيميا، أو تسيب التخطيط كله لما تشوف بلوك — التغيير الحقيقي بيتقاس بمعايير ⁦Sgarbossa⁩ المعدلة مش بالإحساس.",
+      "ar": "أشهر غلطة: تقرا التعاكس الطبيعي بين ⁦ST-T⁩ و⁦QRS⁩ في ⁦LBBB⁩ على إنه إسكيميا، أو تسيب التخطيط كله لما تشوف بلوك. التغيير الحقيقي بيتقاس بمعايير ⁦Sgarbossa⁩ المعدلة مش بالإحساس.",
       "en": "Commonest error: reading the expected discordance between ST-T and the QRS in LBBB as ischaemia, or abandoning the whole trace once a block is seen - a real change is judged by the modified Sgarbossa criteria, not by feel."
      },
      "sources": [
