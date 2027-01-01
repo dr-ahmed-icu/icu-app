@@ -4067,6 +4067,126 @@
    ]
   },
   {
+   "id": "tca",
+   "ar": "توقف القلب بسبب الصدمة (ANZCOR 2026)",
+   "en": "Traumatic cardiac arrest (ANZCOR 2026)",
+   "topics": [
+    {
+     "id": "tca",
+     "ar": "توقف القلب بسبب الصدمة",
+     "en": "Cardiac arrest due to trauma",
+     "level1": {
+      "ar": [
+       "الإنعاش في توقف القلب الرضحي مش عبث إلا لو فيه إصابات مستحيلة الحياة — الإرشاد بيوصي بالمحاولة (ANZCOR 2026)",
+       "أولوية أولى: وقف النزف الظاهر (ANZCOR 2026)",
+       "استعادة حجم الدم ممكن تسبق مجرى الهواء والتنفس: لو نقص الحجم محتمل، بلعة سوائل 20 مل/كجم بأسرع ما يمكن (Class B، LOE IV) (ANZCOR 2026)",
+       "في النزف الغزير: بلازما مجمدة طازجة وكريات حمراء بنسبة 1:1 أو 1:2 (Class B، LOE III) (ANZCOR 2026)",
+       "أي مريض بتوقف قلب وصدمة صدرية مش بيستجيب لفتح مجرى الهواء واستعادة الحجم: فك الضغط عن الصدر (ANZCOR 2026)",
+       "الانصباب التاموري الرضحي: التصريف الجراحي أفضل من البزل بالإبرة (ANZCOR 2026)",
+       "توقف القلب بسبب صدمة نافذة أكثر استجابة لبضع الصدر من الصدمة الكليلة، والفايدة نادرة لو اتعمل بعد أكتر من 10 دقايق من التوقف (ANZCOR 2026)",
+       "الأولويات في التوقف الرضحي: وقف النزف، استعادة الحجم، فتح مجرى الهواء، وفك ضغط الصدر — قبل الضغطات والصدمات والأدرينالين، إلا لو فيه سبب طبي سبق الإصابة (ANZCOR 2026)",
+       "الضغطات لفترة أطول من 10 دقايق بعد تصحيح الأسباب القابلة للعكس تقريبًا ما بترجعش بنتيجة كويسة (ANZCOR 2026)",
+       "دم مضاد للتخثر بالسترات بجرعات كبيرة بينزّل الكالسيوم المتأين — عوّض بكالسيوم جلوكونات أو كلوريد، والأفضل على قياس المستوى (ANZCOR 2026)"
+      ],
+      "en": [
+       "Resuscitation in traumatic cardiac arrest is not futile unless injuries are obviously incompatible with life - the guideline recommends attempting it (ANZCOR 2026)",
+       "First priority: stop any obvious bleeding (ANZCOR 2026)",
+       "Restoring circulating volume may take priority over airway and breathing: if hypovolaemia is likely, give a 20 mL/kg fluid bolus as rapidly as possible (Class B, LOE IV) (ANZCOR 2026)",
+       "In exsanguinating haemorrhage: thawed fresh frozen plasma and red cells in a 1:1 or 1:2 ratio (Class B, LOE III) (ANZCOR 2026)",
+       "Any patient in cardiac arrest with suspected chest trauma not responding to airway opening and volume restoration: decompress the chest (ANZCOR 2026)",
+       "Traumatic tamponade: surgical drainage is preferable to needle pericardiocentesis (ANZCOR 2026)",
+       "Cardiac arrest from penetrating trauma responds to thoracotomy more often than blunt trauma, and benefit is rare if it starts more than 10 minutes after arrest (ANZCOR 2026)",
+       "Priorities in traumatic arrest: bleeding control, volume restoration, airway opening, and chest decompression - ahead of compressions, defibrillation and adrenaline, unless a medical cause preceded the injury (ANZCOR 2026)",
+       "Compressions beyond 10 minutes after reversible causes are addressed almost never produce a good outcome (ANZCOR 2026)",
+       "Large volumes of citrate-anticoagulated blood lower ionised calcium - replace with calcium gluconate or calcium chloride, ideally titrated to measured levels (ANZCOR 2026)"
+      ]
+     },
+     "level2": {
+      "ar": [
+       "أسباب الموت المبكر اللي ممكن تتجنب: انسداد مجرى الهواء، استرواح صدري ضاغط، ونزف (ANZCOR 2026)",
+       "في دراسات ما بعد الوفاة العسكرية: النزف حوالي 60% من الوفيات اللي كان ممكن تتجنب، واسترواح صدري ضاغط 33%، وانسداد مجرى الهواء 7% (ANZCOR 2026)",
+       "في المدنيين: الانصباب التاموري مسؤول عن 10% من توقفات القلب الرضحية (ANZCOR 2026)",
+       "معظم وفيات الصدمة بتحصل في أول 5 دقايق بعد الإصابة، وأغلبها مش ممكن منعها (ANZCOR 2026)",
+       "نقل الدم في مكان الحادث ممكن؛ ولو منتجات الدم مش متاحة استخدم كريستالويد واستبدلها بمنتجات الدم بأسرع ما يمكن (ANZCOR 2026)",
+       "حالات بمسارات مختلفة: إصابة الرأس المعزولة، متلازمة السحق، وcommotio cordis (ANZCOR 2026)"
+      ],
+      "en": [
+       "Preventable causes of early death: airway obstruction, tension pneumothorax, and haemorrhage (ANZCOR 2026)",
+       "Military post-mortem studies: haemorrhage accounts for about 60% of preventable deaths, tension pneumothorax 33%, and airway obstruction 7% (ANZCOR 2026)",
+       "In civilian data: tamponade causes 10% of traumatic cardiac arrests (ANZCOR 2026)",
+       "Most trauma deaths happen in the first 5 minutes after injury and most cannot be prevented (ANZCOR 2026)",
+       "Prehospital blood transfusion is feasible; if blood products are unavailable use crystalloid and replace it with blood products as soon as possible (ANZCOR 2026)",
+       "Separate pathways: isolated head injury, crush syndrome, and commotio cordis (ANZCOR 2026)"
+      ]
+     },
+     "numbers": [
+      {
+       "ar": "بلعة السوائل",
+       "en": "Fluid bolus",
+       "value": "20 مل/كجم (حوالي 1.4 لتر لمريض 70 كجم)",
+       "value_en": "20 mL/kg (about 1.4 L in a 70 kg patient)"
+      },
+      {
+       "ar": "نسبة البلازما للكريات في النزف الغزير",
+       "en": "Plasma to red cells in exsanguination",
+       "value": "1:1 أو 1:2",
+       "value_en": "1:1 or 1:2"
+      },
+      {
+       "ar": "بضع الصدر — نافذة الفايدة",
+       "en": "Thoracotomy - window of benefit",
+       "value": "أقل من 10 دقايق من التوقف",
+       "value_en": "under 10 minutes from arrest"
+      },
+      {
+       "ar": "الضغطات — حد الفايدة",
+       "en": "Compressions - limit of benefit",
+       "value": "أكتر من 10 دقايق",
+       "value_en": "more than 10 minutes"
+      },
+      {
+       "ar": "النزف من الوفيات اللي ممكن تتجنب",
+       "en": "Haemorrhage share of preventable deaths",
+       "value": "حوالي 60%",
+       "value_en": "about 60%"
+      },
+      {
+       "ar": "استرواح صدري ضاغط",
+       "en": "Tension pneumothorax",
+       "value": "33%",
+       "value_en": "33%"
+      },
+      {
+       "ar": "انسداد مجرى الهواء",
+       "en": "Airway obstruction",
+       "value": "7%",
+       "value_en": "7%"
+      },
+      {
+       "ar": "الانصباب التاموري في المدنيين",
+       "en": "Tamponade in civilian data",
+       "value": "10%",
+       "value_en": "10%"
+      },
+      {
+       "ar": "معظم وفيات الصدمة",
+       "en": "Most trauma deaths",
+       "value": "أول 5 دقايق",
+       "value_en": "first 5 minutes"
+      }
+     ],
+     "error": {
+      "ar": "أشهر غلطة: تبدأ الضغطات والأدرينالين قبل ما توقف النزف وتفك الضغط عن الصدر — الإرشاد بيقول الأسباب الأول. وغلطة تانية: بزل إبرة للانصباب التاموري بدل التصريف الجراحي.",
+      "en": "Commonest error: starting compressions and adrenaline before controlling bleeding and decompressing the chest - the guideline puts the causes first. Second error: needle pericardiocentesis instead of surgical drainage for tamponade."
+     },
+     "sources": [
+      "anzcor_tca"
+     ],
+     "figures": []
+    }
+   ]
+  },
+  {
    "id": "niv",
    "ar": "التهوية غير الباضعة (NIV/BiPAP)",
    "en": "Noninvasive ventilation (NIV/BiPAP)",
@@ -8466,6 +8586,11 @@
    "ar": "Calle S وTimmermans F وDe Pooter J، «تعريف حصار الفرع الأيسر حسب معايير الجمعية الأوروبية لأمراض القلب 2021»، Neth Heart J 2022;30(11):495-498",
    "en": "Calle S, Timmermans F, De Pooter J, Defining left bundle branch block according to the new 2021 European Society of Cardiology criteria, Neth Heart J 2022;30(11):495-498",
    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9613831/"
+  },
+  "anzcor_tca": {
+   "ar": "ANZCOR، الإرشاد 11.10.1 — إدارة توقف القلب بسبب الصدمة، 2026",
+   "en": "ANZCOR, Guideline 11.10.1 Management of Cardiac Arrest due to Trauma, 2026",
+   "url": "https://www.anzcor.org/home/adult-advanced-life-support/guideline-11-10-1-management-of-cardiac-arrest-due-to-trauma"
   }
  },
  "probe_types": [
