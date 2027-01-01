@@ -6442,7 +6442,7 @@
        "الخط الأول في معظم الطوارئ الضغطية: لابيتالول أو نيكارديبين — والاتنين المفروض يكونوا في قائمة الأدوية الأساسية لأي قسم طوارئ أو عناية (ESC Council 2019)",
        "قيس الضغط في الإيدين والرجل: الفرق بينهم بيوجّهك لمرض الشريان الأورطي الحاد (ESC Council 2019)",
        "أعد القياس قبل ما تتسرع — نسبة معتبرة من المرضى ضغطهم بينزل لوحده من غير دوا (ESC Council 2019)",
-       "خد بالك من الخفض الزيادة: نزول أكبر من 50% في متوسط الضغط اتارتبط بجلطة دماغية وموت في ارتفاع الضغط الخبيث (ESC Council 2019)"
+       "خد بالك من الخفض الزيادة: نزول أكبر من 50% في متوسط الضغط ارتبط بجلطة دماغية وموت في ارتفاع الضغط الخبيث (ESC Council 2019)"
       ],
       "en": [
        "An emergency is a very high blood pressure with acute damage to an organ caused by that pressure. Without acute organ damage the situation is not an emergency: it is treated with oral drugs or by adjusting the current treatment, and rapid lowering is not recommended because it causes cardiovascular complications (ESC Council 2019)",
@@ -6459,12 +6459,12 @@
       "ar": [
        "مفيش تجارب عشوائية قارنت استراتيجيات العلاج في معظم أنواع الطوارئ الضغطية، ما عدا خفض الضغط في الجلطة الإقفارية والنزفية — أغلب الاستراتيجيات إجماع من الخبرة والملاحظة (ESC Council 2019)",
        "الحالة اللي مش طارئة: بعد ما تقرر تضيف دوا، اقترح مراقبة ساعتين على الأقل لتقييم النتيجة والأمان، والنيفيديبين قصير المفعول ممنوع (ESC Council 2019)",
-       "في ارتفاع الضغط الخبيث الاستجابة لمثبطات الجهاز الرينين-أنجيوتنسين مش مضمونة، والكوبالت الكبير في الضغط هو اللي بيتجنب (ESC Council 2019)"
+       "في ارتفاع الضغط الخبيث الاستجابة لمثبطات الجهاز الرينين-أنجيوتنسين مش مضمونة، واللي بيتجنب هو النزول الكبير في الضغط مش الدوا نفسه (ESC Council 2019)"
       ],
       "en": [
        "There are no randomised trials comparing treatment strategies in most hypertensive emergencies, except for blood pressure lowering in ischaemic and haemorrhagic stroke - most strategies are consensus from experience and observation (ESC Council 2019)",
        "The situation that is not an emergency: once you decide to add a drug, a monitoring period of at least two hours is suggested to judge effect and safety, and short-acting nifedipine is not used (ESC Council 2019)",
-       "In malignant hypertension the response to renin-angiotensin system blockers is unpredictable, and it is the size of the pressure drop that is avoided (ESC Council 2019)"
+       "In malignant hypertension the response to renin-angiotensin system blockers is unpredictable, and what is avoided is a large pressure drop, not the drug itself (ESC Council 2019)"
       ]
      },
      "error": {
@@ -6546,8 +6546,8 @@
       }
      ],
      "note": {
-      "ar": "أحدث إرشاد للضغط من ESC هو 2024، والجدول اللي فوق من مستند ESC Council المتخصص في الطوارئ الضغطية (2019) لأنه هو اللي بيفصّل الهدف لكل عضو. الاتنين متسجلين في المصادر تحت. الجرعات مش على الصفحة دي عن قصد.",
-      "en": "The newest ESC blood pressure guideline is 2024; the table above comes from the ESC Council document specific to hypertensive emergencies (2019), because that is the one that breaks the target down by organ. Both are listed under sources. Drug doses are deliberately not on this page."
+      "ar": "أحدث إرشاد للضغط من ESC هو 2024، والجدول اللي تحت من مستند ESC Council المتخصص في الطوارئ الضغطية (2019) لأنه هو اللي بيفصّل الهدف لكل عضو. الاتنين متسجلين في المصادر تحت. الجرعات مش على الصفحة دي عن قصد.",
+      "en": "The newest ESC blood pressure guideline is 2024; the table below comes from the ESC Council document specific to hypertensive emergencies (2019), because that is the one that breaks the target down by organ. Both are listed under sources. Drug doses are deliberately not on this page."
      },
      "sources": [
       "esc19",
