@@ -10566,6 +10566,98 @@
      "figures": []
     }
    ]
+  },
+  {
+   "id": "bpckd",
+   "ar": "الضغط في مرض الكلى المزمن (⁦KDIGO 2021⁩)",
+   "en": "Blood pressure in CKD (KDIGO 2021)",
+   "topics": [
+    {
+     "id": "bpckd",
+     "ar": "الضغط في مرض الكلى المزمن: الهدف والقياس والدوا",
+     "en": "Blood pressure in CKD: target, measurement and drugs",
+     "level1": {
+      "ar": [
+       "الهدف: ضغط انقباضي أقل من 120 مم زئبق لو المريض بيتحمله، بشرط قياس منضبط في العيادة (توصية مشروطة، ⁦2B) (KDIGO 2021⁩)",
+       "تحذير في نفس التوصية: تطبيق هدف 120 على قياس غير منضبط ممكن يكون خطر (⁦KDIGO 2021⁩)",
+       "القياس المنضبط في العيادة هو الموصى به بدل القياس العادي (توصية قوية، ⁦1B⁩)، وقياس البيت أو المراقبة المتنقلة بتكمّله (⁦KDIGO 2021⁩)",
+       "ممكن تخفف العلاج في مريض عمره المتوقع قصير جدًا أو عنده هبوط ضغط انتصابي بأعراض (⁦KDIGO 2021⁩)",
+       "مثبطات الرينين⁦-⁩أنجيوتنسين (⁦ACEi⁩ أو ⁦ARB⁩) تبدأ لو فيه ألبومين شديد الزيادة بدون سكر (⁦G1⁩ إلى ⁦G4⁩، ⁦A3⁩) — توصية قوية (⁦KDIGO 2021⁩)",
+       "ولو ألبومين متوسط الزيادة بدون سكر (⁦G1⁩ إلى ⁦G4⁩، ⁦A2⁩) — توصية مشروطة (⁦KDIGO 2021⁩)",
+       "ولو فيه سكر مع ألبومين متوسط أو شديد (⁦G1⁩ إلى ⁦G4⁩، ⁦A2⁩ و⁦A3⁩) — توصية قوية (⁦KDIGO 2021⁩)",
+       "ممنوع الجمع بين ⁦ACEi⁩ و⁦ARB⁩ ومثبط الرينين المباشر مع بعض في مريض الكلى، بسكر أو من غيره (توصية قوية، ⁦1B) (KDIGO 2021⁩)"
+      ],
+      "en": [
+       "Target: systolic blood pressure under 120 mm Hg when tolerated, using standardized office measurement (conditional recommendation, 2B). (KDIGO 2021)",
+       "The same recommendation warns that applying the 120 target to a non-standardized measurement can be hazardous. (KDIGO 2021)",
+       "Standardized office measurement is recommended over routine office measurement (strong, 1B), with home or ambulatory monitoring as a complement. (KDIGO 2021)",
+       "Less intensive treatment is reasonable with a very limited life expectancy or symptomatic postural hypotension. (KDIGO 2021)",
+       "Start a renin-angiotensin inhibitor (ACEi or ARB) with severely increased albuminuria without diabetes (G1 to G4, A3): strong recommendation. (KDIGO 2021)",
+       "With moderately increased albuminuria without diabetes (G1 to G4, A2): conditional recommendation. (KDIGO 2021)",
+       "With diabetes and moderately or severely increased albuminuria (G1 to G4, A2 and A3): strong recommendation. (KDIGO 2021)",
+       "Never combine an ACEi, an ARB and a direct renin inhibitor in CKD, with or without diabetes (strong, 1B). (KDIGO 2021)"
+      ]
+     },
+     "level2": {
+      "ar": [
+       "الصوديوم: أقل من 2 جم في اليوم، أو أقل من 90 ملي مكافئ، أو أقل من 5 جم ملح (توصية مشروطة) (⁦KDIGO 2021⁩)",
+       "النشاط البدني: 150 دقيقة أسبوعيًا على الأقل بشدة متوسطة أو حسب تحمّل المريض (توصية مشروطة) (⁦KDIGO 2021⁩)",
+       "في زرع الكلى: الهدف أقل من 130 انقباضي وأقل من 80 انبساطي، وأول اختيار حاجز كالسيوم ثنائي هيدروبيريدين أو ⁦ARB (KDIGO 2021⁩)"
+      ],
+      "en": [
+       "Sodium: under 2 g per day, or under 90 mmol, or under 5 g of salt (conditional). (KDIGO 2021)",
+       "Physical activity: at least 150 minutes a week at moderate intensity, or to the patient's tolerance (conditional). (KDIGO 2021)",
+       "In kidney transplant recipients: a target under 130 systolic and under 80 diastolic, with a dihydropyridine calcium channel blocker or an ARB as first-line. (KDIGO 2021)"
+      ]
+     },
+     "numbers": [
+      {
+       "ar": "هدف الضغط الانقباضي في الكلى المزمن",
+       "en": "Systolic target in CKD",
+       "value": "أقل من 120 مم زئبق",
+       "value_en": "under 120 mm Hg"
+      },
+      {
+       "ar": "قوة التوصية",
+       "en": "Strength",
+       "value": "مشروطة، ⁦2B⁩",
+       "value_en": "conditional, 2B"
+      },
+      {
+       "ar": "الصوديوم اليومي",
+       "en": "Daily sodium",
+       "value": "أقل من 2 جم (90 ملي مكافئ)",
+       "value_en": "under 2 g (90 mmol)"
+      },
+      {
+       "ar": "الملح اليومي",
+       "en": "Daily salt",
+       "value": "أقل من 5 جم",
+       "value_en": "under 5 g"
+      },
+      {
+       "ar": "النشاط البدني",
+       "en": "Physical activity",
+       "value": "150 دقيقة أسبوعيًا",
+       "value_en": "150 minutes a week"
+      },
+      {
+       "ar": "هدف زرع الكلى",
+       "en": "Transplant target",
+       "value": "أقل من 130 على 80",
+       "value_en": "under 130 over 80"
+      }
+     ],
+     "error": {
+      "ar": "غلطة: تاخد قياس ضغط عادي في العيادة وتطبّق عليه هدف 120. الإرشاد نفسه بيقول ده ممكن يكون خطر؛ الهدف مربوط بالقياس المنضبط، والقياس العادي مش بديل عنه.",
+      "en": "Error: taking a routine office reading and applying the 120 target to it. The guideline itself calls that hazardous; the target belongs to standardized measurement, and a routine reading is no substitute."
+     },
+     "sources": [
+      "kdigo21bp"
+     ],
+     "figures": []
+    }
+   ]
   }
  ],
  "sources": {
@@ -11159,6 +11251,11 @@
    "ar": "Chen JY وآخرون، Clin Kidney J 2022;15(5):974-984، البدء المبكر مقابل الانتظار في الغسيل (doi:10.1093/ckj/sfac011)",
    "en": "Chen JY et al., Clin Kidney J 2022;15(5):974-984, accelerated versus watchful-waiting KRT (doi:10.1093/ckj/sfac011)",
    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9050527/"
+  },
+  "kdigo21bp": {
+   "ar": "KDIGO 2021، إرشاد ضغط الدم في مرض الكلى المزمن، Kidney Int 2021;99(3S):S1-S87",
+   "en": "KDIGO 2021 Clinical Practice Guideline for the Management of Blood Pressure in CKD, Kidney Int 2021;99(3S):S1-S87",
+   "url": "https://kdigo.org/wp-content/uploads/2016/10/KDIGO-2021-BP-GL.pdf"
   }
  },
  "probe_types": [
