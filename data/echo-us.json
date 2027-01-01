@@ -6425,6 +6425,139 @@
    ]
   },
   {
+   "id": "htn",
+   "ar": "الضغط الطارئ",
+   "en": "Hypertensive emergency",
+   "topics": [
+    {
+     "id": "htn-em-def",
+     "ar": "الطارئ ولا مش طارئ: التعريف",
+     "en": "Emergency or not: the definition",
+     "level1": {
+      "ar": [
+       "الطارئ = ضغط عالي جدًا مع تلف حاد في عضو سببه الضغط نفسه. من غير تلف حاد في عضو، الحالة مش طارئة: بتتعالج بأدوية فموية أو بتعديل العلاج الحالي، والخفض السريع ممنوع لأنه بيعمل مضاعفات قلبية وعائية (ESC Council 2019)",
+       "تلف العضو الحاد اللي بيعرّف الطارئ: الجلطة الدماغية الإقفارية أو النزفية، اعتلال الأوعية الدقيقة والدماغ الضغطي، الوذمة الرئوية القلبية، نقص تروية القلب، ومرض الشريان الأورطي الحاد (ESC Council 2019)",
+       "العلاج في الطارئ بتحكمه نوع العضو المصاب مش رقم الضغط — سرعة الخفض وقدره ونوع الدوا بتختلف من عضو لعضو (ESC Council 2019)",
+       "في معظم الحالات: دوا وريدي في مكان فيه مراقبة ديناميكية دقيقة؛ والخفض لازم يكون سريع في الوذمة الرئوية ومرض الأورطي الحاد، وبيتأجل عمومًا في الجلطة الإقفارية (ESC Council 2019)",
+       "الخط الأول في معظم الطوارئ الضغطية: لابيتالول أو نيكارديبين — والاتنين المفروض يكونوا في قائمة الأدوية الأساسية لأي قسم طوارئ أو عناية (ESC Council 2019)",
+       "قيس الضغط في الإيدين والرجل: الفرق بينهم بيوجّهك لمرض الشريان الأورطي الحاد (ESC Council 2019)",
+       "أعد القياس قبل ما تتسرع — نسبة معتبرة من المرضى ضغطهم بينزل لوحده من غير دوا (ESC Council 2019)",
+       "خد بالك من الخفض الزيادة: نزول أكبر من 50% في متوسط الضغط اتارتبط بجلطة دماغية وموت في ارتفاع الضغط الخبيث (ESC Council 2019)"
+      ],
+      "en": [
+       "An emergency is a very high blood pressure with acute damage to an organ caused by that pressure. Without acute organ damage the situation is not an emergency: it is treated with oral drugs or by adjusting the current treatment, and rapid lowering is not recommended because it causes cardiovascular complications (ESC Council 2019)",
+       "The acute organ damage that defines an emergency: ischaemic or haemorrhagic stroke, hypertensive microangiopathy and encephalopathy, cardiogenic pulmonary oedema, coronary ischaemia, and acute aortic disease (ESC Council 2019)",
+       "Treatment in an emergency is driven by which organ is affected, not by the blood pressure number - how fast and how far to lower, and which drug, differ from one organ to the next (ESC Council 2019)",
+       "In most cases: an intravenous drug in an area with close haemodynamic monitoring; lowering must be rapid in pulmonary oedema and acute aortic disease, and is generally deferred in ischaemic stroke (ESC Council 2019)",
+       "First line in most hypertensive emergencies: labetalol or nicardipine - both should be on the essential drug list of any emergency department or intensive care unit (ESC Council 2019)",
+       "Measure blood pressure in both arms and in the leg: a difference between them points to acute aortic disease (ESC Council 2019)",
+       "Repeat the measurement before you rush - in a significant proportion of patients the pressure falls on its own without any drug (ESC Council 2019)",
+       "Watch for over-lowering: a fall of more than 50% in mean arterial pressure has been linked to ischaemic stroke and death in malignant hypertension (ESC Council 2019)"
+      ]
+     },
+     "level2": {
+      "ar": [
+       "مفيش تجارب عشوائية قارنت استراتيجيات العلاج في معظم أنواع الطوارئ الضغطية، ما عدا خفض الضغط في الجلطة الإقفارية والنزفية — أغلب الاستراتيجيات إجماع من الخبرة والملاحظة (ESC Council 2019)",
+       "الحالة اللي مش طارئة: بعد ما تقرر تضيف دوا، اقترح مراقبة ساعتين على الأقل لتقييم النتيجة والأمان، والنيفيديبين قصير المفعول ممنوع (ESC Council 2019)",
+       "في ارتفاع الضغط الخبيث الاستجابة لمثبطات الجهاز الرينين-أنجيوتنسين مش مضمونة، والكوبالت الكبير في الضغط هو اللي بيتجنب (ESC Council 2019)"
+      ],
+      "en": [
+       "There are no randomised trials comparing treatment strategies in most hypertensive emergencies, except for blood pressure lowering in ischaemic and haemorrhagic stroke - most strategies are consensus from experience and observation (ESC Council 2019)",
+       "The situation that is not an emergency: once you decide to add a drug, a monitoring period of at least two hours is suggested to judge effect and safety, and short-acting nifedipine is not used (ESC Council 2019)",
+       "In malignant hypertension the response to renin-angiotensin system blockers is unpredictable, and it is the size of the pressure drop that is avoided (ESC Council 2019)"
+      ]
+     },
+     "error": {
+      "ar": "أشهر غلطة: تسمية أي ضغط عالي «طارئ» وتنزل بيه بسرعة — الطارئ هو التلف الحاد في العضو مش الرقم. وغلطة تانية: تبني القرار على قراءة واحدة؛ القياس المتكرر جزء من التقييم لأن الضغط بينزل لوحده في ناس كتير. وغلطة تالتة: تعالج الطارئ بدوا فموي وتستنى — الطارئ محتاج وريدي ومراقبة.",
+      "en": "Commonest error: labelling any high reading an emergency and dropping it fast - the emergency is the acute organ damage, not the number. Second error: deciding on a single reading; repeated measurement is part of the assessment because pressure falls on its own in many patients. Third error: treating an emergency with an oral drug and waiting - an emergency needs an intravenous drug and monitoring."
+     },
+     "sources": [
+      "esc19"
+     ]
+    },
+    {
+     "id": "htn-em-target",
+     "ar": "الأهداف لكل عضو",
+     "en": "Targets by organ",
+     "level1": {
+      "ar": [
+       "الأرقام دي أهداف لكل عضو على حدة، مش رقم واحد لكل المرضى (ESC Council 2019)",
+       "القاعدة العامة: متوسط الضغط ينزل 20% إلى 25% في أول ساعة، وبعد كده تحافظ على الهدف من ساعتين لست ساعات، ولو نزل أكتر من المتوقع ادّي سوائل (BMJ 2023)",
+       "مرض الشريان الأورطي الحاد هو الاستثناء اللي عايز أسرع وأعمق خفض: انقباضي أقل من 120 ونبض أقل من 60، والهدف بيتحقق بإيزمولول مع نيتروبروسيد أو نيتروغليسرين أو نيكارديبين (ESC Council 2019)",
+       "الوذمة الرئوية القلبية والحدث الإكليلي الحاد: الهدف انقباضي أقل من 140، والخفض فوري (ESC Council 2019)",
+       "الجلطة الدماغية الإقفارية والنزفية: أرقام الضغط فيها في سكشن السكتة لأنه أحدث (AHA/ASA 2026) — مش بنكررها هنا عشان متبقاش صفحتين برقمين مختلفين",
+       "ارتفاع الضغط الخبيث والدماغ الضغطي: متوسط الضغط ينزل 20% إلى 25% — في الدماغ الضغطي فوري، وفي الخبيث خلال ساعات (ESC Council 2019)"
+      ],
+      "en": [
+       "These are targets per organ, not one number for every patient (ESC Council 2019)",
+       "The general rule: mean arterial pressure comes down 20% to 25% in the first hour, then the target is held for two to six hours, and if it drops further than intended give fluids (BMJ 2023)",
+       "Acute aortic disease is the exception that needs faster and deeper lowering: systolic under 120 and heart rate under 60, reached with esmolol plus nitroprusside, nitroglycerine or nicardipine (ESC Council 2019)",
+       "Cardiogenic pulmonary oedema and an acute coronary event: the target is systolic under 140, and lowering is immediate (ESC Council 2019)",
+       "Ischaemic and haemorrhagic stroke: their blood pressure numbers sit in the stroke section because it is newer (AHA/ASA 2026) - they are not repeated here, so the app never carries two different numbers for the same patient",
+       "Malignant hypertension and hypertensive encephalopathy: mean arterial pressure comes down 20% to 25% - immediately in encephalopathy, over several hours in malignant hypertension (ESC Council 2019)"
+      ]
+     },
+     "level2": {
+      "ar": [
+       "الخفض في الدماغ الضغطي والارتفاع الخبيث بيفضل محتاج مراقبة لأن الاستجابة مش خط مستقيم: في الخبيث ممكن الضغط ينهار مع أول جرعة (ESC Council 2019)",
+       "المرأة الحامل: إكلامسيا أو ما قبل إكلامسيا شديدة أو HELLP — الهدف انقباضي أقل من 160 وانبساطي أقل من 105، والخط الأول لابيتالول أو نيكارديبين مع كبريتات الماغنيسيوم (ESC Council 2019)"
+      ],
+      "en": [
+       "Lowering in hypertensive encephalopathy and malignant hypertension still needs monitoring because the response is not a straight line: in malignant hypertension the pressure can collapse with the first dose (ESC Council 2019)",
+       "The pregnant patient: eclampsia, severe pre-eclampsia or HELLP - the target is systolic under 160 and diastolic under 105, first line labetalol or nicardipine with magnesium sulphate (ESC Council 2019)"
+      ]
+     },
+     "numbers": [
+      {
+       "ar": "ارتفاع ضغط خبيث (مع أو بدون TMA أو فشل كلوي حاد)",
+       "en": "Malignant hypertension (with or without TMA or acute renal failure)",
+       "value": "خلال ساعات، متوسط الضغط ينزل 20% إلى 25%",
+       "value_en": "over several hours, mean arterial pressure down 20% to 25%"
+      },
+      {
+       "ar": "اعتلال الدماغ الضغطي",
+       "en": "Hypertensive encephalopathy",
+       "value": "فوري، متوسط الضغط ينزل 20% إلى 25%",
+       "value_en": "immediate, mean arterial pressure down 20% to 25%"
+      },
+      {
+       "ar": "حدث إكليلي حاد",
+       "en": "Acute coronary event",
+       "value": "فوري، الانقباضي أقل من 140",
+       "value_en": "immediate, systolic under 140"
+      },
+      {
+       "ar": "وذمة رئوية قلبية حادة",
+       "en": "Acute cardiogenic pulmonary oedema",
+       "value": "فوري، الانقباضي أقل من 140",
+       "value_en": "immediate, systolic under 140"
+      },
+      {
+       "ar": "مرض الشريان الأورطي الحاد",
+       "en": "Acute aortic disease",
+       "value": "فوري، الانقباضي أقل من 120 والنبض أقل من 60",
+       "value_en": "immediate, systolic under 120 and heart rate under 60"
+      },
+      {
+       "ar": "إكلامسيا أو ما قبل إكلامسيا شديدة أو HELLP",
+       "en": "Eclampsia, severe pre-eclampsia or HELLP",
+       "value": "فوري، الانقباضي أقل من 160 والانبساطي أقل من 105",
+       "value_en": "immediate, systolic under 160 and diastolic under 105"
+      }
+     ],
+     "note": {
+      "ar": "أحدث إرشاد للضغط من ESC هو 2024، والجدول اللي فوق من مستند ESC Council المتخصص في الطوارئ الضغطية (2019) لأنه هو اللي بيفصّل الهدف لكل عضو. الاتنين متسجلين في المصادر تحت. الجرعات مش على الصفحة دي عن قصد.",
+      "en": "The newest ESC blood pressure guideline is 2024; the table above comes from the ESC Council document specific to hypertensive emergencies (2019), because that is the one that breaks the target down by organ. Both are listed under sources. Drug doses are deliberately not on this page."
+     },
+     "sources": [
+      "esc19",
+      "esc24",
+      "bmj23"
+     ]
+    }
+   ]
+  },
+  {
    "id": "wean",
    "ar": "الفصل من التهوية (weaning وSBT)",
    "en": "Liberation from mechanical ventilation",
@@ -8856,6 +8989,21 @@
    "ar": "Eberhard KE وآخرون، SATS Copenhagen 2017 (EMSS17) — خوارزمية الغاز وأسباب اضطرابات الحمض والقاعدة",
    "en": "Eberhard KE et al. SATS Copenhagen 2017 (EMSS17), ABG algorithm and causes of acid-base disturbances",
    "url": "https://emss17.sats-kbh.dk/"
+  },
+  "esc19": {
+   "ar": "van den Born BH وآخرون، ESC Council on Hypertension — مستند الموقف في علاج الطوارئ الضغطية، Eur Heart J Cardiovasc Pharmacother 2019;5(1):37-46، doi:10.1093/ehjcvp/pvy032",
+   "en": "van den Born BH et al. ESC Council on Hypertension position document on the management of hypertensive emergencies. Eur Heart J Cardiovasc Pharmacother 2019;5(1):37-46, doi:10.1093/ehjcvp/pvy032",
+   "url": "https://academic.oup.com/ehjcvp/article/5/1/37/5079054"
+  },
+  "esc24": {
+   "ar": "McEvoy JW وآخرون، 2024 ESC Guidelines for the management of elevated blood pressure and hypertension، Eur Heart J 2024;45(38):3912-4018",
+   "en": "McEvoy JW et al. 2024 ESC Guidelines for the management of elevated blood pressure and hypertension. Eur Heart J 2024;45(38):3912-4018",
+   "url": "https://academic.oup.com/eurheartj/article/45/38/3912/7741010"
+  },
+  "bmj23": {
+   "ar": "BMJ 2023;386:e077205 — تقييم وعلاج الطوارئ الضغطية (مراجعة)",
+   "en": "BMJ 2023;386:e077205, Evaluation and management of hypertensive emergency (review)",
+   "url": "https://www.bmj.com/content/386/bmj-2023-077205"
   }
  },
  "probe_types": [
