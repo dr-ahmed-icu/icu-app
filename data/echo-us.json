@@ -5302,6 +5302,84 @@
       "smith12"
      ],
      "figures": []
+    },
+    {
+     "id": "bbb",
+     "ar": "حصار الفرع الأيمن والأيسر: المعايير",
+     "en": "Right and left bundle branch block: the criteria",
+     "level1": {
+      "ar": [
+       "حصار الفرع الأيمن الكامل: QRS 120 مللي ثانية أو أكتر، ونمط rsr' أو rsR' أو rSR' في V1 وV2، وموجة S في I وV6 أطول من R أو أكتر من 40 مللي ثانية، وزمن ذروة R في V1 أكتر من 50 مللي ثانية (Ikeda، Curr Cardiol Rev 2021)",
+       "حصار الفرع الأيمن غير الكامل: QRS من 100 إلى 119 مللي ثانية في V1 وV2، وباقي المعايير زي الكامل (Ikeda، Curr Cardiol Rev 2021)",
+       "حصار الفرع الأيسر: QRS 120 مللي ثانية أو أكتر، وQS أو rS في V1، وموجة R عريضة وغالبًا منقّرة أو متدرجة في I وaVL وV5 وV6، وغياب موجة Q في V5 وV6 (Calle وآخرون، Neth Heart J 2022)",
+       "الفرق العملي: حصار الفرع الأيمن ما يمنعش تشخيص الجلطة بمعايير Q وR العادية، لأن أول 30 إلى 40 مللي ثانية من المتجه بتفضل طبيعية (Ikeda، Curr Cardiol Rev 2021)",
+       "حصار الفرع الأيسر بيمنع تقييم ارتفاع ST، فبتستخدم قاعدة Sgarbossa المعدّلة (موضوع مكافئات ارتفاع ST) (Calle وآخرون، Neth Heart J 2022)",
+       "الموجة T في الحصار متوقعة عكس الموجة النهائية للـQRS: موجبة مع R' في V1، وسالبة مع S في الليدات اليسرى — وموجة T موافقة لاتجاه QRS علامة إقفار (Ikeda، Curr Cardiol Rev 2021)"
+      ],
+      "en": [
+       "Complete right bundle branch block: QRS 120 ms or more, an rsr', rsR' or rSR' pattern in V1 and V2, an S wave in I and V6 longer than the R wave or over 40 ms, and an R peak time in V1 above 50 ms (Ikeda، Curr Cardiol Rev 2021)",
+       "Incomplete right bundle branch block: QRS between 100 and 119 ms in V1 and V2, with the other criteria as in complete block (Ikeda، Curr Cardiol Rev 2021)",
+       "Left bundle branch block: QRS 120 ms or more, QS or rS in V1, a broad and often notched or slurred R wave in I, aVL, V5 and V6, and absent Q waves in V5 and V6 (Calle وآخرون، Neth Heart J 2022)",
+       "Practical difference: right bundle branch block does not block the diagnosis of infarction by the usual Q and R criteria, because the first 30 to 40 ms of the vector stays normal (Ikeda، Curr Cardiol Rev 2021)",
+       "Left bundle branch block blocks the assessment of ST elevation, so the modified Sgarbossa rule is used instead (see the ST-elevation equivalents topic) (Calle وآخرون، Neth Heart J 2022)",
+       "The T wave in block is expected opposite to the terminal QRS: upright with an R' in V1 and inverted with an S in the left leads - a T wave concordant with the QRS signals ischaemia (Ikeda، Curr Cardiol Rev 2021)"
+      ]
+     },
+     "level2": {
+      "ar": [
+       "في V1 وV2: نمط rSR' هو الأكثر شيوعًا، وrsR' نادر وبيتسمى شكل أذن الأرنب (Ikeda، Curr Cardiol Rev 2021)",
+       "نمط QSR' في V1 وV2 مع حصار أيمن كامل = جلطة أمامية حاجزية حادة مصاحبة (Ikeda، Curr Cardiol Rev 2021)",
+       "معايير ESC 2021 لحصار الفرع الأيسر بتشدد على التنقير أو التدرج وزمن ذروة R المتأخر، وده بيزود الحساسية مقارنة بمعايير AHA (Calle وآخرون، Neth Heart J 2022)",
+       "حصار الفرع الأيمن ممكن يكون موجود من غير مرض قلبي، خصوصًا لو V1 متسجل أعلى أو على يمين مكانه المعتاد (Ikeda، Curr Cardiol Rev 2021)"
+      ],
+      "en": [
+       "In V1 and V2 the rSR' pattern is the commonest; rsR' is rare and called the bunny ear pattern (Ikeda، Curr Cardiol Rev 2021)",
+       "A QSR' pattern in V1 and V2 with complete right bundle branch block means a concurrent acute anteroseptal infarction (Ikeda، Curr Cardiol Rev 2021)",
+       "The ESC 2021 left bundle branch block criteria emphasise notching or slurring and a delayed R peak time, which raises sensitivity compared with the AHA criteria (Calle وآخرون، Neth Heart J 2022)",
+       "Right bundle branch block can exist without heart disease, particularly when V1 is recorded higher than or to the right of its usual position (Ikeda، Curr Cardiol Rev 2021)"
+      ]
+     },
+     "numbers": [
+      {
+       "ar": "حصار أيمن كامل — QRS",
+       "en": "Complete RBBB - QRS",
+       "value": "120 مللي ثانية أو أكتر",
+       "value_en": "120 ms or more"
+      },
+      {
+       "ar": "حصار أيمن — موجة S في I وV6",
+       "en": "RBBB - S wave in I and V6",
+       "value": "أطول من R أو أكتر من 40 مللي ثانية",
+       "value_en": "longer than R or over 40 ms"
+      },
+      {
+       "ar": "حصار أيمن — زمن ذروة R في V1",
+       "en": "RBBB - R peak time in V1",
+       "value": "أكتر من 50 مللي ثانية",
+       "value_en": "above 50 ms"
+      },
+      {
+       "ar": "حصار أيمن غير كامل — QRS",
+       "en": "Incomplete RBBB - QRS",
+       "value": "من 100 إلى 119 مللي ثانية",
+       "value_en": "100 to 119 ms"
+      },
+      {
+       "ar": "حصار أيسر — QRS",
+       "en": "LBBB - QRS",
+       "value": "120 مللي ثانية أو أكتر",
+       "value_en": "120 ms or more"
+      }
+     ],
+     "error": {
+      "ar": "أشهر غلطة: تشخيص حصار الفرع الأيسر بـQRS عريض لوحده — لازم بقية المعايير، وإلا هتطبق قاعدة Sgarbossa على مريض مش عنده حصار أيسر حقيقي. وغلطة تانية: تحسب حصار الفرع الأيمن مانع لتشخيص الجلطة — مش مانع.",
+      "en": "Commonest error: diagnosing left bundle branch block on a wide QRS alone - the rest of the criteria are required, otherwise Sgarbossa gets applied to a patient who does not have true LBBB. Second error: treating right bundle branch block as a barrier to diagnosing infarction - it is not."
+     },
+     "sources": [
+      "ikeda21",
+      "calle22"
+     ],
+     "figures": []
     }
    ]
   },
@@ -8378,6 +8456,16 @@
    "ar": "Cuker A وآخرون، إرشاد الجمعية الأمريكية لأمراض الدم 2018 لإدارة الانصمام الخثاري الوريدي: نقص الصفائح المحرّض بالهيبارين، Blood Adv 2018;2(22):3360-3392",
    "en": "Cuker A et al., American Society of Hematology 2018 guidelines for management of venous thromboembolism: heparin-induced thrombocytopenia, Blood Adv 2018;2(22):3360-3392",
    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6258919/"
+  },
+  "ikeda21": {
+   "ar": "Ikeda T، «حصار الفرع الأيمن: اعتبارات حالية»، Curr Cardiol Rev 2021;17(1):24-30",
+   "en": "Ikeda T, Right Bundle Branch Block: Current Considerations, Curr Cardiol Rev 2021;17(1):24-30",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8142372/"
+  },
+  "calle22": {
+   "ar": "Calle S وTimmermans F وDe Pooter J، «تعريف حصار الفرع الأيسر حسب معايير الجمعية الأوروبية لأمراض القلب 2021»، Neth Heart J 2022;30(11):495-498",
+   "en": "Calle S, Timmermans F, De Pooter J, Defining left bundle branch block according to the new 2021 European Society of Cardiology criteria, Neth Heart J 2022;30(11):495-498",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9613831/"
   }
  },
  "probe_types": [
