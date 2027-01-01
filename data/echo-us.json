@@ -6187,6 +6187,244 @@
    ]
   },
   {
+   "id": "acidbase",
+   "ar": "الغازات والحمض والقاعدة",
+   "en": "Blood gases and acid-base",
+   "topics": [
+    {
+     "id": "abg-read",
+     "ar": "قراءة الغاز في أربع خطوات",
+     "en": "Reading an ABG in four steps",
+     "level1": {
+      "ar": [
+       "القيم اللي بتقارن بيها: pH من 7.35 إلى 7.45، وPaCO2 من 35 إلى 45 مم زئبق، وHCO3 من 22 إلى 26 mmol/L، والقاعدة الزائدة من سالب 4 إلى موجب 2، وPaO2 من 75 إلى 100 مم زئبق، والتشبع من 95% إلى 100% — والمختبرات بتفرق شوية، فاتبع مدى معملك (StatPearls 2026)",
+       "أول خطوة pH: أقل من 7.35 حماض، وأكبر من 7.45 قلوية؛ ولو الرقم جوه المدى خُد 7.40 حد فاصل — يعني 7.37 يتقرأ حماض و7.42 يتقرأ قلوية (StatPearls 2026)",
+       "تاني خطوة: شوف مين ماشي مع الـpH. PaCO2 أكبر من 40 مع pH أقل من 7.4 = حماض تنفسي؛ وPaCO2 أقل من 40 مع pH أكبر من 7.4 = قلوية تنفسية (StatPearls 2026)",
+       "تالت خطوة التعويض: الجزء اللي مش ماشي مع الـpH هو التعويض. التعويض الكلوي بياخد أيام، فHCO3 عالي مع حماض تنفسي معناه إن الحالة مش حادة (StatPearls 2026)",
+       "رابع خطوة PaO2: الغاز بيقيس التهوية والتأكسج، والاتنين مش حاجة واحدة — مريض بيتهوي كويس ومش بيأكسج برضه ممكن (StatPearls 2026)",
+       "الغاز الوريدي مش بديل عن الشرياني: PaO2 أقل بحوالي 60 مم زئبق، وPaCO2 أعلى من 2 إلى 8 مم زئبق، وpH أقل بـ0.02 إلى 0.05 — وفي الصدمة الفرق بيكبر فمش ينفع تعتمد عليه (StatPearls 2026)"
+      ],
+      "en": [
+       "Normal values: pH 7.35 to 7.45, PaCO2 35 to 45 mmHg, HCO3 22 to 26 mmol/L, base excess minus 4 to plus 2, PaO2 75 to 100 mmHg, saturation 95% to 100% - laboratories differ slightly, so follow your own lab's range (StatPearls 2026)",
+       "First step, pH: under 7.35 is acidemia, above 7.45 is alkalemia; if the value sits inside the range use 7.40 as the cut-off - so 7.37 reads as acidosis and 7.42 reads as alkalemia (StatPearls 2026)",
+       "Second step: see which value agrees with the pH. PaCO2 above 40 with pH under 7.4 is respiratory acidosis; PaCO2 under 40 with pH above 7.4 is respiratory alkalosis (StatPearls 2026)",
+       "Third step, compensation: the component that does not agree with the pH is the compensation. Renal compensation takes days, so a high HCO3 with respiratory acidosis means the disorder is not acute (StatPearls 2026)",
+       "Fourth step, PaO2: the gas measures ventilation and oxygenation, and they are not the same thing - a patient can ventilate well and still not oxygenate (StatPearls 2026)",
+       "A venous gas is not a substitute for an arterial one: PaO2 is about 60 mmHg lower, PaCO2 is 2 to 8 mmHg higher, and pH is 0.02 to 0.05 lower - in shock the gap widens, so do not rely on it (StatPearls 2026)"
+      ]
+     },
+     "level2": {
+      "ar": [
+       "الغاز بيقيس pH وPaCO2 وPaO2 مباشرة، أما HCO3 والقاعدة الزائدة فمحسوبين من معادلة هندرسون-هاسلبالخ — عشان كده ممكن يختلفوا شوية عن كيمياء الدم اللي بتقيس CO2 الكلي (الفرق عادةً حوالي 1.2 mmol/L) (StatPearls 2026)",
+       "سحب العينة نفسه بيغيّر النتيجة: فقاعة هواء بتطلّع PaO2 أعلى من الحقيقي، وهيبارين زيادة بيخفف HCO3 وPaCO2 وPaO2، والعينة اللي مش متبردة لازم تتحلل بسرعة لأن PaCO2 بيزيد 3 إلى 10 مم زئبق في الساعة (Yee وآخرون 2022)"
+      ],
+      "en": [
+       "The analyzer measures pH, PaCO2 and PaO2 directly; HCO3 and base excess are calculated from the Henderson-Hasselbalch relation - which is why they can differ slightly from a chemistry panel that measures total CO2 (the difference is usually about 1.2 mmol/L) (StatPearls 2026)",
+       "The sampling itself changes the result: an air bubble raises the reported PaO2, excess heparin dilutes HCO3, PaCO2 and PaO2, and an unchilled sample must be run quickly because PaCO2 rises 3 to 10 mmHg per hour (Yee et al 2022)"
+      ]
+     },
+     "numbers": [
+      {
+       "ar": "pH",
+       "en": "pH",
+       "value": "من 7.35 إلى 7.45",
+       "value_en": "7.35 to 7.45"
+      },
+      {
+       "ar": "PaCO2",
+       "en": "PaCO2",
+       "value": "من 35 إلى 45 مم زئبق",
+       "value_en": "35 to 45 mmHg"
+      },
+      {
+       "ar": "HCO3",
+       "en": "HCO3",
+       "value": "من 22 إلى 26 mmol/L",
+       "value_en": "22 to 26 mmol/L"
+      },
+      {
+       "ar": "القاعدة الزائدة",
+       "en": "Base excess",
+       "value": "من سالب 4 إلى موجب 2",
+       "value_en": "minus 4 to plus 2"
+      },
+      {
+       "ar": "PaO2",
+       "en": "PaO2",
+       "value": "من 75 إلى 100 مم زئبق",
+       "value_en": "75 to 100 mmHg"
+      },
+      {
+       "ar": "التشبع SaO2",
+       "en": "SaO2",
+       "value": "من 95% إلى 100%",
+       "value_en": "95% to 100%"
+      }
+     ],
+     "note": {
+      "ar": "مصدرين بيختلفوا في تفصيلتين صغيرتين: StatPearls 2026 بتحط PaCO2 من 35 إلى 45 مم زئبق والقاعدة الزائدة من سالب 4 إلى موجب 2، وSATS 2017 بتحط PaCO2 من 4.4 إلى 6.1 كيلوباسكال (يعني من 33 إلى 46 مم زئبق) والقاعدة الزائدة في حدود موجب أو سالب 3. الفرق مش بيغيّر قرار في السرير، والصفحة ماشية على الأحدث (StatPearls 2026) ومكتوب جنبها الأقدم.",
+      "en": "Two sources differ on two small details: StatPearls 2026 puts PaCO2 at 35 to 45 mmHg and base excess at minus 4 to plus 2, while SATS 2017 puts PaCO2 at 4.4 to 6.1 kPa (33 to 46 mmHg) and base excess at about plus or minus 3. The difference does not change a bedside decision; the page follows the newer source (StatPearls 2026) and shows the older one beside it."
+     },
+     "sources": [
+      "sp26",
+      "yee22",
+      "sats17"
+     ]
+    },
+    {
+     "id": "abg-comp",
+     "ar": "التعويض المتوقع: الست صيغ",
+     "en": "Expected compensation: the six formulas",
+     "level1": {
+      "ar": [
+       "القاعدة: الاضطراب البسيط بيتعوّض من الجهاز التاني، والتعويض التنفسي في الحماض الاستقلابي ناقص — مش بيرجّع الـpH لطبيعته، فمتوقعش pH طبيعي في حماض استقلابي معوّض (Yee وآخرون 2022)",
+       "لو الرقم اللي في إيدك بره مدى الصيغة يبقى فيه اضطراب تاني معاه، مش إن الصيغة غلط (Yee وآخرون 2022)",
+       "الحماض التنفسي والقلوية التنفسية ليهم نسختين: حادة ومزمنة — الفرق في سرعة تعويض الكلى، فاختار النسخة على حسب مدة الحالة مش على حسب الرقم (Yee وآخرون 2022)",
+       "الصيغ دي اشتغلت على بيانات تجارب في الكلاب والبشر، فهي تقريبية وجنب كل واحدة مكتوب الفرق المسموح (Yee وآخرون 2022)",
+       "الصيغة بتتكتب في اتجاه المتغير المستقل: في الحماض الاستقلابي بتدخل بـHCO3 وتطلع PaCO2 المتوقع، وفي التنفسي بتدخل بـPaCO2 وتطلع HCO3 المتوقع (Yee وآخرون 2022)"
+      ],
+      "en": [
+       "The rule: a simple disorder is compensated by the other organ, and the respiratory compensation in metabolic acidosis is incomplete - it does not return pH to normal, so do not expect a normal pH in compensated metabolic acidosis (Yee et al 2022)",
+       "If your number falls outside the formula's range, there is a second disorder alongside it; the formula is not wrong (Yee et al 2022)",
+       "Respiratory acidosis and respiratory alkalosis each have an acute and a chronic version - the difference is how fast the kidney compensates, so pick the version by the duration of the illness, not by the number (Yee et al 2022)",
+       "These formulas were derived from animal and human experimental data, so they are approximate and each one carries its own allowed spread (Yee et al 2022)",
+       "Each formula is written around the independent variable: in metabolic acidosis you enter HCO3 and get the expected PaCO2; in a respiratory disorder you enter PaCO2 and get the expected HCO3 (Yee et al 2022)"
+      ]
+     },
+     "level2": {
+      "ar": [
+       "الصيغة كاملة: في الحماض الاستقلابي PaCO2 المتوقع = 1.54 × HCO3 + 8.36 بفرق موجب أو سالب 2.2، وبديل ليها إن كل نقص 1 في HCO3 بيقابله نقص 1.1 في PaCO2 (Yee وآخرون 2022)",
+       "في القلوية الاستقلابية PaCO2 المتوقع = 0.7 × HCO3 + 20 بفرق موجب أو سالب 5، وكل زيادة 1 في HCO3 بيقابلها زيادة 0.75 في PaCO2 (Yee وآخرون 2022)",
+       "في القلوية التنفسية المزمنة التعويض الكلوي شغال كويس لدرجة إن الـpH ممكن يرجع شبه طبيعي — فمتبنيش القرار على الـpH لوحده (Yee وآخرون 2022)"
+      ],
+      "en": [
+       "Full formula: in metabolic acidosis expected PaCO2 = 1.54 x HCO3 + 8.36 with a spread of plus or minus 2.2; an alternative form is that every fall of 1 in HCO3 is matched by a fall of 1.1 in PaCO2 (Yee et al 2022)",
+       "In metabolic alkalosis expected PaCO2 = 0.7 x HCO3 + 20 with a spread of plus or minus 5, and every rise of 1 in HCO3 is matched by a rise of 0.75 in PaCO2 (Yee et al 2022)",
+       "In chronic respiratory alkalosis renal compensation is effective enough that pH can come back almost to normal - so do not decide on the pH alone (Yee et al 2022)"
+      ]
+     },
+     "numbers": [
+      {
+       "ar": "حماض استقلابي",
+       "en": "Metabolic acidosis",
+       "value": "PaCO2 = 1.54 × HCO3 + 8.36 (بفرق موجب أو سالب 2.2)",
+       "value_en": "PaCO2 = 1.54 x HCO3 + 8.36 (plus or minus 2.2)"
+      },
+      {
+       "ar": "قلوية استقلابية",
+       "en": "Metabolic alkalosis",
+       "value": "PaCO2 = 0.7 × HCO3 + 20 (بفرق موجب أو سالب 5)",
+       "value_en": "PaCO2 = 0.7 x HCO3 + 20 (plus or minus 5)"
+      },
+      {
+       "ar": "حماض تنفسي حاد",
+       "en": "Acute respiratory acidosis",
+       "value": "HCO3 يزيد 0.1 لكل زيادة 1 في PaCO2",
+       "value_en": "HCO3 rises 0.1 for each 1 rise in PaCO2"
+      },
+      {
+       "ar": "حماض تنفسي مزمن",
+       "en": "Chronic respiratory acidosis",
+       "value": "HCO3 يزيد 0.35 لكل زيادة 1 في PaCO2",
+       "value_en": "HCO3 rises 0.35 for each 1 rise in PaCO2"
+      },
+      {
+       "ar": "قلوية تنفسية حادة",
+       "en": "Acute respiratory alkalosis",
+       "value": "HCO3 يقل 0.2 لكل نقص 1 في PaCO2",
+       "value_en": "HCO3 falls 0.2 for each 1 fall in PaCO2"
+      },
+      {
+       "ar": "قلوية تنفسية مزمنة",
+       "en": "Chronic respiratory alkalosis",
+       "value": "HCO3 = 0.41 × PaCO2 + 9.1",
+       "value_en": "HCO3 = 0.41 x PaCO2 + 9.1"
+      }
+     ],
+     "error": {
+      "ar": "أشهر غلطة: تحسب التعويض المتوقع بصيغة الحماض الاستقلابي وأنت أصلًا في قلوية استقلابية — كل اضطراب ليه صيغته. وغلطة تانية: تعتبر الـpH الطبيعي معناه مفيش حاجة؛ pH طبيعي مع PaCO2 أو HCO3 بره الطبيعي معناه اضطرابين متعاكسين بيمسكوا بعض. وغلطة تالتة: تستخدم نسخة حادة لمريض حالته مزمونة أو العكس — الاختيار بالمدة مش بالرقم.",
+      "en": "Commonest error: calculating expected compensation with the metabolic acidosis formula while the patient is actually in metabolic alkalosis - each disorder has its own formula. Second error: reading a normal pH as nothing wrong; a normal pH with an abnormal PaCO2 or HCO3 means two opposing disorders holding each other. Third error: using the acute version for a chronic patient or the reverse - the choice is by duration, not by the number."
+     },
+     "sources": [
+      "yee22"
+     ]
+    },
+    {
+     "id": "abg-mixed",
+     "ar": "المختلط: إمتى تقول فيه اضطرابين",
+     "en": "Mixed disorders: when to say there are two",
+     "level1": {
+      "ar": [
+       "اضطراب بسيط: PaCO2 وHCO3 بيتحركوا في نفس الاتجاه، والـpH هو اللي متوقّع من الصيغة (Yee وآخرون 2022)",
+       "pH طبيعي وواحد من الاتنين (PaCO2 أو HCO3) بعيد عن الطبيعي — يبقى فيه اضطرابين متعاكسين بيمسكوا بعض، مش مريض سليم (Yee وآخرون 2022)",
+       "pH بعيد جدًا (أقل من 7.2 أو أكبر من 7.55) — الاحتمال الأكبر اضطرابين بيحركوا الـpH في نفس الاتجاه: حماضين أو قلويين مع بعض (Yee وآخرون 2022)",
+       "في المختلط: اللي بيحرك الـpH أكتر هو السائد — أو طبّق صيغة كل اضطراب لوحده وشوف مين بيوصلك للـpH اللي في إيدك (Yee وآخرون 2022)",
+       "بعد الغاز شوف فجوة الأنيون في الكهارل: هي اللي بتفصل الحماض الاستقلابي عالي فجوة الأنيون عن الحماض الاستقلابي بنسبة كلور عالية، وممكن تكشف اضطراب تالت (Yee وآخرون 2022)",
+       "مثال: pH 7.39 وPaCO2 51 وHCO3 30 — الـpH جوه المدى فخُد 7.40 حد فاصل، فهو حماض؛ PaCO2 العالي هو الماشي مع الحماض يبقى حماض تنفسي أساسي، وHCO3 العالي تعويض استقلابي، وارتفاعه معناه إن الحالة مش حادة (StatPearls 2026)"
+      ],
+      "en": [
+       "A simple disorder: PaCO2 and HCO3 move in the same direction, and the pH is the one the formula predicts (Yee et al 2022)",
+       "A normal pH with either PaCO2 or HCO3 away from normal means two opposing disorders holding each other, not a healthy patient (Yee et al 2022)",
+       "A very displaced pH (under 7.2 or above 7.55) most likely means two disorders pushing pH the same way: two acidoses or two alkaloses together (Yee et al 2022)",
+       "In a mixed disorder the one moving pH more is the dominant one - or apply each disorder's formula on its own and see which one lands on the pH in front of you (Yee et al 2022)",
+       "After the gas, look at the anion gap on the electrolytes: it separates high anion gap metabolic acidosis from hyperchloraemic metabolic acidosis, and can expose a third disorder (Yee et al 2022)",
+       "Example: pH 7.39, PaCO2 51, HCO3 30 - the pH is inside the range so 7.40 is the cut-off and this reads as acidosis; the high PaCO2 is the value agreeing with the acidosis, so the primary disorder is respiratory acidosis, the high HCO3 is metabolic compensation, and its size means the disorder is not acute (StatPearls 2026)"
+      ]
+     },
+     "level2": {
+      "ar": [
+       "الاضطرابين التنفسيين مش بيجتمعوا: مستحيل تهوي زيادة ونقص في نفس اللحظة، فلو لقيت حماض وقلوية تنفسية مع بعض يبقى واحد منهم على الأقل مش تنفسي (Yee وآخرون 2022)",
+       "التعادل بيقارن بالـpH نفسه: pH 7.5 معناه تركيز هيدروجين 31.6 نانومول، وده اللي بيتقارن بـ40 نانومول الطبيعي في التحليل النسبي (Yee وآخرون 2022)"
+      ],
+      "en": [
+       "Two respiratory disorders cannot coexist: you cannot hyperventilate and hypoventilate at the same moment, so if you see respiratory acidosis and respiratory alkalosis together at least one of them is not respiratory (Yee et al 2022)",
+       "The balance is compared on pH itself: a pH of 7.5 means a hydrogen concentration of 31.6 nmol, and that is what is compared against the normal 40 nmol in the ratio analysis (Yee et al 2022)"
+      ]
+     },
+     "sources": [
+      "yee22",
+      "sp26"
+     ]
+    },
+    {
+     "id": "abg-causes",
+     "ar": "أسباب كل اضطراب",
+     "en": "Causes of each disorder",
+     "level1": {
+      "ar": [
+       "حماض تنفسي = نقص تهوية، يعني PaCO2 أكبر من 6.1 كيلوباسكال: COPD، التهاب رئوي شديد، وذمة رئوية، ربو، استرواح صدري، انسداد مجرى هوائي علوي (SATS 2017)",
+       "تثبيط مركز التنفس: أدوية، تخدير، مرض عصبي، نقص حساسية ثاني أكسيد الكربون (SATS 2017)",
+       "ضعف عصبي عضلي: متلازمة غيان-باريه، رضة جدار الصدر (SATS 2017)",
+       "حماض استقلابي = تراكم أحماض أو فقد قاعدة، يعني القاعدة الزائدة أقل من سالب 3 وHCO3 أقل من 22: نقص التروية (الصدمة)، توقف القلب، الحماض الكيتوني السكري (SATS 2017)",
+       "نقص إفراز الأحماض عن طريق الكلى: الفشل الكلوي (SATS 2017)",
+       "فقد بيكربونات: إسهال، مفاغرة لفائفية أو فغر قولون قريب (SATS 2017)",
+       "تسمم: إيثانول، ساليسيلات (SATS 2017)",
+       "قلوية تنفسية = فرط تهوية، يعني PaCO2 أقل من 4.4 كيلوباسكال: قلق، حرارة، سيبس، نقص أكسجين، مرض بالجهاز العصبي المركزي زي الجلطة، مرض كبدي، حمل (تأثير البروجسترون) (SATS 2017)",
+       "قلوية استقلابية = فقد أحماض استقلابية، يعني القاعدة الزائدة أكبر من موجب 3 وHCO3 أكبر من 26: مدرات، قيء، شفط معدي، كورتيكوستيرويد زيادة، متلازمة كوشينغ، نقص بوتاسيوم شديد (SATS 2017)"
+      ],
+      "en": [
+       "Respiratory acidosis = hypoventilation, meaning PaCO2 above 6.1 kPa: COPD, severe pneumonia, pulmonary oedema, asthma, pneumothorax, upper airway obstruction (SATS 2017)",
+       "Respiratory centre depression: drugs, anaesthesia, neurological disease, reduced carbon dioxide sensitivity (SATS 2017)",
+       "Neuromuscular weakness: Guillain-Barre syndrome, chest wall trauma (SATS 2017)",
+       "Metabolic acidosis = acid accumulation or base loss, meaning base excess below minus 3 and HCO3 below 22: hypoperfusion (shock), cardiac arrest, diabetic ketoacidosis (SATS 2017)",
+       "Reduced renal acid excretion: renal failure (SATS 2017)",
+       "Bicarbonate loss: diarrhoea, ileostomy or proximal colostomy (SATS 2017)",
+       "Intoxication: ethanol, salicylates (SATS 2017)",
+       "Respiratory alkalosis = hyperventilation, meaning PaCO2 below 4.4 kPa: anxiety, fever, sepsis, hypoxia, central nervous system disease such as stroke, liver disease, pregnancy (progesterone effect) (SATS 2017)",
+       "Metabolic alkalosis = loss of metabolic acids, meaning base excess above plus 3 and HCO3 above 26: diuretics, vomiting, gastric suction, excess corticosteroids, Cushing syndrome, severe hypokalaemia (SATS 2017)"
+      ]
+     },
+     "note": {
+      "ar": "الجدول ده من بوستر SATS المطبوع (كوبنهاجن 2017)، والصفحة سايبة الأرقام زي ما هي عليه. الأسباب اللي تحت أشهر الأسباب مش كلها، والمصدر نفسه بيعرضها كأمثلة.",
+      "en": "This table comes from the printed SATS poster (Copenhagen 2017) and the page keeps its numbers as printed. The causes listed below are the common ones, not the full list, and the source itself presents them as examples."
+     },
+     "sources": [
+      "sats17"
+     ]
+    }
+   ]
+  },
+  {
    "id": "wean",
    "ar": "الفصل من التهوية (weaning وSBT)",
    "en": "Liberation from mechanical ventilation",
@@ -8603,6 +8841,21 @@
    "ar": "ANZCOR، الإرشاد 11.10.1 — إدارة توقف القلب بسبب الصدمة، 2026",
    "en": "ANZCOR, Guideline 11.10.1 Management of Cardiac Arrest due to Trauma, 2026",
    "url": "https://www.anzcor.org/home/adult-advanced-life-support/guideline-11-10-1-management-of-cardiac-arrest-due-to-trauma"
+  },
+  "sp26": {
+   "ar": "Castro D وZubair M، Arterial Blood Gas Analysis: Fundamentals, Interpretation, and Clinical Utility — StatPearls، آخر تحديث 5 يوليو 2026",
+   "en": "Castro D, Zubair M. Arterial Blood Gas Analysis: Fundamentals, Interpretation, and Clinical Utility. StatPearls, updated 5 July 2026",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK536919/"
+  },
+  "yee22": {
+   "ar": "Yee J وآخرون، Fundamentals of Arterial Blood Gas Interpretation — Kidney360 2022;3(8):1458-1466، doi:10.34067/KID.0008102021",
+   "en": "Yee J et al. Fundamentals of Arterial Blood Gas Interpretation. Kidney360 2022;3(8):1458-1466, doi:10.34067/KID.0008102021",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9416819/"
+  },
+  "sats17": {
+   "ar": "Eberhard KE وآخرون، SATS Copenhagen 2017 (EMSS17) — خوارزمية الغاز وأسباب اضطرابات الحمض والقاعدة",
+   "en": "Eberhard KE et al. SATS Copenhagen 2017 (EMSS17), ABG algorithm and causes of acid-base disturbances",
+   "url": "https://emss17.sats-kbh.dk/"
   }
  },
  "probe_types": [
