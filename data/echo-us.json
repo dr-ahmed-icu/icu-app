@@ -5239,6 +5239,73 @@
       "pe2019"
      ],
      "figures": []
+    },
+    {
+     "id": "pepath-unprov",
+     "ar": "الجلطة غير المسببة: مين يتفحص وإزاي",
+     "en": "Unprovoked VTE: who to investigate and how",
+     "level1": {
+      "ar": [
+       "الجلطة غير المسببة: مفيش عامل خطر كبير حديث ولا هرمونات. أول خطوة مش فحص ثرومبوفيليا، لكن مراجعة التاريخ المرضي وتحاليل أساسية (صورة دم كاملة، وظايف كلى وكبد، ⁦⁦PT⁩⁩ و⁦⁦APTT⁩⁩) وفحص إكليني (⁦⁦NICE NG158⁩⁩ 2023)",
+       "مفيش فحوصات سرطان إضافية لمريض الجلطة غير المسببة إلا لو فيه أعراض أو علامات تستدعيها — الفحوصات الواسعة مش بتغيّر الوفيات (⁦⁦NICE NG158⁩⁩ 2023)",
+       "الجلطة غير المسببة بعد ما تخلص العلاج الأولي: ⁦⁦ASH 2023⁩⁩ بتقول ما تتعملش ثرومبوفيليا عشان تحدد مدة العلاج (توصية شرطية، ويقين الأدلة ضعيف جدًا)",
+       "فحص الثرومبوفيليا الوراثي مش بيغيّر قرار العلاج الحاد، والنتيجة ممكن تطلع غلط في وقت الجلطة الحادة أو على مضاد التخثر (⁦⁦J Thromb Haemost⁩⁩ 2025)",
+       "فكّر في الأجسام المضادة للفوسفوليبيد لو العمر أقل من 50 سنة أو فيه مرض مناعي مصاحب، وتجنب تحليل ⁦⁦lupus anticoagulant⁩⁩ وقت التشخيص الحاد عشان النتايج الكاذبة (⁦⁦J Thromb Haemost⁩⁩ 2025)",
+       "مدة مضاد التخثر نفسها مش هنا: القسم اللي فيه مدة العلاج ومقارنة الأدوية هو قسم مضادات التخثر"
+      ],
+      "en": [
+       "Unprovoked clot: no recent major risk factor and no hormonal therapy. The first step is not thrombophilia testing but a review of the history, baseline bloods (full blood count, renal and liver function, PT and APTT) and a physical examination. (NICE NG158 2023)",
+       "No further cancer investigations for unprovoked VTE unless there are relevant symptoms or signs - extensive testing does not change mortality. (NICE NG158 2023)",
+       "For unprovoked VTE after primary treatment, ASH 2023 suggests not testing for thrombophilia to guide the duration of anticoagulation (conditional recommendation, very low certainty of evidence).",
+       "Heritable thrombophilia testing does not change acute management, and results can be wrong during acute thrombosis or on anticoagulation. (J Thromb Haemost 2025)",
+       "Think of antiphospholipid antibodies if the patient is under 50 or has another autoimmune condition, and avoid lupus anticoagulant testing at the time of acute diagnosis because of false results. (J Thromb Haemost 2025)",
+       "The duration of anticoagulation is not here: the section holding treatment duration and the drug comparison is the anticoagulation section."
+      ]
+     },
+     "level2": {
+      "ar": [
+       "⁦⁦ASH 2023⁩⁩ بتوصي بالفحص في حالات محددة: جلطة بعد عامل خطر عابر كبير غير جراحي، أو بعد حمل أو نفاس، أو مع حبوب منع الحمل المركبة، ومعاها توصية بعدم الفحص بعد الجراحة ولا في الجلطة غير المسببة (⁦⁦ASH 2023⁩⁩)",
+       "سبب توصية ⁦⁦NICE⁩⁩: تجارب عشوائية لقت كشف أكتر لسرطانات مبكرة ووقت أقصر للتشخيص، بس مفيش فرق في الوفيات الكلية ولا وفيات السرطان (⁦⁦NICE NG158⁩⁩ 2023)",
+       "الفحص المقطعي الشامل على البطن والحوض روتينيًا مش موصى به؛ التحقيق الإضافي بيتوجه بنتيجة التاريخ والفحص وأشعة الصدر والتحاليل الأساسية (⁦⁦J Thromb Haemost⁩⁩ 2025)",
+       "تجنب تحليل ⁦⁦lupus anticoagulant⁩⁩ وقت الجلطة الحادة لأن النتيجة ممكن تطلع كاذبة، وأعد التحليل بعد ما تخلص الفترة اللي بيأثر فيها العلاج (⁦⁦J Thromb Haemost⁩⁩ 2025)"
+      ],
+      "en": [
+       "ASH 2023 recommends testing in specific scenarios: VTE after a nonsurgical major transient risk factor, after pregnancy or postpartum, and with combined oral contraceptive use; alongside recommendations not to test after surgery or in unprovoked VTE. (ASH 2023)",
+       "Why NICE says this: randomised trials found more early-stage cancers detected and a shorter time to diagnosis, but no difference in all-cause or cancer mortality. (NICE NG158 2023)",
+       "Routine whole-body CT of the abdomen and pelvis is not recommended; further investigation is guided by the history, examination, chest X-ray and baseline bloods. (J Thromb Haemost 2025)",
+       "Avoid lupus anticoagulant testing during the acute clot because the result can be falsely abnormal, and repeat it once the period in which treatment affects the assay has passed. (J Thromb Haemost 2025)"
+      ]
+     },
+     "numbers": [
+      {
+       "ar": "عمر التفكير في الأجسام المضادة للفوسفوليبيد",
+       "en": "Age to consider antiphospholipid antibodies",
+       "value": "أقل من 50 سنة",
+       "value_en": "under 50"
+      },
+      {
+       "ar": "توصيات إرشاد ⁦⁦ASH 2023⁩⁩",
+       "en": "Recommendations in ASH 2023",
+       "value": "23 توصية",
+       "value_en": "23 recommendations"
+      },
+      {
+       "ar": "أثر الفحص الواسع للسرطان على الوفيات",
+       "en": "Effect of extensive cancer screening on mortality",
+       "value": "مفيش فرق",
+       "value_en": "no difference"
+      }
+     ],
+     "error": {
+      "ar": "أشهر غلطة: تطلب لوحة ثرومبوفيليا كاملة لكل جلطة غير مسببة، أو تحجز مقطعية على البطن والحوض تدور على سرطان. الاتنين مش مدعومين. المدعوم فحص إكليني وتحاليل أساسية، وفحص الثرومبوفيليا له حالات محددة بس.",
+      "en": "Commonest error: ordering a full thrombophilia panel for every unprovoked clot, or booking a CT of the abdomen and pelvis to hunt for cancer - neither is supported. What is supported is a clinical review with baseline bloods, and thrombophilia testing has specific indications only."
+     },
+     "sources": [
+      "nice158",
+      "ash23",
+      "jth25"
+     ],
+     "figures": []
     }
    ]
   },
@@ -9939,6 +10006,21 @@
    "ar": "StatPearls — Left Bundle Branch Block، آخر تحديث 5 أكتوبر 2024",
    "en": "StatPearls, Left Bundle Branch Block, last updated 5 October 2024",
    "url": "https://www.ncbi.nlm.nih.gov/books/NBK482167/"
+  },
+  "nice158": {
+   "ar": "NICE NG158 — أمراض الانسداد الوريدي الخثاري: التشخيص والعلاج وفحص الثرومبوفيليا، نُشر 26 مارس 2020 وآخر تحديث 2 أغسطس 2023 (الأقسام 1.8.1 و1.8.2)",
+   "en": "NICE guideline NG158, Venous thromboembolic diseases: diagnosis, management and thrombophilia testing, published 26 March 2020, last updated 2 August 2023 (recommendations 1.8.1 and 1.8.2)",
+   "url": "https://www.nice.org.uk/guidance/ng158/chapter/Recommendations"
+  },
+  "ash23": {
+   "ar": "⁦ASH 2023⁩ — إرشاد الجمعية الأمريكية لأمراض الدم لفحص الثرومبوفيليا في الانسداد الوريدي، ⁦Blood Adv⁩ 2023;7(22):7101",
+   "en": "American Society of Hematology 2023 guidelines for management of venous thromboembolism: thrombophilia testing. Blood Adv 2023;7(22):7101",
+   "url": "https://ashpublications.org/bloodadvances/article/7/22/7101/495845/"
+  },
+  "jth25": {
+   "ar": "⁦Cox C⁩ وآخرون — أساسيات تشخيص وعلاج الانسداد الوريدي الخثاري، ⁦J Thromb Haemost⁩ 2025;23(4):1185-1202",
+   "en": "Cox C, et al. Basics of diagnosis and treatment of venous thromboembolism. J Thromb Haemost 2025;23(4):1185-1202",
+   "url": "https://www.jthjournal.org/article/S1538-7836(25)00052-2/fulltext"
   }
  },
  "probe_types": [
