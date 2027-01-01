@@ -3879,21 +3879,21 @@
      "en": "Cardiogenic shock stages A to E",
      "level1": {
       "ar": [
-       "المرحلة A — معرض للخطر: مفيش علامات صدمة، بس المريض في خطر. ضغط انقباضي أكبر من 100 أو عند مستواه الأساسي، مؤشر قلبي أكبر من 2.5، ضغط وريدي مركزي أقل من 10، ضغط إسفيني أقل من 15، تشبع الشريان الرئوي أكبر من 65%، لاكتات طبيعي (SCAI 2022)",
-       "المرحلة B — البداية: علامات احتقان أو انخفاض ضغط بدون نقص تروية. ضغط انقباضي أقل من 90 أو متوسط أقل من 60 أو هبوط أكبر من 30 مم زئبق من الأساس، نبض أكبر من 100، رشاش في الرئتين، وريد وداجي مرتفع، لكن اللاكتات لسه طبيعي (SCAI 2022)",
-       "المرحلة C — الصدمة الكلاسيكية: نقص تروية محتاج تدخل دوائي أو ميكانيكي. لاكتات أكبر من 2، بول أقل من 30 مل/ساعة، أطراف باردة ورطبة، تشوش، كرياتينين 1.5 ضعف الأساس أو هبوط في معدل الترشيح أكبر من 50%، ومؤشر قلبي أقل من 2.2 (SCAI 2022)",
-       "المرحلة D — التدهور: المريض في C ولسه بيتدهور رغم العلاج الأولي. اللاكتات بتزيد وأكبر من 2 باستمرار، وظائف كلى أو كبد أو BNP بتسوء، ومحتاج جرعات رافعات أعلى أو رافعات أكتر أو جهاز دعم ميكانيكي (SCAI 2022)",
-       "المرحلة E — الخطر الوشيك: انهيار دوري فعلي أو وشيك. لاكتات أكبر من 8، حماض شديد pH أقل من 7.2، إنعاش قلبي، هبوط عميق رغم أقصى دعم، أو بلعات متكررة من الرافعات (SCAI 2022)",
+       "المرحلة A — معرض للخطر: مفيش علامات صدمة، بس المريض في خطر. ضغط انقباضي أكبر من 100 أو عند مستواه الأساسي، مؤشر قلبي 2.5 أو أكثر، ضغط وريدي مركزي 10 أو أقل، ضغط إسفيني 15 أو أقل، تشبع الشريان الرئوي 65% أو أكثر، لاكتات طبيعي (SCAI 2022)",
+       "المرحلة B — البداية: علامات احتقان أو انخفاض ضغط بدون نقص تروية. ضغط انقباضي أقل من 90 أو متوسط أقل من 60 أو هبوط أكبر من 30 مم زئبق من الأساس، نبض 100 أو أكثر، رشاش في الرئتين، وريد وداجي مرتفع، لكن اللاكتات لسه طبيعي (SCAI 2022)",
+       "المرحلة C — الصدمة الكلاسيكية: نقص تروية محتاج تدخل دوائي أو ميكانيكي. لاكتات 2 أو أكثر، بول أقل من 30 مل/ساعة، أطراف باردة ورطبة، تشوش، كرياتينين 1.5 ضعف الأساس أو هبوط في معدل الترشيح أكبر من 50%، ومؤشر قلبي أقل من 2.2 وضغط إسفيني أكبر من 15 (SCAI 2022)",
+       "المرحلة D — التدهور: المريض في C ولسه بيتدهور رغم العلاج الأولي. اللاكتات بتزيد و2 أو أكثر باستمرار، وظائف كلى أو كبد أو BNP بتسوء، ومحتاج جرعات رافعات أعلى أو رافعات أكتر أو جهاز دعم ميكانيكي (SCAI 2022)",
+       "المرحلة E — الخطر الوشيك: انهيار دوري فعلي أو وشيك. لاكتات 8 أو أكثر، حماض شديد pH أقل من 7.2، إنعاش قلبي، هبوط عميق رغم أقصى دعم، أو بلعات من الرافعات (SCAI 2022)",
        "الإنعاش القلبي بيتسجل كـmodifier جنب المرحلة (arrest modifier) مع القلق على إصابة دماغية نقص تروية — مش مرحلة لوحده (SCAI 2022)",
        "كل مرحلة بتتقيّم بأربع خانات: الوصف السريري، الفحص، دلالات الدم، والهيموديناميك — مش برقم واحد (SCAI 2022)",
        "الفرق بين A وB هو نقص التروية: B فيها احتقان وانخفاض ضغط بس اللاكتات والكلى لسه طبيعيين، وده اللي بيفرّقها عن C (SCAI 2022)"
       ],
       "en": [
-       "Stage A - at risk: no signs of shock, but the patient is at risk. Systolic pressure above 100 or at baseline, cardiac index above 2.5, central venous pressure under 10, wedge pressure under 15, pulmonary artery saturation above 65%, normal lactate (SCAI 2022)",
-       "Stage B - beginning: congestion or low pressure without hypoperfusion. Systolic under 90 or mean under 60 or a fall of more than 30 mm Hg from baseline, heart rate above 100, pulmonary rales, raised JVP, but lactate still normal (SCAI 2022)",
-       "Stage C - classic: hypoperfusion needing drugs or mechanical support. Lactate above 2, urine under 30 mL/h, cold clammy limbs, altered mentation, creatinine 1.5 times baseline or a GFR fall above 50%, and cardiac index under 2.2 (SCAI 2022)",
-       "Stage D - deteriorating: the patient is in C and still worsening despite initial therapy. Lactate rising and persistently above 2, worsening renal or liver function or BNP, needing higher or more vasopressor doses, or a mechanical support device (SCAI 2022)",
-       "Stage E - extremis: actual or impending circulatory collapse. Lactate above 8, severe acidosis with pH under 7.2, cardiac arrest, profound hypotension despite maximal support, or repeated vasopressor boluses (SCAI 2022)",
+       "Stage A - at risk: no signs of shock, but the patient is at risk. Systolic pressure above 100 or at baseline, cardiac index 2.5 or more, central venous pressure 10 or less, wedge pressure 15 or less, pulmonary artery saturation 65% or more, normal lactate (SCAI 2022)",
+       "Stage B - beginning: congestion or low pressure without hypoperfusion. Systolic under 90 or mean under 60 or a fall of more than 30 mm Hg from baseline, heart rate 100 or more, pulmonary rales, raised JVP, but lactate still normal (SCAI 2022)",
+       "Stage C - classic: hypoperfusion needing drugs or mechanical support. Lactate 2 or more, urine under 30 mL/h, cold clammy limbs, altered mentation, creatinine 1.5 times baseline or a GFR fall above 50%, and cardiac index under 2.2 and wedge pressure above 15 (SCAI 2022)",
+       "Stage D - deteriorating: the patient is in C and still worsening despite initial therapy. Lactate rising and persistently 2 or more, worsening renal or liver function or BNP, needing higher or more vasopressor doses, or a mechanical support device (SCAI 2022)",
+       "Stage E - extremis: actual or impending circulatory collapse. Lactate 8 or more, severe acidosis with pH under 7.2, cardiac arrest, profound hypotension despite maximal support, or vasopressor boluses (SCAI 2022)",
        "Cardiac arrest is recorded as an arrest modifier alongside the stage, with concern for anoxic brain injury - not as a stage of its own (SCAI 2022)",
        "Each stage is scored across four columns: clinical description, examination, biochemical markers, and haemodynamics - not by one number (SCAI 2022)",
        "The difference between A and B is hypoperfusion: B has congestion and low pressure but lactate and renal function are still normal, and that is what separates it from C (SCAI 2022)"
@@ -3919,20 +3919,20 @@
       {
        "ar": "A — مؤشر قلبي",
        "en": "A - cardiac index",
-       "value": "أكبر من 2.5",
-       "value_en": "above 2.5"
+       "value": "2.5 أو أكثر",
+       "value_en": "2.5 or more"
       },
       {
        "ar": "A — ضغط وريدي مركزي",
        "en": "A - central venous pressure",
-       "value": "أقل من 10",
-       "value_en": "under 10"
+       "value": "10 أو أقل",
+       "value_en": "10 or less"
       },
       {
        "ar": "A — ضغط إسفيني",
        "en": "A - wedge pressure",
-       "value": "أقل من 15",
-       "value_en": "under 15"
+       "value": "15 أو أقل",
+       "value_en": "15 or less"
       },
       {
        "ar": "B — ضغط الدم",
@@ -3941,16 +3941,28 @@
        "value_en": "systolic under 90 or mean under 60"
       },
       {
+       "ar": "B — النبض",
+       "en": "B - heart rate",
+       "value": "100 أو أكثر",
+       "value_en": "100 or more"
+      },
+      {
        "ar": "C — لاكتات",
        "en": "C - lactate",
-       "value": "أكبر من 2",
-       "value_en": "above 2"
+       "value": "2 أو أكثر",
+       "value_en": "2 or more"
       },
       {
        "ar": "C — مؤشر قلبي",
        "en": "C - cardiac index",
        "value": "أقل من 2.2",
        "value_en": "under 2.2"
+      },
+      {
+       "ar": "C — ضغط إسفيني",
+       "en": "C - wedge pressure",
+       "value": "أكبر من 15",
+       "value_en": "above 15"
       },
       {
        "ar": "C — إخراج البول",
@@ -3961,14 +3973,14 @@
       {
        "ar": "D — لاكتات",
        "en": "D - lactate",
-       "value": "بتزيد وأكبر من 2",
-       "value_en": "rising and above 2"
+       "value": "بتزيد و2 أو أكثر باستمرار",
+       "value_en": "rising and persistently 2 or more"
       },
       {
        "ar": "E — لاكتات",
        "en": "E - lactate",
-       "value": "أكبر من 8",
-       "value_en": "above 8"
+       "value": "8 أو أكثر",
+       "value_en": "8 or more"
       },
       {
        "ar": "E — حماض",
@@ -5389,8 +5401,8 @@
        "value_en": "52%"
       },
       {
-       "ar": "نسبة الأرجحية الموجبة",
-       "en": "Positive likelihood ratio",
+       "ar": "نسبة الأرجحية الموجبة (LR+)",
+       "en": "Positive likelihood ratio (LR+)",
        "value": "9.0",
        "value_en": "9.0"
       },
