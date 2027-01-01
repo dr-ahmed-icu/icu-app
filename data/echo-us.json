@@ -3989,6 +3989,84 @@
    ]
   },
   {
+   "id": "hit",
+   "ar": "نقص الصفائح المحرّض بالهيبارين (ASH 2018)",
+   "en": "Heparin-induced thrombocytopenia (ASH 2018)",
+   "topics": [
+    {
+     "id": "hit",
+     "ar": "نقص الصفائح المحرّض بالهيبارين (HIT)",
+     "en": "Heparin-induced thrombocytopenia (HIT)",
+     "level1": {
+      "ar": [
+       "التشخيص بالدرجة مش بالإحساس: الإرشاد بيوصي بحساب 4Ts، ولو النتيجة احتمال منخفض مفيش تحاليل ومفيش علاج تجريبي (توصية قوية) (ASH 2018)",
+       "4Ts أربع خانات: نقص الصفائح، التوقيت، الجلطات، وأسباب تانية — والدرجة بتقسم المريض لاحتمال منخفض أو متوسط أو عالي، وجدول الدرجات الكامل في الإرشاد نفسه (ASH 2018)",
+       "أول خطوة علاج: وقف الهيبارين فورًا وابدأ مضاد تخثر غير هيباريني (توصية قوية، يقين متوسط في الأدلة) (ASH 2018)",
+       "الاختيار بين: أرجاتروبان أو بيفاليرودين أو دانابارويد أو فوندابارينوكس أو مضاد فموي مباشر (توصية مشروطة، يقين منخفض جدًا) (ASH 2018)",
+       "ما تبدأش وارفارين قبل رجوع الصفائح إلى 150 × 10⁹/لتر أو أكتر (توصية قوية، يقين متوسط)؛ ولو المريض كان واخد وارفارين أصلًا: وقّفه وادي فيتامين K وريدي مع بدء غير الهيباريني (ASH 2018)",
+       "نقل الصفائح الروتيني ممنوع في HIT (توصية مشروطة ضد، يقين منخفض) — وممكن يكون خيار لو فيه نزف نشط أو خطر نزف عالي (ASH 2018)",
+       "HIT المتأخر (delayed-onset) بيبدأ من 5 إلى 10 أيام بعد التعرض للهيبارين — فمريض جراحة القلب ممكن يعمل HIT وهو مش واخد هيبارين بعد العملية (ASH 2018)",
+       "مريض HIT محتاج قسطرة قلبية: الإرشاد بيقترح بيفاليرودين (ASH 2018)"
+      ],
+      "en": [
+       "Diagnosis is by score, not by impression: the guideline recommends calculating the 4Ts, and with a low-probability score there is no laboratory testing and no empiric treatment (strong recommendation) (ASH 2018)",
+       "The 4Ts has four axes: thrombocytopenia, timing, thrombosis, and other causes - the score divides patients into low, intermediate or high probability, and the full scoring table is in the guideline itself (ASH 2018)",
+       "First treatment step: stop heparin at once and start a non-heparin anticoagulant (strong recommendation, moderate certainty) (ASH 2018)",
+       "The choice is argatroban, bivalirudin, danaparoid, fondaparinux, or a direct oral anticoagulant (conditional recommendation, very low certainty) (ASH 2018)",
+       "Do not start warfarin before the platelet count recovers to 150 x 10^9/L or above (strong recommendation, moderate certainty); if the patient is already on warfarin, stop it and give IV vitamin K alongside starting the non-heparin agent (ASH 2018)",
+       "Routine platelet transfusion is advised against in HIT (conditional recommendation against, low certainty) - it may be an option with active bleeding or high bleeding risk (ASH 2018)",
+       "Delayed-onset HIT begins 5 to 10 days after heparin exposure - so a cardiac surgery patient can develop HIT while no longer receiving heparin (ASH 2018)",
+       "A HIT patient needing percutaneous coronary intervention: the guideline suggests bivalirudin (ASH 2018)"
+      ]
+     },
+     "level2": {
+      "ar": [
+       "التحاليل: ما تطلبش تحليل HIT لو 4Ts احتمال منخفض؛ التحليل مكانه في الاحتمال المتوسط والعالي (ASH 2018)",
+       "اختيار الدواء بيتأثر بالتوفر والسعر والقدرة على متابعة التأثير وطريق الإعطاء (ASH 2018)",
+       "HIT مع جلطة (HITT) أو HIT معزول: نفس المسار — وقف الهيبارين وابدأ مضاد غير هيباريني (ASH 2018)",
+       "الإرشاد فيه توصيات منفصلة للحمل والغسيل الكلوي وجراحة القلب والقسطرة — راجعها قبل القرار في الحالات دي (ASH 2018)",
+       "لو معلومات 4Ts ناقصة أو غير دقيقة: أميل لدرجة أعلى بدل ما تفوّت الحالة (ASH 2018)"
+      ],
+      "en": [
+       "Testing: do not order HIT laboratory testing with a low-probability 4Ts; testing belongs to the intermediate and high probability groups (ASH 2018)",
+       "Agent choice is influenced by availability, cost, ability to monitor the effect, and route (ASH 2018)",
+       "HIT with thrombosis (HITT) or isolated HIT: the same path - stop heparin and start a non-heparin anticoagulant (ASH 2018)",
+       "The guideline has separate recommendations for pregnancy, renal replacement therapy, cardiac surgery and PCI - check them before deciding in those situations (ASH 2018)",
+       "When 4Ts information is missing or inaccurate: err toward a higher score rather than missing the case (ASH 2018)"
+      ]
+     },
+     "numbers": [
+      {
+       "ar": "الصفائح قبل بدء الوارفارين",
+       "en": "Platelets before starting warfarin",
+       "value": "150 × 10⁹/لتر أو أكتر",
+       "value_en": "150 x 10^9/L or above"
+      },
+      {
+       "ar": "بداية HIT المتأخر",
+       "en": "Delayed-onset HIT",
+       "value": "من 5 إلى 10 أيام بعد التعرض",
+       "value_en": "5 to 10 days after exposure"
+      },
+      {
+       "ar": "خانات 4Ts",
+       "en": "4Ts axes",
+       "value": "4 خانات",
+       "value_en": "4 axes"
+      }
+     ],
+     "error": {
+      "ar": "أشهر غلطة: تبدأ وارفارين قبل رجوع الصفائح — ده بيعمل نقص تروية في الأطراف. وغلطة تانية: تنقل صفائح روتيني في HIT من غير نزف نشط.",
+      "en": "Commonest error: starting warfarin before platelet recovery - that causes limb ischaemia. Second error: routine platelet transfusion in HIT without active bleeding."
+     },
+     "sources": [
+      "ash_hit"
+     ],
+     "figures": []
+    }
+   ]
+  },
+  {
    "id": "niv",
    "ar": "التهوية غير الباضعة (NIV/BiPAP)",
    "en": "Noninvasive ventilation (NIV/BiPAP)",
@@ -8295,6 +8373,11 @@
    "ar": "Smith SW وآخرون، تشخيص احتشاء عضلة القلب بارتفاع ST مع حصار الفرع الأيسر باستخدام نسبة ارتفاع ST إلى موجة S في قاعدة Sgarbossa المعدّلة، Ann Emerg Med 2012;60(6):766-776",
    "en": "Smith SW et al., Diagnosis of STEMI in the presence of left bundle branch block with the ST-elevation to S-wave ratio in a modified Sgarbossa rule, Ann Emerg Med 2012;60(6):766-776",
    "url": "https://pubmed.ncbi.nlm.nih.gov/22939607/"
+  },
+  "ash_hit": {
+   "ar": "Cuker A وآخرون، إرشاد الجمعية الأمريكية لأمراض الدم 2018 لإدارة الانصمام الخثاري الوريدي: نقص الصفائح المحرّض بالهيبارين، Blood Adv 2018;2(22):3360-3392",
+   "en": "Cuker A et al., American Society of Hematology 2018 guidelines for management of venous thromboembolism: heparin-induced thrombocytopenia, Blood Adv 2018;2(22):3360-3392",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6258919/"
   }
  },
  "probe_types": [
