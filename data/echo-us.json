@@ -10136,6 +10136,80 @@
      "figures": []
     }
    ]
+  },
+  {
+   "id": "ascites",
+   "ar": "الاستسقاء و⁦SBP⁩ (⁦AASLD 2021⁩)",
+   "en": "Ascites and SBP (AASLD 2021)",
+   "topics": [
+    {
+     "id": "asc-dx",
+     "ar": "استسقاء جديد: أول تقييم و⁦⁦SAAG⁩⁩",
+     "en": "New ascites: first evaluation and the SAAG",
+     "level1": {
+      "ar": [
+       "أول تقييم للاستسقاء: تاريخ وفحص، ودوبلر على البطن، وتحاليل كبد وكلى، وصوديوم وبوتاسيوم في الدم والبول، وبزل تشخيصي للسائل (⁦AASLD 2021⁩)",
+       "الـ⁦⁦SAAG⁩⁩ = ألبومين الدم ناقص ألبومين السائل، والعينتين متزامنتين؛ ولو 1.1 جم/دل أو أكتر يبقى ارتفاع ضغط الباب، ودقته حوالي ⁦97% (AASLD 2021⁩)",
+       "لو الـ⁦⁦SAAG⁩⁩ أقل من 1.1 جم/دل: السبب مش ضغط باب، وفكّر في السل والأورام وأمراض البنكرياس (⁦AASLD 2021⁩)",
+       "بروتين السائل أكتر من 2.5 جم/دل بيرجّح مصدر قلبي للاستسقاء (⁦AASLD 2021⁩)",
+       "أميلاز السائل والخلوي وزرع الدرن مش روتين؛ بتتعمل حسب السياق السريري (⁦AASLD 2021⁩)"
+      ],
+      "en": [
+       "The first evaluation of ascites: history and examination, abdominal Doppler ultrasound, liver and kidney tests, serum and urine sodium and potassium, and a diagnostic paracentesis. (AASLD 2021)",
+       "The SAAG is serum albumin minus ascitic fluid albumin from simultaneously obtained samples; 1.1 g/dL or more means portal hypertension, with an accuracy of about 97%. (AASLD 2021)",
+       "A SAAG under 1.1 g/dL means the cause is not portal hypertension, and points to tuberculosis, malignancy or pancreatic disease. (AASLD 2021)",
+       "An ascitic fluid protein above 2.5 g/dL supports a cardiac source. (AASLD 2021)",
+       "Ascitic amylase, cytology and mycobacterial culture are not routine; they follow the clinical context. (AASLD 2021)"
+      ]
+     },
+     "level2": {
+      "ar": [
+       "تحليل السائل الأولي لازم يشمل: عدد النيتروفيل، والبروتين الكلي، وألبومين السائل، وألبومين الدم لحساب الـ⁦⁦SAAG⁩⁩ (⁦AASLD 2021⁩)",
+       "الدرجة الأولى من الاستسقاء ملهاش علاج، لأن مفيش دليل إن العلاج بيحسّن النتيجة (⁦AASLD 2021⁩)",
+       "الاستجابة للعلاج بتتوقف على سبب التليف وإمكانية تعديل مساره، وعلى المضاعفات المصاحبة زي الفشل الكلوي ونقص الصوديوم والالتهاب البريتوني، وعلى الالتزام بالملح والمدرات (⁦AASLD 2021⁩)"
+      ],
+      "en": [
+       "The initial fluid analysis should include the neutrophil count, total protein, fluid albumin, and serum albumin to calculate the SAAG. (AASLD 2021)",
+       "Grade 1 ascites is not treated, because there is no evidence that treatment improves outcome. (AASLD 2021)",
+       "Response to treatment depends on the cause of cirrhosis and whether it can be modified, on superimposed complications such as renal failure, hyponatremia and spontaneous bacterial peritonitis, and on adherence to sodium restriction and diuretics. (AASLD 2021)"
+      ]
+     },
+     "numbers": [
+      {
+       "ar": "⁦⁦SAAG⁩⁩ لارتفاع ضغط الباب",
+       "en": "SAAG for portal hypertension",
+       "value": "1.1 جم/دل أو أكتر",
+       "value_en": "1.1 g/dL or more"
+      },
+      {
+       "ar": "دقة الـ⁦⁦SAAG⁩⁩",
+       "en": "Accuracy of the SAAG",
+       "value": "حوالي 97%",
+       "value_en": "about 97%"
+      },
+      {
+       "ar": "بروتين السائل للمصدر القلبي",
+       "en": "Fluid protein for a cardiac source",
+       "value": "أكتر من 2.5 جم/دل",
+       "value_en": "above 2.5 g/dL"
+      },
+      {
+       "ar": "الاستسقاء اللي ملهوش علاج",
+       "en": "Ascites grade left untreated",
+       "value": "الدرجة 1",
+       "value_en": "grade 1"
+      }
+     ],
+     "error": {
+      "ar": "غلطة: تحسب الـ⁦⁦SAAG⁩⁩ من ألبومين دم وألبومين سائل متاخدين في وقتين مختلفين. لازم العينتين متزامنتين، وإلا الفرق بيطلع غلط والتشخيص كله يمشي غلط.",
+      "en": "Error: calculating the SAAG from a serum albumin and a fluid albumin drawn at different times. The two samples must be simultaneous, or the gradient comes out wrong and the whole diagnosis follows it."
+     },
+     "sources": [
+      "aasld21"
+     ],
+     "figures": []
+    }
+   ]
   }
  ],
  "sources": {
@@ -10709,6 +10783,11 @@
    "ar": "Nwagha TU وآخرون ⁨(ISTH SSC)⁩، J Thromb Haemost 2026;24(5):1896-1905، واقع تشخيص وعلاج DIC عالميًا",
    "en": "Nwagha TU et al. (ISTH SSC), J Thromb Haemost 2026;24(5):1896-1905, global DIC practice",
    "url": "https://www.jthjournal.org/article/S1538-7836(26)00064-4/fulltext"
+  },
+  "aasld21": {
+   "ar": "Biggins SW وآخرون، AASLD 2021، الاستسقاء وSBP ومتلازمة الكبد والكلى (doi:10.1002/hep.31884)",
+   "en": "Biggins SW et al., AASLD 2021, ascites, SBP and hepatorenal syndrome (doi:10.1002/hep.31884)",
+   "url": "https://onlinelibrary.wiley.com/doi/full/10.1002/hep.31884"
   }
  },
  "probe_types": [
