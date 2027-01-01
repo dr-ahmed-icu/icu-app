@@ -995,7 +995,9 @@
        "من غير ارتجاع ثلاثي مفيش PASP — استخدم شكل الحاجز والـ IVC بدل الرقم.",
        "ارتجاع ثلاثي شديد بيرفع السرعة جدًا، وعلامة 60/60 بتفقد معناها.",
        "نفس غلطة TAPSE: قياس PAAT بزاوية مش موازية للتدفق بيقصّر الزمن ويوهمك بعلامة مش موجودة.",
-       "PASP = 4×السرعة² + RAP — زوّد من 3 إلى 8 مم زئبق تقريبًا لضغط الأذين الأيمن. (ASE)"
+       "PASP = 4×السرعة² + RAP — زوّد من 3 إلى 8 مم زئبق تقريبًا لضغط الأذين الأيمن. (ASE)",
+       "العلامات دي بتأكيد أكتر منها بتنفي: في تحليل 12 علامة، النوعية كلها 80% أو أكتر والحساسية واطية — مفيش علامة بتنفي الانسداد الرئوي غير جلطة باينة في القلب الأيمن أو الشريان الرئوي (Oh وPark، Korean J Intern Med 2023)",
+       "الـnotching في أول الانقباض على دوبلر مجرى البطين الأيمن: موجود في 92% من حالات الانسداد الضخم أو تحت الضخم، وأحسن من McConnell في التشخيص — ومش بديل عن الأشعة المقطعية (نفس المصدر)"
       ],
       "en": [
        "Echo shows the load on the right heart, not the diagnosis. An unstable patient with right-heart strain signs is enough to start reperfusion without waiting for CTPA, when transfer is not feasible. (ESC 2019 PE)",
@@ -1007,7 +1009,9 @@
        "No TR jet means no PASP. Use septal shape and the IVC instead of a number.",
        "Severe TR drives the velocity very high and the 60/60 sign loses its meaning.",
        "Same trap as TAPSE: measuring PAAT off-axis shortens the time and invents a sign that is not there.",
-       "PASP = 4 x velocity squared + RAP; add roughly 3-8 mmHg for right atrial pressure. (ASE)"
+       "PASP = 4 x velocity squared + RAP; add roughly 3-8 mmHg for right atrial pressure. (ASE)",
+       "These signs confirm more than they exclude: across 12 signs, specificity was 80% or higher and sensitivity was low - no sign excludes pulmonary embolism except a visible clot in the right heart or the pulmonary artery (Oh & Park, Korean J Intern Med 2023)",
+       "Early-systolic notching on right ventricular outflow Doppler was present in 92% of massive or submassive PE and was better than McConnell's sign for diagnosis - and it is not a substitute for CT (same source)"
       ]
      },
      "numbers": [
@@ -1055,6 +1059,54 @@
        "ar": "PASP عند سرعة 3 / 3.5 / 4 / 4.5 م/ث",
        "en": "PASP at 3 / 3.5 / 4 / 4.5 m/s",
        "value": "36 / 49 / 64 / 81 mmHg (gradient only)"
+      },
+      {
+       "ar": "60/60 — Grifoni 1998",
+       "en": "60/60 - Grifoni 1998",
+       "value": "حساسية 41% · نوعية 91% (63 مريض)",
+       "value_en": "sensitivity 41% · specificity 91% (63 patients)"
+      },
+      {
+       "ar": "McConnell — Kurzyna 2002",
+       "en": "McConnell - Kurzyna 2002",
+       "value": "حساسية 19% · نوعية 100% · موجود في حوالي 35% من 357 مريض",
+       "value_en": "sensitivity 19% · specificity 100% · present in about 35% of 357 patients"
+      },
+      {
+       "ar": "McConnell — الأصل 1996",
+       "en": "McConnell - original 1996",
+       "value": "حساسية 77% · نوعية 94%",
+       "value_en": "sensitivity 77% · specificity 94%"
+      },
+      {
+       "ar": "RV/LV أكبر من 1",
+       "en": "RV/LV above 1",
+       "value": "حساسية 50% · نوعية 86% (282 مريض)",
+       "value_en": "sensitivity 50% · specificity 86% (282 patients)"
+      },
+      {
+       "ar": "حركة الحاجز المتناقضة",
+       "en": "Paradoxical septum",
+       "value": "حساسية 28% · نوعية 96% (90 من 317)",
+       "value_en": "sensitivity 28% · specificity 96% (90 of 317)"
+      },
+      {
+       "ar": "رجفة البطين الأيمن",
+       "en": "RV hypokinesis",
+       "value": "حساسية 34% · نوعية 99% (201 مريض)",
+       "value_en": "sensitivity 34% · specificity 99% (201 patients)"
+      },
+      {
+       "ar": "إجهاد القلب الأيمن",
+       "en": "Right heart strain",
+       "value": "حساسية 73% · نوعية 75% (أشيع علامة)",
+       "value_en": "sensitivity 73% · specificity 75% (the commonest sign)"
+      },
+      {
+       "ar": "notching أول الانقباض",
+       "en": "Early-systolic notching",
+       "value": "موجود في 92% من الضخم وتحت الضخم",
+       "value_en": "present in 92% of massive and submassive PE"
       }
      ],
      "error": {
