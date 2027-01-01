@@ -4793,7 +4793,8 @@
        "بيكربونات الصوديوم الوريدية مش روتينية في فرط البوتاسيوم الحاد (2C)؛ الاستثناء هو التوقف القلبي المشتبه إن سببه فرط بوتاسيوم، ساعتها تُستخدم (2C) (UKKA 2026)",
        "شالّات البوتاسيوم الفموية: سيكلوسيليكات الزركونيوم 10 جم 3 مرات يوميًا لحد 72 ساعة؛ باتيرومر 8.4 جم؛ وراتنج الكالسيوم (كالسيوم ريزونيوم) مبقاش موصى به (UKKA 2026)",
        "الغسيل الكلوي للحالات المقاومة أو الشديدة، وممكن يبدأ أثناء الإنعاش لو الفريق والأجهزة متاحين (2C) (UKKA 2026)",
-       "علاج فرط البوتاسيوم الحاد لازم يمشي مع البحث عن السبب: الأدوية (مثبطات RAAS وغيرها) ووظيفة الكلى (UKKA 2026)"
+       "علاج فرط البوتاسيوم الحاد لازم يمشي مع البحث عن السبب: الأدوية (مثبطات RAAS وغيرها) ووظيفة الكلى (UKKA 2026)",
+       "سطر تعارض: UKKA 2026 بيقول 10 وحدات إنسولين سريع في 25 جم جلوكوز، ودراسات أقدم بتقول 5 وحدات بنفس الهبوط في البوتاسيوم وبسكر أقل انخفاضًا — الأحدث (UKKA 2026) هو المعمول بيه، والاتنين معروضين عشان تعرف إن الرقم اتغير (UKKA 2026 / LaRue وآخرون 2017)"
       ],
       "en": [
        "Grades: mild 5.5-5.9, moderate 6.0-6.4, severe 6.5 mmol/L or more. (UKKA 2026)",
@@ -4807,7 +4808,8 @@
        "IV sodium bicarbonate is not used routinely in acute hyperkalaemia (2C); the exception is hyperkalaemic cardiac arrest, where it is suggested (2C). (UKKA 2026)",
        "Oral potassium binders: sodium zirconium cyclosilicate 10 g three times daily for up to 72 h; patiromer 8.4 g; calcium resonium is no longer recommended. (UKKA 2026)",
        "Dialysis for severe or refractory cases, and it may be started during resuscitation when staff and facilities allow (2C). (UKKA 2026)",
-       "Treatment runs alongside the search for the cause: drugs (RAAS inhibitors and others) and kidney function. (UKKA 2026)"
+       "Treatment runs alongside the search for the cause: drugs (RAAS inhibitors and others) and kidney function. (UKKA 2026)",
+       "Conflict line: UKKA 2026 says 10 units of rapid-acting insulin with 25 g glucose; older studies say 5 units gives the same fall in potassium with less hypoglycaemia. The newer guidance (UKKA 2026) is what applies, and both are shown so the change is visible (UKKA 2026 / LaRue et al 2017)"
       ]
      },
      "level2": {
@@ -4873,6 +4875,12 @@
        "ar": "سيكلوسيليكات الزركونيوم",
        "en": "Sodium zirconium cyclosilicate",
        "value": "10 جم × 3 يوميًا لحد 72 ساعة"
+      },
+      {
+       "ar": "الإنسولين في فرط البوتاسيوم",
+       "en": "insulin in hyperkalaemia",
+       "value": "10 وحدات (UKKA 2026) — و5 وحدات في دراسات أقدم (LaRue 2017)",
+       "value_en": "10 units (UKKA 2026); 5 units in older studies (LaRue 2017)"
       }
      ],
      "error": {
