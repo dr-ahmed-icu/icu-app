@@ -4138,13 +4138,13 @@
      "en": "Cardiogenic shock stages A to E",
      "level1": {
       "ar": [
-       "المرحلة ⁦A⁩ — معرض للخطر: مفيش علامات صدمة، بس المريض في خطر. ضغط انقباضي أكبر من 100 أو عند مستواه الأساسي، مؤشر قلبي 2.5 أو أكثر، ضغط وريدي مركزي 10 أو أقل، ضغط إسفيني 15 أو أقل، تشبع الشريان الرئوي 65% أو أكثر، لاكتات طبيعي (⁦SCAI 2022)⁩",
-       "المرحلة ⁦B⁩ — البداية: علامات احتقان أو انخفاض ضغط بدون نقص تروية. ضغط انقباضي أقل من 90 أو متوسط أقل من 60 أو هبوط أكبر من 30 مم زئبق من الأساس، نبض 100 أو أكثر، رشاش في الرئتين، وريد وداجي مرتفع، لكن اللاكتات لسه طبيعي (⁦SCAI 2022)⁩",
-       "المرحلة ⁦C⁩ — الصدمة الكلاسيكية: نقص تروية محتاج تدخل دوائي أو ميكانيكي. لاكتات 2 أو أكثر، بول أقل من 30 مل/ساعة، أطراف باردة ورطبة، تشوش، كرياتينين 1.5 ضعف الأساس أو هبوط في معدل الترشيح أكبر من 50%، ومؤشر قلبي أقل من 2.2 وضغط إسفيني أكبر من ⁦15 (SCAI 2022)⁩",
-       "المرحلة ⁦D⁩ — التدهور: المريض في ⁦C⁩ ولسه بيتدهور رغم العلاج الأولي. اللاكتات بتزيد و2 أو أكثر باستمرار، وظائف كلى أو كبد أو ⁦BNP⁩ بتسوء، ومحتاج جرعات رافعات أعلى أو رافعات أكتر أو جهاز دعم ميكانيكي (⁦SCAI 2022)⁩",
-       "المرحلة ⁦E⁩ — الخطر الوشيك: انهيار دوري فعلي أو وشيك. لاكتات 8 أو أكثر، حماض شديد ⁦pH⁩ أقل من 7.2، إنعاش قلبي، هبوط عميق رغم أقصى دعم، أو بلعات من الرافعات (⁦SCAI 2022)⁩",
-       "الإنعاش القلبي بيتسجل كـ⁦modifier⁩ جنب المرحلة (⁦arrest modifier)⁩ مع القلق على إصابة دماغية نقص تروية — مش مرحلة لوحده (⁦SCAI 2022)⁩",
-       "كل مرحلة بتتقيّم بأربع خانات: الوصف السريري، الفحص، دلالات الدم، والهيموديناميك — مش برقم واحد (⁦SCAI 2022)⁩",
+       "المرحلة ⁦A⁩، معرض للخطر: مفيش علامات صدمة، بس المريض في خطر. ضغط انقباضي أكبر من 100 أو عند مستواه الأساسي، مؤشر قلبي 2.5 أو أكثر، ضغط وريدي مركزي 10 أو أقل، ضغط إسفيني 15 أو أقل، تشبع الشريان الرئوي 65% أو أكثر، لاكتات طبيعي (⁦SCAI 2022)⁩",
+       "المرحلة ⁦B⁩، البداية: علامات احتقان أو انخفاض ضغط بدون نقص تروية. ضغط انقباضي أقل من 90 أو متوسط أقل من 60 أو هبوط أكبر من 30 مم زئبق من الأساس، نبض 100 أو أكثر، رشاش في الرئتين، وريد وداجي مرتفع، لكن اللاكتات لسه طبيعي (⁦SCAI 2022)⁩",
+       "المرحلة ⁦C⁩، الصدمة الكلاسيكية: نقص تروية محتاج تدخل دوائي أو ميكانيكي. لاكتات 2 أو أكثر، بول أقل من 30 مل/ساعة، أطراف باردة ورطبة، تشوش، كرياتينين 1.5 ضعف الأساس أو هبوط في معدل الترشيح أكبر من 50%، ومؤشر قلبي أقل من 2.2 وضغط إسفيني أكبر من ⁦15 (SCAI 2022)⁩",
+       "المرحلة ⁦D⁩، التدهور: المريض في ⁦C⁩ ولسه بيتدهور رغم العلاج الأولي. اللاكتات بتزيد و2 أو أكثر باستمرار، وظائف كلى أو كبد أو ⁦BNP⁩ بتسوء، ومحتاج جرعات رافعات أعلى أو رافعات أكتر أو جهاز دعم ميكانيكي (⁦SCAI 2022)⁩",
+       "المرحلة ⁦E⁩، الخطر الوشيك: انهيار دوري فعلي أو وشيك. لاكتات 8 أو أكثر، حماض شديد ⁦pH⁩ أقل من 7.2، إنعاش قلبي، هبوط عميق رغم أقصى دعم، أو بلعات من الرافعات (⁦SCAI 2022)⁩",
+       "الإنعاش القلبي بيتسجل كـ⁦modifier⁩ جنب المرحلة (⁦arrest modifier)⁩ مع القلق على إصابة دماغية نقص تروية، مش مرحلة لوحده (⁦SCAI 2022)⁩",
+       "كل مرحلة بتتقيّم بأربع خانات: الوصف السريري، الفحص، دلالات الدم، والهيموديناميك، مش برقم واحد (⁦SCAI 2022)⁩",
        "الفرق بين ⁦A⁩ و⁦B⁩ هو نقص التروية: ⁦B⁩ فيها احتقان وانخفاض ضغط بس اللاكتات والكلى لسه طبيعيين، وده اللي بيفرّقها عن ⁦C (SCAI 2022)⁩"
       ],
       "en": [
@@ -4160,11 +4160,11 @@
      },
      "level2": {
       "ar": [
-       "المؤشر القلبي أقل من 2.2 في المرحلة ⁦C⁩ بيتقاس بقياس ديناميكي باضع — الورقة بتوصي بيه بقوة في المرحلة دي (⁦SCAI 2022)⁩",
+       "المؤشر القلبي أقل من 2.2 في المرحلة ⁦C⁩ بيتقاس بقياس ديناميكي باضع، الورقة بتوصي بيه بقوة في المرحلة دي (⁦SCAI 2022)⁩",
        "المرحلة ⁦D⁩ هي الأصعب في التعريف لأنها بتعتمد على الاستجابة للعلاج مش على رقم واحد (⁦SCAI 2022)⁩",
        "علامات المرحلة ⁦C⁩ في الفحص: أطراف باردة ورطبة، رشاش واسع، بول أقل من 30 مل/ساعة، وتشوش (⁦SCAI 2022)⁩",
        "علامات المرحلة ⁦B⁩ في الفحص: وريد وداجي مرتفع، رشاش في الرئتين، احتقان حجمي، مع أطراف دافئة ونبضات محسوسة (⁦SCAI 2022)⁩",
-       "الورقة فيها نسخة تشيك ليست على السرير بتتملى في دقيقة — أربع خانات لكل مرحلة (⁦SCAI 2022)⁩"
+       "الورقة فيها نسخة تشيك ليست على السرير بتتملى في دقيقة، أربع خانات لكل مرحلة (⁦SCAI 2022)⁩"
       ],
       "en": [
        "Cardiac index under 2.2 in stage C is measured by invasive haemodynamics - the document strongly recommends it at that stage (SCAI 2022)",
@@ -4176,84 +4176,267 @@
      },
      "numbers": [
       {
-       "ar": "⁦A⁩ — مؤشر قلبي",
+       "ar": "⁦A⁩، مؤشر قلبي",
        "en": "A - cardiac index",
        "value": "2.5 أو أكثر",
        "value_en": "2.5 or more"
       },
       {
-       "ar": "⁦A⁩ — ضغط وريدي مركزي",
+       "ar": "⁦A⁩، ضغط وريدي مركزي",
        "en": "A - central venous pressure",
        "value": "10 أو أقل",
        "value_en": "10 or less"
       },
       {
-       "ar": "⁦A⁩ — ضغط إسفيني",
+       "ar": "⁦A⁩، ضغط إسفيني",
        "en": "A - wedge pressure",
        "value": "15 أو أقل",
        "value_en": "15 or less"
       },
       {
-       "ar": "⁦B⁩ — ضغط الدم",
+       "ar": "⁦B⁩، ضغط الدم",
        "en": "B - blood pressure",
        "value": "انقباضي أقل من 90 أو متوسط أقل من 60",
        "value_en": "systolic under 90 or mean under 60"
       },
       {
-       "ar": "⁦B⁩ — النبض",
+       "ar": "⁦B⁩، النبض",
        "en": "B - heart rate",
        "value": "100 أو أكثر",
        "value_en": "100 or more"
       },
       {
-       "ar": "⁦C⁩ — لاكتات",
+       "ar": "⁦C⁩، لاكتات",
        "en": "C - lactate",
        "value": "2 أو أكثر",
        "value_en": "2 or more"
       },
       {
-       "ar": "⁦C⁩ — مؤشر قلبي",
+       "ar": "⁦C⁩، مؤشر قلبي",
        "en": "C - cardiac index",
        "value": "أقل من 2.2",
        "value_en": "under 2.2"
       },
       {
-       "ar": "⁦C⁩ — ضغط إسفيني",
+       "ar": "⁦C⁩، ضغط إسفيني",
        "en": "C - wedge pressure",
        "value": "أكبر من 15",
        "value_en": "above 15"
       },
       {
-       "ar": "⁦C⁩ — إخراج البول",
+       "ar": "⁦C⁩، إخراج البول",
        "en": "C - urine output",
        "value": "أقل من 30 مل/ساعة",
        "value_en": "under 30 mL/h"
       },
       {
-       "ar": "⁦D⁩ — لاكتات",
+       "ar": "⁦D⁩، لاكتات",
        "en": "D - lactate",
        "value": "بتزيد و2 أو أكثر باستمرار",
        "value_en": "rising and persistently 2 or more"
       },
       {
-       "ar": "⁦E⁩ — لاكتات",
+       "ar": "⁦E⁩، لاكتات",
        "en": "E - lactate",
        "value": "8 أو أكثر",
        "value_en": "8 or more"
       },
       {
-       "ar": "⁦E⁩ — حماض",
+       "ar": "⁦E⁩، حماض",
        "en": "E - acidosis",
        "value": "⁦pH⁩ أقل من 7.2",
        "value_en": "pH under 7.2"
       }
      ],
      "error": {
-      "ar": "أشهر غلطة: تسمي المرحلة ⁦B⁩ صدمة كلاسيكية — الكلاسيكية هي ⁦C⁩، و⁦B⁩ علامات احتقان وانخفاض ضغط بدون نقص تروية. وغلطة تانية: تسجل الإنعاش القلبي كمرحلة ⁦E⁩ — الصح إنه ⁦modifier⁩ جنب المرحلة.",
+      "ar": "أشهر غلطة: تسمي المرحلة ⁦B⁩ صدمة كلاسيكية، الكلاسيكية هي ⁦C⁩، و⁦B⁩ علامات احتقان وانخفاض ضغط بدون نقص تروية. وغلطة تانية: تسجل الإنعاش القلبي كمرحلة ⁦E⁩، الصح إنه ⁦modifier⁩ جنب المرحلة.",
       "en": "Commonest error: calling stage B classic shock - classic is C, while B is congestion and low pressure without hypoperfusion. Second error: recording cardiac arrest as stage E - it is a modifier alongside the stage."
      },
      "sources": [
       "scai22"
+     ],
+     "figures": []
+    },
+    {
+     "id": "cs-def",
+     "ar": "الصدمة القلبية في المتلازمة التاجية: إيه هي وقد إيه شائعة",
+     "en": "Cardiogenic shock in ACS: what it is and how common",
+     "level1": {
+      "ar": [
+       "الصدمة القلبية بتحصل في نسبة من 4% إلى 11% من مرضى المتلازمة التاجية، وبتبقى أكتر لما يكون فيه انسداد كامل في الشريان (⁦ESC 2023 ACS⁩)",
+       "الأسباب اللي بتطلقها في المتلازمة التاجية: قصور القلب بسبب نقص التروية، وقصور حاد في الصمام الميترالي، والمضاعفات الميكانيكية (⁦ESC 2023 ACS⁩)",
+       "مهما كان الشكل: بـارتفاع ⁦ST⁩ أو من غيره، أو حتى معادل لارتفاع ⁦ST⁩، المريض بيتنقل بأسرع وقت لمركز تالت عنده تصوير شراين تاجية وفريق صدمة (⁦ESC 2023 ACS⁩)",
+       "مراحل الصدمة نفسها (من ⁦A⁩ إلى ⁦E⁩) مش هنا: القسم اللي فوق فيه مراحل ⁦SCAI 2022 (ESC 2023 ACS⁩)"
+      ],
+      "en": [
+       "Cardiogenic shock occurs in 4% to 11% of ACS patients and is more frequent with a complete coronary occlusion. (ESC 2023 ACS)",
+       "In ACS the triggers are ischaemia-related heart failure, acute severe mitral regurgitation, and mechanical complications. (ESC 2023 ACS)",
+       "Whatever the ECG pattern, with or without ST elevation or an ST-elevation equivalent, the patient should be transferred as soon as possible to a tertiary centre able to do coronary angiography, with a shock team. (ESC 2023 ACS)",
+       "The stages of shock themselves are not here: the topic above carries the SCAI 2022 stages. (ESC 2023 ACS)"
+      ]
+     },
+     "level2": {
+      "ar": [
+       "في تجربة ⁦SHOCK⁩ اللي قارنت إعادة التروية الطارئة بالتثبيت الدوائي في 302 مريض، حوالي 60% كانوا احتشاء أمامي و85% كان عندهم مرض متعدد الأوعية (⁦ESC 2023 ACS⁩)",
+       "من مرضى الصدمة مع المتلازمة التاجية، حوالي 80% عندهم مرض متعدد الأوعية، وده اللي بيحدد استراتيجية القسطرة (⁦ESC 2023 ACS⁩)",
+       "معظم المرضى بيعملوا قسطرة وقت التشخيص لو إعادة التروية ليها داعي، والجراحة بتبقى خيار لما القسطرة تفشل أو الشراين مش مناسبة (⁦ESC 2023 ACS⁩)"
+      ],
+      "en": [
+       "In the SHOCK trial, which compared emergency revascularisation with initial medical stabilisation in 302 patients, about 60% had an anterior infarct and 85% had multivessel disease. (ESC 2023 ACS)",
+       "About 80% of ACS patients with shock have multivessel disease, and that drives the revascularisation strategy. (ESC 2023 ACS)",
+       "Most patients proceed to angiography at the time of diagnosis when revascularisation is indicated, and surgery is the option when PCI fails or the anatomy is unsuitable. (ESC 2023 ACS)"
+      ]
+     },
+     "numbers": [
+      {
+       "ar": "نسبة الصدمة في المتلازمة التاجية",
+       "en": "Share of ACS patients in shock",
+       "value": "من 4% إلى 11%",
+       "value_en": "4% to 11%"
+      },
+      {
+       "ar": "مرض متعدد الأوعية في الصدمة",
+       "en": "Multivessel disease in shock",
+       "value": "حوالي 80%",
+       "value_en": "about 80%"
+      },
+      {
+       "ar": "مرضى تجربة ⁦SHOCK⁩",
+       "en": "Patients in the SHOCK trial",
+       "value": "302 مريض",
+       "value_en": "302 patients"
+      }
+     ],
+     "error": {
+      "ar": "أشهر غلطة: تستنى انخفاض الضغط الشديد قبل ما تصدّق الصدمة، التعريف مبني على نقص التروية النسيجي مش على رقم الضغط لوحده، والتأخير في نقل المريض لمركز فيه فريق صدمة بيكلّف.",
+      "en": "Commonest error: waiting for a severe drop in blood pressure before believing the shock - the diagnosis rests on tissue hypoperfusion, not on a pressure number alone, and delay in transferring to a centre with a shock team costs lives."
+     },
+     "sources": [
+      "esc2023acs_full"
+     ],
+     "figures": []
+    },
+    {
+     "id": "cs-revasc",
+     "ar": "إعادة التروية في الصدمة القلبية: مين وإمتى",
+     "en": "Revascularisation in cardiogenic shock: who and when",
+     "level1": {
+      "ar": [
+       "قسطرة تاجية فورية و⁦PCI⁩ للشريان المسؤول لو ممكن، توصية قوية (⁦Class I⁩، ⁦Level B) (ESC 2023 ACS⁩)",
+       "لو الشراين مش مناسبة للقسطرة: جراحة قلب طارئة (⁦ESC 2023 ACS⁩)",
+       "في مرض متعدد الأوعية: القسطرة على الشريان المسؤول بس في نفس الجلسة، مش كل الأوعية (⁦ESC 2023 ACS⁩)",
+       "في تجربة ⁦SHOCK⁩ مفيش فرق في وفاة 30 يوم بين إعادة التروية والتثبيت الدوائي، لكن وفاة 6 شهور كانت أقل مع إعادة التروية (⁦ESC 2023 ACS⁩)"
+      ],
+      "en": [
+       "Immediate coronary angiography with PCI of the culprit artery when feasible is a strong recommendation (Class I, Level B). (ESC 2023 ACS)",
+       "When the coronary anatomy is unsuitable for PCI, emergency CABG is the option. (ESC 2023 ACS)",
+       "With multivessel disease, PCI at the index procedure is restricted to the culprit artery, not every vessel. (ESC 2023 ACS)",
+       "In the SHOCK trial there was no difference in 30-day mortality between revascularisation and medical stabilisation, but 6-month mortality was lower with revascularisation. (ESC 2023 ACS)"
+      ]
+     },
+     "level2": {
+      "ar": [
+       "في ⁦CULPRIT-SHOCK⁩ القسطرة على الشريان المسؤول بس قللت الوفاة أو الحاجة للغسيل عند 30 يوم (⁦RR 0.83⁩، ومجال الثقة من 0.71 إلى 0.96)، وعند سنة مفيش فرق واضح بين الاستراتيجيتين (⁦ESC 2023 ACS⁩)",
+       "الجراحة الطارئة بتحتاج قرار فريق القلب، خصوصًا لو فيه مضاعفات ميكانيكية زي قصور الميترالي الحاد أو انثقاب الحاجز (⁦ESC 2023 ACS⁩)",
+       "القسطرة بتتعمل في نفس جلسة التشخيص في أغلب الحالات، والتأخير عشان نقل المريض لازم يكون لصالح مركز أقدر مش لمجرد بروتوكول (⁦ESC 2023 ACS⁩)"
+      ],
+      "en": [
+       "In CULPRIT-SHOCK, culprit-only PCI reduced death or need for renal replacement therapy at 30 days (RR 0.83, 95% CI 0.71 to 0.96), and at one year there was no clear difference between the two strategies. (ESC 2023 ACS)",
+       "Emergency surgery needs a heart-team decision, particularly with mechanical complications such as acute mitral regurgitation or septal rupture. (ESC 2023 ACS)",
+       "Angiography is done at the diagnostic session in most cases, and any delay for transfer has to buy a more capable centre rather than satisfy a protocol. (ESC 2023 ACS)"
+      ]
+     },
+     "numbers": [
+      {
+       "ar": "قسطرة الشريان المسؤول",
+       "en": "Culprit-artery PCI",
+       "value": "⁦Class I⁩، ⁦Level B⁩",
+       "value_en": "Class I, Level B"
+      },
+      {
+       "ar": "⁦CULPRIT-SHOCK⁩: وفاة أو غسيل عند 30 يوم",
+       "en": "CULPRIT-SHOCK: death or RRT at 30 days",
+       "value": "⁦RR 0.83 (0.71⁩ إلى 0.96)",
+       "value_en": "RR 0.83 (0.71 to 0.96)"
+      },
+      {
+       "ar": "⁦SHOCK⁩: وفاة 6 شهور",
+       "en": "SHOCK: 6-month mortality",
+       "value": "أقل مع إعادة التروية",
+       "value_en": "lower with revascularisation"
+      }
+     ],
+     "error": {
+      "ar": "أشهر غلطة: تفتح كل الأوعية في نفس الجلسة لمريض صدمة، ⁦CULPRIT-SHOCK⁩ بتقول الشريان المسؤول بس، وتوسيع الباقي بعد الاستقرار.",
+      "en": "Commonest error: opening every vessel in the same session in a shocked patient - CULPRIT-SHOCK supports the culprit artery only, with the rest later once stable."
+     },
+     "sources": [
+      "esc2023acs_full"
+     ],
+     "figures": []
+    },
+    {
+     "id": "cs-mcs",
+     "ar": "الدعم الميكانيكي في الصدمة: ⁦IABP⁩ و⁦VA-ECMO⁩",
+     "en": "Mechanical support in shock: IABP and VA-ECMO",
+     "level1": {
+      "ar": [
+       "البالون داخل الأورطي (⁦IABP⁩) روتينيًا مش موصى به في صدمة المتلازمة التاجية من غير مضاعفات ميكانيكية، توصية ضد (⁦Class III⁩، ⁦Level B) (ESC 2023 ACS⁩)",
+       "في تجربة ⁦IABP-SHOCK II⁩ البالون مجابش انخفاض في وفاة 30 يوم (⁦ESC 2023 ACS⁩)",
+       "⁦VA-ECMO⁩ فوري في ⁦ECLS-SHOCK (122⁩ مريض، 51% منهم ⁦STEMI⁩) مجابش تحسن في النتايج، وفيه حوالي 40% تحويل للـ⁦ECMO⁩ في الذراع المحافظة (⁦ESC 2023 ACS⁩)",
+       "الدعم الميكانيكي قصير المدى ممكن يُفكر فيه في الصدمة الشديدة المقاومة (⁦Class IIb⁩، ⁦Level C) (ESC 2023 ACS⁩)"
+      ],
+      "en": [
+       "Routine intra-aortic balloon pumping is not recommended in ACS with shock and without mechanical complications (Class III, Level B). (ESC 2023 ACS)",
+       "In IABP-SHOCK II the balloon did not lower 30-day mortality. (ESC 2023 ACS)",
+       "Immediate VA-ECMO in ECLS-SHOCK (122 patients, 51% with STEMI) did not improve outcomes, and about 40% of the conservative arm crossed over to ECMO. (ESC 2023 ACS)",
+       "Short-term mechanical circulatory support may be considered in severe refractory shock (Class IIb, Level C). (ESC 2023 ACS)"
+      ]
+     },
+     "level2": {
+      "ar": [
+       "تحليل ⁦ECLS-SHOCK⁩ صعب التفسير لأن نسبة التحويل للـ⁦ECMO⁩ في الذراع المحافظة حوالي 40%، والمجموعة فيها أشكال مختلفة من الصدمة (⁦ESC 2023 ACS⁩)",
+       "تحليلات رصدية حديثة بتقول إن أجهزة مساعدة البطين ممكن ترتبط بأحداث ضارة أكتر من البالون، زي الوفاة والنزيف، فالحيطة مطلوبة (⁦ESC 2023 ACS⁩)",
+       "قرار الدعم الميكانيكي بيتاخد في مركز فيه فريق صدمة، ومش بديل عن إعادة التروية (⁦ESC 2023 ACS⁩)"
+      ],
+      "en": [
+       "ECLS-SHOCK is hard to interpret because about 40% of the conservative arm crossed over to ECMO, and the population mixed different shock phenotypes. (ESC 2023 ACS)",
+       "Recent observational analyses suggest intravascular ventricular assist devices may be associated with more adverse events than the balloon, including death and bleeding, so caution is needed. (ESC 2023 ACS)",
+       "The decision on mechanical support belongs to a centre with a shock team, and it never replaces revascularisation. (ESC 2023 ACS)"
+      ]
+     },
+     "numbers": [
+      {
+       "ar": "⁦IABP⁩ روتيني",
+       "en": "Routine IABP",
+       "value": "⁦Class III⁩، ⁦Level B⁩",
+       "value_en": "Class III, Level B"
+      },
+      {
+       "ar": "⁦MCS⁩ في الصدمة المقاومة",
+       "en": "MCS in refractory shock",
+       "value": "⁦Class IIb⁩، ⁦Level C⁩",
+       "value_en": "Class IIb, Level C"
+      },
+      {
+       "ar": "⁦ECLS-SHOCK⁩: مرضى",
+       "en": "ECLS-SHOCK: patients",
+       "value": "122 مريض",
+       "value_en": "122 patients"
+      },
+      {
+       "ar": "التحويل للـ⁦ECMO⁩ في الذراع المحافظة",
+       "en": "Crossover to ECMO",
+       "value": "حوالي 40%",
+       "value_en": "about 40%"
+      }
+     ],
+     "error": {
+      "ar": "أشهر غلطة: تحط بالون داخل الأورطي كإجراء افتراضي لكل صدمة، أو تعتبر ⁦ECMO⁩ فورية هي الحل، الاتنين مالهمش دعم من التجارب العشوائية في المتلازمة التاجية.",
+      "en": "Commonest error: placing an intra-aortic balloon by default in every shock, or treating immediate ECMO as the answer - neither is supported by the randomised trials in ACS."
+     },
+     "sources": [
+      "esc2023acs_full"
      ],
      "figures": []
     }
