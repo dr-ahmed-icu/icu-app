@@ -1,7 +1,7 @@
 {
- "drugs": 478,
+ "drugs": 481,
  "labelDates": {
-  "dated": 468,
+  "dated": 470,
   "newest": "2026-12-19",
   "oldest": "2016-09-08"
  },
@@ -10,10 +10,11 @@
    "key": "indications_and_usage",
    "ar": "المؤشرات",
    "en": "Indications",
-   "have": 473,
-   "missing": 5,
+   "have": 475,
+   "missing": 6,
    "missingNames": [
     "ethanol",
+    "metamizole",
     "nephromed advance",
     "phentolamine",
     "pyridoxine",
@@ -26,7 +27,7 @@
    "key": "dosage_and_administration",
    "ar": "الجرعة",
    "en": "Dosage",
-   "have": 473,
+   "have": 476,
    "missing": 5,
    "missingNames": [
     "ethanol",
@@ -43,7 +44,7 @@
    "ar": "الأشكال والتركيزات",
    "en": "Dosage forms",
    "have": 311,
-   "missing": 167,
+   "missing": 170,
    "missingNames": [
     "acetaminophen",
     "acetazolamide",
@@ -78,6 +79,7 @@
     "ceftazidime",
     "ceftriaxone",
     "cetirizine",
+    "chlorpromazine",
     "chlorthalidone",
     "cidofovir",
     "clindamycin",
@@ -103,8 +105,7 @@
     "droperidol",
     "enalapril",
     "enalaprilat",
-    "erythromycin",
-    "ethacrynic acid"
+    "erythromycin"
    ],
    "newest": "2026-12-10",
    "oldest": "2016-09-08"
@@ -114,7 +115,7 @@
    "ar": "التحذير في إطار",
    "en": "Boxed warning",
    "have": 174,
-   "missing": 304,
+   "missing": 307,
    "missingNames": [
     "acetaminophen",
     "acetazolamide",
@@ -184,7 +185,7 @@
    "key": "contraindications",
    "ar": "موانع الاستخدام",
    "en": "Contraindications",
-   "have": 463,
+   "have": 466,
    "missing": 15,
    "missingNames": [
     "acetaminophen",
@@ -211,7 +212,7 @@
    "ar": "التحذيرات",
    "en": "Warnings",
    "have": 311,
-   "missing": 167,
+   "missing": 170,
    "missingNames": [
     "acetaminophen",
     "acetazolamide",
@@ -245,6 +246,7 @@
     "ceftazidime",
     "ceftriaxone",
     "cetirizine",
+    "chlorpromazine",
     "chlorthalidone",
     "cidofovir",
     "clindamycin",
@@ -271,8 +273,7 @@
     "enalaprilat",
     "erythromycin",
     "ethacrynic acid",
-    "ethambutol",
-    "ethanol"
+    "ethambutol"
    ],
    "newest": "2026-12-10",
    "oldest": "2016-09-08"
@@ -281,8 +282,8 @@
    "key": "drug_interactions",
    "ar": "التداخلات",
    "en": "Drug interactions",
-   "have": 400,
-   "missing": 78,
+   "have": 399,
+   "missing": 82,
    "missingNames": [
     "acetaminophen",
     "activated charcoal",
@@ -302,6 +303,7 @@
     "ceftolozane",
     "ceftriaxone",
     "cetirizine",
+    "chlorpromazine",
     "clobetasol propionate",
     "cyanocobalamin",
     "cyclobenzaprine",
@@ -322,11 +324,14 @@
     "hydralazine",
     "idarucizumab",
     "iloprost",
+    "isoproterenol",
     "ketotifen",
     "labetalol",
+    "lactated ringers",
     "levetiracetam",
     "lipid emulsion",
     "loratadine",
+    "metamizole",
     "metolazone",
     "miconazole",
     "milrinone",
@@ -339,11 +344,7 @@
     "phentolamine",
     "physostigmine",
     "plazomicin",
-    "polyethylene glycol",
-    "polymyxin b",
-    "povidone-iodine",
-    "prednisolone",
-    "prednisone"
+    "polyethylene glycol"
    ],
    "newest": "2026-12-10",
    "oldest": "2018-02-01"
@@ -352,8 +353,8 @@
    "key": "overdosage",
    "ar": "الجرعة الزائدة",
    "en": "Overdosage",
-   "have": 437,
-   "missing": 41,
+   "have": 436,
+   "missing": 45,
    "missingNames": [
     "acetaminophen",
     "activated charcoal",
@@ -365,6 +366,7 @@
     "aspirin",
     "bisacodyl",
     "cefazolin",
+    "chlorpromazine",
     "dexamethasone",
     "digoxin immune fab",
     "emicizumab",
@@ -375,8 +377,11 @@
     "fresubin 2 kcal hp",
     "gatifloxacin",
     "idarucizumab",
+    "isoproterenol",
     "ketotifen",
+    "lactated ringers",
     "loratadine",
+    "metamizole",
     "metolazone",
     "miconazole",
     "nephromed advance",
@@ -405,7 +410,7 @@
    "ar": "فئات معينة",
    "en": "Specific populations",
    "have": 301,
-   "missing": 177,
+   "missing": 180,
    "missingNames": [
     "acetaminophen",
     "acetazolamide",
@@ -442,6 +447,7 @@
     "ceftazidime",
     "ceftriaxone",
     "cetirizine",
+    "chlorpromazine",
     "chlorthalidone",
     "cidofovir",
     "clindamycin",
@@ -465,8 +471,7 @@
     "dofetilide",
     "domperidone",
     "doxycycline",
-    "droperidol",
-    "enalapril"
+    "droperidol"
    ],
    "newest": "2026-12-10",
    "oldest": "2016-09-08"
@@ -475,8 +480,8 @@
    "key": "pregnancy",
    "ar": "الحمل",
    "en": "Pregnancy",
-   "have": 411,
-   "missing": 67,
+   "have": 410,
+   "missing": 71,
    "missingNames": [
     "acetaminophen",
     "activated charcoal",
@@ -493,6 +498,7 @@
     "carboplatin",
     "cefadroxil",
     "cetirizine",
+    "chlorpromazine",
     "cilostazol",
     "clobetasol propionate",
     "cyclobenzaprine",
@@ -510,9 +516,12 @@
     "hydralazine",
     "hydroxyurea",
     "irbesartan",
+    "isoproterenol",
     "ketotifen",
     "labetalol",
+    "lactated ringers",
     "loratadine",
+    "metamizole",
     "micafungin",
     "miconazole",
     "milrinone",
@@ -533,11 +542,7 @@
     "prochlorperazine",
     "propylthiouracil",
     "protamine",
-    "prothrombin complex concentrate",
-    "pyridoxine",
-    "sertraline",
-    "smofkabiven",
-    "sodium phosphate"
+    "prothrombin complex concentrate"
    ],
    "newest": "2026-12-19",
    "oldest": "2016-09-08"
@@ -546,8 +551,8 @@
    "key": "storage_and_handling",
    "ar": "التخزين",
    "en": "Storage and handling",
-   "have": 165,
-   "missing": 313,
+   "have": 166,
+   "missing": 315,
    "missingNames": [
     "acetazolamide",
     "adenosine",
@@ -604,11 +609,11 @@
     "celecoxib",
     "cephalexin",
     "cetirizine",
+    "chlorpromazine",
     "chlorthalidone",
     "cidofovir",
     "cilostazol",
-    "cisatracurium",
-    "citalopram"
+    "cisatracurium"
    ],
    "newest": "2026-12-19",
    "oldest": "2018-02-01"
@@ -617,8 +622,8 @@
    "key": "description",
    "ar": "وصف الدوا",
    "en": "Description",
-   "have": 458,
-   "missing": 20,
+   "have": 460,
+   "missing": 21,
    "missingNames": [
     "acetaminophen",
     "activated charcoal",
@@ -631,6 +636,7 @@
     "ketotifen",
     "levosimendan",
     "loratadine",
+    "metamizole",
     "miconazole",
     "nephromed advance",
     "pancuronium",
@@ -645,5 +651,5 @@
    "oldest": "2016-09-08"
   }
  ],
- "computedFrom": "data/*.json (478 drug entries, 27 files)"
+ "computedFrom": "data/*.json (481 drug entries, 31 files)"
 }
