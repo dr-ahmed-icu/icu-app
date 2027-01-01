@@ -5280,6 +5280,268 @@
       "ais26"
      ],
      "figures": []
+    },
+    {
+     "id": "strk-agent",
+     "ar": "اختيار الدواء والجرعة",
+     "en": "Which agent and what dose",
+     "level1": {
+      "ar": [
+       "تينيكتيبلاز 0.25 مجم/كجم بحد أقصى 25 مجم، أو ألتيبلاز 0.9 مجم/كجم بحد أقصى 90 مجم — الاتنين موصى بيهم خلال 4.5 ساعة من بداية الأعراض أو آخر وقت كان فيه المريض كويس (COR 1، LOE A) (AHA/ASA 2026)",
+       "تينيكتيبلاز بلعة وريدية واحدة في 5 إلى 10 ثواني، وألتيبلاز 10% بلعة والباقي تسريب في 60 دقيقة — ده الفرق العملي اللي خلّى الإرشاد يعتبر التينيكتيبلاز بديل مباشر (AHA/ASA 2026)",
+       "الجرعة العالية 0.4 مجم/كجم مش موصى بيها: مفيش فايدة زيادة وفيه احتمال ضرر (COR 3 No Benefit، LOE A) (AHA/ASA 2026)",
+       "التجارب الكبيرة (أكتر من 6000 مريض) أظهرت إن التينيكتيبلاز مش أقل من الألتيبلاز في النتيجة الوظيفية عند 90 يوم، وسلامة متقاربة (AHA/ASA 2026)",
+       "الجرعات دي على كارت الدوا في التطبيق، والملصق الأمريكي (FDA) والإرشاد الاتنين مذكورين فيه — وبروتوكول وحدتك هو الحاكم لو مختلف",
+       "الجرعة مش بتتظبط على شرائح مختلفة بين الإرشاد والملصق: الملصق بيدي شرائح وزن، والإرشاد بيدي 0.25 مجم/كجم — راجع كارت الدوا قبل الحساب (AHA/ASA 2026)",
+       "النافذة الممتدة (4.5 إلى 24 ساعة مع انسداد كبير ومفيش قسطرة) قرارها في موضوع «النافذة الزمنية والتصوير» (COR 2b) (AHA/ASA 2026)"
+      ],
+      "en": [
+       "Tenecteplase 0.25 mg/kg to a maximum of 25 mg, or alteplase 0.9 mg/kg to a maximum of 90 mg - both recommended within 4.5 hours of symptom onset or last known well (COR 1, LOE A) (AHA/ASA 2026)",
+       "Tenecteplase is a single IV bolus over 5 to 10 seconds; alteplase is a 10% bolus with the remainder infused over 60 minutes - that practical difference is why the guideline treats tenecteplase as a direct alternative (AHA/ASA 2026)",
+       "The higher dose of 0.4 mg/kg is not recommended: no added benefit and potential harm (COR 3 No Benefit, LOE A) (AHA/ASA 2026)",
+       "Large trials (more than 6000 patients) showed tenecteplase is non-inferior to alteplase for functional outcome at 90 days, with similar safety (AHA/ASA 2026)",
+       "These doses are on the drug card in the app, with both the US label (FDA) and the guideline cited there - your unit protocol takes precedence if it differs",
+       "Dosing is not identical between the two sources: the label gives weight bands and the guideline gives 0.25 mg/kg - check the drug card before calculating (AHA/ASA 2026)",
+       "The extended window (4.5 to 24 hours with large vessel occlusion and no thrombectomy) is covered in the time-window topic (COR 2b) (AHA/ASA 2026)"
+      ]
+     },
+     "level2": {
+      "ar": [
+       "ألتيبلاز في التجارب: 0.9 مجم/كجم بحد أقصى 90 مجم، 10% بلعة والباقي تسريب في 60 دقيقة (AHA/ASA 2026)",
+       "تينيكتيبلاز في التجارب: 0.25 مجم/كجم بحد أقصى 25 مجم، بلعة واحدة (AHA/ASA 2026)",
+       "الجرعات اتجربت بطرق مختلفة: وحدة كجم، أو شرائح 2 كجم، أو شرائح 10 كجم — والإرشاد بيقول محتاج أبحاث تقارن الطرق دي (AHA/ASA 2026)",
+       "تخفيض الجرعة في المرضى عالي خطورة النزف: مفيش دليل، لسه محتاج تجارب (AHA/ASA 2026)",
+       "تينيكتيبلاز في الأطفال: بيانات قليلة والجرعة مش محددة (AHA/ASA 2026)"
+      ],
+      "en": [
+       "Alteplase in the trials: 0.9 mg/kg to a maximum of 90 mg, 10% as a bolus and the rest infused over 60 minutes (AHA/ASA 2026)",
+       "Tenecteplase in the trials: 0.25 mg/kg to a maximum of 25 mg, single bolus (AHA/ASA 2026)",
+       "The trials dosed by unit kg, by 2-kg bands, or by 10-kg bands - the guideline says research comparing these methods is needed (AHA/ASA 2026)",
+       "Lowering the dose in patients at high bleeding risk: no evidence yet, trials are needed (AHA/ASA 2026)",
+       "Tenecteplase in children: little data and no established dose (AHA/ASA 2026)"
+      ]
+     },
+     "numbers": [
+      {
+       "ar": "تينيكتيبلاز (الإرشاد 2026)",
+       "en": "Tenecteplase (2026 guideline)",
+       "value": "0.25 مجم/كجم، بحد أقصى 25 مجم",
+       "value_en": "0.25 mg/kg, maximum 25 mg"
+      },
+      {
+       "ar": "ألتيبلاز (الإرشاد 2026)",
+       "en": "Alteplase (2026 guideline)",
+       "value": "0.9 مجم/كجم، بحد أقصى 90 مجم",
+       "value_en": "0.9 mg/kg, maximum 90 mg"
+      },
+      {
+       "ar": "تينيكتيبلاز بالجرعة العالية (مش موصى بيه)",
+       "en": "High-dose tenecteplase (not recommended)",
+       "value": "0.4 مجم/كجم",
+       "value_en": "0.4 mg/kg"
+      },
+      {
+       "ar": "مدة بلعة التينيكتيبلاز",
+       "en": "Tenecteplase bolus duration",
+       "value": "من 5 إلى 10 ثواني",
+       "value_en": "5 to 10 seconds"
+      },
+      {
+       "ar": "تسريب الألتيبلاز",
+       "en": "Alteplase infusion",
+       "value": "10% بلعة والباقي في 60 دقيقة",
+       "value_en": "10% bolus, remainder over 60 minutes"
+      }
+     ],
+     "go": {
+      "s": "drug",
+      "g": "tenecteplase",
+      "gi": 0,
+      "ar": "افتح كارت التينيكتيبلاز (الجرعات وشرائح الوزن)",
+      "en": "Open the tenecteplase card (doses and weight bands)"
+     },
+     "error": {
+      "ar": "أشهر غلطة: تستخدم جرعة التينيكتيبلاز العالية 0.4 مجم/كجم — دي ممنوعة في السكتة (COR 3 No Benefit). وغلطة تانية: تحسب جرعة السكتة من شرائح وزن القلب (STEMI) — كارت الدوا في التطبيق بيفرّق بينهم.",
+      "en": "Commonest error: using the high tenecteplase dose of 0.4 mg/kg - that is not recommended in stroke (COR 3 No Benefit). Second error: calculating the stroke dose from the cardiac (STEMI) weight bands - the drug card separates them."
+     },
+     "sources": [
+      "ais26"
+     ],
+     "figures": []
+    },
+    {
+     "id": "strk-ich",
+     "ar": "النزف داخل المخ بعد الإذابة",
+     "en": "Intracranial bleeding after lysis",
+     "level1": {
+      "ar": [
+       "أول ما تشك: وقّف تسريب الألتيبلاز فورًا (التينيكتيبلاز بلعة واحدة فبتكون خلصت أصلًا) (AHA/ASA 2026، جدول 5)",
+       "تحاليل فورية: صورة دم كاملة، PT/INR، aPTT، مستوى الفيبرينوجين، وتحضير دم (AHA/ASA 2026)",
+       "أشعة مقطعية على المخ فورًا لو فيه شك سريري (AHA/ASA 2026)",
+       "كريوبريسيبيتيت 10 وحدات على 10 إلى 30 دقيقة للحفاظ على الفيبرينوجين 150 مجم/دل أو أكتر — وقاعدة تقريبية: كل 10 وحدات ترفع الفيبرينوجين حوالي 50 مجم/دل (AHA/ASA 2026)",
+       "لو منتجات الدم ممنوعة أو الكريو مش متاح بسرعة: حمض الترانيكساميك 1000 مجم وريدي على 10 دقايق، أو حمض الإبسيلون أمينوكابرويك من 4 إلى 5 جم على ساعة وبعدها 1 جم وريدي لحد ما النزف يتوقف (AHA/ASA 2026)",
+       "استشارة أمراض الدم وجراحة الأعصاب حسب الحاجة (AHA/ASA 2026)",
+       "علاج داعم: ضغط الدم، الضغط داخل القحف، ضغط التروية المخية، متوسط الضغط الشرياني، الحرارة، والسكر (AHA/ASA 2026)",
+       "قبل الإذابة: راجع ضغط الدم وتأكد إنه أقل من 185/110 (COR 1، LOE B-NR)، وما تأجلش الإذابة لتحاليل التخثر إلا لو فيه شك في نتيجة غير طبيعية (COR 2a، LOE B-NR) (AHA/ASA 2026)"
+      ],
+      "en": [
+       "On first suspicion: stop the alteplase infusion at once (tenecteplase is a single bolus, so it has already been given) (AHA/ASA 2026, Table 5)",
+       "Urgent tests: full blood count, PT/INR, aPTT, fibrinogen level, and blood for cross-match (AHA/ASA 2026)",
+       "Urgent non-contrast head CT if there is clinical concern (AHA/ASA 2026)",
+       "Cryoprecipitate 10 units over 10 to 30 minutes to keep fibrinogen at 150 mg/dL or above - rule of thumb: every 10 units raise fibrinogen by about 50 mg/dL (AHA/ASA 2026)",
+       "If blood products are contraindicated or cryoprecipitate is not available quickly: tranexamic acid 1000 mg IV over 10 minutes, or epsilon-aminocaproic acid 4 to 5 g over 1 hour then 1 g IV until bleeding is controlled (AHA/ASA 2026)",
+       "Hematology and neurosurgery consultation as needed (AHA/ASA 2026)",
+       "Supportive care: blood pressure, intracranial pressure, cerebral perfusion pressure, mean arterial pressure, temperature and glucose (AHA/ASA 2026)",
+       "Before lysis: check blood pressure is under 185/110 (COR 1, LOE B-NR), and do not delay lysis for coagulation tests unless an abnormal result is suspected (COR 2a, LOE B-NR) (AHA/ASA 2026)"
+      ]
+     },
+     "level2": {
+      "ar": [
+       "زيادة خطر النزف مع الأسبرين أو DAPT: 0.9% و1.2% على الترتيب، مقابل فايدة مطلقة متوقعة 8% من الإذابة (AHA/ASA 2026)",
+       "شبيه السكتة (stroke mimic): خطر النزف بعد الإذابة فيه منخفض، حوالي 0.5% (AHA/ASA 2026)",
+       "في النافذة الممتدة (أكتر من 4.5 إلى 9 ساعات) كانت نسبة النزف المصحوب بأعراض 6.2% مع الألتيبلاز مقابل 0.9% مع البلاسيبو في تجربة EXTEND (AHA/ASA 2026)",
+       "المرضى اللي عندهم ميكروبليدز كتير (أكتر من 10) خطر النزف أعلى والفايدة غير مؤكدة (AHA/ASA 2026)"
+      ],
+      "en": [
+       "Absolute bleeding increase on aspirin or DAPT: 0.9% and 1.2% respectively, against an anticipated absolute benefit of 8% from lysis (AHA/ASA 2026)",
+       "Stroke mimic: the bleeding risk after lysis in a mimic is low, about 0.5% (AHA/ASA 2026)",
+       "In the extended window (over 4.5 to 9 hours), symptomatic bleeding was 6.2% with alteplase versus 0.9% with placebo in the EXTEND trial (AHA/ASA 2026)",
+       "Patients with a high microbleed burden (more than 10) have a higher bleeding risk and uncertain benefit (AHA/ASA 2026)"
+      ]
+     },
+     "numbers": [
+      {
+       "ar": "كريوبريسيبيتيت",
+       "en": "Cryoprecipitate",
+       "value": "10 وحدات على 10 إلى 30 دقيقة",
+       "value_en": "10 units over 10 to 30 minutes"
+      },
+      {
+       "ar": "هدف الفيبرينوجين",
+       "en": "Fibrinogen target",
+       "value": "150 مجم/دل أو أكتر",
+       "value_en": "150 mg/dL or above"
+      },
+      {
+       "ar": "رفع الفيبرينوجين لكل 10 وحدات",
+       "en": "Fibrinogen rise per 10 units",
+       "value": "حوالي 50 مجم/دل",
+       "value_en": "about 50 mg/dL"
+      },
+      {
+       "ar": "حمض الترانيكساميك",
+       "en": "Tranexamic acid",
+       "value": "1000 مجم وريدي على 10 دقايق",
+       "value_en": "1000 mg IV over 10 minutes"
+      },
+      {
+       "ar": "حمض الإبسيلون أمينوكابرويك",
+       "en": "Epsilon-aminocaproic acid",
+       "value": "من 4 إلى 5 جم على ساعة ثم 1 جم/ساعة",
+       "value_en": "4 to 5 g over 1 hour then 1 g/hour"
+      }
+     ],
+     "error": {
+      "ar": "أشهر غلطة: تستنى نتيجة الأشعة قبل ما توقف التسريب — الإرشاد بيقول وقّف الأول وبعدها صوّر. وغلطة تانية: تنسى تحضير الدم وتطلب الكريو متأخر.",
+      "en": "Commonest error: waiting for the CT result before stopping the infusion - the guideline says stop first, then image. Second error: forgetting the cross-match and ordering cryoprecipitate late."
+     },
+     "sources": [
+      "ais26"
+     ],
+     "figures": []
+    },
+    {
+     "id": "strk-comp",
+     "ar": "الوذمة الوعائية والتدهور المبكر",
+     "en": "Orolingual angioedema and early deterioration",
+     "level1": {
+      "ar": [
+       "الوذمة الوعائية (orolingual angioedema) مضاعفة معروفة للإذابة، والفريق لازم يكون مستعد لعلاجها من أول لحظة (COR 1، LOE C-EO) (AHA/ASA 2026)",
+       "الأولوية لمجرى الهواء: لو الوذمة في اللسان الأمامي والشفتين بس مش لازم تنبيب؛ لكن لو وصلت الحنجرة أو سقف الحلق أو أرضية الفم أو البلعوم وبتتطور في خلال 30 دقيقة فالخطر عالي (AHA/ASA 2026، جدول 6)",
+       "التنبيل الأمثل بالمنظار المرن والمريض صاحي؛ التنبيب الأنفي-الرغامي ممكن بس فيه خطر رعاف بعد الإذابة، والفتح الرغامي نادرًا ما يحتاج (AHA/ASA 2026)",
+       "وقّف الألتيبلاز وامنع مثبطات ACE (AHA/ASA 2026)",
+       "ميثيل بريدنيزولون 125 مجم وريدي، دايفينهيدرامين 50 مجم وريدي، ورانيتيدين 50 مجم أو فاموتيدين 20 مجم وريدي (AHA/ASA 2026)",
+       "لو الوذمة زادت: إبينفرين 0.1% — 0.3 مل تحت الجلد، أو نيبولايزر 0.5 مجم (الإرشاد مكتوب فيه 0.5 mg/dL وده غالبًا خطأ مطبعي — راجع بروتوكول وحدتك) (AHA/ASA 2026)",
+       "لو لسه بتزيد: إيكاتيبانت 30 مجم تحت الجلد في البطن، وممكن جرعة 30 مجم تانية كل 6 ساعات بحد أقصى 3 جرعات في 24 ساعة، أو مثبط C1 إستيراز 20 وحدة/كجم (AHA/ASA 2026)",
+       "التدهور العصبي المبكر: قيّم NIHSS بشكل متكرر، وأي تدهور جديد = أشعة مقطعية فورًا لاستبعاد النزف (AHA/ASA 2026)"
+      ],
+      "en": [
+       "Orolingual angioedema is a recognised complication of lysis, and the team must be ready to treat it from the first minute (COR 1, LOE C-EO) (AHA/ASA 2026)",
+       "Airway comes first: oedema limited to the anterior tongue and lips does not require intubation; oedema involving the larynx, palate, floor of mouth or oropharynx and progressing within 30 minutes carries high risk (AHA/ASA 2026, Table 6)",
+       "Awake fibreoptic intubation is optimal; nasotracheal intubation is possible but risks epistaxis after lysis, and cricothyroidotomy is rarely needed (AHA/ASA 2026)",
+       "Stop alteplase and hold ACE inhibitors (AHA/ASA 2026)",
+       "Methylprednisolone 125 mg IV, diphenhydramine 50 mg IV, and ranitidine 50 mg or famotidine 20 mg IV (AHA/ASA 2026)",
+       "If oedema progresses: adrenaline 0.1% - 0.3 mL subcutaneously, or 0.5 mg by nebuliser (the guideline prints 0.5 mg/dL, most likely a typographical error - check your unit protocol) (AHA/ASA 2026)",
+       "If it keeps progressing: icatibant 30 mg subcutaneously in the abdomen, with a further 30 mg allowed every 6 hours to a maximum of 3 doses in 24 hours, or C1 esterase inhibitor 20 units/kg (AHA/ASA 2026)",
+       "Early neurological deterioration: reassess the NIHSS repeatedly, and any new deterioration means an immediate CT to exclude bleeding (AHA/ASA 2026)"
+      ]
+     },
+     "level2": {
+      "ar": [
+       "إيكاتيبانت مضاد انتقائي لمستقبلات براديكينين B2، واستُخدم بنجاح في الوذمة الوعائية الوراثية والمرتبطة بمثبطات ACE (AHA/ASA 2026)",
+       "مثبط C1 إستيراز 20 وحدة/كجم استُخدم بنجاح في الوذمة الوراثية والمرتبطة بمثبطات ACE (AHA/ASA 2026)",
+       "الترتيب في الجدول: استيرويد ودايفينهيدرامين ورانيتيدين أولًا، وبعدها إبينفرين، وبعدها إيكاتيبانت أو مثبط C1 (AHA/ASA 2026)",
+       "الاستعداد المسبق مطلوب: الإرشاد بيقول الفريق لازم يكون جاهز لعلاج النزف والوذمة قبل ما يبدأ الإذابة (COR 1، LOE C-EO) (AHA/ASA 2026)"
+      ],
+      "en": [
+       "Icatibant is a selective bradykinin B2 receptor antagonist, used successfully in hereditary and ACE-inhibitor-related angioedema (AHA/ASA 2026)",
+       "C1 esterase inhibitor 20 units/kg has been used successfully in hereditary and ACE-inhibitor-related angioedema (AHA/ASA 2026)",
+       "The table's order: steroid, diphenhydramine and ranitidine first, then adrenaline, then icatibant or C1 inhibitor (AHA/ASA 2026)",
+       "Preparation in advance is required: the guideline says the team must be ready to treat bleeding and angioedema before lysis starts (COR 1, LOE C-EO) (AHA/ASA 2026)"
+      ]
+     },
+     "numbers": [
+      {
+       "ar": "ميثيل بريدنيزولون",
+       "en": "Methylprednisolone",
+       "value": "125 مجم وريدي",
+       "value_en": "125 mg IV"
+      },
+      {
+       "ar": "دايفينهيدرامين",
+       "en": "Diphenhydramine",
+       "value": "50 مجم وريدي",
+       "value_en": "50 mg IV"
+      },
+      {
+       "ar": "رانيتيدين أو فاموتيدين",
+       "en": "Ranitidine or famotidine",
+       "value": "50 مجم أو 20 مجم وريدي",
+       "value_en": "50 mg or 20 mg IV"
+      },
+      {
+       "ar": "إبينفرين 0.1%",
+       "en": "Adrenaline 0.1%",
+       "value": "0.3 مل تحت الجلد أو 0.5 مجم نيبولايزر",
+       "value_en": "0.3 mL subcutaneously or 0.5 mg nebulised"
+      },
+      {
+       "ar": "إيكاتيبانت",
+       "en": "Icatibant",
+       "value": "30 مجم تحت الجلد، بحد أقصى 3 جرعات في 24 ساعة",
+       "value_en": "30 mg subcutaneously, maximum 3 doses in 24 hours"
+      },
+      {
+       "ar": "مثبط C1 إستيراز",
+       "en": "C1 esterase inhibitor",
+       "value": "20 وحدة/كجم",
+       "value_en": "20 units/kg"
+      },
+      {
+       "ar": "تطور الوذمة عالي الخطورة",
+       "en": "High-risk oedema progression",
+       "value": "في خلال 30 دقيقة",
+       "value_en": "within 30 minutes"
+      }
+     ],
+     "error": {
+      "ar": "أشهر غلطة: تتأخر في تأمين مجرى الهواء لحد ما الوذمة توصل الحنجرة. وغلطة تانية: تدي الستيرويد والدايفينهيدرامين وتستنى — لو بتزيد لازم تصعيد لإبينفرين وبعدها إيكاتيبانت أو مثبط C1.",
+      "en": "Commonest error: securing the airway late, after oedema reaches the larynx. Second error: giving steroid and diphenhydramine and just waiting - if it is progressing, escalate to adrenaline and then icatibant or C1 inhibitor."
+     },
+     "sources": [
+      "ais26"
+     ],
+     "figures": []
     }
    ]
   },
