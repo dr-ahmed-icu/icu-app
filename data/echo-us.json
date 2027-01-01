@@ -6698,6 +6698,109 @@
       "smith12"
      ],
      "figures": []
+    },
+    {
+     "id": "wideqrs",
+     "ar": "تسارع عريض الـ⁦⁦QRS⁩⁩: بطيني ولا فوق بطيني؟",
+     "en": "Wide-complex tachycardia: ventricular or supraventricular?",
+     "level1": {
+      "ar": [
+       "تسارع بعرض ⁦⁦QRS⁩⁩ أكتر من 120 مللي ثانية: 80% منه تسارع بطيني، و15% تسارع فوق بطيني بحصار فرع، و5% توصيل أمامي على مسار إضافي (⁦ESC 2019 SVT⁩)",
+       "القاعدة الافتراضية: اعتبره تسارع بطيني لحد ما يثبت العكس، لأن أدوية التسارع فوق البطيني في مريض تسارع بطيني ممكن تضره (⁦ESC 2019 SVT⁩)",
+       "أوضح علامتين للبطيني: انفصال أذيني بطيني، أو ضربات التقاط ودمج (⁦ESC 2019 SVT⁩)",
+       "لو شكل الـ⁦⁦QRS⁩⁩ نفسه في نظم الجيب وأثناء التسارع، فالأغلب إنه مش بطيني (⁦ESC 2019 SVT⁩)",
+       "عرض ⁦⁦QRS⁩⁩ أكتر من 140 مللي ثانية مع نمط حصار أيمن، أو أكتر من 160 مع حصار أيسر، بيرجّح البطيني (⁦ESC 2019 SVT⁩)",
+       "انحراف المحور الشديد، من سالب 90 إلى 180، بيرجّح البطيني بقوة مع الحصارين (⁦ESC 2019 SVT⁩)",
+       "توافق سلبي في ليدات الصدر، يعني كل الـ⁦⁦QRS⁩⁩ سالبة من ⁦⁦V1⁩⁩ لـ⁦⁦V6⁩⁩، شبه تشخيصي للبطيني بنوعية أكتر من 90%، بس موجود في 20% من حالات البطيني بس (⁦ESC 2019 SVT⁩)",
+       "المريض غير المستقر: صدمة كهربية متزامنة (توصية قوية، ⁦1B⁩)؛ والمستقر: ⁦⁦ECG⁩⁩ 12 ليد أثناء التسارع (⁦1C⁩) ومناورات مبهمية (⁦1C⁩)، وصدمة لو الدوا فشل (⁦1B) (ESC 2019 SVT⁩)"
+      ],
+      "en": [
+       "A tachycardia with a QRS above 120 ms is ventricular in 80%, supraventricular with bundle branch block in 15%, and antegrade conduction over an accessory pathway in 5%. (ESC 2019 SVT)",
+       "The default diagnosis is ventricular tachycardia until proven otherwise, because drugs used for supraventricular tachycardia can harm a patient who is in VT. (ESC 2019 SVT)",
+       "The clearest signs of VT: atrioventricular dissociation, or capture and fusion beats. (ESC 2019 SVT)",
+       "If the QRS morphology is the same in sinus rhythm and during the tachycardia, it is most likely not VT. (ESC 2019 SVT)",
+       "A QRS above 140 ms with a right bundle branch block pattern, or above 160 ms with a left pattern, favours VT. (ESC 2019 SVT)",
+       "Extreme axis deviation, from minus 90 to 180, strongly favours VT with either bundle branch block pattern. (ESC 2019 SVT)",
+       "Negative precordial concordance, all QRS complexes negative from V1 to V6, is almost diagnostic of VT with specificity above 90%, but it is present in only 20% of VTs. (ESC 2019 SVT)",
+       "Unstable patient: synchronized direct-current cardioversion (strong, 1B); stable patient: a 12-lead ECG during the tachycardia (1C) and vagal manoeuvres (1C), with cardioversion if drug therapy fails (1B). (ESC 2019 SVT)"
+      ]
+     },
+     "level2": {
+      "ar": [
+       "معايير الشكل مش كاملة: في 4% من التسارعات فوق البطينية و6% من البطينية مفيش أي ليد بيحقق المعايير، وفي التلت بيكون ليد بيقول بطيني والتاني بيقول فوق بطيني (⁦ESC 2019 SVT⁩)",
+       "علامة أذن الأرنب: ⁦⁦R⁩⁩ مزدوج القمة في ⁦⁦V1⁩⁩ بيفضّل البطيني لو القمة اليسرى أعلى من اليمنى، والقمة اليمنى الأعلى تميّز الحصار بس مش بتستبعد البطيني (⁦ESC 2019 SVT⁩)",
+       "في الحصار الأيسر الحقيقي مفيش ⁦⁦Q⁩⁩ في ⁦⁦V6⁩⁩، فوجود ⁦⁦Q⁩⁩ أو ⁦⁦QS⁩⁩ في ⁦⁦V6⁩⁩ بيفضّل البطيني (⁦ESC 2019 SVT⁩)"
+      ],
+      "en": [
+       "The morphology criteria are incomplete: no lead meets them in 4% of supraventricular and 6% of ventricular tachycardias, and in a third one lead favours VT while the other favours SVT. (ESC 2019 SVT)",
+       "Rabbit-ear sign: a double-peaked R in V1 favours VT when the left peak is taller, while a taller right peak marks the block but does not exclude VT. (ESC 2019 SVT)",
+       "True left bundle branch block has no Q wave in V6, so a Q or QS in V6 favours VT. (ESC 2019 SVT)"
+      ]
+     },
+     "numbers": [
+      {
+       "ar": "عرض ⁦⁦QRS⁩⁩ في التسارع العريض",
+       "en": "QRS width in wide-complex tachycardia",
+       "value": "أكتر من 120 مللي ثانية",
+       "value_en": "above 120 ms"
+      },
+      {
+       "ar": "نسبة التسارع البطيني",
+       "en": "Share that is ventricular",
+       "value": "80%",
+       "value_en": "80%"
+      },
+      {
+       "ar": "فوق بطيني بحصار فرع",
+       "en": "Supraventricular with bundle branch block",
+       "value": "15%",
+       "value_en": "15%"
+      },
+      {
+       "ar": "توصيل على مسار إضافي",
+       "en": "Antegrade accessory pathway conduction",
+       "value": "5%",
+       "value_en": "5%"
+      },
+      {
+       "ar": "⁦⁦QRS⁩⁩ يرجّح البطيني مع حصار أيمن",
+       "en": "QRS favouring VT with RBBB",
+       "value": "أكتر من 140 مللي ثانية",
+       "value_en": "above 140 ms"
+      },
+      {
+       "ar": "⁦⁦QRS⁩⁩ يرجّح البطيني مع حصار أيسر",
+       "en": "QRS favouring VT with LBBB",
+       "value": "أكتر من 160 مللي ثانية",
+       "value_en": "above 160 ms"
+      },
+      {
+       "ar": "المحور الشديد",
+       "en": "Extreme axis",
+       "value": "من سالب 90 إلى 180",
+       "value_en": "minus 90 to 180"
+      },
+      {
+       "ar": "التوافق السلبي: النوعية",
+       "en": "Negative concordance: specificity",
+       "value": "أكتر من 90%",
+       "value_en": "above 90%"
+      },
+      {
+       "ar": "التوافق السلبي: وجوده في البطيني",
+       "en": "Negative concordance in VT",
+       "value": "20%",
+       "value_en": "20%"
+      }
+     ],
+     "error": {
+      "ar": "غلطة: تحقن دوا من أدوية التسارع فوق البطيني في تسارع عريض لحد ما يتشخص. الإرشاد بيقول افترض البطيني، والأدوية دي في مريض تسارع بطيني ممكن تضره.",
+      "en": "Error: giving a supraventricular tachycardia drug to a wide-complex tachycardia while waiting for the diagnosis. The guideline says assume VT, and those drugs can harm a patient in VT."
+     },
+     "sources": [
+      "escsvt19"
+     ],
+     "figures": []
     }
    ]
   },
@@ -11256,6 +11359,11 @@
    "ar": "KDIGO 2021، إرشاد ضغط الدم في مرض الكلى المزمن، Kidney Int 2021;99(3S):S1-S87",
    "en": "KDIGO 2021 Clinical Practice Guideline for the Management of Blood Pressure in CKD, Kidney Int 2021;99(3S):S1-S87",
    "url": "https://kdigo.org/wp-content/uploads/2016/10/KDIGO-2021-BP-GL.pdf"
+  },
+  "escsvt19": {
+   "ar": "ESC 2019، إرشاد تسارع القلب فوق البطيني، Eur Heart J 2020;41:655-720 (doi:10.1093/eurheartj/ehz467)",
+   "en": "ESC 2019 guidelines on supraventricular tachycardia, Eur Heart J 2020;41:655-720 (doi:10.1093/eurheartj/ehz467)",
+   "url": "https://academic.oup.com/eurheartj/article/41/5/655/5556821"
   }
  },
  "probe_types": [
