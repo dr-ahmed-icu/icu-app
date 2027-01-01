@@ -5110,6 +5110,120 @@
       "esc2023acs_full"
      ],
      "figures": []
+    },
+    {
+     "id": "stpat-equiv",
+     "ar": "مكافئات ارتفاع ST: De Winter وSgarbossa والاحتشاء الخلفي",
+     "en": "ST-elevation equivalents: De Winter, Sgarbossa, posterior MI",
+     "level1": {
+      "ar": [
+       "De Winter: نزول ST عند نقطة J مع ميل صاعد بيكمل لموجة T بارزة متماثلة، من غير ارتفاع ST في نفس الليدات، وغالبًا مع ارتفاع بسيط في aVR من 0.5 إلى 1 مم — معناه انسداد في LAD القريب (Brady وآخرون، Turk J Emerg Med 2025)",
+       "De Winter بيتحول لـSTEMI أمامي كامل في دقايق لساعات، فبيتعامل كـSTEMI equivalent وإعادة التروية ما تتأجلش (Brady وآخرون، Turk J Emerg Med 2025)",
+       "Sgarbossa المعدّلة في حصار الفرع الأيسر أو النظم المصطنع البطيني الأيمن: ارتفاع ST مماثل للـQRS بمقدار 1 مم أو أكثر، أو نزول ST 1 مم أو أكثر في V1 أو V2 أو V3، أو ارتفاع ST غير مماثل بنسبة ST/S 0.25 أو أكثر — أي واحد فيهم في ليد واحد يكفي (Brady وآخرون، Turk J Emerg Med 2025)(Smith وآخرون، Ann Emerg Med 2012)",
+       "قوة القاعدة المعدّلة: حساسية 91% مقابل 52% للقاعدة الأصلية، ونسبة أرجحية موجبة 9.0 وسالبة 0.1 (Brady وآخرون، Turk J Emerg Med 2025)(Smith وآخرون، Ann Emerg Med 2012)",
+       "مهم: جزء كبير من مرضى الجلطة مع حصار الفرع الأيسر ما بيظهرش عندهم ولا معيار من دول — فغياب المعايير مش نفي للجلطة، والقرار سريري (Brady وآخرون، Turk J Emerg Med 2025)",
+       "الاحتشاء الخلفي المعزول: نزول ST أفقي في V1 إلى V4 مع موجة R بارزة في V1، ونسبة R/S أكبر من 1 في V2، وموجة T موجبة — وده STEMI equivalent (Brady وآخرون، Turk J Emerg Med 2025)",
+       "موجة T الحادة: أول علامة على الـECG، بتظهر في خلال 5 دقايق من انسداد الشريان وبتتحول لارتفاع ST كامل في خلال 30 دقيقة — قاعدة عريضة وغير متماثلة مع ارتفاع بسيط في نقطة J (Brady وآخرون، Turk J Emerg Med 2025)",
+       "قاعدة التطبيق: الأنماط دي مش في متن ESC 2023 (اتحطت في ملحق)، فالمصدر هنا مراجعة 2025 مبنية على مسار ACC — وبروتوكول وحدتك هو الحاكم"
+      ],
+      "en": [
+       "De Winter: ST depression at the J point with an upsloping segment continuing into a prominent symmetric T wave, without ST elevation in those leads, often with 0.5 to 1 mm ST elevation in aVR - it means proximal LAD occlusion (Brady وآخرون، Turk J Emerg Med 2025)",
+       "De Winter progresses to full anterior STEMI within minutes to hours, so it is treated as a STEMI equivalent and reperfusion must not wait (Brady وآخرون، Turk J Emerg Med 2025)",
+       "Modified Sgarbossa in left bundle branch block or right ventricular paced rhythm: concordant ST elevation of 1 mm or more, or ST depression of 1 mm or more in V1, V2 or V3, or discordant ST elevation with an ST/S ratio of 0.25 or more - any one of them in a single lead is enough (Brady وآخرون، Turk J Emerg Med 2025)(Smith وآخرون، Ann Emerg Med 2012)",
+       "The modified rule's strength: sensitivity 91% against 52% for the original rule, with a positive likelihood ratio of 9.0 and a negative one of 0.1 (Brady وآخرون، Turk J Emerg Med 2025)(Smith وآخرون، Ann Emerg Med 2012)",
+       "Important: a substantial share of patients with myocardial infarction and left bundle branch block show none of these criteria - their absence does not exclude infarction, and the decision stays clinical (Brady وآخرون، Turk J Emerg Med 2025)",
+       "Isolated posterior infarction: horizontal ST depression in V1 to V4 with a prominent R wave in V1, an R/S ratio above 1 in V2, and an upright T wave - a STEMI equivalent (Brady وآخرون، Turk J Emerg Med 2025)",
+       "Hyperacute T wave: the earliest ECG sign, appearing as early as 5 minutes after coronary occlusion and evolving into full ST elevation within 30 minutes - broad-based and asymmetric with slight J-point elevation (Brady وآخرون، Turk J Emerg Med 2025)",
+       "App rule: these patterns are not in the main text of ESC 2023 (they sit in a supplement), so the source here is a 2025 review built on the ACC pathway - and your unit protocol governs"
+      ]
+     },
+     "level2": {
+      "ar": [
+       "De Winter غالبًا في V1 إلى V4 وممكن يمتد لـV5 وV6، والشريان المسؤول هو LAD (Brady وآخرون، Turk J Emerg Med 2025)",
+       "القاعدة المعدّلة اتجربت كمان في النظم المصطنع البطيني الأيمن وطلعت مفيدة برضه (Brady وآخرون، Turk J Emerg Med 2025)",
+       "الاحتشاء الخلفي المعزول بيتشخص ناقص كتير، وده بيطوّل وقت إعادة التروية مقارنة بالاحتشاء الأمامي أو السفلي (Brady وآخرون، Turk J Emerg Med 2025)",
+       "معيار Smith الأصلي كان ارتفاع ST غير مماثل 5 مم أو أكثر، وده اللي اتغير لنسبة ST/S — لأن المطلق كان ضعيف التشخيص (Smith وآخرون، Ann Emerg Med 2012)",
+       "ليدات V7 إلى V9 بتأكد الاحتشاء الخلفي لما الـ12 ليد مش حاسمة (ESC 2023 ACS)"
+      ],
+      "en": [
+       "De Winter is usually in V1 to V4 and may extend to V5 and V6, with the LAD as the culprit artery (Brady وآخرون، Turk J Emerg Med 2025)",
+       "The modified rule was also tested in right ventricular paced rhythm and remained useful (Brady وآخرون، Turk J Emerg Med 2025)",
+       "Isolated posterior infarction is under-recognised, which lengthens time to reperfusion compared with anterior or inferior infarction (Brady وآخرون، Turk J Emerg Med 2025)",
+       "Smith's change was from an absolute 5 mm discordant elevation to the ST/S ratio, because the absolute threshold performed poorly (Smith وآخرون، Ann Emerg Med 2012)",
+       "Leads V7 to V9 confirm posterior infarction when the 12-lead is not decisive (ESC 2023 ACS)"
+      ]
+     },
+     "numbers": [
+      {
+       "ar": "De Winter — ارتفاع aVR",
+       "en": "De Winter - aVR elevation",
+       "value": "من 0.5 إلى 1.0 مم",
+       "value_en": "0.5 to 1.0 mm"
+      },
+      {
+       "ar": "Sgarbossa المعدّلة — ارتفاع ST مماثل",
+       "en": "Modified Sgarbossa - concordant ST elevation",
+       "value": "1 مم أو أكثر",
+       "value_en": "1 mm or more"
+      },
+      {
+       "ar": "Sgarbossa المعدّلة — نزول ST في V1–V3",
+       "en": "Modified Sgarbossa - ST depression V1-V3",
+       "value": "1 مم أو أكثر",
+       "value_en": "1 mm or more"
+      },
+      {
+       "ar": "Sgarbossa المعدّلة — نسبة ST/S",
+       "en": "Modified Sgarbossa - ST/S ratio",
+       "value": "0.25 أو أكثر",
+       "value_en": "0.25 or more"
+      },
+      {
+       "ar": "حساسية القاعدة المعدّلة",
+       "en": "Modified rule sensitivity",
+       "value": "91%",
+       "value_en": "91%"
+      },
+      {
+       "ar": "حساسية القاعدة الأصلية",
+       "en": "Original rule sensitivity",
+       "value": "52%",
+       "value_en": "52%"
+      },
+      {
+       "ar": "نسبة الأرجحية الموجبة",
+       "en": "Positive likelihood ratio",
+       "value": "9.0",
+       "value_en": "9.0"
+      },
+      {
+       "ar": "ظهور موجة T الحادة",
+       "en": "Hyperacute T wave appearance",
+       "value": "خلال 5 دقايق من الانسداد",
+       "value_en": "within 5 minutes of occlusion"
+      },
+      {
+       "ar": "تحولها لارتفاع ST",
+       "en": "Progression to ST elevation",
+       "value": "خلال 30 دقيقة",
+       "value_en": "within 30 minutes"
+      },
+      {
+       "ar": "الاحتشاء الخلفي — نسبة R/S في V2",
+       "en": "Posterior MI - R/S in V2",
+       "value": "أكبر من 1",
+       "value_en": "above 1"
+      }
+     ],
+     "error": {
+      "ar": "أشهر غلطة: تشوف نزول ST في V1–V3 وتحسبه إقفار أمامي — لو معاه موجة R بارزة وT موجبة فهو احتشاء خلفي محتاج إعادة تروية. وغلطة تانية: تنفي الجلطة لمريض LBBB عنده أعراض لأن قاعدة Sgarbossa سلبية — نص الحالات ما بتظهرش فيها.",
+      "en": "Commonest error: seeing ST depression in V1-V3 and calling it anterior ischaemia - with a prominent R wave and an upright T wave it is a posterior infarction needing reperfusion. Second error: excluding infarction in a symptomatic LBBB patient because Sgarbossa is negative - many cases do not show it."
+     },
+     "sources": [
+      "brady25",
+      "smith12"
+     ],
+     "figures": []
     }
    ]
   },
@@ -8171,6 +8285,16 @@
    "ar": "Naidu SS وآخرون، تصنيف مراحل SCAI للصدمة القلبية — تحديث 2022 ومراجعة دراسات التحقق، J Am Coll Cardiol 2022;79(9):933-946، doi:10.1016/j.jacc.2022.01.018، ومعتمد من ACC وAHA وESC وACEP وSCCM وSTS",
    "en": "Naidu SS et al., SCAI SHOCK Stage Classification Expert Consensus Update 2022, J Am Coll Cardiol 2022;79(9):933-946, doi:10.1016/j.jacc.2022.01.018, endorsed by ACC, AHA, ESC, ACEP, SCCM and STS",
    "url": "https://www.scai.org/sites/default/files/2023-04/SCAI%20SHOCK%20Bedside%20Checklist%202022.pdf"
+  },
+  "brady25": {
+   "ar": "Brady WJ وMuck AE وMoak JH، «أنماط ECG عالية الخطورة في مريض المتلازمة التاجية الحادة — ما بعد ارتفاع ST»، Turk J Emerg Med 2025;25(1):1-9",
+   "en": "Brady WJ, Muck AE, Moak JH, High-risk electrocardiogram presentations in the acute coronary syndrome patient - beyond ST-segment elevation myocardial infarction, Turk J Emerg Med 2025;25(1):1-9",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11774428/"
+  },
+  "smith12": {
+   "ar": "Smith SW وآخرون، تشخيص احتشاء عضلة القلب بارتفاع ST مع حصار الفرع الأيسر باستخدام نسبة ارتفاع ST إلى موجة S في قاعدة Sgarbossa المعدّلة، Ann Emerg Med 2012;60(6):766-776",
+   "en": "Smith SW et al., Diagnosis of STEMI in the presence of left bundle branch block with the ST-elevation to S-wave ratio in a modified Sgarbossa rule, Ann Emerg Med 2012;60(6):766-776",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/22939607/"
   }
  },
  "probe_types": [
