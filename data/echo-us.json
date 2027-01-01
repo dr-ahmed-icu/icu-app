@@ -4994,6 +4994,296 @@
    ]
   },
   {
+   "id": "stroke",
+   "ar": "السكتة الإقفارية الحادة (AHA/ASA 2026)",
+   "en": "Acute ischaemic stroke (AHA/ASA 2026)",
+   "topics": [
+    {
+     "id": "strk-win",
+     "ar": "النافذة الزمنية والتصوير قبل الإذابة",
+     "en": "Time window and imaging before thrombolysis",
+     "level1": {
+      "ar": [
+       "قبل أي إعادة تروية لازم تصوير مخ: أشعة مقطعية بدون صبغة أو رنين — يحدد حجم الإقفار (ASPECTS) ويستبعد النزف (COR 1، LOE A) (AHA/ASA 2026)",
+       "التصوير يتم بأسرع ما يمكن، والبروتوكولات المنظمة تستهدف 25 دقيقة من الوصول (COR 1، LOE B-NR) (AHA/ASA 2026)",
+       "في الاشتباه في انسداد وعاء كبير: CTA و/أو CTP ما يتأجلوش عشان نتيجة الكرياتينين (COR 1، LOE B-NR) (AHA/ASA 2026)",
+       "الأشعة المقطعية العادية كافية لقرار الإذابة في أغلب المرضى، والتصوير المتقدم (CTA أو MRA أو التروية) مش شرط قبل الإذابة ولو اتعمل بيعطلها (COR 1، LOE B-NR) (AHA/ASA 2026)",
+       "النافذة الأساسية: 4.5 ساعة من بداية الأعراض أو آخر وقت كان فيه المريض كويس (COR 1، LOE A) (AHA/ASA 2026)",
+       "استيقظ بأعراض في خلال 9 ساعات من منتصف النوم، أو من 4.5 إلى 9 ساعات من آخر وقت كويس: الإذابة ممكنة لو فيه نسيج قابل للإنقاذ على تصوير التروية الآلي (COR 2a، LOE B-R) (AHA/ASA 2026)",
+       "وقت البداية غير معروف والمريض في خلال 4.5 ساعة من ملاحظة الأعراض، وإصابة DWI أقل من ثلث منطقة MCA، ومفيش تغير واضح على FLAIR: الإذابة ممكنة (COR 2a، LOE B-R) (AHA/ASA 2026)",
+       "من 4.5 إلى 24 ساعة مع انسداد وعاء كبير ونسيج قابل للإنقاذ ومريض مش هيعمل قسطرة: الإذابة بواسطة فريق متخصص في السكتة ممكن تفيد (COR 2b، LOE B-R) (AHA/ASA 2026)",
+       "مهم: أشعة مقطعية عادية لوحدها مش كافية لقرار الإذابة في نافذة 4.5 إلى 24 ساعة — القرار محتاج تصوير تروية أو رنين (AHA/ASA 2026)",
+       "كل دقيقة تأخير في الإذابة بتقلل النسيج القابل للإنقاذ، فالفحوصات الزيادة ما تأخرش العلاج (COR 1، LOE B-NR) (AHA/ASA 2026)"
+      ],
+      "en": [
+       "Before any reperfusion, brain imaging is required: non-contrast CT or MRI, to grade ischaemic burden (ASPECTS) and exclude haemorrhage (COR 1, LOE A) (AHA/ASA 2026)",
+       "Imaging should be done as fast as possible; organised protocols target 25 minutes from arrival (COR 1, LOE B-NR) (AHA/ASA 2026)",
+       "With suspected large vessel occlusion, CTA and/or CTP should not be delayed to obtain a creatinine result (COR 1, LOE B-NR) (AHA/ASA 2026)",
+       "Non-contrast CT is sufficient for the thrombolysis decision in most patients; advanced imaging (CTA, MRA, perfusion) is not required before lysis and delays it (COR 1, LOE B-NR) (AHA/ASA 2026)",
+       "Core window: 4.5 hours from symptom onset or last known well (COR 1, LOE A) (AHA/ASA 2026)",
+       "Woke with symptoms within 9 hours of the midpoint of sleep, or 4.5 to 9 hours from last known well: lysis is possible if automated perfusion imaging shows salvageable tissue (COR 2a, LOE B-R) (AHA/ASA 2026)",
+       "Unknown onset but within 4.5 hours of symptom recognition, with a DWI lesion under one third of the MCA territory and no marked FLAIR change: lysis is possible (COR 2a, LOE B-R) (AHA/ASA 2026)",
+       "4.5 to 24 hours with large vessel occlusion, salvageable tissue, and no thrombectomy available: lysis directed by a stroke-experienced team may help (COR 2b, LOE B-R) (AHA/ASA 2026)",
+       "Important: non-contrast CT alone is not enough for the lysis decision in the 4.5 to 24 hour window - that decision needs perfusion imaging or MRI (AHA/ASA 2026)",
+       "Every minute of delay to lysis costs salvageable tissue, so extra tests must not delay treatment (COR 1, LOE B-NR) (AHA/ASA 2026)"
+      ]
+     },
+     "level2": {
+      "ar": [
+       "ASPECTS: عشر نقاط على الأشعة المقطعية — كل نقطة تتشال عن منطقة فيها تغير إقفاري مبكر؛ 10 طبيعي و0 إقفار في كل منطقة MCA (AHA/ASA 2026)",
+       "ليه الأشعة العادية كفاية: تجربتا NINDS وECASS III اللي أثبتوا فايدة الألتيبلاز ما استخدموش غير أشعة مقطعية عادية (AHA/ASA 2026)",
+       "التصوير المتقدم يفيد في الأقلية اللي فيها شك تشخيصي كبير — مش روتين (AHA/ASA 2026)",
+       "معايير WAKE-UP على FLAIR: نسبة شدة الإشارة أقل من 1.2 بين المنطقتين المتناظرتين (AHA/ASA 2026)",
+       "معايير TRACE-III على التروية: نسبة عدم التطابق أكبر من 1.8، وحجم عدم التطابق أكبر من 15 مل، ونواة الإقفار أقل من 70 مل (AHA/ASA 2026)"
+      ],
+      "en": [
+       "ASPECTS: ten points on non-contrast CT - a point is subtracted for each region showing early ischaemic change; 10 is normal and 0 means ischaemia throughout the MCA territory (AHA/ASA 2026)",
+       "Why plain CT is enough: the NINDS and ECASS III trials that established alteplase benefit used non-contrast CT alone (AHA/ASA 2026)",
+       "Advanced imaging helps in the minority with substantial diagnostic uncertainty - it is not routine (AHA/ASA 2026)",
+       "WAKE-UP FLAIR criteria: signal intensity ratio below 1.2 between the two mirror regions (AHA/ASA 2026)",
+       "TRACE-III perfusion criteria: mismatch ratio above 1.8, mismatch volume above 15 mL, ischaemic core under 70 mL (AHA/ASA 2026)"
+      ]
+     },
+     "numbers": [
+      {
+       "ar": "النافذة الأساسية للإذابة",
+       "en": "Core lysis window",
+       "value": "4.5 ساعة",
+       "value_en": "4.5 hours"
+      },
+      {
+       "ar": "هدف زمن التصوير من الوصول",
+       "en": "Imaging target from arrival",
+       "value": "25 دقيقة",
+       "value_en": "25 minutes"
+      },
+      {
+       "ar": "نافذة الاستيقاظ",
+       "en": "Wake-up window",
+       "value": "9 ساعات من منتصف النوم",
+       "value_en": "9 hours from the midpoint of sleep"
+      },
+      {
+       "ar": "نافذة التروية الممتدة",
+       "en": "Extended perfusion window",
+       "value": "من 4.5 إلى 24 ساعة",
+       "value_en": "4.5 to 24 hours"
+      },
+      {
+       "ar": "درجة ASPECTS",
+       "en": "ASPECTS",
+       "value": "من 0 إلى 10",
+       "value_en": "0 to 10"
+      }
+     ],
+     "error": {
+      "ar": "أشهر غلطة: تأخير الإذابة عشان تعمل CTA أو تصوير تروية أو تستنى الكرياتينين — الإرشاد بيقول ابدأ الإذابة ومتأجلهاش للتصوير المتقدم. وغلطة تانية: تعتمد على أشعة مقطعية عادية لوحدها في نافذة 4.5 إلى 24 ساعة.",
+      "en": "Commonest error: delaying lysis to obtain CTA, perfusion imaging, or a creatinine result - the guideline says start lysis and do not delay it for advanced imaging. Second error: relying on non-contrast CT alone in the 4.5 to 24 hour window."
+     },
+     "sources": [
+      "ais26"
+     ],
+     "figures": []
+    },
+    {
+     "id": "strk-who",
+     "ar": "مين ياخد الإذابة ومين لأ",
+     "en": "Who gets thrombolysis and who does not",
+     "level1": {
+      "ar": [
+       "القرار على العجز المعطّل (disabling) مش على رقم NIHSS: ضعف في الرجل يمنع المشي ممكن NIHSS 2 وبيتعامل كعجز معطّل (COR 1، LOE A) (AHA/ASA 2026)",
+       "العجز البسيط غير المعطّل: الإذابة مش موصى بيها — مفيش تفوق على الأسبرين مع كلوبيدوجريل (DAPT) (COR 3 No Benefit، LOE B-R) (AHA/ASA 2026)",
+       "سكر الدم قبل الإذابة: نقص السكر أقل من 50 أو زيادة فوق 400 مجم/دل ممكن تقلد السكتة — صحّح السكر الأول (COR 1، LOE B-NR) (AHA/ASA 2026)",
+       "لو العجز المعطّل فضل بعد تصحيح السكر: الإذابة موصى بيها (COR 1، LOE C-LD) (AHA/ASA 2026)",
+       "تغيرات إقفارية مبكرة خفيفة أو متوسطة على الأشعة مش مانع للإذابة (COR 1، LOE A) (AHA/ASA 2026)",
+       "مريض على أسبرين أو DAPT: الإذابة لسه موصى بيها رغم زيادة خطر النزف (COR 1، LOE B-NR) (AHA/ASA 2026)",
+       "ما تأجلش الإذابة عشان تحاليل التخثر لو مفيش سبب تشك في نتيجة غير طبيعية (COR 2a، LOE B-NR) (AHA/ASA 2026)",
+       "ميكروبليدز (CMB): العدد غير معروف فالإذابة بتتعمل بدون رنين أولًا (COR 1، LOE B-NR)؛ ومن 1 إلى 10 فالإذابة معقولة (COR 2a، LOE B-NR)؛ وأكتر من 10 فالفايدة غير مؤكدة (COR 2b، LOE B-NR) (AHA/ASA 2026)",
+       "مريض مش قادر يوافق (حبسة أو تشوش) ومفيش وكيل قانوني فورًا: الإذابة مبررة لو مستوفي الشروط (COR 1، LOE B-NR) (AHA/ASA 2026)",
+       "الهدف السكري بعد السكتة مش من 80 إلى 130: الإنسولين الوريدي لتحقيق المدى ده مش موصى بيه (COR 3 No Benefit، LOE A) (AHA/ASA 2026)"
+      ],
+      "en": [
+       "The decision rests on a disabling deficit, not on the NIHSS number: leg weakness that prevents walking can be NIHSS 2 and still counts as disabling (COR 1, LOE A) (AHA/ASA 2026)",
+       "Mild non-disabling deficit: lysis is not recommended - it showed no superiority over aspirin plus clopidogrel (DAPT) (COR 3 No Benefit, LOE B-R) (AHA/ASA 2026)",
+       "Blood glucose before lysis: under 50 or above 400 mg/dL can mimic stroke - correct the glucose first (COR 1, LOE B-NR) (AHA/ASA 2026)",
+       "If the disabling deficit persists after glucose correction: lysis is recommended (COR 1, LOE C-LD) (AHA/ASA 2026)",
+       "Mild to moderate early ischaemic change on imaging is not a contraindication to lysis (COR 1, LOE A) (AHA/ASA 2026)",
+       "On aspirin or DAPT: lysis is still recommended despite the higher bleeding risk (COR 1, LOE B-NR) (AHA/ASA 2026)",
+       "Do not delay lysis for coagulation tests when there is no reason to suspect an abnormal result (COR 2a, LOE B-NR) (AHA/ASA 2026)",
+       "Cerebral microbleeds: unknown burden - give lysis without MRI first (COR 1, LOE B-NR); 1 to 10 - lysis is reasonable (COR 2a, LOE B-NR); more than 10 - benefit is uncertain (COR 2b, LOE B-NR) (AHA/ASA 2026)",
+       "A patient who cannot consent (aphasia or confusion) with no surrogate available: lysis is justified if otherwise eligible (COR 1, LOE B-NR) (AHA/ASA 2026)",
+       "The post-stroke glucose target is not 80 to 130: IV insulin to reach that range is not recommended (COR 3 No Benefit, LOE A) (AHA/ASA 2026)"
+      ]
+     },
+     "level2": {
+      "ar": [
+       "عجز يُعتبر عادة معطّلًا: عمى شقي كامل، حبسة شديدة، إهمال أو إغفال لأكتر من حاسة، أي ضعف يمنع المقاومة للجاذبية (درجة 2 أو أكتر في بنود الحركة) (AHA/ASA 2026)",
+       "عجز ممكن ما يكونش معطّلًا: حبسة بسيطة مع تواصل مفهوم، تدلي وجه لوحده، ضعف بسيط في عضلات اليد غير المسيطرة، فقد إحساس نصفي، ضعف حركي أو حسي بسيط، رنح بسيط مع القدرة على المشي (AHA/ASA 2026)",
+       "زيادة خطر النزف مع الأسبرين أو DAPT: 0.9% و1.2% على الترتيب، مقابل فايدة مطلقة متوقعة 8% من الإذابة (AHA/ASA 2026)",
+       "شبيه السكتة: خطر النزف بعد الإذابة فيه منخفض (0.5%)، فالخوف من شبيه السكتة مش سبب لتأخير الإذابة (AHA/ASA 2026)",
+       "الفحص المطلوب قبل القرار: تقييم العجز سريريًا مع المريض وأهله، والقدرة على المشي والبلع لازم تتقيّم (AHA/ASA 2026)"
+      ],
+      "en": [
+       "Typically disabling: complete hemianopia, severe aphasia, severe hemi-inattention or extinction to more than one modality, any weakness that prevents sustained effort against gravity (grade 2 or more on the motor items) (AHA/ASA 2026)",
+       "Possibly non-disabling: isolated mild aphasia that still communicates meaningfully, isolated facial droop, mild cortical hand weakness in the non-dominant hand, hemisensory loss, mild motor or sensorimotor loss, mild ataxia with preserved walking (AHA/ASA 2026)",
+       "Absolute bleeding increase on aspirin or DAPT: 0.9% and 1.2% respectively, against an anticipated absolute benefit of 8% from lysis (AHA/ASA 2026)",
+       "Stroke mimics: the bleeding risk after lysis in mimics is low (0.5%), so fear of a mimic is not a reason to delay lysis (AHA/ASA 2026)",
+       "Assessment before the decision: judge the deficit clinically with the patient and family, and assess walking and swallowing (AHA/ASA 2026)"
+      ]
+     },
+     "numbers": [
+      {
+       "ar": "سكر يمنع القرار",
+       "en": "Glucose that blocks the decision",
+       "value": "أقل من 50 أو أكبر من 400 مجم/دل",
+       "value_en": "under 50 or above 400 mg/dL"
+      },
+      {
+       "ar": "هدف السكر بعد السكتة (مش موصى بيه)",
+       "en": "Post-stroke glucose target (not recommended)",
+       "value": "من 80 إلى 130 مجم/دل",
+       "value_en": "80 to 130 mg/dL"
+      },
+      {
+       "ar": "ميكروبليدز مقبولة للإذابة",
+       "en": "Microbleeds accepted for lysis",
+       "value": "من 1 إلى 10",
+       "value_en": "1 to 10"
+      },
+      {
+       "ar": "زيادة النزف مع الأسبرين",
+       "en": "Bleeding increase on aspirin",
+       "value": "0.9%",
+       "value_en": "0.9%"
+      },
+      {
+       "ar": "زيادة النزف مع DAPT",
+       "en": "Bleeding increase on DAPT",
+       "value": "1.2%",
+       "value_en": "1.2%"
+      },
+      {
+       "ar": "فايدة الإذابة المتوقعة",
+       "en": "Anticipated lysis benefit",
+       "value": "8% زيادة مطلقة",
+       "value_en": "8% absolute increase"
+      }
+     ],
+     "error": {
+      "ar": "أشهر غلطة: ترفض الإذابة لمريض NIHSS منخفض وهو مش قادر يمشي — الرقم مش المعيار، العجز المعطّل هو المعيار. وغلطة تانية: ترفضها عشان المريض على أسبرين، أو تأجلها عشان تحاليل التخثر من غير شك.",
+      "en": "Commonest error: refusing lysis for a low NIHSS patient who cannot walk - the number is not the criterion, the disabling deficit is. Second error: refusing because the patient is on aspirin, or delaying for coagulation tests without suspicion."
+     },
+     "sources": [
+      "ais26"
+     ],
+     "figures": []
+    },
+    {
+     "id": "strk-bp",
+     "ar": "الضغط قبل الإذابة وبعدها",
+     "en": "Blood pressure before and after lysis",
+     "level1": {
+      "ar": [
+       "قبل الإذابة: نزّل الضغط الانقباضي لأقل من 185 والانبساطي لأقل من 110 (COR 1، LOE B-NR) (AHA/ASA 2026)",
+       "بعد الإذابة: حافظ على الضغط أقل من 180/105 لمدة 24 ساعة على الأقل (COR 1، LOE B-R) (AHA/ASA 2026)",
+       "بعد الإذابة في سكتة خفيفة إلى متوسطة: تنزيل الانقباضي لأقل من 140 مش موصى بيه — بينزل النزف بس مش بيحسّن النتيجة الوظيفية (COR 3 No Benefit، LOE B-R) (AHA/ASA 2026)",
+       "قبل القسطرة لمريض مش واخد إذابة: حافظ على الضغط 185/110 أو أقل (COR 2a، LOE B-NR) (AHA/ASA 2026)",
+       "أثناء القسطرة وبعدها 24 ساعة: 180/105 أو أقل (COR 2a، LOE B-NR) (AHA/ASA 2026)",
+       "بعد قسطرة ناجحة (mTICI 2b أو 2c أو 3) ومفيش سبب تاني لتنزيل الضغط: تنزيل الانقباضي لأقل من 140 في أول 72 ساعة ضار ومش موصى بيه (COR 3 Harm، LOE A) (AHA/ASA 2026)",
+       "مريض مش واخد إذابة ولا قسطرة وضغطه أقل من 220/120 ومفيش سبب طبي طارئ: تنزيل الضغط في أول 48 إلى 72 ساعة مش بيقلل الوفاة ولا الإعتماد (COR 3 No Benefit، LOE A) (AHA/ASA 2026)",
+       "ضغط 220/120 أو أكتر من غير إعادة تروية ومفيش سبب طارئ: فايدة التنزيل في أول 48 إلى 72 ساعة غير مؤكدة (COR 2b، LOE C-EO) (AHA/ASA 2026)",
+       "انخفاض الضغط أو نقص الحجم يتصحح للحفاظ على تروية الأعضاء (COR 1، LOE C-LD) (AHA/ASA 2026)",
+       "علاج الضغط العالي مبكرًا لازم لو فيه حالة مصاحبة: جلطة قلبية حادة، فشل قلب حاد، تسلخ أورطي، نزف بعد الإذابة، أو ما قبل الإرجاج (COR 1، LOE C-EO) (AHA/ASA 2026)"
+      ],
+      "en": [
+       "Before lysis: lower systolic below 185 and diastolic below 110 (COR 1, LOE B-NR) (AHA/ASA 2026)",
+       "After lysis: keep blood pressure below 180/105 for at least 24 hours (COR 1, LOE B-R) (AHA/ASA 2026)",
+       "After lysis in mild to moderate stroke: lowering systolic below 140 is not recommended - it reduces bleeding but does not improve functional outcome (COR 3 No Benefit, LOE B-R) (AHA/ASA 2026)",
+       "Before thrombectomy in a patient who did not receive lysis: keep blood pressure at 185/110 or less (COR 2a, LOE B-NR) (AHA/ASA 2026)",
+       "During thrombectomy and for 24 hours after: 180/105 or less (COR 2a, LOE B-NR) (AHA/ASA 2026)",
+       "After successful thrombectomy (mTICI 2b, 2c or 3) with no other reason to lower pressure: lowering systolic below 140 in the first 72 hours is harmful and not recommended (COR 3 Harm, LOE A) (AHA/ASA 2026)",
+       "No lysis and no thrombectomy, pressure under 220/120, no urgent medical indication: lowering pressure in the first 48 to 72 hours does not reduce death or dependency (COR 3 No Benefit, LOE A) (AHA/ASA 2026)",
+       "Pressure 220/120 or more without reperfusion and no urgent indication: the benefit of lowering it in the first 48 to 72 hours is uncertain (COR 2b, LOE C-EO) (AHA/ASA 2026)",
+       "Low pressure or hypovolaemia is corrected to maintain organ perfusion (COR 1, LOE C-LD) (AHA/ASA 2026)",
+       "Early treatment of high pressure is required with a comorbidity: acute coronary event, acute heart failure, aortic dissection, post-lysis bleeding, or pre-eclampsia/eclampsia (COR 1, LOE C-EO) (AHA/ASA 2026)"
+      ]
+     },
+     "level2": {
+      "ar": [
+       "الأساس: تجارب الألتيبلاز كانت بتشترط أقل من 185/110 قبل العلاج، وخطر النزف أعلى مع الضغط الأعلى وتقلبه (AHA/ASA 2026)",
+       "تجربة TRUTH: مفيش فرق في النتيجة بين تنزيل الضغط قبل الإذابة وعدمه، فالأفضل الالتزام بأرقام بروتوكولات تجارب الإذابة (AHA/ASA 2026)",
+       "الضغط بينزل لوحده في حوالي 75% من المرضى في الأيام الأولى — ده مش دليل إنك تنزّله انت (AHA/ASA 2026)",
+       "لو لازم تنزّل الضغط لحالة مصاحبة: ابدأ بتخفيض 15% وبعدها راجع التروية المخية (AHA/ASA 2026)"
+      ],
+      "en": [
+       "Basis: the alteplase trials required below 185/110 before treatment, and bleeding risk is higher with higher pressure and with pressure variability (AHA/ASA 2026)",
+       "TRUTH trial: no difference in outcome between lowering pressure before lysis and not lowering it, so the trial protocols' numbers are the reasonable reference (AHA/ASA 2026)",
+       "Pressure falls by itself in about 75% of patients in the first days - that is not a reason for you to lower it (AHA/ASA 2026)",
+       "When pressure must come down for a comorbidity: start with a 15% reduction, then reassess cerebral perfusion (AHA/ASA 2026)"
+      ]
+     },
+     "numbers": [
+      {
+       "ar": "قبل الإذابة",
+       "en": "Before lysis",
+       "value": "أقل من 185/110 مم زئبق",
+       "value_en": "under 185/110 mm Hg"
+      },
+      {
+       "ar": "أول 24 ساعة بعد الإذابة",
+       "en": "First 24 hours after lysis",
+       "value": "أقل من 180/105",
+       "value_en": "under 180/105"
+      },
+      {
+       "ar": "قبل القسطرة بدون إذابة",
+       "en": "Before thrombectomy without lysis",
+       "value": "185/110 أو أقل",
+       "value_en": "185/110 or less"
+      },
+      {
+       "ar": "أثناء القسطرة و24 ساعة بعدها",
+       "en": "During and 24 hours after thrombectomy",
+       "value": "180/105 أو أقل",
+       "value_en": "180/105 or less"
+      },
+      {
+       "ar": "تنزيل مكثف بعد الإذابة (مش موصى بيه)",
+       "en": "Intensive lowering after lysis (not recommended)",
+       "value": "أقل من 140",
+       "value_en": "under 140"
+      },
+      {
+       "ar": "بعد قسطرة ناجحة (ضار)",
+       "en": "After successful thrombectomy (harmful)",
+       "value": "أقل من 140 في أول 72 ساعة",
+       "value_en": "under 140 for the first 72 hours"
+      },
+      {
+       "ar": "بدون إعادة تروية",
+       "en": "Without reperfusion",
+       "value": "220/120 مم زئبق",
+       "value_en": "220/120 mm Hg"
+      },
+      {
+       "ar": "التخفيض الأولي مع حالة مصاحبة",
+       "en": "Initial reduction with a comorbidity",
+       "value": "15%",
+       "value_en": "15%"
+      }
+     ],
+     "error": {
+      "ar": "أشهر غلطة: تنزيل الضغط لأقل من 140 بعد إذابة أو بعد قسطرة ناجحة — الإرشاد بيقول ضار (COR 3 Harm) مش مفيد. وغلطة تانية: تأخير الإذابة عشان توصل الضغط لمستوى مثالي بدل 185/110.",
+      "en": "Commonest error: pushing pressure below 140 after lysis or after successful thrombectomy - the guideline calls that harmful (COR 3 Harm), not beneficial. Second error: delaying lysis to reach an ideal pressure instead of 185/110."
+     },
+     "sources": [
+      "ais26"
+     ],
+     "figures": []
+    }
+   ]
+  },
+  {
    "id": "hypok",
    "ar": "نقص البوتاسيوم",
    "en": "Hypokalaemia",
@@ -7489,6 +7779,11 @@
    "ar": "NHS England — Resource set: Initial placement checks for nasogastric and orogastric tubes، يوليو 2016",
    "en": "NHS England, Resource set: Initial placement checks for nasogastric and orogastric tubes, July 2016",
    "url": "https://www.england.nhs.uk/wp-content/uploads/2016/07/Resource_set_-_Initial_placement_checks_for_NG_tubes_1.pdf"
+  },
+  "ais26": {
+   "ar": "Prabhakaran S وآخرون، إرشاد AHA/ASA لإدارة السكتة الإقفارية الحادة، Stroke 2026;57:e00–e00، doi:10.1161/STR.0000000000000513، 26 يناير 2026",
+   "en": "Prabhakaran S et al., 2026 Guideline for the Early Management of Patients With Acute Ischemic Stroke, Stroke 2026;57:e00-e00, doi:10.1161/STR.0000000000000513, 26 January 2026",
+   "url": "https://www.ahajournals.org/doi/10.1161/STR.0000000000000513"
   }
  },
  "probe_types": [
