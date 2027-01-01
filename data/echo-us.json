@@ -8397,6 +8397,68 @@
      "figures": []
     },
     {
+     "id": "trach",
+     "ar": "التراكيستومي: الأنواع والمقاسات والفرق اللي بيفرق",
+     "en": "Tracheostomy: types, sizes and the difference that matters",
+     "level1": {
+      "ar": [
+       "الأربع أسباب للتراكيستومي في المريض الحرج: الحفاظ على المجرى (نقص الوعي، انسداد مجرى علوي، صعوبة تنبيب) · حماية المجرى (bulbar palsy) · تنظيف الشعب (إفرازات كتيرة أو كحة ضعيفة) · الفصل من التهوية (راحة المريض وتقليل التهدئة). وعادةً بيجي بعد أيام من التنبيب الأنبوبي بعد ما الحالة تستقر ويبان إمكانية الفصل (ICS، 2014)",
+       "المانع المطلق الوحيد، لو مفيش انسداد في المجرى: تلوث موضعي شديد أو خلل تخثر مش متحكم فيه — وده بيمنع الفتح الجراحي والـPDT الاتنين (ICS، 2014)",
+       "القرار الأول مش «أنبوبة إيه»: اختيار الأنبوبة بيتبع حالة المريض — اللي بيفصل من التهوية ليه حساب مختلف عن اللي محتاج تأمين مجرى طويل المدى (ICS، 2014)"
+      ],
+      "en": [
+       "The four reasons for a tracheostomy in the critically ill: to maintain the airway (reduced consciousness, upper airway obstruction, intubation difficulties) · to protect the airway (bulbar palsy) · for bronchial toilet (excessive secretions or an inadequate cough) · for weaning from ventilation (patient comfort, less sedation). It usually follows a few days of translaryngeal intubation once the patient is stable and the potential for weaning is clear (ICS, 2014)",
+       "The only absolute contraindication, in the absence of airway obstruction: severe local sepsis or an uncontrollable coagulopathy - and it applies to open surgery and PDT alike (ICS, 2014)",
+       "The first decision is not which tube: tube choice follows the patient's situation - the patient weaning from ventilation is a different case from the one who needs long-term airway security (ICS, 2014)"
+      ]
+     },
+     "level2": {
+      "ar": [
+       "المقاس المكتوب على الأنبوبة هو القطر الداخلي، والأنابيب اللي ليها نفس القطر الداخلي ممكن يختلفوا في القطر الخارجي والطول — يعني مقاس واحد مش معناه نفس الأنبوبة (ICS، 2014)",
+       "المريض البدين أو اللي عنده تشريح غير طبيعي أو ستوما واطية محتاج أنبوبة adjustable flange أطول أو أنبوبة بامتداد ثابت في الطرف القريب أو البعيد (ICS، 2014)",
+       "الأنبوبة الـfenestrated تتعامل بحذر في المريض على التهوية، ومش تتستعمل غير في مريض بيفصل من التهوية (ICS، 2014)",
+       "لازم كل الفريق عارف نوع الأنبوبة اللي راكبة، ومكتوبة في الملف (ICS، 2014)"
+      ],
+      "en": [
+       "The size printed on the tube is the internal diameter, and tubes with the same internal diameter can differ in external diameter and length - one size does not mean the same tube (ICS, 2014)",
+       "The obese patient, or one with abnormal anatomy or a low stoma, needs a longer adjustable-flange tube or a tube with a fixed extension at the proximal or distal end (ICS, 2014)",
+       "A fenestrated tube is used with caution in a ventilated patient and only in a patient who is weaning from ventilation (ICS, 2014)",
+       "Every member of the team must know which tube is in place, and it is documented (ICS, 2014)"
+      ]
+     },
+     "numbers": [
+      {
+       "ar": "ضغط الكاف",
+       "en": "Cuff pressure",
+       "value": "من 20 إلى 25 سم ماء",
+       "value_en": "20 to 25 cm H2O"
+      },
+      {
+       "ar": "سقف ضغط الكاف",
+       "en": "Cuff pressure ceiling",
+       "value": "مش يزيد عن 25 سم ماء",
+       "value_en": "must not exceed 25 cm H2O"
+      },
+      {
+       "ar": "نوع الكاف",
+       "en": "Cuff design",
+       "value": "high volume / low pressure",
+       "value_en": "high volume / low pressure"
+      }
+     ],
+     "note": {
+      "ar": "لو احتجت حجم كاف أو ضغط كاف زيادة عشان تقفل، فده معناه إن مقاس الأنبوبة يمكن يكون صغير — راجع المقاس مش تزوّد الضغط. ولو فيه تسريب هواء والكاف على أقصى ضغط مسموح، الأنبوبة ممكن تكون مسدودة جزئيًا أو في وضع غلط أو في مكان غلط، ومحتاجة مراجعة فورية (ICS، 2014).",
+      "en": "If you need extra cuff volume or pressure to seal, the tube size may be too small - review the size instead of raising the pressure. And if there is an air leak with the cuff at the maximum permitted pressure, the tube may be partly blocked, badly positioned or misplaced, and needs immediate review (ICS, 2014)."
+     },
+     "error": {
+      "ar": "الغلط الشائع: تزوّد ضغط الكاف عشان توقف تسريب — فوق 25 سم ماء الضغط بيضر الغشاء المخاطي للقصبة، والزيادة نفسها إشارة إن الأنبوبة صغيرة أو في وضع غلط.",
+      "en": "The common mistake: raising cuff pressure to stop a leak - above 25 cm H2O the pressure injures the tracheal mucosa, and the need to raise it is itself a sign that the tube is too small or badly placed."
+     },
+     "sources": [
+      "icstrach14"
+     ]
+    },
+    {
      "id": "cvl",
      "ar": "الخط المركزي",
      "en": "Central venous line",
@@ -9260,6 +9322,12 @@
    "en": "British Thoracic Society and Intensive Care Society. BTS/ICS guideline for the ventilatory management of acute hypercapnic respiratory failure in adults. Thorax. 2016;71(Suppl 2):ii1-ii35",
    "url": "https://thorax.bmj.com/content/71/Suppl_2/ii1",
    "rev": "Thorax 2016;71 Suppl 2:ii1-ii35"
+  },
+  "icstrach14": {
+   "ar": "جمعية العناية المركزة البريطانية (ICS)، 2014 — معايير رعاية المريض البالغ بأنبوبة تراكيستومي مؤقتة",
+   "en": "Intensive Care Society. Standards for the care of adult patients with a temporary tracheostomy. 2014",
+   "url": "https://ics.ac.uk/static/e0b8c2b2-2b70-4a18-839eb859969dbb74/ICS-Tracheostomy-Standards-2014.pdf",
+   "rev": "ICS Standards, 2014"
   }
  },
  "probe_types": [
