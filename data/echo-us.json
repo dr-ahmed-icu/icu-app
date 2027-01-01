@@ -1677,6 +1677,92 @@
        "licence": "app-own"
       }
      ]
+    },
+    {
+     "id": "fluid-resp",
+     "ar": "الاستجابة للسوائل: الاختبارات الديناميكية",
+     "en": "Fluid responsiveness: the dynamic tests",
+     "level1": {
+      "ar": [
+       "السؤال مش «ناقصه سوائل؟» — السؤال «لو أديت سوائل، النتاج القلب هيزيد؟». والقياسات الساكنة (CVP وغيره) مش بتنفع، والمراجعة بتقول إن الاستخدام التقليدي بتاعها لازم يتوقف (Monnet وTeboul، Ann Intensive Care 2016)",
+       "PVP وSVV: العتبة الوسطى 12% — وميتاسياليزيس على 22 دراسة و807 مريض لقت حساسية 88% ونوعية 89%، بس الشروط صارمة: مريض على التهوية، مش بيتنفس تلقائي، مفيش اضطراب نظم، وحجم مد كافي (نفس المصدر)",
+       "رفع الرجلين (PLR): العتبة اللي بتدّي أحسن حساسية ونوعية مع بعض هي زيادة النتاج القلبي 10% أو أكتر — وميتاسياليزيس على حوالي 1000 مريض في 21 دراسة لقت حساسية 85% ونوعية 91% (نفس المصدر)",
+       "اختبار سد نهاية الزفير (EEO): سد التهوية 15 ثانية على الأقل، والعتبة اللي اتقالت زيادة النتاج القلبي 5% — ومينفعش في المريض اللي مش متنبب أو اللي بيقطع الـ15 ثانية (نفس المصدر)",
+       "الـmini-fluid challenge: 100 مل بس. العتبة الإحصائية في الدراسة كانت زيادة 6% في LVOT VTI، وبما إن دي أقل من دقة الإيكو، أصحاب الدراسة اقترحوا 10% وقبلوا إن الدقة بتقل (نفس المصدر)",
+       "الفرق المهم: كل الاختبارات دي بتتوقع الاستجابة، مش بتقول إن السوائل هتفيد. والقرار لسه بيعتمد على وجود حاجة للسوائل وخطر التحميل (نفس المصدر)"
+      ],
+      "en": [
+       "The question is not \"is he dry?\" but \"if I give fluid, will cardiac output rise?\". Static measures such as CVP do not answer it, and the review says their traditional use should be abandoned (Monnet & Teboul, Ann Intensive Care 2016)",
+       "PPV and SVV: the median threshold is 12% - a meta-analysis of 22 studies and 807 patients found 88% sensitivity and 89% specificity, but the conditions are strict: ventilated, not breathing spontaneously, no arrhythmia, adequate tidal volume (same source)",
+       "Passive leg raising (PLR): the threshold giving the best sensitivity and specificity together is a 10% or greater rise in cardiac output - a meta-analysis of about 1000 patients in 21 studies found 85% sensitivity and 91% specificity (same source)",
+       "End-expiratory occlusion (EEO): at least 15 seconds of occlusion, and the stated threshold is a 5% rise in cardiac output - it cannot be used in a non-intubated patient or one who interrupts the 15 seconds (same source)",
+       "The mini-fluid challenge: only 100 mL. The statistical threshold in the study was a 6% rise in LVOT VTI, and because that is below echo precision the authors suggested 10% and accepted a loss of accuracy (same source)",
+       "The important difference: every one of these tests predicts responsiveness, not benefit. The decision still depends on whether fluid is needed and what loading would cost (same source)"
+      ]
+     },
+     "level2": {
+      "ar": [
+       "المنطقة الرمادية: في PPV فيه مدى بين 9 و13% الحساسية أو النوعية فيه أقل من 90%، وحوالي 24% من القياسات في الواقع بتقع جواه — يعني الرقم القريب من 12% مش حكم قاطع (نفس المصدر)",
+       "دقة القياس هي المشكلة في الـmini-fluid challenge: 100 مل بتعمل تغيير صغير، فالاختبار محتاج مونيتور نتاج قلبي دقيق. الإيكو عبر الصدر مش مضمون يكون دقيق كفاية، وكذلك 50 مل (نفس المصدر)",
+       "ETCO2 بيتبع تغيّر النتاج أثناء PLR، لكنه فشل في اكتشاف التغيّر في mini-fluid challenge بـ100 مل — فمش بديل (نفس المصدر)",
+       "القياسات دي مكمّلة لبعضها: اختار الاختبار على حسب حالة المريض ونوع المونيتور المتاح (نفس المصدر)"
+      ],
+      "en": [
+       "The grey zone: for PPV a range between 9 and 13% carries sensitivity or specificity below 90%, and about 24% of real measurements fall inside it - so a number near 12% is not a verdict (same source)",
+       "Precision is the problem with the mini-fluid challenge: 100 mL produces a small change, so the test needs a precise cardiac output monitor. Transthoracic echo is not reliably precise enough, and neither is 50 mL (same source)",
+       "ETCO2 tracks the cardiac output change during PLR, but failed to detect the change in a 100 mL mini-fluid challenge - so it is not a substitute (same source)",
+       "The tests are complementary: choose one according to the patient's status and the monitor available (same source)"
+      ]
+     },
+     "numbers": [
+      {
+       "ar": "PVP وSVV",
+       "en": "PPV and SVV",
+       "value": "12% (حساسية 88% · نوعية 89%)",
+       "value_en": "12% (88% sensitivity · 89% specificity)"
+      },
+      {
+       "ar": "المنطقة الرمادية لـPVP",
+       "en": "PPV grey zone",
+       "value": "من 9 لـ13%",
+       "value_en": "9 to 13%"
+      },
+      {
+       "ar": "رفع الرجلين",
+       "en": "Passive leg raise",
+       "value": "10% أو أكتر (حساسية 85% · نوعية 91%)",
+       "value_en": "10% or more (85% sensitivity · 91% specificity)"
+      },
+      {
+       "ar": "سد نهاية الزفير",
+       "en": "End-expiratory occlusion",
+       "value": "5% (سد 15 ثانية على الأقل)",
+       "value_en": "5% (at least 15 seconds of occlusion)"
+      },
+      {
+       "ar": "mini-fluid challenge",
+       "en": "Mini-fluid challenge",
+       "value": "100 مل · عتبة 6% إحصائيًا و10% المقترحة",
+       "value_en": "100 mL · 6% statistical, 10% suggested"
+      },
+      {
+       "ar": "تغيّر قطر الوريد الأجوف",
+       "en": "IVC diameter variation",
+       "value": "12% (بيتفق مع عيوب PPV)",
+       "value_en": "12% (shares the limits of PPV)"
+      }
+     ],
+     "note": {
+      "ar": "مفيش جرعات على الصفحة دي، ومفيش حجم سوائل موصى به — الأرقام دي عتبات اختبارات، مش أوامر إعطاء. ولو بتستخدم الإيكو: زيادة LVOT VTI بعد رفع الرجلين موجودة في صفحة الصدمة في دقيقتين، مش مكررة هنا.",
+      "en": "No doses on this page and no recommended fluid volume - these numbers are test thresholds, not orders to give fluid. If you are using echo, the LVOT VTI rise after leg raise sits on the two-minute shock page and is not repeated here."
+     },
+     "error": {
+      "ar": "الغلط الشائع: تقيس PPV أو SVV على مريض بيتنفس تلقائي أو عنده اضطراب نظم أو حجم مد صغير — الرقم بيطلع بره المنطق خالص. والغلط التاني: تعتبر الرقم القريب من العتبة إجابة، والمنطقة الرمادية نفسها بتقول إن 24% من القياسات بتقع فيها.",
+      "en": "The common mistake: measuring PPV or SVV in a patient breathing spontaneously, with an arrhythmia, or on a small tidal volume - the number is meaningless there. The second mistake: treating a value near the threshold as an answer, when the grey zone itself says 24% of measurements fall inside it."
+     },
+     "sources": [
+      "fr16"
+     ]
     }
    ]
   },
@@ -9461,6 +9547,12 @@
    "en": "Clinical applications of the venous excess ultrasound (VExUS) score: conceptual review and case series. Ultrasound J. 2021 (doi:10.1186/s13089-021-00232-8)",
    "url": "https://doi.org/10.1186/s13089-021-00232-8",
    "rev": "Ultrasound J 2021"
+  },
+  "fr16": {
+   "ar": "Monnet X وMarik PE وTeboul JL، 2016 — التنبؤ بالاستجابة للسوائل: تحديث، Annals of Intensive Care 2016;6:111",
+   "en": "Monnet X, Marik PE, Teboul JL. Prediction of fluid responsiveness: an update. Ann Intensive Care. 2016;6:111",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5114218/",
+   "rev": "Ann Intensive Care 2016;6:111"
   }
  },
  "probe_types": [
