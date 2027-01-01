@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 390 470" width="390" height="470" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" role="img" aria-label="VExUS grades 0 to 3">
+<rect x="0" y="0" width="390" height="470" fill="#ffffff"/>
+<text x="372" y="30" text-anchor="end" font-size="15" font-weight="700" fill="#262c26">درجات VExUS</text>
+<text x="372" y="48" text-anchor="end" font-size="11" fill="#6b6b6b">VExUS grades — Rola et al., Ultrasound J 2021</text>
+<rect x="12" y="62" width="366" height="72" rx="10" fill="#eef4f0" stroke="#3f6e57" stroke-width="1.2"/>
+<rect x="326" y="77" width="42" height="42" rx="9" fill="#3f6e57"/>
+<text x="347" y="105" text-anchor="middle" font-size="20" font-weight="700" fill="#ffffff">0</text>
+<text x="314" y="92" text-anchor="end" font-size="13.5" font-weight="600" fill="#262c26">مفيش احتقان في أي عضو</text>
+<text x="314" y="112" text-anchor="end" font-size="10.5" fill="#6b6b6b">no congestion in any organ</text>
+<rect x="12" y="142" width="366" height="72" rx="10" fill="#f7f4e6" stroke="#8a7a1f" stroke-width="1.2"/>
+<rect x="326" y="157" width="42" height="42" rx="9" fill="#8a7a1f"/>
+<text x="347" y="185" text-anchor="middle" font-size="20" font-weight="700" fill="#ffffff">1</text>
+<text x="314" y="172" text-anchor="end" font-size="13.5" font-weight="600" fill="#262c26">تغيّرات خفيفة بس في أي عضو</text>
+<text x="314" y="192" text-anchor="end" font-size="10.5" fill="#6b6b6b">mild findings only</text>
+<rect x="12" y="222" width="366" height="72" rx="10" fill="#fbf0e4" stroke="#b06a15" stroke-width="1.2"/>
+<rect x="326" y="237" width="42" height="42" rx="9" fill="#b06a15"/>
+<text x="347" y="265" text-anchor="middle" font-size="20" font-weight="700" fill="#ffffff">2</text>
+<text x="314" y="252" text-anchor="end" font-size="13.5" font-weight="600" fill="#262c26">تغيّر شديد في عضو واحد</text>
+<text x="314" y="272" text-anchor="end" font-size="10.5" fill="#6b6b6b">severe in one organ</text>
+<rect x="12" y="302" width="366" height="72" rx="10" fill="#fbe9e7" stroke="#a5281b" stroke-width="1.2"/>
+<rect x="326" y="317" width="42" height="42" rx="9" fill="#a5281b"/>
+<text x="347" y="345" text-anchor="middle" font-size="20" font-weight="700" fill="#ffffff">3</text>
+<text x="314" y="332" text-anchor="end" font-size="13.5" font-weight="600" fill="#262c26">تغيّر شديد في عضوين أو أكتر</text>
+<text x="314" y="352" text-anchor="end" font-size="10.5" fill="#6b6b6b">severe in two or more organs</text>
+<text x="372" y="394" text-anchor="end" font-size="11.5" fill="#262c26">الأعضاء اللي بتتقاس: الوريد الكبدي · الوريد البابي · الوريد الكلوي</text>
+<text x="372" y="414" text-anchor="end" font-size="11.5" fill="#262c26">والدرجة معناها حاجة بس لو الوريد الأجوف متوسع 2 سم أو أكتر</text>
+<text x="372" y="434" text-anchor="end" font-size="10.5" fill="#6b6b6b">Grade 0 to 3: mild in any organ = 1, severe in one = 2, severe in two or more = 3</text>
+</svg>

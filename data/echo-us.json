@@ -3171,6 +3171,127 @@
       "picano2018"
      ],
      "figures": []
+    },
+    {
+     "id": "vexus",
+     "ar": "VExUS: الاحتقان الوريدي على السرير",
+     "en": "VExUS: venous congestion at the bedside",
+     "level1": {
+      "ar": [
+       "الفكرة: الأربع قياسات بتتقاس مع بعض — الوريد الأجوف (القطر) + دوبلر الوريد الكبدي + دوبلر الوريد البابي + دوبلر الوريد الكلوي — والدرجة بتطلع من مجموعهم، مش من قياس واحد (Beaubien-Souligny، Ultrasound J 2020)",
+       "الشرط الأول: القياس كله معناه حاجة بس لو الوريد الأجوف متوسع 2 سم أو أكتر. أجوف مش متوسع = مفيش احتقان وريدي بالتعريف ده (نفس المصدر)",
+       "الدرجات: 0 = مفيش تغيّرات في أي عضو · 1 = تغيّرات خفيفة بس · 2 = تغيّر شديد في عضو واحد · 3 = تغيّر شديد في عضوين أو أكتر (مراجعة VExUS، Ultrasound J 2021)",
+       "إيه معنى «خفيف» و«شديد» في كل وريد: الكبدي — خفيف لما موجة S تبقى أصغر من D وهي لسه ناحية الكبد، وشديد لما S تنعكس ناحية القلب · البابي — خفيف لما التغيّر في السرعة من 30 لـ50%، وشديد لما يوصل 50% أو أكتر · الكلوي — خفيف لما يكون متقطع بموجة S وD، وشديد لما يبقى موجة D بس (Beaubien-Souligny، 2020)",
+       "الرقم اللي بيفرق: الدرجة 3 في نظامهم كانت الأقوى في التنبؤ بالفشل الكلوي بعد جراحة القلب — HR 3.69 (1.65 لـ8.24)، وفضلت معتبرة بعد تعديل خطر الفشل الكلوي والدعم بالرافعات (HR 2.82، 1.21 لـ6.55) (نفس المصدر)",
+       "على السرير: الدرجة 3 نوعيتها عالية وحساسيتها واطية — 96% و27% — يعني بتنفع تأكيد مش بتنفي. و+CVP بكل عتباته (8 و10 و12 و14) ماكانش أحسن منها (نفس المصدر)"
+      ],
+      "en": [
+       "The idea: four measurements are read together - IVC diameter, hepatic vein Doppler, portal vein Doppler and intrarenal venous Doppler - and the grade comes from their combination, not from one measurement (Beaubien-Souligny, Ultrasound J 2020)",
+       "The first condition: the whole assessment only means something if the IVC is dilated at 2 cm or more. A non-dilated IVC means no venous congestion by this definition (same source)",
+       "The grades: 0 = no findings in any organ · 1 = mild findings only · 2 = severe in one organ · 3 = severe in two or more organs (VExUS review, Ultrasound J 2021)",
+       "What mild and severe mean in each vein: hepatic - mild when the S wave is smaller than D but still toward the liver, severe when S reverses toward the heart · portal - mild when velocity varies by 30 to 50%, severe at 50% or more · renal - mild when discontinuous with an S and a D phase, severe when only a D phase remains (Beaubien-Souligny, 2020)",
+       "The number that matters: grade 3 in their system was the strongest predictor of acute kidney injury after cardiac surgery - HR 3.69 (1.65 to 8.24), and it held after adjusting for baseline kidney risk and vasopressor support (HR 2.82, 1.21 to 6.55) (same source)",
+       "At the bedside: grade 3 has high specificity and low sensitivity - 96% and 27% - so it confirms rather than excludes. No CVP cut-off (8, 10, 12 or 14) did better (same source)"
+      ]
+     },
+     "level2": {
+      "ar": [
+       "حدود الطريقة من الورقة نفسها: ضغط البطن العالي بيضغط الأجوف لوحده، والكبد المتليف بيمنع انتقال الضغط فيطلع البابي غير نابض رغم احتقان شديد، والوريد الكلوي صعب تصويره، والبابي ممكن يكون نابض في الشخص النحيف السليم — عشان كده القراءة في سياق المريض مش لوحدها (مراجعة VExUS، 2021)",
+       "القياس بيتكرر: في سلسلة الحالات، تحسّن الأرقام (البابي من 65% لـ34.7%، والكلوي رجع ثنائي الطور، والأجوف رجع له تغيّر تنفسي) جيه مع نزول الكرياتينين — فالقياس أداة متابعة مش لقطة واحدة (نفس المصدر)",
+       "الفرق عن صفحة الإيكو في الانسداد الرئوي: هناك بيتقاس حمل القلب الأيمن (TAPSE وRV/LV و60/60)، وهنا بيتقاس الاحتقان الجهازي. الاتنين إيكو، بس السؤال مختلف (Beaubien-Souligny 2020)"
+      ],
+      "en": [
+       "Limits stated in the papers themselves: high intra-abdominal pressure compresses the IVC on its own, a stiff cirrhotic liver blocks pressure transmission so the portal vein stays non-pulsatile despite severe congestion, the renal vein is hard to image, and the portal vein can be pulsatile in a thin healthy person - so it is read in the patient's context, never alone (VExUS review, 2021)",
+       "It is repeated: in the case series, the numbers improved (portal from 65% to 34.7%, renal back to biphasic, IVC regained respiratory variation) as creatinine fell - so it is a monitoring tool, not a single snapshot (same source)",
+       "How it differs from the echo page in pulmonary embolism: there the question is right heart load (TAPSE, RV/LV, 60/60); here it is systemic venous congestion. Both are echo, different question (Beaubien-Souligny 2020)"
+      ]
+     },
+     "numbers": [
+      {
+       "ar": "الشرط",
+       "en": "Prerequisite",
+       "value": "الوريد الأجوف 2 سم أو أكتر",
+       "value_en": "IVC 2 cm or more"
+      },
+      {
+       "ar": "البابي — خفيف",
+       "en": "Portal - mild",
+       "value": "تغيّر من 30 لـ50%",
+       "value_en": "30 to 50% variation"
+      },
+      {
+       "ar": "البابي — شديد",
+       "en": "Portal - severe",
+       "value": "50% أو أكتر",
+       "value_en": "50% or more"
+      },
+      {
+       "ar": "الكلوي — خفيف",
+       "en": "Renal - mild",
+       "value": "متقطع بموجة S وD",
+       "value_en": "discontinuous with S and D"
+      },
+      {
+       "ar": "الكلوي — شديد",
+       "en": "Renal - severe",
+       "value": "موجة D بس",
+       "value_en": "D phase only"
+      },
+      {
+       "ar": "درجة 3 وخطر الفشل الكلوي",
+       "en": "Grade 3 and AKI",
+       "value": "HR 3.69 (1.65 لـ8.24)",
+       "value_en": "HR 3.69 (1.65 to 8.24)"
+      },
+      {
+       "ar": "بعد التعديل",
+       "en": "Adjusted",
+       "value": "HR 2.82 (1.21 لـ6.55)",
+       "value_en": "HR 2.82 (1.21 to 6.55)"
+      },
+      {
+       "ar": "نوعية درجة 3",
+       "en": "Grade 3 specificity",
+       "value": "96% (89 لـ99)",
+       "value_en": "96% (89 to 99)"
+      },
+      {
+       "ar": "حساسية درجة 3",
+       "en": "Grade 3 sensitivity",
+       "value": "27% (15 لـ41)",
+       "value_en": "27% (15 to 41)"
+      },
+      {
+       "ar": "عدد المرضى",
+       "en": "Patients",
+       "value": "145 مريض · 706 قياس",
+       "value_en": "145 patients · 706 assessments"
+      }
+     ],
+     "note": {
+      "ar": "الرسم اللي تحت من إعداد التطبيق، مش صورة مريض. والأرقام اللي فوق كلها من ورقة 2020 (145 مريض بعد جراحة قلب، والنتيجة فشل كلوي حاد) — يعني مجموعة جراحية واحدة، والدرجة 3 فيها نوعية عالية وحساسية واطية. مش توصية بإزالة سوائل، ومفيش جرعات على الصفحة دي.",
+      "en": "The diagram below is made for this app, not a patient image. Every number above comes from the 2020 paper (145 patients after cardiac surgery, outcome acute kidney injury) - one surgical cohort, with grade 3 carrying high specificity and low sensitivity. It is not a recommendation to remove fluid, and there are no doses on this page."
+     },
+     "error": {
+      "ar": "الغلط الشائع: تقرا البابي لوحده وتحكم بالاحتقان — الورقة نفسها بتقول البابي ممكن يكون نابض في النحيف السليم، وغير نابض في المتليف الكبد رغم احتقان شديد. والغلط التاني: تقيس والأجوف مش متوسع، فالدرجة كلها مش منطبقة.",
+      "en": "The common mistake: reading the portal vein alone and calling congestion - the paper itself says the portal vein can be pulsatile in a thin healthy person and non-pulsatile in a stiff cirrhotic liver despite severe congestion. The second mistake: measuring when the IVC is not dilated, in which case the grade does not apply."
+     },
+     "figures": [
+      {
+       "file": "img/vexus-grades.svg",
+       "ar": "درجات VExUS من 0 لـ3 والشرط بتاعها",
+       "en": "VExUS grades 0 to 3 and the prerequisite",
+       "credit": "رسم توضيحي من إعداد التطبيق — مش صورة حقيقية",
+       "credit_en": "Diagram made for this app, not a real patient image",
+       "n": 1,
+       "page": "",
+       "licence": "app-own"
+      }
+     ],
+     "sources": [
+      "vexus20",
+      "vexus21"
+     ]
     }
    ]
   },
@@ -9328,6 +9449,18 @@
    "en": "Intensive Care Society. Standards for the care of adult patients with a temporary tracheostomy. 2014",
    "url": "https://ics.ac.uk/static/e0b8c2b2-2b70-4a18-839eb859969dbb74/ICS-Tracheostomy-Standards-2014.pdf",
    "rev": "ICS Standards, 2014"
+  },
+  "vexus20": {
+   "ar": "Beaubien-Souligny W وRola P وHaycock K وآخرون، 2020 — قياس الاحتقان الجهازي بالموجات فوق الصوتية: تطوير نظام درجات VExUS، The Ultrasound Journal 2020;12:16",
+   "en": "Beaubien-Souligny W, Rola P, Haycock K, et al. Quantifying systemic congestion with point-of-care ultrasound: development of the venous excess ultrasound grading system. Ultrasound J. 2020;12:16",
+   "url": "https://doi.org/10.1186/s13089-020-00163-w",
+   "rev": "Ultrasound J 2020;12:16"
+  },
+  "vexus21": {
+   "ar": "مراجعة تطبيقات VExUS السريرية مع سلسلة حالات، The Ultrasound Journal 2021 (doi:10.1186/s13089-021-00232-8)",
+   "en": "Clinical applications of the venous excess ultrasound (VExUS) score: conceptual review and case series. Ultrasound J. 2021 (doi:10.1186/s13089-021-00232-8)",
+   "url": "https://doi.org/10.1186/s13089-021-00232-8",
+   "rev": "Ultrasound J 2021"
   }
  },
  "probe_types": [
