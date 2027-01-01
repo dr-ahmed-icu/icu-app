@@ -6425,6 +6425,82 @@
      "sources": [
       "ais26"
      ]
+    },
+    {
+     "id": "strk-icu",
+     "ar": "رعاية السكتة في العناية: الجلطات والبلع والسكر",
+     "en": "Post-stroke ICU care: clots, swallowing and glucose",
+     "level1": {
+      "ar": [
+       "الوقاية من الجلطات الوريدية: في المريض اللي حركته متأثرة، جرعة وقائية تحت الجلد من الهيبارين (UFH أو LMWH) معقولة لتقليل خطر VTE — توصية 2a، ودليل B-R (AHA/ASA 2026)",
+       "اللي مش مثبت: الفايدة في البقاء على قيد الحياة لجرعة الهيبارين الوقائية مقابل مفيش جرعة مش مثبتة (2b)، والتفضيل بين LMWH وUFH لمنع DVT غير مؤكد (2b) — يعني مفيش «الأفضل» محسوم (AHA/ASA 2026)",
+       "البلع: فحص بلع على السرير قبل أول سوائل أو أكل إلزامي (توصية 1)، والأفضل إنه يتعمل بواسطة أخصائي تخاطب أو شخص مدرب (2a) — لو المريض فشل فيه أو مش قادر يشارك، التقييم المتقدم هو اللي بيحدد (AHA/ASA 2026)",
+       "السكر: نقص السكر أقل من 60 مجم/دل بيتعالج (توصية 1). وارتفاع السكر المستمر: معقول يتعالج للوصول لمدى 140 لـ180 مجم/دل مع مراقبة قريبة (2a) (AHA/ASA 2026)",
+       "واللي مش مستحب: إنسولين وريدي مكثف لمدى 80 لـ130 مجم/دل مش موصى به لتحسين النتيجة الوظيفية بعد 3 شهور (توصية 3: ضرر) (AHA/ASA 2026)"
+      ],
+      "en": [
+       "Venous thromboembolism: in patients with impaired mobility, prophylactic-dose subcutaneous heparin (UFH or LMWH) is reasonable to reduce the risk of VTE - COR 2a, LOE B-R (AHA/ASA 2026)",
+       "What is not established: a survival benefit of prophylactic-dose heparin over none is not well established (2b), and the preference between LMWH and UFH for preventing DVT is uncertain (2b) - there is no settled \"better\" (AHA/ASA 2026)",
+       "Swallowing: a bedside swallow screening before the first liquids or food is recommended (COR 1), and it is reasonable for it to be done by a speech pathologist or other trained professional (2a) - if the patient fails it or cannot take part, advanced assessment decides (AHA/ASA 2026)",
+       "Glucose: hypoglycaemia below 60 mg/dL is treated (COR 1). For persistent hyperglycaemia it is reasonable to treat towards 140 to 180 mg/dL with close monitoring (2a) (AHA/ASA 2026)",
+       "What is not advised: intensive intravenous insulin to 80 to 130 mg/dL is not recommended to improve 3-month functional outcome (COR 3: harm) (AHA/ASA 2026)"
+      ]
+     },
+     "level2": {
+      "ar": [
+       "الترتيب العملي: فحص البلع قبل أول أكل أو شرب، وجرعة الهيبارين الوقائية في أول يوم للمريض قليل الحركة، والسكر على 140 لـ180 — التلاتة دول بيمشوا مع بعض في أول 24 ساعة (AHA/ASA 2026)",
+       "الجلوكوز مش هدف صارم: الورقة بتقول إن العلاقة على شكل J — ارتفاع السكر المستمر في المستشفى بيوحّش النتيجة، لكن النزول الجامد بالسكر مضر برضه (AHA/ASA 2026)",
+       "الوقاية من الشفط مش بس فحص البلع: وضعية السرير وطريقة التغذية جزء من نفس القرار، وتقييم أخصائي التخاطب هو اللي بيحدد نوع التغذية (AHA/ASA 2026)"
+      ],
+      "en": [
+       "Practical order: swallow screening before the first food or drink, prophylactic heparin in the first day for the immobile patient, and glucose at 140 to 180 - the three run together in the first 24 hours (AHA/ASA 2026)",
+       "Glucose is not a tight target: the guideline describes a J-shaped relationship - persistent in-hospital hyperglycaemia worsens outcome, but pushing glucose down hard is harmful too (AHA/ASA 2026)",
+       "Aspiration prevention is more than the swallow screen: bed position and feeding route are part of the same decision, and the speech assessment decides the route (AHA/ASA 2026)"
+      ]
+     },
+     "numbers": [
+      {
+       "ar": "نقص السكر",
+       "en": "Hypoglycaemia",
+       "value": "أقل من 60 مجم/دل — يتعالج",
+       "value_en": "below 60 mg/dL - treat"
+      },
+      {
+       "ar": "هدف السكر",
+       "en": "Glucose target",
+       "value": "من 140 لـ180 مجم/دل",
+       "value_en": "140 to 180 mg/dL"
+      },
+      {
+       "ar": "الإنسولين المكثف",
+       "en": "Intensive insulin",
+       "value": "80 لـ130 مجم/دل — غير موصى به",
+       "value_en": "80 to 130 mg/dL - not recommended"
+      },
+      {
+       "ar": "الهيبارين الوقائي",
+       "en": "Prophylactic heparin",
+       "value": "جرعة تحت الجلد UFH أو LMWH — توصية 2a",
+       "value_en": "subcutaneous UFH or LMWH - COR 2a"
+      },
+      {
+       "ar": "فحص البلع",
+       "en": "Swallow screen",
+       "value": "قبل أول سوائل أو أكل — توصية 1",
+       "value_en": "before first fluids or food - COR 1"
+      }
+     ],
+     "note": {
+      "ar": "الصفحة دي للجزء غير الجرعي من رعاية ما بعد السكتة. الضغط بعد السكتة في صفحة منفصلة، والفصل من التهوية ومعايير نزع الأنبوبة في قسم weaning — مش مكررين هنا. ومفيش جرعات أدوية على الصفحة دي (الهيبارين مكتوب كـ«جرعة وقائية» زي ما الورقة قالت، من غير رقم).",
+      "en": "This page is the non-dose part of post-stroke care. Post-stroke blood pressure sits on its own page, and weaning and extubation criteria sit in the weaning section - not repeated here. There are no drug doses on this page (heparin is written as \"prophylactic dose\" exactly as the guideline states, with no number)."
+     },
+     "error": {
+      "ar": "الغلط الشائع: تشيل الهيبارين الوقائي خوفًا من التحول النزفي في مريض حركته متأثرة من غير سبب — الورقة بتقول الجرعة الوقائية معقولة، والخطر بيتقيّم في سياقه. والغلط التاني: تبدأ أكل أو شرب قبل فحص البلع.",
+      "en": "The common mistake: withholding prophylactic heparin in an immobile patient for fear of haemorrhagic transformation without a reason - the guideline says prophylactic dose is reasonable, and risk is judged in context. The second mistake: starting food or drink before the swallow screen."
+     },
+     "sources": [
+      "ais26"
+     ]
     }
    ]
   },
