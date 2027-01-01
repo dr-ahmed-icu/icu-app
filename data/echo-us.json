@@ -8119,6 +8119,79 @@
    "en": "Procedures",
    "topics": [
     {
+     "id": "intub-ind",
+     "ar": "إمتى تنبّب: قرار التنبيب",
+     "en": "When to intubate: the decision",
+     "level1": {
+      "ar": [
+       "القرار كله بيتاخد بخمس أسباب: مش قادر يحافظ على فتح المجرى الهوائي · مش قادر يحمي المجرى من الشفط · فشل تهوية · فشل أكسجة · مسار متوقع إنه يسوء. لو مفيش واحد من الخمسة دول، مفيش سبب للتنبيب (StatPearls — إدارة المجرى الهوائي، آخر تحديث 19 يناير 2025)",
+       "المستوى العقلي: GCS 8 أو أقل بيتذكر كحد للتنبيب، والمصدر بيقول إنه «بيتقال عليه ساعات» — يعني مش رقم مطلق، والقرار بيكمّل بصورة خطر الشفط (نفس المصدر)",
+       "فشل التهوية شكله إيه: خلل في الدافع المركزي (زي جرعة دوا) · ضعف عضلات تنفس (زي myositis) · خلل في الأعصاب الطرفية (زي GBS أو أزمة myasthenia) · قيود على الصدر (كسر ضلوع أو استرواح صدري أو انصباب كبير) (StatPearls — التهوية الميكانيكية، آخر تحديث 30 مارس 2024)",
+       "انسداد المجرى نوعين: قريب (زي angioedema) وبعيد (زي bronchospasm في الربو أو نوبة COPD) — والتنبيب هنا بيفرق عن موسّعات الشعب اللي محتاجة وقت (نفس المصدر)",
+       "فشل الأكسجة سببه امتلاء الحويصلات: pneumonia أو ARDS أو edema رئوي — ونقص الأكسجين اللي مش بيستجيب لأكسجين عالي هو اللي بيحسم القرار (نفس المصدر)",
+       "المريض اللي بيتدهور: «توقّع مسار بيسوء» سبب مستقل للتنبيب — مش لازم تستنى رقم يتعدى حد، والقرار بيتاخد قبل ما المريض يبقى تنبيب طارئ في نص الليل (StatPearls — إدارة المجرى الهوائي، 2025)",
+       "اللي المصدرين مش بيقولوه: مفيش أرقام لمعايير التنبيب فيهم — مفيش VC ولا NIF ولا PaO2/FiO2 ولا RR ولا pH. الصمت ده مكتوب هنا بالاسم ومفيش رقم مخترع بداله؛ الأرقام دي في بروتوكول وحدتك (StatPearls 2025 و2024)"
+      ],
+      "en": [
+       "The whole decision rests on five reasons: inability to keep the airway open · inability to protect the airway from aspiration · failure to ventilate · failure to oxygenate · an anticipated deteriorating course. If none of the five is present, there is no reason to intubate (StatPearls - Airway Management, last updated January 19, 2025)",
+       "Mental status: a GCS of 8 or less is named as a threshold for intubation, and the source says it is \"occasionally\" defined that way - so it is not an absolute number, and the decision continues with the aspiration picture (same source)",
+       "What failure to ventilate looks like: impaired central drive (such as a drug overdose) · respiratory muscle weakness (such as myositis) · peripheral nerve defects (such as Guillain-Barre or myasthenic crisis) · restrictive defects (such as rib fractures, a pneumothorax or a large effusion) (StatPearls - Mechanical Ventilation, last updated March 30, 2024)",
+       "Airway obstruction comes in two forms: proximal (such as angioedema) and distal (such as bronchospasm in asthma or an acute COPD exacerbation) - and intubation here differs from bronchodilators, which need time (same source)",
+       "Failure to oxygenate comes from alveolar filling: pneumonia, ARDS or pulmonary oedema - and hypoxia that does not respond to a high oxygen flow is what settles the decision (same source)",
+       "The deteriorating patient: \"anticipation of a deteriorating course\" is an independent reason to intubate - you do not wait for a number to cross a line, and the decision is taken before the patient becomes an emergency intubation in the middle of the night (StatPearls - Airway Management, 2025)",
+       "What the two sources do not say: they give no numbers for intubation criteria - no VC, no NIF, no PaO2/FiO2, no RR, no pH. That silence is written here by name and no invented number stands in for it; those numbers are in your unit protocol (StatPearls 2025 and 2024)"
+      ]
+     },
+     "level2": {
+      "ar": [
+       "موانع نسبية مش موانع للتنبيب نفسه: رضح شديد أو انسداد في المجرى بيمنع التثبيت الآمن · إصابة رقبة عنقية شديدة محتاجة تثبيت كامل · Mallampati III/IV — دي بتغيّر الخطة (نادِ المساعدة وابدأ خطة الفشل) مش القرار (StatPearls — إدارة المجرى الهوائي، 2025)",
+       "الطريق الأنفي مش مناسب لو فيه رضح وش أو شك في كسر قحف قاعدي أو رعاف نشط أو ورم دموي متزايد في الرقبة — دي موانع للطريق نفسه (نفس المصدر)"
+      ],
+      "en": [
+       "Relative contraindications are not contraindications to intubation itself: severe airway trauma or obstruction that prevents safe placement · severe cervical spine injury needing full immobilisation · Mallampati III/IV - these change the plan (call for help and start the failure plan), not the decision (StatPearls - Airway Management, 2025)",
+       "The nasal route is unsuitable with facial trauma, a suspected basilar skull fracture, active epistaxis or an expanding neck haematoma - those are contraindications to the route itself (same source)"
+      ]
+     },
+     "numbers": [
+      {
+       "ar": "حد الوعي المذكور",
+       "en": "Consciousness threshold",
+       "value": "8 أو أقل على GCS (والمصدر بيقول «ساعات»)",
+       "value_en": "8 or less on the GCS (the source says \"occasionally\")"
+      },
+      {
+       "ar": "أسباب التنبيب",
+       "en": "Reasons to intubate",
+       "value": "5",
+       "value_en": "5"
+      },
+      {
+       "ar": "أرقام معايير التنبيب",
+       "en": "Numeric intubation criteria",
+       "value": "مفيش في المصدرين",
+       "value_en": "none in these two sources"
+      }
+     ],
+     "note": {
+      "ar": "الصفحة دي بتقول إمتى تنبّب. إزاي تنبّب والأدوية في صفحة تأمين المجرى الهوائي — مش مكررة هنا. وأرقام معايير التنبيب (VC وNIF وPaO2/FiO2 وRR) مش موجودة في المصدرين، فمفيش أرقام هنا بالاسم.",
+      "en": "This page says when to intubate. How to intubate and the drugs sit in the airway page and are not repeated here. The numeric intubation criteria (VC, NIF, PaO2/FiO2, RR) are not in the two sources, so no numbers appear here, by name."
+     },
+     "error": {
+      "ar": "الغلط الشائع: تنتظر غازات الدم أو أشعة والمريض مش قادر يحمي مجرى الهواء — الشفط وفشل الأكسجة بيمشوا أسرع من نتيجة التحليل.",
+      "en": "The common mistake: waiting for blood gases or imaging while the patient cannot protect the airway - aspiration and hypoxia move faster than the result."
+     },
+     "sources": [
+      "spair25",
+      "spmv24"
+     ],
+     "go": {
+      "s": "procedures",
+      "t": "rsi",
+      "ar": "تأمين المجرى الهوائي والتنبيب السريع (RSI)",
+      "en": "Airway and rapid sequence intubation (RSI)"
+     }
+    },
+    {
      "id": "rsi",
      "ar": "تأمين المجرى الهوائي والتنبيب السريع (RSI)",
      "en": "Airway and rapid sequence intubation",
@@ -9106,6 +9179,18 @@
    "ar": "BMJ 2023;386:e077205 — تقييم وعلاج الطوارئ الضغطية (مراجعة)",
    "en": "BMJ 2023;386:e077205, Evaluation and management of hypertensive emergency (review)",
    "url": "https://www.bmj.com/content/386/bmj-2023-077205"
+  },
+  "spair25": {
+   "ar": "Avva U وLata JM وHendrix JM وKiel J، StatPearls — إدارة المجرى الهوائي، آخر تحديث 19 يناير 2025",
+   "en": "Avva U, Lata JM, Hendrix JM, Kiel J. Airway Management. StatPearls [Internet]. Last updated January 19, 2025",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK470403/",
+   "rev": "StatPearls, last update 19 Jan 2025"
+  },
+  "spmv24": {
+   "ar": "Hickey SM وSankari A وGiwa AO، StatPearls — التهوية الميكانيكية، آخر تحديث 30 مارس 2024",
+   "en": "Hickey SM, Sankari A, Giwa AO. Mechanical Ventilation. StatPearls [Internet]. Last updated March 30, 2024",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK539742/",
+   "rev": "StatPearls, last update 30 Mar 2024"
   }
  },
  "probe_types": [
