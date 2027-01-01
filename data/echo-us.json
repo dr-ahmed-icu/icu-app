@@ -4356,8 +4356,8 @@
       {
        "ar": "⁦CULPRIT-SHOCK⁩: وفاة أو غسيل عند 30 يوم",
        "en": "CULPRIT-SHOCK: death or RRT at 30 days",
-       "value": "⁦RR 0.83 (0.71⁩ إلى 0.96)",
-       "value_en": "RR 0.83 (0.71 to 0.96)"
+       "value": "⁦RR 0.83⁩ (⁦0.71-0.96⁩)",
+       "value_en": "RR 0.83 (0.71-0.96)"
       },
       {
        "ar": "⁦SHOCK⁩: وفاة 6 شهور",
