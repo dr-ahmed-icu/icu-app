@@ -5780,3 +5780,14 @@ details.abx-row{border-top:1px solid rgba(120,90,60,.18);padding:6px 0}
 
 /* the source line on an organism or drug-class card: named where it exists, "no recorded source" where it does not */
 .abx-src{display:block;margin-top:6px;font-size:var(--fs-tiny,11px);opacity:.62;font-style:italic}
+
+/* boxed warning on the drug card */
+.qc-bw{border:1px solid #c0392b;border-right-width:4px;background:#fdecea;border-radius:10px;padding:8px 10px;margin:8px 0}
+.qc-bw-h{display:flex;align-items:center;gap:6px;margin:0 0 4px;font-weight:700;color:#a5281b;font-size:13px}
+.qc-bw-l{margin:0;font-size:12.5px;line-height:1.5;color:#5a1a12}
+.qc-bw-m{margin-top:6px}
+.qc-bw-m summary{cursor:pointer;font-size:12px;font-weight:600;color:#a5281b}
+.qc-bw-t{margin:6px 0 2px;font-size:12px;line-height:1.55;color:#3d1310;white-space:pre-wrap}
+html[data-theme="dark"] .qc-bw{background:#3a1512;border-color:#e05c4b}
+html[data-theme="dark"] .qc-bw-h,html[data-theme="dark"] .qc-bw-m summary{color:#ff9d8f}
+html[data-theme="dark"] .qc-bw-l,html[data-theme="dark"] .qc-bw-t{color:#f2c9c2}
