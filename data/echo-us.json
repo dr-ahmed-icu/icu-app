@@ -6078,7 +6078,7 @@
        "باربيتورات وهايبوثيرميا وكورتيزون: بيانات محدودة — الهايبوثيرميا مش بتحسّن النتيجة وبتزوّد الالتهاب الرئوي، والكورتيزون مفيش فايدة وزوّد العدوى (AHA/ASA 2026)",
        "فوق الخيمة: نقص الوعي بسبب التورّم مؤشر معقول لاختيار فتح القحف الضاغط؛ وأقل من أو يساوي 60 سنة مع تدهور عصبي في أول 48 ساعة رغم العلاج الطبي يبقى فتح قحف مع توسيع الأم الجافية مفيد لتقليل الوفيات وتحسين النتيجة (توصية قوية، دليل عالي) (AHA/ASA 2026)",
        "أكبر من 60 سنة: فتح القحف ممكن يُعتبر لتقليل الوفيات (توصية أضعف، دليل متوسط)؛ وبعد ألتيبلاز وريدي مع وذمة خبيثة يبقى فتح قحف بدري في أول 48 ساعة ممكن يُعتبر من غير قلق سلامة إضافي (AHA/ASA 2026)",
-       "المخيخ: استسقاء انسدادي نعمل تحويلة بطينية موصى بيها؛ وتدهور من ضغط جذع المخ أو حجم احتشاء 35 مل أو أكثر نعمل فتح قحف تحت القذال مع توسيع الأم الجافية (توصية قوية) (AHA/ASA 2026)"
+       "المخيخ: استسقاء انسدادي: تحويلة بطينية موصى بيها؛ وتدهور من ضغط جذع المخ أو حجم احتشاء 35 مل أو أكثر: فتح قحف تحت القذال مع توسيع الأم الجافية (توصية قوية) (AHA/ASA 2026)"
       ],
       "en": [
        "Swelling happens in the first week after stroke and is more likely with large cerebral and cerebellar infarcts - so an early discussion with the patient and family and close neurological monitoring in the first days are recommended (AHA/ASA 2026)",
@@ -6088,7 +6088,7 @@
        "Barbiturates, hypothermia and corticosteroids: limited data - hypothermia does not improve outcome and increases pneumonia, and corticosteroids give no benefit while increasing infection (AHA/ASA 2026)",
        "Supratentorial: a reduced level of consciousness from swelling is a reasonable trigger for choosing decompressive hemicraniectomy; and at 60 years of age or younger with neurological deterioration within 48 hours despite medical therapy, decompressive craniectomy with dural expansion is beneficial for mortality and functional outcome (strong recommendation, high-quality evidence) (AHA/ASA 2026)",
        "Older than 60: craniectomy may be considered to reduce mortality (weaker recommendation, moderate evidence); and after intravenous alteplase with malignant oedema, early craniectomy within 48 hours may still be considered without additional safety concerns (AHA/ASA 2026)",
-       "Cerebellum: obstructive hydrocephalus means a ventriculostomy is recommended; and deterioration from brainstem compression or an infarct volume of 35 mL or more means a suboccipital craniectomy with dural expansion (strong recommendation) (AHA/ASA 2026)"
+       "Cerebellum: obstructive hydrocephalus: a ventriculostomy is recommended; and deterioration from brainstem compression or an infarct volume of 35 mL or more: a suboccipital craniectomy with dural expansion (strong recommendation) (AHA/ASA 2026)"
       ]
      },
      "level2": {
@@ -6113,44 +6113,44 @@
        "value_en": "first week after stroke"
       },
       {
-       "ar": "فتح القحف فوق الخيمة — السن",
-       "en": "Supratentorial craniectomy - age",
+       "ar": "سن فتح القحف",
+       "en": "Age for craniectomy",
        "value": "60 سنة أو أقل: فايدة واضحة · أكبر من 60: ممكن يُعتبر",
        "value_en": "60 or younger: clear benefit; older than 60: may be considered"
       },
       {
-       "ar": "نافذة الجراحة بعد التدهور",
-       "en": "Surgical window after deterioration",
+       "ar": "نافذة الجراحة",
+       "en": "Surgical window",
        "value": "خلال 48 ساعة",
        "value_en": "within 48 hours"
       },
       {
-       "ar": "حجم الاحتشاء المخيخي الموجب للجراحة",
-       "en": "Cerebellar infarct volume that warrants surgery",
+       "ar": "حجم الاحتشاء المخيخي",
+       "en": "Cerebellar infarct volume",
        "value": "35 مل أو أكثر",
        "value_en": "35 mL or more"
       },
       {
-       "ar": "CHARM — عدد المرضى",
-       "en": "CHARM - number of patients",
+       "ar": "عدد مرضى CHARM",
+       "en": "CHARM patients",
        "value": "535 مريض",
        "value_en": "535 patients"
       },
       {
-       "ar": "CHARM — النتيجة",
-       "en": "CHARM - result",
+       "ar": "نتيجة CHARM",
+       "en": "CHARM result",
        "value": "مفيش تحسّن في النتيجة الوظيفية بعد 90 يوم ولا في الوفيات",
        "value_en": "no improvement in 90-day functional outcome and no mortality benefit"
       },
       {
-       "ar": "إزالة النسيج الميت مقابل فتح القحف لوحده",
-       "en": "Necrosectomy versus craniectomy alone",
+       "ar": "إزالة النسيج الميت",
+       "en": "Necrosectomy",
        "value": "65.3% مقابل 27.9% نتيجة وظيفية أحسن",
        "value_en": "65.3% versus 27.9% with a better functional outcome"
       },
       {
-       "ar": "باربيتورات — انخفاض الضغط داخل القحف",
-       "en": "Barbiturates - fall in intracranial pressure",
+       "ar": "باربيتورات — الضغط داخل القحف",
+       "en": "Barbiturates - ICP",
        "value": "حوالي 80% من المرضى، والبقاء 6%",
        "value_en": "about 80% of patients, with 6% survival"
       }
