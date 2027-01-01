@@ -3869,6 +3869,126 @@
    ]
   },
   {
+   "id": "shock",
+   "ar": "الصدمة القلبية (SCAI 2022)",
+   "en": "Cardiogenic shock (SCAI 2022)",
+   "topics": [
+    {
+     "id": "shock-scai",
+     "ar": "مراحل الصدمة القلبية من A إلى E",
+     "en": "Cardiogenic shock stages A to E",
+     "level1": {
+      "ar": [
+       "المرحلة A — معرض للخطر: مفيش علامات صدمة، بس المريض في خطر. ضغط انقباضي أكبر من 100 أو عند مستواه الأساسي، مؤشر قلبي أكبر من 2.5، ضغط وريدي مركزي أقل من 10، ضغط إسفيني أقل من 15، تشبع الشريان الرئوي أكبر من 65%، لاكتات طبيعي (SCAI 2022)",
+       "المرحلة B — البداية: علامات احتقان أو انخفاض ضغط بدون نقص تروية. ضغط انقباضي أقل من 90 أو متوسط أقل من 60 أو هبوط أكبر من 30 مم زئبق من الأساس، نبض أكبر من 100، رشاش في الرئتين، وريد وداجي مرتفع، لكن اللاكتات لسه طبيعي (SCAI 2022)",
+       "المرحلة C — الصدمة الكلاسيكية: نقص تروية محتاج تدخل دوائي أو ميكانيكي. لاكتات أكبر من 2، بول أقل من 30 مل/ساعة، أطراف باردة ورطبة، تشوش، كرياتينين 1.5 ضعف الأساس أو هبوط في معدل الترشيح أكبر من 50%، ومؤشر قلبي أقل من 2.2 (SCAI 2022)",
+       "المرحلة D — التدهور: المريض في C ولسه بيتدهور رغم العلاج الأولي. اللاكتات بتزيد وأكبر من 2 باستمرار، وظائف كلى أو كبد أو BNP بتسوء، ومحتاج جرعات رافعات أعلى أو رافعات أكتر أو جهاز دعم ميكانيكي (SCAI 2022)",
+       "المرحلة E — الخطر الوشيك: انهيار دوري فعلي أو وشيك. لاكتات أكبر من 8، حماض شديد pH أقل من 7.2، إنعاش قلبي، هبوط عميق رغم أقصى دعم، أو بلعات متكررة من الرافعات (SCAI 2022)",
+       "الإنعاش القلبي بيتسجل كـmodifier جنب المرحلة (arrest modifier) مع القلق على إصابة دماغية نقص تروية — مش مرحلة لوحده (SCAI 2022)",
+       "كل مرحلة بتتقيّم بأربع خانات: الوصف السريري، الفحص، دلالات الدم، والهيموديناميك — مش برقم واحد (SCAI 2022)",
+       "الفرق بين A وB هو نقص التروية: B فيها احتقان وانخفاض ضغط بس اللاكتات والكلى لسه طبيعيين، وده اللي بيفرّقها عن C (SCAI 2022)"
+      ],
+      "en": [
+       "Stage A - at risk: no signs of shock, but the patient is at risk. Systolic pressure above 100 or at baseline, cardiac index above 2.5, central venous pressure under 10, wedge pressure under 15, pulmonary artery saturation above 65%, normal lactate (SCAI 2022)",
+       "Stage B - beginning: congestion or low pressure without hypoperfusion. Systolic under 90 or mean under 60 or a fall of more than 30 mm Hg from baseline, heart rate above 100, pulmonary rales, raised JVP, but lactate still normal (SCAI 2022)",
+       "Stage C - classic: hypoperfusion needing drugs or mechanical support. Lactate above 2, urine under 30 mL/h, cold clammy limbs, altered mentation, creatinine 1.5 times baseline or a GFR fall above 50%, and cardiac index under 2.2 (SCAI 2022)",
+       "Stage D - deteriorating: the patient is in C and still worsening despite initial therapy. Lactate rising and persistently above 2, worsening renal or liver function or BNP, needing higher or more vasopressor doses, or a mechanical support device (SCAI 2022)",
+       "Stage E - extremis: actual or impending circulatory collapse. Lactate above 8, severe acidosis with pH under 7.2, cardiac arrest, profound hypotension despite maximal support, or repeated vasopressor boluses (SCAI 2022)",
+       "Cardiac arrest is recorded as an arrest modifier alongside the stage, with concern for anoxic brain injury - not as a stage of its own (SCAI 2022)",
+       "Each stage is scored across four columns: clinical description, examination, biochemical markers, and haemodynamics - not by one number (SCAI 2022)",
+       "The difference between A and B is hypoperfusion: B has congestion and low pressure but lactate and renal function are still normal, and that is what separates it from C (SCAI 2022)"
+      ]
+     },
+     "level2": {
+      "ar": [
+       "المؤشر القلبي أقل من 2.2 في المرحلة C بيتقاس بقياس ديناميكي باضع — الورقة بتوصي بيه بقوة في المرحلة دي (SCAI 2022)",
+       "المرحلة D هي الأصعب في التعريف لأنها بتعتمد على الاستجابة للعلاج مش على رقم واحد (SCAI 2022)",
+       "علامات المرحلة C في الفحص: أطراف باردة ورطبة، رشاش واسع، بول أقل من 30 مل/ساعة، وتشوش (SCAI 2022)",
+       "علامات المرحلة B في الفحص: وريد وداجي مرتفع، رشاش في الرئتين، احتقان حجمي، مع أطراف دافئة ونبضات محسوسة (SCAI 2022)",
+       "الورقة فيها نسخة تشيك ليست على السرير بتتملى في دقيقة — أربع خانات لكل مرحلة (SCAI 2022)"
+      ],
+      "en": [
+       "Cardiac index under 2.2 in stage C is measured by invasive haemodynamics - the document strongly recommends it at that stage (SCAI 2022)",
+       "Stage D is the hardest to define because it depends on response to therapy rather than on a single number (SCAI 2022)",
+       "Stage C on examination: cold clammy limbs, extensive rales, urine under 30 mL/h, and altered mentation (SCAI 2022)",
+       "Stage B on examination: raised JVP, pulmonary rales, volume overload, with warm limbs and strong distal pulses (SCAI 2022)",
+       "The document includes a bedside checklist that can be completed in a minute - four columns per stage (SCAI 2022)"
+      ]
+     },
+     "numbers": [
+      {
+       "ar": "A — مؤشر قلبي",
+       "en": "A - cardiac index",
+       "value": "أكبر من 2.5",
+       "value_en": "above 2.5"
+      },
+      {
+       "ar": "A — ضغط وريدي مركزي",
+       "en": "A - central venous pressure",
+       "value": "أقل من 10",
+       "value_en": "under 10"
+      },
+      {
+       "ar": "A — ضغط إسفيني",
+       "en": "A - wedge pressure",
+       "value": "أقل من 15",
+       "value_en": "under 15"
+      },
+      {
+       "ar": "B — ضغط الدم",
+       "en": "B - blood pressure",
+       "value": "انقباضي أقل من 90 أو متوسط أقل من 60",
+       "value_en": "systolic under 90 or mean under 60"
+      },
+      {
+       "ar": "C — لاكتات",
+       "en": "C - lactate",
+       "value": "أكبر من 2",
+       "value_en": "above 2"
+      },
+      {
+       "ar": "C — مؤشر قلبي",
+       "en": "C - cardiac index",
+       "value": "أقل من 2.2",
+       "value_en": "under 2.2"
+      },
+      {
+       "ar": "C — إخراج البول",
+       "en": "C - urine output",
+       "value": "أقل من 30 مل/ساعة",
+       "value_en": "under 30 mL/h"
+      },
+      {
+       "ar": "D — لاكتات",
+       "en": "D - lactate",
+       "value": "بتزيد وأكبر من 2",
+       "value_en": "rising and above 2"
+      },
+      {
+       "ar": "E — لاكتات",
+       "en": "E - lactate",
+       "value": "أكبر من 8",
+       "value_en": "above 8"
+      },
+      {
+       "ar": "E — حماض",
+       "en": "E - acidosis",
+       "value": "pH أقل من 7.2",
+       "value_en": "pH under 7.2"
+      }
+     ],
+     "error": {
+      "ar": "أشهر غلطة: تسمي المرحلة B صدمة كلاسيكية — الكلاسيكية هي C، وB علامات احتقان وانخفاض ضغط بدون نقص تروية. وغلطة تانية: تسجل الإنعاش القلبي كمرحلة E — الصح إنه modifier جنب المرحلة.",
+      "en": "Commonest error: calling stage B classic shock - classic is C, while B is congestion and low pressure without hypoperfusion. Second error: recording cardiac arrest as stage E - it is a modifier alongside the stage."
+     },
+     "sources": [
+      "scai22"
+     ],
+     "figures": []
+    }
+   ]
+  },
+  {
    "id": "niv",
    "ar": "التهوية غير الباضعة (NIV/BiPAP)",
    "en": "Noninvasive ventilation (NIV/BiPAP)",
@@ -8046,6 +8166,11 @@
    "ar": "Prabhakaran S وآخرون، إرشاد AHA/ASA لإدارة السكتة الإقفارية الحادة، Stroke 2026;57(8)، doi:10.1161/STR.0000000000000513",
    "en": "Prabhakaran S et al., 2026 Guideline for the Early Management of Patients With Acute Ischemic Stroke, Stroke 2026;57(8), doi:10.1161/STR.0000000000000513",
    "url": "https://www.ahajournals.org/doi/10.1161/STR.0000000000000513"
+  },
+  "scai22": {
+   "ar": "Naidu SS وآخرون، تصنيف مراحل SCAI للصدمة القلبية — تحديث 2022 ومراجعة دراسات التحقق، J Am Coll Cardiol 2022;79(9):933-946، doi:10.1016/j.jacc.2022.01.018، ومعتمد من ACC وAHA وESC وACEP وSCCM وSTS",
+   "en": "Naidu SS et al., SCAI SHOCK Stage Classification Expert Consensus Update 2022, J Am Coll Cardiol 2022;79(9):933-946, doi:10.1016/j.jacc.2022.01.018, endorsed by ACC, AHA, ESC, ACEP, SCCM and STS",
+   "url": "https://www.scai.org/sites/default/files/2023-04/SCAI%20SHOCK%20Bedside%20Checklist%202022.pdf"
   }
  },
  "probe_types": [
