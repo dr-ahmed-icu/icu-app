@@ -5978,6 +5978,89 @@
       "ukka26"
      ],
      "figures": []
+    },
+    {
+     "id": "ecg-bbb",
+     "ar": "بلوك الفرعين على ⁦ECG: LBBB⁩ و⁦RBBB⁩",
+     "en": "Bundle branch block on the ECG: LBBB and RBBB",
+     "level1": {
+      "ar": [
+       "⁦RBBB⁩: عرض ⁦QRS 120⁩ مللي ثانية أو أكتر، ونمط ⁦rsR'⁩ أو ⁦rsr'⁩ أو ⁦rSR'⁩ في ⁦V1⁩ و⁦V2⁩، وموجة ⁦S⁩ في ⁦I⁩ و⁦V6⁩ أطول من موجة ⁦R⁩ أو أكتر من 40 مللي ثانية، وزمن ذروة ⁦R⁩ في ⁦V1⁩ أكتر من 50 مللي ثانية (⁦StatPearls 2023⁩)",
+       "⁦LBBB⁩: عرض ⁦QRS 120⁩ مللي ثانية أو أكتر، وموجة ⁦R⁩ عريضة متشققة أو متدرجة في ⁦I⁩ و⁦aVL⁩ و⁦V5⁩ و⁦V6⁩، ومفيش موجة ⁦Q⁩ في ⁦I⁩ و⁦V5⁩ و⁦V6⁩، وزمن ذروة ⁦R⁩ في ⁦V5⁩ و⁦V6⁩ أكتر من 60 مللي ثانية (⁦StatPearls 2024⁩)",
+       "⁦LBBB⁩ غير كامل: نفس الشكل مع عرض ⁦QRS⁩ من 110 إلى 120 مللي ثانية (⁦StatPearls 2024⁩)",
+       "تغيّر ⁦ST-T⁩ في اتجاه عكس ⁦QRS⁩ هو القاعدة في البلوك الكامل، ومش دليل إسكيميا (⁦StatPearls 2023⁩ و2024)",
+       "⁦LBBB⁩ بيغطي على ارتفاع ⁦ST⁩، فمع أعراض إسكيمية اللي بيحكم هي معايير ⁦Sgarbossa⁩ المعدلة، و⁦LBBB⁩ جديد في السياق المناسب بيتعامل كمعادل ارتفاع ⁦ST (StatPearls 2024⁩)",
+       "⁦LBBB⁩ جديد محتاج إيكو على القلب لاستبعاد مرض بنيوي (⁦StatPearls 2024⁩)",
+       "فيه معايير أشد (⁦Strauss⁩) بتشترط 140 مللي ثانية في الرجال و130 في الستات، والفرق بيأثر على اختيار مرضى إعادة التزامن القلبي (⁦StatPearls 2024⁩)"
+      ],
+      "en": [
+       "RBBB: a QRS of 120 ms or more, an rsR', rsr' or rSR' pattern in V1 and V2, an S wave in I and V6 longer than the R wave or over 40 ms, and an R peak time in V1 over 50 ms. (StatPearls 2023)",
+       "LBBB: a QRS of 120 ms or more, a broad notched or slurred R wave in I, aVL, V5 and V6, no Q wave in I, V5 and V6, and an R peak time in V5 and V6 over 60 ms. (StatPearls 2024)",
+       "Incomplete LBBB: the same pattern with a QRS of 110 to 120 ms. (StatPearls 2024)",
+       "ST-T change opposite the QRS is the rule in complete block, not evidence of ischaemia. (StatPearls 2023 and 2024)",
+       "LBBB hides ST elevation, so with ischaemic symptoms the modified Sgarbossa criteria decide, and a new LBBB in the right clinical setting is treated as an ST-elevation equivalent. (StatPearls 2024)",
+       "A new LBBB needs an echocardiogram to exclude structural disease. (StatPearls 2024)",
+       "Stricter criteria exist (Strauss): 140 ms or more in men and 130 or more in women, and the difference affects who is selected for cardiac resynchronisation. (StatPearls 2024)"
+      ]
+     },
+     "level2": {
+      "ar": [
+       "⁦Sgarbossa⁩ الأصلية بتوزّع نقاط: ارتفاع ⁦ST⁩ متوافق 1 مللي متر أو أكتر (5 نقاط)، هبوط ⁦ST⁩ متوافق 1 مللي متر أو أكتر في ⁦V1⁩ إلى ⁦V3 (3⁩ نقاط)، وارتفاع ⁦ST⁩ متعاكس 5 مللي متر أو أكتر (نقطتين) — و3 نقاط أو أكتر معناها احتشاء (⁦StatPearls 2024⁩)",
+       "⁦Sgarbossa⁩ الأصلية حساسيتها 49% بس ونوعيتها فوق 90%، وعشان كده اتعدّلت (⁦StatPearls 2024⁩)",
+       "التعديل: المعيار التالت بقى نسبة — ارتفاع ⁦ST⁩ متعاكس أكتر من 25% من عمق ⁦QRS⁩ السالب، والحساسية بتطلع 80% من غير ما النوعية تقل (⁦StatPearls 2024⁩)",
+       "النسخة المنشورة من التعديل بتشترط ارتفاع ⁦ST 1⁩ مللي متر على الأقل مع نسبة ⁦ST/S⁩ من -0.25 أو أقل، وأي معيار واحد من التلاتة يكفي (⁦Ann Emerg Med 2012⁩)",
+       "⁦ESC 2021⁩ بتشترط شق أو تدريج في التلت الأوسط من ⁦QRS⁩ في اتنين على الأقل من ⁦V1⁩ و⁦V2⁩ و⁦V5⁩ و⁦V6⁩ و⁦I⁩ و⁦aVL⁩، مع زمن ذروة ⁦R 60⁩ مللي ثانية في ⁦V5⁩ أو ⁦V6⁩ — يعني تفاصيل الشكل مختلفة عن ⁦ACC/AHA/HRS (StatPearls 2024⁩)"
+      ],
+      "en": [
+       "The original Sgarbossa rule scores points: concordant ST elevation of 1 mm or more (5 points), concordant ST depression of 1 mm or more in V1 to V3 (3 points), and discordant ST elevation of 5 mm or more (2 points); 3 points or more means infarction. (StatPearls 2024)",
+       "The original Sgarbossa rule has a sensitivity of only 49% with a specificity above 90%, which is why it was modified. (StatPearls 2024)",
+       "The modification makes the third criterion proportional: discordant ST elevation over 25% of the depth of the negative QRS, which raises sensitivity to 80% without lowering specificity. (StatPearls 2024)",
+       "The published form of the modification requires at least 1 mm of ST elevation with an ST/S ratio of -0.25 or less, and any one of the three criteria is enough. (Ann Emerg Med 2012)",
+       "ESC 2021 requires notching or slurring in the middle third of the QRS in at least two of V1, V2, V5, V6, I and aVL, with an R peak time of 60 ms in V5 or V6, so the shape details differ from ACC/AHA/HRS. (StatPearls 2024)"
+      ]
+     },
+     "numbers": [
+      {
+       "ar": "عرض ⁦QRS⁩ في البلوك الكامل",
+       "en": "QRS width in complete block",
+       "value": "120 مللي ثانية أو أكتر",
+       "value_en": "120 ms or more"
+      },
+      {
+       "ar": "موجة ⁦S⁩ في ⁦I⁩ و⁦V6 (RBBB⁩)",
+       "en": "S wave in I and V6 (RBBB)",
+       "value": "أكتر من 40 مللي ثانية أو أطول من ⁦R⁩",
+       "value_en": "over 40 ms, or longer than R"
+      },
+      {
+       "ar": "زمن ذروة ⁦R⁩ في ⁦V5⁩ و⁦V6 (LBBB⁩)",
+       "en": "R peak time in V5 and V6 (LBBB)",
+       "value": "أكتر من 60 مللي ثانية",
+       "value_en": "over 60 ms"
+      },
+      {
+       "ar": "نسبة ⁦ST/S⁩ في ⁦Sgarbossa⁩ المعدلة",
+       "en": "ST/S ratio in modified Sgarbossa",
+       "value": "-0.25 أو أقل، أو 25% من عمق ⁦QRS⁩",
+       "value_en": "-0.25 or less, or 25% of the QRS depth"
+      },
+      {
+       "ar": "حساسية ⁦Sgarbossa⁩ المعدلة",
+       "en": "Sensitivity of modified Sgarbossa",
+       "value": "80% مقابل 49% للأصلية",
+       "value_en": "80% versus 49% for the original"
+      }
+     ],
+     "error": {
+      "ar": "أشهر غلطة: تقرا التعاكس الطبيعي بين ⁦ST-T⁩ و⁦QRS⁩ في ⁦LBBB⁩ على إنه إسكيميا، أو تسيب التخطيط كله لما تشوف بلوك — التغيير الحقيقي بيتقاس بمعايير ⁦Sgarbossa⁩ المعدلة مش بالإحساس.",
+      "en": "Commonest error: reading the expected discordance between ST-T and the QRS in LBBB as ischaemia, or abandoning the whole trace once a block is seen - a real change is judged by the modified Sgarbossa criteria, not by feel."
+     },
+     "sources": [
+      "spRBBB23",
+      "spLBBB24",
+      "smith12"
+     ],
+     "figures": []
     }
    ]
   },
@@ -9741,9 +9824,9 @@
    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11774428/"
   },
   "smith12": {
-   "ar": "⁦Smith SW⁩ وآخرون، تشخيص احتشاء عضلة القلب بارتفاع ⁦ST⁩ مع حصار الفرع الأيسر باستخدام نسبة ارتفاع ⁦ST⁩ إلى موجة ⁦S⁩ في قاعدة ⁦Sgarbossa⁩ المعدّلة، ⁦Ann Emerg Med 2012⁩;60(6):766-776",
-   "en": "Smith SW et al., Diagnosis of STEMI in the presence of left bundle branch block with the ST-elevation to S-wave ratio in a modified Sgarbossa rule, Ann Emerg Med 2012;60(6):766-776",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/22939607/"
+   "ar": "Smith SW وآخرون — معايير Sgarbossa المعدلة بنسبة ST/S، Ann Emerg Med 2012;60(6):766-776 (doi:10.1016/j.annemergmed.2012.07.119)",
+   "en": "Smith SW, et al. Diagnosis of ST-elevation myocardial infarction in the presence of left bundle branch block with the ST-elevation to S-wave ratio in a modified Sgarbossa rule. Ann Emerg Med 2012;60(6):766-776 (doi:10.1016/j.annemergmed.2012.07.119)",
+   "url": "https://www.annemergmed.com/article/S0196-0644(12)01368-6/fulltext"
   },
   "ash_hit": {
    "ar": "⁦Cuker A⁩ وآخرون، إرشاد الجمعية الأمريكية لأمراض الدم 2018 لإدارة الانصمام الخثاري الوريدي: نقص الصفائح المحرّض بالهيبارين، ⁦Blood Adv 2018⁩;2(22):3360-3392",
@@ -9846,6 +9929,16 @@
    "ar": "⁦Waseem M⁩ و⁦Khalid MM⁩ و⁦Schaffer DH⁩، ⁦StatPearls⁩ — تسمم مضادات الاكتئاب ثلاثية الحلقات، آخر تحديث 14 سبتمبر 2026",
    "en": "Waseem M, Khalid MM, Schaffer DH. Tricyclic Antidepressant Toxicity. StatPearls, last updated 14 September 2026",
    "url": "https://www.ncbi.nlm.nih.gov/books/NBK430931/"
+  },
+  "spRBBB23": {
+   "ar": "StatPearls — Right Bundle Branch Block، آخر تحديث 8 أغسطس 2023",
+   "en": "StatPearls, Right Bundle Branch Block, last updated 8 August 2023",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK507872/"
+  },
+  "spLBBB24": {
+   "ar": "StatPearls — Left Bundle Branch Block، آخر تحديث 5 أكتوبر 2024",
+   "en": "StatPearls, Left Bundle Branch Block, last updated 5 October 2024",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK482167/"
   }
  },
  "probe_types": [
