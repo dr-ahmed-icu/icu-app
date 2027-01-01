@@ -7547,6 +7547,95 @@
       "ar": "كل رقم في الصفحة دي من مراجعة أمريكية مُحكَّمة ٢٠٢٣ (مجلة طبيب الأسرة الأمريكية) — مش إرشاد جمعية كلى. المرجع كامل تحت.",
       "en": "Every number on this page comes from a 2023 US peer-reviewed review (American Family Physician), not a renal society guideline. Full citation below."
      }
+    },
+    {
+     "id": "hypok-cause",
+     "ar": "نقص البوتاسيوم: بيتفقد منين؟ بوتاسيوم البول و⁦RTA⁩",
+     "en": "Hypokalaemia: where is the loss? Urine potassium and RTA",
+     "level1": {
+      "ar": [
+       "أول سؤال: البوتاسيوم بيتفقد من الكلى ولا من بره الكلى؟ بوتاسيوم بول 24 ساعة فوق 15 إلى 30 مكافئ/لتر معناه فقد كلوي (⁦AFP 2023⁩)",
+       "نسبة بوتاسيوم/كرياتينين في عينة بول عشوائي أكبر من 13 ممكن تدل على فقد كلوي، بس المصدر بيقول استخدامها محدود لتغيّرها بين العينات ولقلّة نوعيتها (⁦AFP 2023⁩)",
+       "مع حماض: فكّر في ⁦RTA⁩ نوع 1 و2؛ ولو بوتاسيوم البول 15 مكافئ/لتر أو أقل فكّر في قيء متعمد أو ملينات أو مدرات، ولو أكتر من 15 فكّر في ⁦Bartter⁩ و⁦Gitelman (AFP 2023⁩)",
+       "مع قلوية نفس الحد بيفرّق: 15 مكافئ/لتر أو أقل للفقد الهضمي أو الدواوي، وأكتر من 15 للفقد الكلوي (⁦AFP 2023⁩)",
+       "القيء: نسبة صوديوم/كلوريد في البول أكبر من 1.6 وكلوريد بول منخفض؛ والملينات: النسبة أقل من 0.7 وكلوريد بول عالي (⁦AFP 2023⁩)",
+       "المدرات: نسبة بوتاسيوم/كرياتينين أكبر من 2.5، ونسبة صوديوم/كلوريد حوالي ⁦1 (AFP 2023⁩)",
+       "لو السبب لسه مش واضح: رينين وألدوستيرون، وصوديوم وكلوريد وكرياتينين في البول، وبعدها ⁦TSH⁩ وكورتيزول صباحي و⁦ACTH (AFP 2023⁩)"
+      ],
+      "en": [
+       "First question: is the potassium being lost by the kidney or outside it? A 24-hour urine potassium above 15 to 30 mEq per L means renal loss. (AFP 2023)",
+       "A random urine potassium-to-creatinine ratio above 13 may indicate renal loss, but the source calls its use limited because of intraindividual variability and low specificity. (AFP 2023)",
+       "With acidosis, think of RTA types 1 and 2; a urine potassium of 15 mEq per L or less points to surreptitious vomiting, laxatives or diuretics, and above 15 to Bartter and Gitelman syndromes. (AFP 2023)",
+       "With alkalosis the same 15 mEq per L cut-off separates gastrointestinal or drug loss from renal loss. (AFP 2023)",
+       "Vomiting: a urine sodium-to-chloride ratio above 1.6 with a low urine chloride; laxatives: a ratio below 0.7 with a high urine chloride. (AFP 2023)",
+       "Diuretics: a urine potassium-to-creatinine ratio above 2.5 with a urine sodium-to-chloride ratio around 1. (AFP 2023)",
+       "If the cause is still unclear: renin and aldosterone, urine sodium, chloride and creatinine, then TSH, morning cortisol and ACTH. (AFP 2023)"
+      ]
+     },
+     "level2": {
+      "ar": [
+       "⁦RTA⁩ نوع 4 بتيجي مع فرط البوتاسيوم مش مع نقصه، فمتحسبهاش في تفريق نقص البوتاسيوم (⁦AFP 2023⁩)",
+       "درجة نقص البوتاسيوم مش دايمًا متوافقة مع شدة الأعراض، فالقرار من الأعراض والـ⁦ECG⁩ مش من الرقم لوحده (⁦AFP 2023⁩)",
+       "العلاج والجرعات ومعدلات الوريدي مش هنا: موضوع نقص البوتاسيوم اللي فوق هو اللي فيه الأرقام دي (⁦AFP 2023⁩)"
+      ],
+      "en": [
+       "RTA type 4 comes with hyperkalaemia, not with hypokalaemia, so it does not belong in the workup of a low potassium. (AFP 2023)",
+       "The degree of hypokalaemia does not always match symptom severity, so the decision comes from the symptoms and the ECG, not from the number alone. (AFP 2023)",
+       "Treatment, doses and infusion rates are not here: the hypokalaemia topic above carries those numbers. (AFP 2023)"
+      ]
+     },
+     "numbers": [
+      {
+       "ar": "بوتاسيوم بول 24 ساعة (فقد كلوي)",
+       "en": "24-hour urine potassium for renal loss",
+       "value": "أكتر من 15 إلى 30 مكافئ/لتر",
+       "value_en": "above 15 to 30 mEq/L"
+      },
+      {
+       "ar": "بوتاسيوم/كرياتينين عشوائي",
+       "en": "Random urine potassium/creatinine",
+       "value": "أكبر من 13",
+       "value_en": "above 13"
+      },
+      {
+       "ar": "حد التفريق في الخوارزمية",
+       "en": "Cut-off in the algorithm",
+       "value": "15 مكافئ/لتر",
+       "value_en": "15 mEq/L"
+      },
+      {
+       "ar": "القيء: صوديوم/كلوريد",
+       "en": "Vomiting: sodium/chloride",
+       "value": "أكبر من 1.6",
+       "value_en": "above 1.6"
+      },
+      {
+       "ar": "الملينات: صوديوم/كلوريد",
+       "en": "Laxatives: sodium/chloride",
+       "value": "أقل من 0.7",
+       "value_en": "below 0.7"
+      },
+      {
+       "ar": "المدرات: بوتاسيوم/كرياتينين",
+       "en": "Diuretics: potassium/creatinine",
+       "value": "أكبر من 2.5",
+       "value_en": "above 2.5"
+      },
+      {
+       "ar": "المدرات: صوديوم/كلوريد",
+       "en": "Diuretics: sodium/chloride",
+       "value": "حوالي 1",
+       "value_en": "about 1"
+      }
+     ],
+     "error": {
+      "ar": "غلطة: تحكم من نسبة بوتاسيوم/كرياتينين في عينة عشوائية لوحدها. المصدر بيقول دقتها محدودة، والحكم بيتاخد مع بوتاسيوم بول 24 ساعة والسياق الدواوي والسريري.",
+      "en": "Error: deciding from a random urine potassium-to-creatinine ratio alone. The source calls its accuracy limited, and the call needs a 24-hour urine potassium plus the drug and clinical context."
+     },
+     "sources": [
+      "afp2023k"
+     ],
+     "figures": []
     }
    ]
   },
