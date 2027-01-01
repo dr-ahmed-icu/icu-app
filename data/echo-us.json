@@ -10139,8 +10139,8 @@
   },
   {
    "id": "ascites",
-   "ar": "الاستسقاء و⁦SBP⁩ (⁦AASLD 2021⁩)",
-   "en": "Ascites and SBP (AASLD 2021)",
+   "ar": "الاستسقاء و⁦SBP⁩",
+   "en": "Ascites and SBP",
    "topics": [
     {
      "id": "asc-dx",
@@ -10206,6 +10206,93 @@
      },
      "sources": [
       "aasld21"
+     ],
+     "figures": []
+    },
+    {
+     "id": "sbp",
+     "ar": "الالتهاب البريتوني التلقائي: التشخيص والعلاج والوقاية",
+     "en": "Spontaneous bacterial peritonitis: diagnosis, treatment, prophylaxis",
+     "level1": {
+      "ar": [
+       "بزل تشخيصي لكل مريض تليف وعنده استسقاء عند الدخول، وكذلك مع نزيف هضمي أو صدمة أو حمى أو أعراض هضمية أو تدهور في وظايف الكبد أو الكلى أو اعتلال دماغي (⁦EASL 2018⁩)",
+       "تشخيص الالتهاب البريتوني التلقائي: عدلات السائل أكتر من 250 في الميكروليتر، والعدّ الآلي بالفلوسايتومتري بديل مقبول، وشرايط الكشف السريع مش موصى بيها (⁦EASL 2018⁩)",
+       "الزرع مش شرط للتشخيص بس لازم لتوجيه المضاد؛ وزرع الدم قبل المضاد في كل حالة مشتبهة (⁦EASL 2018⁩)",
+       "لو العدلات أقل من 250 والزرع موجب: تتعامل لو فيه علامات التهاب جهازي، ولو مفيش، بزل تاني، ولو الزرع طلع موجب تاني بيتعالج مهما كان عدد العدلات (⁦EASL 2018⁩)",
+       "المضاد الوريدي التجريبي يبدأ فورًا بعد التشخيص، والاختيار بيتحدد بالمكان (مستشفى أو مجتمع) وبمقاومة البكتيريا المحلية وبشدة العدوى (⁦EASL 2018⁩)",
+       "الألبومين: 1.5 جم/كجم عند التشخيص و1 جم/كجم في اليوم التالت، توصية قوية (⁦EASL 2018⁩)"
+      ],
+      "en": [
+       "Do a diagnostic paracentesis in every patient with cirrhosis and ascites at admission, and also with GI bleeding, shock, fever, GI symptoms, worsening liver or renal function, or encephalopathy. (EASL 2018)",
+       "SBP is an ascitic neutrophil count above 250 per microlitre; an automated flow-cytometry count is an acceptable substitute, and reagent strips are not recommended. (EASL 2018)",
+       "Culture is not required for the diagnosis but is needed to guide the antibiotic; take blood cultures before antibiotics in every suspected case. (EASL 2018)",
+       "With neutrophils under 250 and a positive culture, treat if there are signs of systemic inflammation; if not, repeat the paracentesis, and treat if the culture is positive again whatever the neutrophil count. (EASL 2018)",
+       "Start empirical intravenous antibiotics immediately after the diagnosis, choosing by setting (hospital or community), local resistance, and infection severity. (EASL 2018)",
+       "Albumin 1.5 g/kg at diagnosis and 1 g/kg on day 3 is a strong recommendation. (EASL 2018)"
+      ]
+     },
+     "level2": {
+      "ar": [
+       "الألبومين في التجربة قلّل متلازمة الكبد والكلى من 30% لـ10%، والوفاة من 29% لـ10% مقارنة بالسيفوتاكسيم لوحده، وكان أنفع لو البيليروبين 68 ميكرومول/لتر أو أكتر أو الكرياتينين 88 ميكرومول/لتر أو أكتر (⁦EASL 2018⁩)",
+       "مدة العلاج 5 إلى 7 أيام على الأقل، وبزل تاني بعد 48 ساعة؛ والفشل لو الأعراض زادت أو العدلات ما نزلتش 25% على الأقل (⁦EASL 2018⁩)",
+       "الوقاية الثانوية: نورفلوكساسين 400 مجم/يوم بالفم بعد التعافي من نوبة، وقلّلت التكرار من 68% لـ20%، ومعدل التكرار عند سنة حوالي 70% من غير وقاية (⁦EASL 2018⁩)"
+      ],
+      "en": [
+       "In the trial, albumin cut type 1 hepatorenal syndrome from 30% to 10% and mortality from 29% to 10% compared with cefotaxime alone, and helped most when bilirubin was 68 micromol/L or more or creatinine 88 micromol/L or more. (EASL 2018)",
+       "Treatment lasts at least 5 to 7 days, with a second paracentesis at 48 hours; failure means worsening symptoms or a fall in neutrophils under 25%. (EASL 2018)",
+       "Secondary prophylaxis is oral norfloxacin 400 mg/day after recovery from an episode; it cut recurrence from 68% to 20%, and recurrence at one year without prophylaxis is about 70%. (EASL 2018)"
+      ]
+     },
+     "numbers": [
+      {
+       "ar": "عدلات السائل في التشخيص",
+       "en": "Ascitic neutrophils for diagnosis",
+       "value": "أكتر من 250 في الميكروليتر",
+       "value_en": "above 250 per microlitre"
+      },
+      {
+       "ar": "الألبومين عند التشخيص",
+       "en": "Albumin at diagnosis",
+       "value": "1.5 جم/كجم",
+       "value_en": "1.5 g/kg"
+      },
+      {
+       "ar": "الألبومين في اليوم التالت",
+       "en": "Albumin on day 3",
+       "value": "1 جم/كجم",
+       "value_en": "1 g/kg"
+      },
+      {
+       "ar": "مدة المضاد",
+       "en": "Antibiotic duration",
+       "value": "5 إلى 7 أيام على الأقل",
+       "value_en": "at least 5 to 7 days"
+      },
+      {
+       "ar": "البزل التاني",
+       "en": "Second paracentesis",
+       "value": "بعد 48 ساعة",
+       "value_en": "at 48 hours"
+      },
+      {
+       "ar": "الوقاية الثانوية",
+       "en": "Secondary prophylaxis",
+       "value": "نورفلوكساسين 400 مجم/يوم",
+       "value_en": "norfloxacin 400 mg/day"
+      },
+      {
+       "ar": "تكرار النوبة عند سنة بدون وقاية",
+       "en": "Recurrence at one year without prophylaxis",
+       "value": "حوالي 70%",
+       "value_en": "about 70%"
+      }
+     ],
+     "error": {
+      "ar": "غلطة: تشخيص الالتهاب البريتوني بعدد العدلات لوحده من غير زرع. الزرع هو اللي بيوجّه المضاد وبيحدد لو البكتيريا مقاومة، وبدونه بتفضل على مضاد تجريبي أعمى.",
+      "en": "Error: diagnosing SBP on the neutrophil count alone without a culture. The culture is what guides the antibiotic and shows resistance, and without it you stay on a blind empirical drug."
+     },
+     "sources": [
+      "easl18"
      ],
      "figures": []
     }
@@ -10788,6 +10875,11 @@
    "ar": "Biggins SW وآخرون، AASLD 2021، الاستسقاء وSBP ومتلازمة الكبد والكلى (doi:10.1002/hep.31884)",
    "en": "Biggins SW et al., AASLD 2021, ascites, SBP and hepatorenal syndrome (doi:10.1002/hep.31884)",
    "url": "https://onlinelibrary.wiley.com/doi/full/10.1002/hep.31884"
+  },
+  "easl18": {
+   "ar": "EASL 2018، إرشاد تدبير مريض التليف الكبدي المتأزم (doi:10.1016/j.jhep.2018.03.024)",
+   "en": "EASL 2018, clinical practice guidelines on decompensated cirrhosis (doi:10.1016/j.jhep.2018.03.024)",
+   "url": "https://easl.eu/wp-content/uploads/2018/10/decompensated-cirrhosis-English-report.pdf"
   }
  },
  "probe_types": [
