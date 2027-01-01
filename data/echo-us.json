@@ -6021,6 +6021,314 @@
       "calle22"
      ],
      "figures": []
+    },
+    {
+     "id": "omi-why",
+     "ar": "من ⁦⁦STEMI⁩⁩ لـ⁦⁦OMI⁩⁩: ليه معيار الـ⁦⁦ECG⁩⁩ بيضيّع مرضى",
+     "en": "From STEMI to OMI: why the ECG criterion misses patients",
+     "level1": {
+      "ar": [
+       "معيار ⁦⁦STEMI⁩⁩ اتعمل كعلامة بديلة عن الانسداد، مش كقياس ليه: في 3 دراسات بس اللي قارنته بالقسطرة فعليًا، والحساسية المجمّعة ⁦43.6% (McLaren⁩ وآخرون، ⁦JACC Adv 2024⁩)",
+       "مفارقة «مفيش سالب كاذب»: لو الـ⁦⁦ECG⁩⁩ مش ⁦⁦STEMI⁩⁩ وفيه انسداد، الحالة بتفضل اسمها ⁦⁦non-STEMI⁩⁩، فالمريض بيتحرم من إعادة التروية والمستشفى ما بيتعلمش من الغلطة (⁦McLaren⁩ وآخرون، ⁦JACC Adv 2024⁩)",
+       "25% على الأقل من مرضى ⁦⁦non-STEMI⁩⁩ عندهم انسداد كامل على القسطرة المتأخرة، ووفياتهم تقريبًا الضعف؛ وفي المقابل لحد 25% من ⁦⁦code STEMI⁩⁩ مفيش عندهم انسداد (⁦McLaren⁩ وآخرون، ⁦JACC Adv 2024⁩)",
+       "المشكلة مش في التشخيص بس: 6.4% فقط من مرضى ⁦⁦non-STEMI⁩⁩ عاليي الخطورة عملوا قسطرة في خلال ساعتين زي ما الإرشاد بيقول (⁦McLaren⁩ وآخرون، ⁦JACC Adv 2024⁩)"
+      ],
+      "en": [
+       "STEMI criteria were built as a surrogate marker for occlusion, not as a measure of it: only 3 studies have actually compared them with angiography, and pooled sensitivity is 43.6%. (McLaren et al., JACC Adv 2024)",
+       "The \"no false negative paradox\": if the ECG does not meet STEMI criteria but there is an occlusion, the case keeps the name non-STEMI, so the patient is denied emergent reperfusion and the hospital never learns from the miss. (McLaren et al., JACC Adv 2024)",
+       "At least 25% of non-STEMI patients have a totally occluded artery on delayed angiography and nearly double the mortality; conversely, up to 25% of code STEMI activations have no occlusion. (McLaren et al., JACC Adv 2024)",
+       "The problem is not only diagnostic: only 6.4% of very high-risk non-STEMI patients had angiography within 2 hours as the guideline recommends. (McLaren et al., JACC Adv 2024)"
+      ]
+     },
+     "level2": {
+      "ar": [
+       "⁦Meyers⁩: معايير ⁦⁦STEMI⁩⁩ فاتتها 40% من حالات ⁦⁦OMI⁩⁩، ومرضى ⁦⁦STEMI⁩(−)⁦OMI⁩⁩ كان عندهم نفس حجم الاحتشاء ونفس قمة التروبونين تقريبًا، بس بتأخير في إعادة التروية (⁦McLaren⁩ وآخرون، ⁦JACC Adv 2024⁩)",
+       "⁦⁦DIFOCCULT⁩⁩ (⁦Aslanger): 28%⁩ من ⁦⁦non-STEMI⁩⁩ اتصنّفوا ⁦⁦OMI⁩⁩ بقراءة ⁦⁦ECG⁩⁩ معمّاة، ووفياتهم عند 800 يوم 10.6% مقابل ⁦4.4% (McLaren⁩ وآخرون، ⁦JACC Adv 2024⁩)",
+       "التجارب اللي اتبنى عليها الحكم على ⁦⁦non-STEMI⁩⁩ فيها مشكلة تصميم: وسيط التدخل «المبكر» في ⁦⁦TIMACS⁩⁩ كان 16 ساعة، و⁦⁦RIDDLE-NSTEMI⁩⁩ لقت وفيات أقل مع التدخل الفوري (⁦McLaren⁩ وآخرون، ⁦JACC Adv 2024⁩)"
+      ],
+      "en": [
+       "Meyers: STEMI criteria missed 40% of OMI, and the STEMI(-)OMI patients had similar infarct size and peak troponin, but delayed reperfusion. (McLaren et al., JACC Adv 2024)",
+       "DIFOCCULT (Aslanger): 28% of non-STEMI were reclassified as OMI by blinded ECG interpretation, and their 800-day mortality was 10.6% versus 4.4%. (McLaren et al., JACC Adv 2024)",
+       "The trials the rule rests on are flawed by design: median time to \"early\" intervention in TIMACS was 16 hours, and RIDDLE-NSTEMI found lower mortality with immediate intervention. (McLaren et al., JACC Adv 2024)"
+      ]
+     },
+     "numbers": [
+      {
+       "ar": "حساسية معيار ⁦⁦STEMI⁩⁩ للانسداد",
+       "en": "Sensitivity of STEMI criteria for occlusion",
+       "value": "43.6%",
+       "value_en": "43.6%"
+      },
+      {
+       "ar": "⁦⁦non-STEMI⁩⁩ وعندهم انسداد كامل",
+       "en": "non-STEMI with a totally occluded artery",
+       "value": "25% على الأقل",
+       "value_en": "at least 25%"
+      },
+      {
+       "ar": "⁦⁦code STEMI⁩⁩ من غير انسداد",
+       "en": "code STEMI with no occlusion",
+       "value": "لحد 25%",
+       "value_en": "up to 25%"
+      },
+      {
+       "ar": "⁦⁦OMI⁩⁩ فاتته معايير ⁦⁦STEMI⁩⁩",
+       "en": "OMI missed by STEMI criteria",
+       "value": "40%",
+       "value_en": "40%"
+      },
+      {
+       "ar": "⁦⁦non-STEMI⁩⁩ اتصنّفوا ⁦⁦OMI⁩⁩",
+       "en": "non-STEMI reclassified as OMI",
+       "value": "28%",
+       "value_en": "28%"
+      },
+      {
+       "ar": "وفاة 800 يوم في ⁦⁦DIFOCCULT⁩⁩",
+       "en": "800-day mortality in DIFOCCULT",
+       "value": "10.6% مقابل 4.4%",
+       "value_en": "10.6% vs 4.4%"
+      },
+      {
+       "ar": "قسطرة في خلال ساعتين",
+       "en": "Angiography within 2 hours",
+       "value": "6.4%",
+       "value_en": "6.4%"
+      }
+     ],
+     "error": {
+      "ar": "أشهر غلطة: «الـ⁦⁦ECG⁩⁩ مش ⁦⁦STEMI⁩⁩ يبقى مفيش انسداد». ده مش استنتاج، ده تعريف بيلف على نفسه؛ الانسداد بيتأكد أو بيتم نفيه بالقسطرة والإيكو والتروبونين، مش بغياب ارتفاع ⁦⁦ST⁩⁩.",
+      "en": "Commonest error: \"the ECG is not STEMI, so there is no occlusion\". That is not a conclusion, it is a definition arguing with itself; occlusion is confirmed or excluded by angiography, echo and troponin, not by the absence of ST elevation."
+     },
+     "sources": [
+      "mclaren24"
+     ],
+     "figures": []
+    },
+    {
+     "id": "omi-def",
+     "ar": "⁦⁦OMI⁩⁩ ولا ⁦⁦NOMI⁩⁩: إزاي نسمّي الحالة صح",
+     "en": "OMI versus NOMI: naming the patient correctly",
+     "level1": {
+      "ar": [
+       "⁦⁦OMI⁩⁩ معناه انسداد أو شبه انسداد حاد من غير كولاتيرال كافي، فالعضلة في خطر فوري؛ والتصنيف بقى على وجود الانسداد من عدمه، مش على ارتفاع ⁦⁦ST⁩⁩ (⁦McLaren⁩ وآخرون، ⁦JACC Adv 2024⁩)",
+       "تعريف البحث بثلاث صور: شريان مسؤول بتدفق منقوص، أو تدفق ⁦⁦TIMI 3⁩⁩ مع قمة تروبونين عالية جدًا، أو من غير قسطرة: قمة تروبونين عالية جدًا مع خلل حركة موضعي جديد (⁦McLaren⁩ وآخرون، ⁦JACC Adv 2024⁩)",
+       "سبب شرط التروبونين: من 15% إلى 20% من ⁦⁦STEMI⁩⁩ الحقيقي بيلاقوا ⁦⁦TIMI 3⁩⁩ على القسطرة بسبب إعادة تروية تلقائية (⁦McLaren⁩ وآخرون، ⁦JACC Adv 2024⁩)",
+       "الـ⁦⁦ECG⁩⁩ مش كفاية في الاتجاهين: إيكو سريري لخلل الحركة الموضعي الجديد، وأشعة مقطعية تاجية لو محتاجة، وعلامات الإقفار المقاوم أو عدم الاستقرار الديناميكي أو الكهربي معناها قسطرة فورية بغض النظر عن الـ⁦⁦ECG⁩⁩ (⁦McLaren⁩ وآخرون، ⁦JACC Adv 2024⁩)"
+      ],
+      "en": [
+       "OMI means acute occlusion or near-occlusion without sufficient collaterals, so the myocardium is at imminent risk; classification now rests on the presence or absence of occlusion, not on ST elevation. (McLaren et al., JACC Adv 2024)",
+       "The research definition has three arms: a culprit artery with reduced flow, a culprit with TIMI 3 flow and a highly elevated peak troponin, or, without angiography, a highly elevated peak troponin with a new regional wall motion abnormality. (McLaren et al., JACC Adv 2024)",
+       "Why the troponin arm exists: 15% to 20% of true STEMI have TIMI 3 flow at angiography because of spontaneous reperfusion. (McLaren et al., JACC Adv 2024)",
+       "The ECG is not enough in either direction: bedside echo for a new regional wall motion abnormality, CT coronary angiography when needed, and refractory ischaemia or haemodynamic or electrical instability mean immediate angiography whatever the ECG shows. (McLaren et al., JACC Adv 2024)"
+      ]
+     },
+     "level2": {
+      "ar": [
+       "حدود تعريفات البحث مختلفة بين الدراسات: أنهي درجات ⁦⁦TIMI⁩⁩ تعتبر تدفق منقوص، وإيه اللي يتسمى تروبونين عالي، بس المفهوم واحد (⁦McLaren⁩ وآخرون، ⁦JACC Adv 2024⁩)",
+       "⁦Abusharekh: 29%⁩ من ⁦⁦non-STEMI⁩⁩ عندهم ⁦⁦OMI⁩⁩، ونفس نسب الصدمة وعدم التدفق والوفيات البعيدة زي ⁦⁦STEMI⁩⁩ (⁦McLaren⁩ وآخرون، ⁦JACC Adv 2024⁩)",
+       "الذكاء الاصطناعي في نفس المقارنة: ⁦⁦Al-Zaiti⁩⁩ حساسية 86% ونوعية 86% مقابل 58% و93% للأطباء، و⁦⁦Herman⁩⁩ حساسية 80.6% ونوعية 93.7% مقابل 32.5% لمعيار ⁦⁦STEMI⁩⁩ (⁦McLaren⁩ وآخرون، ⁦JACC Adv 2024⁩)"
+      ],
+      "en": [
+       "Research definitions differ across studies: which TIMI grades count as reduced flow, and what counts as a high troponin; the concept itself is consistent. (McLaren et al., JACC Adv 2024)",
+       "Abusharekh: 29% of non-STEMI had OMI, with rates of shock, no reflow and long-term mortality similar to STEMI. (McLaren et al., JACC Adv 2024)",
+       "Artificial intelligence in the same comparison: Al-Zaiti 86% sensitivity and 86% specificity versus 58% and 93% for clinicians, and Herman 80.6% sensitivity and 93.7% specificity versus 32.5% for STEMI criteria. (McLaren et al., JACC Adv 2024)"
+      ]
+     },
+     "numbers": [
+      {
+       "ar": "تروبونين ⁦⁦I⁩⁩ في تعريف ⁦⁦OMI⁩⁩",
+       "en": "Troponin I in the OMI definition",
+       "value": "أكبر من 10 نانوجرام/مل",
+       "value_en": "greater than 10 ng/mL"
+      },
+      {
+       "ar": "⁦⁦STEMI⁩⁩ حقيقي بـ⁦⁦TIMI 3⁩⁩",
+       "en": "True STEMI with TIMI 3 flow",
+       "value": "من 15% إلى 20%",
+       "value_en": "15% to 20%"
+      },
+      {
+       "ar": "⁦⁦non-STEMI⁩⁩ عندهم ⁦⁦OMI⁩⁩",
+       "en": "non-STEMI with OMI (Abusharekh)",
+       "value": "29%",
+       "value_en": "29%"
+      },
+      {
+       "ar": "تروبونين في تعريف ⁦⁦Abusharekh⁩⁩",
+       "en": "Troponin in Abusharekh's definition",
+       "value": "أكتر من 100 ضعف الحد الأعلى",
+       "value_en": "more than 100 times the upper limit"
+      },
+      {
+       "ar": "الذكاء الاصطناعي (⁦⁦Al-Zaiti⁩⁩)",
+       "en": "AI (Al-Zaiti)",
+       "value": "86% / 86%",
+       "value_en": "86% / 86%"
+      },
+      {
+       "ar": "الذكاء الاصطناعي (⁦⁦Herman⁩⁩)",
+       "en": "AI (Herman)",
+       "value": "80.6% / 93.7%",
+       "value_en": "80.6% / 93.7%"
+      },
+      {
+       "ar": "كشف ⁦⁦OMI⁩⁩ أبكر بالذكاء الاصطناعي",
+       "en": "Earlier OMI detection by AI",
+       "value": "3 ساعات",
+       "value_en": "3 hours"
+      }
+     ],
+     "error": {
+      "ar": "غلطة: تطلب قسطرة لكل ⁦⁦non-STEMI⁩⁩ فورًا. اللي بيدخل فورًا هو الإقفار المقاوم وعدم الاستقرار الديناميكي أو الكهربي، أو ⁦⁦OMI⁩⁩ مثبت بالإيكو أو بعلامات الـ⁦⁦ECG⁩⁩؛ الباقي بيتمشي على مسار ⁦⁦NSTE-ACS⁩⁩ بتاع وحدتك.",
+      "en": "Error: sending every non-STEMI straight to the cath lab. What goes immediately is refractory ischaemia, haemodynamic or electrical instability, or proven OMI on echo or by ECG signs; the rest follows your unit's NSTE-ACS pathway."
+     },
+     "sources": [
+      "mclaren24"
+     ],
+     "figures": []
+    },
+    {
+     "id": "omi-signs",
+     "ar": "علامات ⁦⁦OMI⁩⁩ اللي بتغيّر القرار",
+     "en": "OMI ECG findings that change the decision",
+     "level1": {
+      "ar": [
+       "نزول ⁦⁦ST⁩⁩ الأقصى في ⁦⁦V1⁩⁩ إلى ⁦⁦V4⁩⁩: ده الاحتشاء الخلفي، ونوعيته 97% في تفريقه عن إقفار تحت الشغاف (⁦McLaren⁩ وآخرون، ⁦JACC Adv 2024⁩)",
+       "موجة ⁦⁦T⁩⁩ الحادة: كبيرة نسبة للـ⁦⁦QRS⁩⁩، شكلها منفوخ ومساحتها تحت المنحنى واسعة، وبتظهر قبل ارتفاع ⁦⁦ST⁩⁩ (⁦McLaren⁩ وآخرون، ⁦JACC Adv 2024⁩)",
+       "علم جنوب أفريقيا: ارتفاع ⁦⁦ST⁩⁩ في ⁦⁦V2⁩⁩ و⁦⁦aVL⁩⁩ (ليدين مش متجاورين) مع نزول ⁦⁦ST⁩⁩ مقابل في الليدات السفلية، معناه انسداد أول فرع قطري (⁦McLaren⁩ وآخرون، ⁦JACC Adv 2024⁩)",
+       "نمط ⁦⁦Aslanger⁩⁩: ارتفاع ⁦⁦ST⁩⁩ في ⁦⁦III⁩⁩ مع نزول مقابل في ⁦⁦I⁩⁩ و⁦⁦aVL⁩⁩، و⁦⁦ST⁩⁩ في ⁦⁦V1⁩⁩ أعلى من ⁦⁦V2⁩⁩، ونزول في ⁦⁦V5⁩⁩ و⁦⁦V6⁩⁩، معناه انسداد سفلي مع ضيق حرج في وعاء تاني (⁦McLaren⁩ وآخرون، ⁦JACC Adv 2024⁩)",
+       "نزول ⁦⁦ST⁩⁩ أولي في ⁦⁦aVL⁩⁩: حساسيته 99% للاحتشاء السفلي، وبيستبعد التهاب التأمور (⁦McLaren⁩ وآخرون، ⁦JACC Adv 2024⁩)",
+       "موجات ⁦⁦Wellens⁩⁩: انقلاب ⁦⁦T⁩⁩ بعد إعادة تروية تلقائية، ومعناه خطر إعادة انسداد (⁦McLaren⁩ وآخرون، ⁦JACC Adv 2024⁩)",
+       "موجة ⁦⁦QS⁩⁩ قديمة في ⁦⁦V1⁩⁩ إلى ⁦⁦V4⁩⁩: نسبة ⁦⁦T/QRS⁩⁩ أكبر من 0.36 تفرّق انسداد ⁦⁦LAD⁩⁩ الحاد عن أم الدم البطينية القديمة (⁦McLaren⁩ وآخرون، ⁦JACC Adv 2024⁩)",
+       "⁦⁦De Winter⁩⁩ و⁦⁦Sgarbossa⁩⁩ المعدّلة تفاصيلهم في موضوع مكافئات ارتفاع ⁦⁦ST⁩⁩، مش هنا (⁦McLaren⁩ وآخرون، ⁦JACC Adv 2024⁩)"
+      ],
+      "en": [
+       "Maximal ST depression in V1 to V4 is posterior infarction, and it separates posterior OMI from subendocardial ischaemia with 97% specificity. (McLaren et al., JACC Adv 2024)",
+       "Hyperacute T waves: large relative to the QRS, looking inflated, with a large area under the curve, and appearing before ST elevation. (McLaren et al., JACC Adv 2024)",
+       "South African flag: ST elevation in V2 and aVL (non-contiguous leads) with reciprocal inferior ST depression means occlusion of the first diagonal branch. (McLaren et al., JACC Adv 2024)",
+       "Aslanger pattern: ST elevation in III with reciprocal depression in I and aVL, ST in V1 higher than in V2, and depression in V5 and V6, means inferior occlusion with a concomitant critical stenosis. (McLaren et al., JACC Adv 2024)",
+       "Primary ST depression in aVL is 99% sensitive for inferior OMI and excludes pericarditis. (McLaren et al., JACC Adv 2024)",
+       "Wellens waves: T-wave inversion after spontaneous reperfusion, which carries a risk of reocclusion. (McLaren et al., JACC Adv 2024)",
+       "Old QS waves in V1 to V4: a T/QRS ratio greater than 0.36 separates acute LAD occlusion from an old left ventricular aneurysm. (McLaren et al., JACC Adv 2024)",
+       "De Winter and the modified Sgarbossa criteria are detailed in the ST-elevation equivalents topic, not here. (McLaren et al., JACC Adv 2024)"
+      ]
+     },
+     "level2": {
+      "ar": [
+       "استبعد الـ⁦⁦BER⁩⁩: أي شذوذ إقفاري، زي موجة ⁦⁦Q⁩⁩ في ⁦⁦V2⁩⁩ و⁦⁦V3⁩⁩ أو تشويه نهاية ⁦⁦QRS⁩⁩ أو ⁦⁦ST⁩⁩ محدّب أو نزول أو ⁦⁦T⁩⁩ مقلوبة في الصدري أو تغيير مقابل سفلي، بيمنع اعتبار ارتفاع ⁦⁦ST⁩⁩ الأمامي حميد (⁦McLaren⁩ وآخرون، ⁦JACC Adv 2024⁩)",
+       "معادلة الأربع متغيرات (⁦⁦QRS⁩⁩ في ⁦⁦V2⁩⁩، وارتفاع ⁦⁦ST⁩⁩ في ⁦⁦V3⁩⁩، و⁦⁦R⁩⁩ في ⁦⁦V4⁩⁩، و⁦⁦QTc⁩⁩) بتفرّق انسداد ⁦⁦LAD⁩⁩ الخفي عن الـ⁦⁦BER⁩⁩ (⁦McLaren⁩ وآخرون، ⁦JACC Adv 2024⁩)",
+       "الـ⁦⁦ECG⁩⁩ ممكن يكون طبيعي وبرضه فيه انسداد: في الورقة حالة بتغيرات صفر على ⁦⁦ECG⁩⁩ متسلسل، بس إقفار مقاوم وخلل حركة موضعي جديد (⁦McLaren⁩ وآخرون، ⁦JACC Adv 2024⁩)"
+      ],
+      "en": [
+       "Rule out benign early repolarization: any ischaemic abnormality, such as a Q wave in V2 and V3, terminal QRS distortion, a convex ST segment, precordial depression or T-wave inversion, or inferior reciprocal change, rules out a benign cause of anterior ST elevation. (McLaren et al., JACC Adv 2024)",
+       "The 4-variable formula (QRS in V2, ST elevation in V3, R in V4, and QTc) separates subtle LAD occlusion from benign early repolarization. (McLaren et al., JACC Adv 2024)",
+       "The ECG can be normal and there can still be an occlusion: the paper reports a case with no change on serial ECGs but refractory ischaemia and a new regional wall motion abnormality. (McLaren et al., JACC Adv 2024)"
+      ]
+     },
+     "numbers": [
+      {
+       "ar": "نزول ⁦⁦ST⁩⁩ في ⁦⁦V1–V4⁩⁩: النوعية",
+       "en": "ST depression V1-V4: specificity",
+       "value": "97%",
+       "value_en": "97%"
+      },
+      {
+       "ar": "نزول ⁦⁦ST⁩⁩ في ⁦⁦aVL⁩⁩: الحساسية",
+       "en": "ST depression in aVL: sensitivity",
+       "value": "99%",
+       "value_en": "99%"
+      },
+      {
+       "ar": "⁦⁦T/QRS⁩⁩ في ⁦⁦V1–V4⁩⁩",
+       "en": "T/QRS ratio in V1-V4",
+       "value": "أكبر من 0.36",
+       "value_en": "greater than 0.36"
+      },
+      {
+       "ar": "معادلة الأربع متغيرات",
+       "en": "4-variable formula",
+       "value": "⁦⁦QRS V2⁩⁩، ⁦⁦ST V3⁩⁩، ⁦⁦R V4⁩⁩، ⁦⁦QTc⁩⁩",
+       "value_en": "QRS V2, ST V3, R V4, QTc"
+      }
+     ],
+     "error": {
+      "ar": "غلطة: تمسح الـ⁦⁦ECG⁩⁩ وتقول «مفيش تغييرات». اللي بتدور عليه مش ارتفاع ⁦⁦ST⁩⁩ بس، بتدور على موجة ⁦⁦T⁩⁩ حادة، ونزول في ⁦⁦aVL⁩⁩، ونزول في ⁦⁦V1⁩⁩ إلى ⁦⁦V4⁩⁩، وشكل ⁦⁦Aslanger⁩⁩؛ ولو الـ⁦⁦ECG⁩⁩ نضيف والمريض بيعرق وضغطه مش مستقر، القرار مش من الـ⁦⁦ECG⁩⁩.",
+      "en": "Error: scanning the ECG and saying \"no changes\". What you are looking for is not only ST elevation but hyperacute T waves, depression in aVL, depression in V1 to V4, and the Aslanger pattern; and if the ECG is clean while the patient is sweating and unstable, the decision does not come from the ECG."
+     },
+     "sources": [
+      "mclaren24"
+     ],
+     "figures": []
+    },
+    {
+     "id": "omi-cases",
+     "ar": "ثمان حالات من الورقة: الـ⁦⁦ECG⁩⁩ اللي بيخدع",
+     "en": "Eight cases from the paper: the ECG that misleads",
+     "level1": {
+      "ar": [
+       "حالة ⁦⁦STEMI⁩(−)⁦OMI⁩⁩ بعلم جنوب أفريقيا: ارتفاع ⁦⁦ST⁩⁩ في ⁦⁦V2⁩⁩ و⁦⁦aVL⁩⁩ مع نزول سفلي مقابل، والسبب انسداد أول فرع قطري (⁦McLaren⁩ وآخرون، ⁦JACC Adv 2024⁩)",
+       "حالة ⁦⁦STEMI⁩(−)⁦OMI⁩⁩ بنمط ⁦⁦Aslanger⁩⁩: انسداد ⁦⁦RCA⁩⁩ مع ضيق حرج في ⁦⁦LAD⁩⁩ (⁦McLaren⁩ وآخرون، ⁦JACC Adv 2024⁩)",
+       "حالة قرأها الفريق «طبيعي»: نزول ⁦⁦ST⁩⁩ أولي في ⁦⁦aVL⁩⁩ مقابل ⁦⁦T⁩⁩ حادة سفلي، ونزول في ⁦⁦V2⁩⁩، والسبب انسداد ⁦⁦RCA⁩⁩ (⁦McLaren⁩ وآخرون، ⁦JACC Adv 2024⁩)",
+       "حالة ⁦⁦STEMI⁩⁩ كاذب: تنشيط كاث لاب لـ⁦⁦STEMI⁩⁩ أمامي، وطلع ⁦⁦QS⁩⁩ مع نسبة ⁦⁦T/QRS⁩⁩ صغيرة من أم دم بطينية قديمة (⁦McLaren⁩ وآخرون، ⁦JACC Adv 2024⁩)",
+       "حالة انسداد ⁦⁦LAD⁩⁩ بموجة ⁦⁦T⁩⁩ حادة أمامية مع موجة ⁦⁦Q⁩⁩ مبكرة، من غير ما تكمل معايير ⁦⁦STEMI⁩⁩ (⁦McLaren⁩ وآخرون، ⁦JACC Adv 2024⁩)"
+      ],
+      "en": [
+       "A STEMI(-)OMI case with the South African flag: ST elevation in V2 and aVL with reciprocal inferior depression, caused by occlusion of the first diagonal branch. (McLaren et al., JACC Adv 2024)",
+       "A STEMI(-)OMI case with the Aslanger pattern: RCA occlusion with a critical LAD stenosis. (McLaren et al., JACC Adv 2024)",
+       "A case the team read as \"normal\": primary ST depression in aVL reciprocal to inferior hyperacute T waves, with depression in V2, caused by RCA occlusion. (McLaren et al., JACC Adv 2024)",
+       "A false positive STEMI: the cath lab was activated for an anterior STEMI, and it turned out to be QS waves with a small T/QRS ratio from an old left ventricular aneurysm. (McLaren et al., JACC Adv 2024)",
+       "An LAD occlusion with anterior hyperacute T waves and early Q waves, without ever meeting STEMI criteria. (McLaren et al., JACC Adv 2024)"
+      ]
+     },
+     "level2": {
+      "ar": [
+       "حالة نظم مصطنع: معيار ⁦⁦Sgarbossa⁩⁩ المعدّل في ⁦⁦III⁩⁩ بارتفاع ⁦⁦ST⁩⁩ غير مماثل بنسبة أكبر من 25%، والسبب انسداد ⁦⁦RCA⁩⁩ (⁦McLaren⁩ وآخرون، ⁦JACC Adv 2024⁩)",
+       "حالة ⁦⁦de Winter⁩⁩: نزول ⁦⁦ST⁩⁩ صاعد لموجة ⁦⁦T⁩⁩ حادة، والسبب انسداد ⁦⁦LAD⁩⁩ (⁦McLaren⁩ وآخرون، ⁦JACC Adv 2024⁩)",
+       "حالة من غير أي تغيير على ⁦⁦ECG⁩⁩ متسلسل: إقفار مقاوم وخلل حركة موضعي جديد، انسداد ⁦⁦LAD⁩⁩ واحتشاء ضخم (⁦McLaren⁩ وآخرون، ⁦JACC Adv 2024⁩)",
+       "الدرس من الثمانية: كلهم إما انسداد فاتته معايير ⁦⁦STEMI⁩⁩ أو ⁦⁦STEMI⁩⁩ كاذب، والقرار كان من الشكل الكامل مع السياق السريري (⁦McLaren⁩ وآخرون، ⁦JACC Adv 2024⁩)"
+      ],
+      "en": [
+       "A paced-rhythm case: the modified Sgarbossa criterion in III, with discordant ST elevation above 25%, caused by RCA occlusion. (McLaren et al., JACC Adv 2024)",
+       "A de Winter case: ST depression rising into a hyperacute T wave, caused by LAD occlusion. (McLaren et al., JACC Adv 2024)",
+       "A case with no change on serial ECGs: refractory ischaemia and a new regional wall motion abnormality, with LAD occlusion and a huge infarct. (McLaren et al., JACC Adv 2024)",
+       "The lesson from the eight: every one of them was either an occlusion missed by STEMI criteria or a false positive STEMI, and the decision came from the whole picture with the clinical context. (McLaren et al., JACC Adv 2024)"
+      ]
+     },
+     "numbers": [
+      {
+       "ar": "حالات الجدول ٢",
+       "en": "Cases in Table 2",
+       "value": "8 حالات",
+       "value_en": "8 cases"
+      },
+      {
+       "ar": "منهم ⁦⁦STEMI⁩(−)⁦OMI⁩⁩",
+       "en": "Of them STEMI(-)OMI",
+       "value": "7 حالات",
+       "value_en": "7 cases"
+      },
+      {
+       "ar": "منهم ⁦⁦STEMI⁩⁩ كاذب",
+       "en": "Of them false positive STEMI",
+       "value": "حالة واحدة",
+       "value_en": "1 case"
+      },
+      {
+       "ar": "قمة تروبونين ⁦⁦I⁩⁩ في حالة الـ⁦⁦ECG⁩⁩ النضيف",
+       "en": "Peak troponin I in the clean-ECG case",
+       "value": "225000 نانوجرام/لتر",
+       "value_en": "225000 ng/L"
+      }
+     ],
+     "error": {
+      "ar": "غلطة: تقرا الحالة على الورقة بس. الحالات دي بتتقرا من الشكل الكامل مع الأعراض والإيكو، ولو الحالة مش مفهومة والقرار مش واضح، القسطرة بتفضل أرخص من الانتظار.",
+      "en": "Error: reading the case off the paper only. These cases are read from the whole picture with the symptoms and the echo, and when the case is unclear the cath lab is still cheaper than waiting."
+     },
+     "sources": [
+      "mclaren24"
+     ],
+     "figures": []
     }
    ]
   },
@@ -10204,6 +10512,11 @@
    "ar": "⁦Cox C⁩ وآخرون — أساسيات تشخيص وعلاج الانسداد الوريدي الخثاري، ⁦J Thromb Haemost⁩ 2025;23(4):1185-1202",
    "en": "Cox C, et al. Basics of diagnosis and treatment of venous thromboembolism. J Thromb Haemost 2025;23(4):1185-1202",
    "url": "https://www.jthjournal.org/article/S1538-7836(25)00052-2/fulltext"
+  },
+  "mclaren24": {
+   "ar": "McLaren J وآخرون، JACC Adv 2024، من STEMI إلى OMI (doi:10.1016/j.jacadv.2024.101314)",
+   "en": "McLaren J et al., JACC Adv 2024, from STEMI to OMI (doi:10.1016/j.jacadv.2024.101314)",
+   "url": "https://www.jacc.org/doi/10.1016/j.jacadv.2024.101314"
   }
  },
  "probe_types": [
