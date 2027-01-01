@@ -6123,7 +6123,10 @@
        "علامات السنتيمتر على القسطرة هي اللي بتكشف الهجرة بعد التركيب (Teleflex)",
        "ممنوع سحب بسرنجة أصغر من 10 مل — خطر تسريب أو تمزق اللمن (Teleflex)",
        "ممنوع تقصير القسطرة، وممنوع الكلامب على جسمها — الكلامب على الأجزاء المخصصة بس (Teleflex)",
-       "أكتر من 30 يوم: القسطرة دي مش مصممة للاستخدام الطويل — الطويل ليه نفق أو بورت (Teleflex)"
+       "أكتر من 30 يوم: القسطرة دي مش مصممة للاستخدام الطويل — الطويل ليه نفق أو بورت (Teleflex)",
+       "التخثر وانسداد القسطرة وتكوّن غلاف الفيبرين (fibrin sheath) مضاعفات مسجّلة في ورقة المصنع نفسها (Teleflex)",
+       "لو السحب ضعيف: نزّل راس المريض، غيّر وضعه، اضغط على مكان الخروج فوق ضمادة معقّمة، شوف فيه كسر في القسطرة، لف القسطرة لو فيها أجنحة دوّارة، فك الضمادة المشدودة، وعكس اتجاه الدم آخر حل (Teleflex)",
+       "لو الأسباب دي اتجربت والسحب لسه ضعيف والتخثر هو السبب المرجّح: مذيبات الفيبرين تُستخدم حسب الوصفة — الورقة مابتحددش جرعة ولا مدة (Teleflex)"
       ],
       "en": [
        "Purpose: short-term vascular access, under 30 days, for temporary dialysis, haemofiltration and apheresis (Teleflex, instructions for use)",
@@ -6132,7 +6135,10 @@
        "The centimetre markings on the catheter are what reveal migration after insertion (Teleflex)",
        "Never aspirate with a syringe smaller than 10 mL; it risks intraluminal leakage or rupture (Teleflex)",
        "Never cut the catheter to shorten it, and never clamp its body; clamp only the segments made for clamping (Teleflex)",
-       "Beyond 30 days: this catheter is not designed for long-term use; long-term access means a tunnelled line or a port (Teleflex)"
+       "Beyond 30 days: this catheter is not designed for long-term use; long-term access means a tunnelled line or a port (Teleflex)",
+       "Thrombosis, catheter occlusion and fibrin sheath formation are complications listed in the manufacturer's own instructions (Teleflex)",
+       "If blood flow is poor: lower the patient's head, change position, press over the exit site through a sterile dressing, check for a kink, rotate the catheter if it has rotating wings, loosen a tight dressing; reversing blood flow is the last resort (Teleflex)",
+       "If those measures fail and a clotted catheter is felt to be the cause: fibrinolytic agents are used as prescribed; the instructions give no dose and no duration (Teleflex)"
       ]
      },
      "level2": {
@@ -6165,6 +6171,18 @@
        "en": "smallest syringe",
        "value": "10 مل (Teleflex)",
        "value_en": "10 mL (Teleflex)"
+      },
+      {
+       "ar": "انسداد القسطرة",
+       "en": "catheter occlusion",
+       "value": "تخثر أو غلاف فيبرين — من المضاعفات المسجّلة (Teleflex)",
+       "value_en": "thrombosis or fibrin sheath, listed complications (Teleflex)"
+      },
+      {
+       "ar": "حل مذيبات الفيبرين",
+       "en": "fibrinolytic use",
+       "value": "حسب الوصفة — مفيش جرعة في الورقة (Teleflex)",
+       "value_en": "as prescribed; no dose in the instructions (Teleflex)"
       }
      ],
      "note": {
