@@ -5077,8 +5077,8 @@
       }
      ],
      "error": {
-      "ar": "أشهر غلطة: تأخير الإذابة عشان تعمل CTA أو تصوير تروية أو تستنى الكرياتينين — الإرشاد بيقول ابدأ الإذابة ومتأجلهاش للتصوير المتقدم. وغلطة تانية: تعتمد على أشعة مقطعية عادية لوحدها في نافذة 4.5 إلى 24 ساعة.",
-      "en": "Commonest error: delaying lysis to obtain CTA, perfusion imaging, or a creatinine result - the guideline says start lysis and do not delay it for advanced imaging. Second error: relying on non-contrast CT alone in the 4.5 to 24 hour window."
+      "ar": "أشهر غلطة: تأخير الإذابة عشان تعمل CTA أو تصوير تروية أو تستنى الكرياتينين — الإرشاد بيقول ابدأ الإذابة ومتأجلهاش للتصوير المتقدم. وغلطة تانية: تقرر في نافذة 4.5 إلى 24 ساعة بأشعة مقطعية عادية بس — القرار في النافذة دي محتاج تصوير تروية أو رنين.",
+      "en": "Commonest error: delaying lysis to obtain CTA, perfusion imaging, or a creatinine result - the guideline says start lysis and do not delay it for advanced imaging. Second error: deciding in the 4.5 to 24 hour window on non-contrast CT alone - that decision needs perfusion imaging or MRI."
      },
      "sources": [
       "ais26"
@@ -7781,8 +7781,8 @@
    "url": "https://www.england.nhs.uk/wp-content/uploads/2016/07/Resource_set_-_Initial_placement_checks_for_NG_tubes_1.pdf"
   },
   "ais26": {
-   "ar": "Prabhakaran S وآخرون، إرشاد AHA/ASA لإدارة السكتة الإقفارية الحادة، Stroke 2026;57:e00–e00، doi:10.1161/STR.0000000000000513، 26 يناير 2026",
-   "en": "Prabhakaran S et al., 2026 Guideline for the Early Management of Patients With Acute Ischemic Stroke, Stroke 2026;57:e00-e00, doi:10.1161/STR.0000000000000513, 26 January 2026",
+   "ar": "Prabhakaran S وآخرون، إرشاد AHA/ASA لإدارة السكتة الإقفارية الحادة، Stroke 2026;57(8)، doi:10.1161/STR.0000000000000513",
+   "en": "Prabhakaran S et al., 2026 Guideline for the Early Management of Patients With Acute Ischemic Stroke, Stroke 2026;57(8), doi:10.1161/STR.0000000000000513",
    "url": "https://www.ahajournals.org/doi/10.1161/STR.0000000000000513"
   }
  },
