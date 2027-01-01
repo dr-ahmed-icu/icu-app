@@ -8182,7 +8182,9 @@
        "انسداد المجرى نوعين: قريب (زي angioedema) وبعيد (زي bronchospasm في الربو أو نوبة COPD) — والتنبيب هنا بيفرق عن موسّعات الشعب اللي محتاجة وقت (نفس المصدر)",
        "فشل الأكسجة سببه امتلاء الحويصلات: pneumonia أو ARDS أو edema رئوي — ونقص الأكسجين اللي مش بيستجيب لأكسجين عالي هو اللي بيحسم القرار (نفس المصدر)",
        "المريض اللي بيتدهور: «توقّع مسار بيسوء» سبب مستقل للتنبيب — مش لازم تستنى رقم يتعدى حد، والقرار بيتاخد قبل ما المريض يبقى تنبيب طارئ في نص الليل (StatPearls — إدارة المجرى الهوائي، 2025)",
-       "اللي المصدرين مش بيقولوه: مفيش أرقام لمعايير التنبيب فيهم — مفيش VC ولا NIF ولا PaO2/FiO2 ولا RR ولا pH. الصمت ده مكتوب هنا بالاسم ومفيش رقم مخترع بداله؛ الأرقام دي في بروتوكول وحدتك (StatPearls 2025 و2024)"
+       "اللي المصدرين مش بيقولوه: مفيش أرقام لمعايير التنبيب فيهم — مفيش VC ولا NIF ولا PaO2/FiO2 ولا RR ولا pH. الصمت ده مكتوب هنا بالاسم ومفيش رقم مخترع بداله؛ الأرقام دي في بروتوكول وحدتك (StatPearls 2025 و2024)",
+       "فيه رقم مسمّى واحد في الإرشاد البريطاني: pH أقل من 7.25 اتقالت كعتبة للتفكير في التهوية الغازية — مش عتبة إلزامية — والحماض الشديد لوحده مش مانع من تجربة NIV في مكان فيه إمكانية تنبيب آمن (BTS/ICS، Thorax 2016)",
+       "الإرشاد البريطاني بيضيف حالات مش في القايمة الخمسة: توقف تنفسي أو شبه توقف (إلا لو فيه تحسّن سريع بتهوية يدوية)، واستحالة تركيب واجهة غير باضعة (تشوّه شديد في الوجه، انسداد علوي ثابت، حروق في الوجه) (BTS/ICS، Thorax 2016)"
       ],
       "en": [
        "The whole decision rests on five reasons: inability to keep the airway open · inability to protect the airway from aspiration · failure to ventilate · failure to oxygenate · an anticipated deteriorating course. If none of the five is present, there is no reason to intubate (StatPearls - Airway Management, last updated January 19, 2025)",
@@ -8191,7 +8193,9 @@
        "Airway obstruction comes in two forms: proximal (such as angioedema) and distal (such as bronchospasm in asthma or an acute COPD exacerbation) - and intubation here differs from bronchodilators, which need time (same source)",
        "Failure to oxygenate comes from alveolar filling: pneumonia, ARDS or pulmonary oedema - and hypoxia that does not respond to a high oxygen flow is what settles the decision (same source)",
        "The deteriorating patient: \"anticipation of a deteriorating course\" is an independent reason to intubate - you do not wait for a number to cross a line, and the decision is taken before the patient becomes an emergency intubation in the middle of the night (StatPearls - Airway Management, 2025)",
-       "What the two sources do not say: they give no numbers for intubation criteria - no VC, no NIF, no PaO2/FiO2, no RR, no pH. That silence is written here by name and no invented number stands in for it; those numbers are in your unit protocol (StatPearls 2025 and 2024)"
+       "What the two sources do not say: they give no numbers for intubation criteria - no VC, no NIF, no PaO2/FiO2, no RR, no pH. That silence is written here by name and no invented number stands in for it; those numbers are in your unit protocol (StatPearls 2025 and 2024)",
+       "One named number exists in the British guideline: a pH below 7.25 has been used as a threshold for considering invasive ventilation - not a mandatory threshold - and severe acidosis alone does not preclude a trial of NIV where safe intubation is available (BTS/ICS, Thorax 2016)",
+       "The British guideline adds situations outside the five: respiratory arrest or peri-arrest (unless there is rapid recovery with manual ventilation), and inability to fit a non-invasive interface (severe facial deformity, fixed upper airway obstruction, facial burns) (BTS/ICS, Thorax 2016)"
       ]
      },
      "level2": {
@@ -8222,6 +8226,12 @@
        "en": "Numeric intubation criteria",
        "value": "مفيش في المصدرين",
        "value_en": "none in these two sources"
+      },
+      {
+       "ar": "عتبة التفكير في التهوية الغازية",
+       "en": "IMV consideration threshold",
+       "value": "pH أقل من 7.25 (عتبة استُخدمت، مش إلزامية)",
+       "value_en": "pH below 7.25 (a threshold used, not mandatory)"
       }
      ],
      "note": {
@@ -8234,7 +8244,8 @@
      },
      "sources": [
       "spair25",
-      "spmv24"
+      "spmv24",
+      "bts16"
      ],
      "go": {
       "s": "procedures",
@@ -9243,6 +9254,12 @@
    "en": "Hickey SM, Sankari A, Giwa AO. Mechanical Ventilation. StatPearls [Internet]. Last updated March 30, 2024",
    "url": "https://www.ncbi.nlm.nih.gov/books/NBK539742/",
    "rev": "StatPearls, last update 30 Mar 2024"
+  },
+  "bts16": {
+   "ar": "الجمعية البريطانية للصدر (BTS) وجمعية العناية المركزة (ICS)، 2016 — إرشاد التهوية في الفشل التنفسي الحاد بفرط ثاني أكسيد الكربون في البالغين، Thorax 2016;71(Suppl 2):ii1-ii35",
+   "en": "British Thoracic Society and Intensive Care Society. BTS/ICS guideline for the ventilatory management of acute hypercapnic respiratory failure in adults. Thorax. 2016;71(Suppl 2):ii1-ii35",
+   "url": "https://thorax.bmj.com/content/71/Suppl_2/ii1",
+   "rev": "Thorax 2016;71 Suppl 2:ii1-ii35"
   }
  },
  "probe_types": [
