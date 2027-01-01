@@ -5215,7 +5215,7 @@ button.cov-drug:active {
 .eu-nums{display:grid;gap:6px}
 .eu-num{display:grid;grid-template-columns:1fr auto;gap:8px;padding:5px 0;border-top:1px solid var(--dp-48);font-size:12.5px}
 .eu-nk{text-align:right;color:var(--dp-11)}
-.eu-nv{direction:ltr;text-align:left;font-weight:600;color:var(--dp-02)}
+.eu-nv{direction:rtl;text-align:right;font-weight:600;color:var(--dp-02)}
 .eu-err{margin:12px 0 0;padding:10px 12px;border-radius:12px;background:var(--dp-56);border:1px solid var(--dp-37)}
 .eu-err h3{margin:0 0 4px;font-size:12.5px;color:var(--dp-15)}
 .eu-err p{margin:0;font-size:12.5px;line-height:1.55}
