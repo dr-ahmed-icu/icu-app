@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="540" viewBox="0 0 520 540">
+<rect width="520" height="540" fill="#fdfaf8"/>
+<g transform="translate(14,6) scale(0.76)">
+<path d="M150,30 L150,95 C120,105 78,120 62,150 C52,175 50,230 54,300 C58,370 66,430 80,470 L340,470 C354,430 362,370 366,300 C370,230 368,175 358,150 C342,120 300,105 270,95 L270,30 Z" fill="#f8f2ed" stroke="#c9a99a" stroke-width="2"/>
+<path d="M210,34 L210,196" stroke="#b9a394" stroke-width="10" stroke-linecap="round" fill="none"/>
+<path d="M210,196 L176,232 M210,196 L244,232" stroke="#b9a394" stroke-width="7" stroke-linecap="round"/>
+<path d="M186,110 L192,250" stroke="#9db6c9" stroke-width="12" stroke-linecap="round" fill="none" opacity="0.55"/>
+<path d="M196,236 C168,248 158,286 168,318 C178,352 214,372 236,352 C258,332 252,290 236,268 C226,254 212,232 196,236 Z" fill="#f3ddd6" stroke="#c9a99a" stroke-width="1.6"/>
+<path d="M226,262 C252,246 262,214 246,196 C236,186 222,190 216,200" stroke="#c48c8c" stroke-width="9" fill="none" stroke-linecap="round" opacity="0.75"/>
+<path d="M248,206 C258,240 258,320 252,420" stroke="#c48c8c" stroke-width="9" fill="none" stroke-linecap="round" opacity="0.75"/>
+<path d="M80,428 C140,404 180,400 210,404 C240,400 280,404 340,428" stroke="#c9a99a" stroke-width="2.4" fill="none"/>
+<ellipse cx="196" cy="452" rx="46" ry="24" fill="#f6e6d8" stroke="#c9a99a" stroke-width="1.4"/>
+<path d="M236,58 C232,80 228,110 226,150 L224,300 L222,420 L218,444" stroke="#3f7f4f" stroke-width="6" fill="none" stroke-linecap="round"/>
+<circle cx="218" cy="446" r="6" fill="#3f7f4f"/>
+<text x="20" y="60" font-family="Helvetica,Arial" font-size="11" font-weight="400" text-anchor="start" fill="#5a4438">Nose</text>
+<text x="20" y="120" font-family="Helvetica,Arial" font-size="11" font-weight="400" text-anchor="start" fill="#5a4438">Oesophagus</text>
+<text x="20" y="318" font-family="Helvetica,Arial" font-size="11" font-weight="700" text-anchor="start" fill="#2f6b3d">Crosses the diaphragm</text>
+<text x="20" y="336" font-family="Helvetica,Arial" font-size="11" font-weight="700" text-anchor="start" fill="#2f6b3d">in the midline</text>
+<text x="20" y="424" font-family="Helvetica,Arial" font-size="11" font-weight="700" text-anchor="start" fill="#2f6b3d">Tip below the left</text>
+<text x="20" y="442" font-family="Helvetica,Arial" font-size="11" font-weight="700" text-anchor="start" fill="#2f6b3d">hemidiaphragm</text>
+<rect x="330" y="150" width="150" height="56" rx="9" fill="#eef6ef" stroke="#9dc4a8"/>
+<text x="405" y="172" font-family="Helvetica,Arial" font-size="13" font-weight="700" text-anchor="middle" fill="#2f6b3d">pH 1 to 5.5</text>
+<text x="405" y="190" font-family="Helvetica,Arial" font-size="11" font-weight="400" text-anchor="middle" fill="#2f6b3d">first-line check</text>
+<path d="M328,178 L250,150" stroke="#8a6a58" stroke-width="1" stroke-dasharray="3 3"/>
+<text x="260" y="520" font-family="Helvetica,Arial" font-size="11" font-weight="700" text-anchor="middle" fill="#a4442f">Never the whoosh test</text>
+</g>
+</svg>

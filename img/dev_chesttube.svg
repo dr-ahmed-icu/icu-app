@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="540" viewBox="0 0 520 540">
+<rect width="520" height="540" fill="#fdfaf8"/>
+<g transform="translate(14,6) scale(0.76)">
+<path d="M150,30 L150,95 C120,105 78,120 62,150 C52,175 50,230 54,300 C58,370 66,430 80,470 L340,470 C354,430 362,370 366,300 C370,230 368,175 358,150 C342,120 300,105 270,95 L270,30 Z" fill="#f8f2ed" stroke="#c9a99a" stroke-width="2"/>
+<path d="M210,34 L210,196" stroke="#b9a394" stroke-width="10" stroke-linecap="round" fill="none"/>
+<path d="M210,196 L176,232 M210,196 L244,232" stroke="#b9a394" stroke-width="7" stroke-linecap="round"/>
+<path d="M186,110 L192,250" stroke="#9db6c9" stroke-width="12" stroke-linecap="round" fill="none" opacity="0.55"/>
+<path d="M196,236 C168,248 158,286 168,318 C178,352 214,372 236,352 C258,332 252,290 236,268 C226,254 212,232 196,236 Z" fill="#f3ddd6" stroke="#c9a99a" stroke-width="1.6"/>
+<path d="M226,262 C252,246 262,214 246,196 C236,186 222,190 216,200" stroke="#c48c8c" stroke-width="9" fill="none" stroke-linecap="round" opacity="0.75"/>
+<path d="M248,206 C258,240 258,320 252,420" stroke="#c48c8c" stroke-width="9" fill="none" stroke-linecap="round" opacity="0.75"/>
+<path d="M80,428 C140,404 180,400 210,404 C240,400 280,404 340,428" stroke="#c9a99a" stroke-width="2.4" fill="none"/>
+<ellipse cx="196" cy="452" rx="46" ry="24" fill="#f6e6d8" stroke="#c9a99a" stroke-width="1.4"/>
+<path d="M338,368 C318,360 302,342 290,322" stroke="#8a5f9e" stroke-width="6" fill="none" stroke-linecap="round"/>
+<circle cx="288" cy="320" r="6" fill="#8a5f9e"/>
+<text x="322" y="398" font-family="Helvetica,Arial" font-size="11" font-weight="400" text-anchor="start" fill="#5a4438">Side entry</text>
+<text x="322" y="416" font-family="Helvetica,Arial" font-size="11" font-weight="700" text-anchor="start" fill="#8a5f9e">Air: up, anterior</text>
+<path d="M318,342 C330,306 332,276 326,250" stroke="#8a5f9e" stroke-width="3" fill="none" stroke-dasharray="5 4"/>
+<text x="322" y="440" font-family="Helvetica,Arial" font-size="11" font-weight="700" text-anchor="start" fill="#5b7fa0">Fluid: down, back</text>
+<path d="M316,458 C310,474 300,482 288,486" stroke="#5b7fa0" stroke-width="3" fill="none" stroke-dasharray="5 4"/>
+<text x="260" y="520" font-family="Helvetica,Arial" font-size="11" font-weight="700" text-anchor="middle" fill="#a4442f">Side holes inside the pleural space</text>
+</g>
+</svg>

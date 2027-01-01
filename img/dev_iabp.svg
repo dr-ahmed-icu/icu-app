@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="540" viewBox="0 0 520 540">
+<rect width="520" height="540" fill="#fdfaf8"/>
+<g transform="translate(14,6) scale(0.76)">
+<path d="M150,30 L150,95 C120,105 78,120 62,150 C52,175 50,230 54,300 C58,370 66,430 80,470 L340,470 C354,430 362,370 366,300 C370,230 368,175 358,150 C342,120 300,105 270,95 L270,30 Z" fill="#f8f2ed" stroke="#c9a99a" stroke-width="2"/>
+<path d="M210,34 L210,196" stroke="#b9a394" stroke-width="10" stroke-linecap="round" fill="none"/>
+<path d="M210,196 L176,232 M210,196 L244,232" stroke="#b9a394" stroke-width="7" stroke-linecap="round"/>
+<path d="M186,110 L192,250" stroke="#9db6c9" stroke-width="12" stroke-linecap="round" fill="none" opacity="0.55"/>
+<path d="M196,236 C168,248 158,286 168,318 C178,352 214,372 236,352 C258,332 252,290 236,268 C226,254 212,232 196,236 Z" fill="#f3ddd6" stroke="#c9a99a" stroke-width="1.6"/>
+<path d="M226,262 C252,246 262,214 246,196 C236,186 222,190 216,200" stroke="#c48c8c" stroke-width="9" fill="none" stroke-linecap="round" opacity="0.75"/>
+<path d="M248,206 C258,240 258,320 252,420" stroke="#c48c8c" stroke-width="9" fill="none" stroke-linecap="round" opacity="0.75"/>
+<path d="M80,428 C140,404 180,400 210,404 C240,400 280,404 340,428" stroke="#c9a99a" stroke-width="2.4" fill="none"/>
+<ellipse cx="196" cy="452" rx="46" ry="24" fill="#f6e6d8" stroke="#c9a99a" stroke-width="1.4"/>
+<path d="M252,470 L252,300" stroke="#c48c8c" stroke-width="12" fill="none" stroke-linecap="round" opacity="0.35"/>
+<rect x="241" y="250" width="22" height="88" rx="10" fill="#9ec6e0" stroke="#2f6f9e" stroke-width="1.8"/>
+<path d="M318,254 L268,256" stroke="#8a6a58" stroke-width="1" stroke-dasharray="3 3"/>
+<text x="322" y="252" font-family="Helvetica,Arial" font-size="11" font-weight="700" text-anchor="start" fill="#2f6f9e">Below left subclavian</text>
+<path d="M318,344 L268,336" stroke="#8a6a58" stroke-width="1" stroke-dasharray="3 3"/>
+<text x="322" y="342" font-family="Helvetica,Arial" font-size="11" font-weight="400" text-anchor="start" fill="#2f6f9e">Above renal arteries</text>
+<path d="M252,470 L264,508" stroke="#2f6f9e" stroke-width="6" fill="none" stroke-linecap="round"/>
+<text x="276" y="520" font-family="Helvetica,Arial" font-size="11" font-weight="400" text-anchor="start" fill="#5a4438">Femoral entry</text>
+<rect x="24" y="452" width="96" height="52" rx="9" fill="#eef4f8" stroke="#9db6c9"/>
+<text x="72" y="474" font-family="Helvetica,Arial" font-size="12" font-weight="700" text-anchor="middle" fill="#3f6f8f">Helium</text>
+<text x="72" y="492" font-family="Helvetica,Arial" font-size="11" font-weight="400" text-anchor="middle" fill="#3f6f8f">console</text>
+<path d="M120,478 L246,478" stroke="#9db6c9" stroke-width="2" stroke-dasharray="4 3"/>
+</g>
+</svg>

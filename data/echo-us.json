@@ -6107,6 +6107,440 @@
    ]
   },
   {
+   "id": "lines",
+   "ar": "الخطوط والأنابيب",
+   "en": "Lines and tubes",
+   "topics": [
+    {
+     "id": "dialcat",
+     "ar": "قسطرة الغسيل الكلوي",
+     "en": "Dialysis catheter",
+     "level1": {
+      "ar": [
+       "الغرض: وصول وعائي قصير المدى — أقل من 30 يوم — للغسيل المؤقت والـhemofiltration والـapheresis (Teleflex، تعليمات الاستخدام)",
+       "الطرف: الثلث السفلي من الوريد الأجوف العلوي؛ وممنوع تسيبها في الأذين أو البطين الأيمن (Teleflex)",
+       "التأكيد: أشعة الصدر هي اللي تأكد الموضع — ولو القسطرة مابقتش موازية لجدار الوريد، أشعة فورًا (Teleflex)",
+       "علامات السنتيمتر على القسطرة هي اللي بتكشف الهجرة بعد التركيب (Teleflex)",
+       "ممنوع سحب بسرنجة أصغر من 10 مل — خطر تسريب أو تمزق اللمن (Teleflex)",
+       "ممنوع تقصير القسطرة، وممنوع الكلامب على جسمها — الكلامب على الأجزاء المخصصة بس (Teleflex)",
+       "أكتر من 30 يوم: القسطرة دي مش مصممة للاستخدام الطويل — الطويل ليه نفق أو بورت (Teleflex)"
+      ],
+      "en": [
+       "Purpose: short-term vascular access, under 30 days, for temporary dialysis, haemofiltration and apheresis (Teleflex, instructions for use)",
+       "Tip: the lower third of the superior vena cava; it must not be left in the right atrium or right ventricle (Teleflex)",
+       "Confirmation: a chest X-ray confirms the position; if the catheter no longer lies parallel to the vein wall, X-ray at once (Teleflex)",
+       "The centimetre markings on the catheter are what reveal migration after insertion (Teleflex)",
+       "Never aspirate with a syringe smaller than 10 mL; it risks intraluminal leakage or rupture (Teleflex)",
+       "Never cut the catheter to shorten it, and never clamp its body; clamp only the segments made for clamping (Teleflex)",
+       "Beyond 30 days: this catheter is not designed for long-term use; long-term access means a tunnelled line or a port (Teleflex)"
+      ]
+     },
+     "level2": {
+      "ar": [
+       "المقاس وعدد اللمن بيتحددوا من ورقة المصنع لكل منتج — اقرأ علبة القسطرة، ومتحطش مقاس من عندك",
+       "قرار الغسيل نفسه قرار الكلى؛ الصفحة دي عن القسطرة مش عن مؤشرات الغسيل",
+       "القسطرة المؤقتة بتتحط في العناية لما تحتاج غسيل بسرعة، وبتتشال أول ما يبقى فيه وصول دائم"
+      ],
+      "en": [
+       "Size and lumen count come from the manufacturer's sheet for each product; read the catheter pack and do not supply a size from memory",
+       "The decision to dialyse belongs to the renal team; this page is about the catheter, not about dialysis indications",
+       "A temporary catheter is placed in intensive care when dialysis is needed quickly, and is removed as soon as permanent access exists"
+      ]
+     },
+     "numbers": [
+      {
+       "ar": "مدة الاستخدام",
+       "en": "intended duration",
+       "value": "أقل من 30 يوم (Teleflex)",
+       "value_en": "under 30 days (Teleflex)"
+      },
+      {
+       "ar": "مكان الطرف",
+       "en": "tip position",
+       "value": "الثلث السفلي للأجوف العلوي (Teleflex)",
+       "value_en": "lower third of the SVC (Teleflex)"
+      },
+      {
+       "ar": "أقل حجم سرنجة",
+       "en": "smallest syringe",
+       "value": "10 مل (Teleflex)",
+       "value_en": "10 mL (Teleflex)"
+      }
+     ],
+     "note": {
+      "ar": "الطرف في الثلث السفلي للأجوف العلوي ده نص ورقة المصنع؛ بروتوكول وحدتك ممكن يحدد حاجة تانية — الرقم اللي بيتصرف بيه في وحدتك هو الأساسي، وده مرجعه.",
+      "en": "The lower-third-of-the-SVC tip is the manufacturer's instruction; your unit protocol may say something else. The number your unit works by is primary, and this is its reference."
+     },
+     "error": {
+      "ar": "أشهر غلطة: تحكم على الموضع بالشكل من غير أشعة، أو تسحب بسرنجة صغيرة وتسد اللمن.",
+      "en": "Commonest error: judging the position by appearance without an X-ray, or aspirating with a small syringe and blocking the lumen."
+     },
+     "sources": [
+      "teleflex_dial"
+     ],
+     "figures": [
+      {
+       "file": "img/dev_dialcat.svg",
+       "ar": "الطرف في الثلث السفلي للأجوف العلوي، مش في الأذين الأيمن",
+       "en": "Tip in the lower third of the SVC, not in the right atrium",
+       "credit": "رسم توضيحي من إعداد التطبيق — مش صورة حقيقية",
+       "credit_en": "Diagram made for this app, not a real patient image",
+       "n": 1,
+       "page": "",
+       "licence": "app-own"
+      }
+     ]
+    },
+    {
+     "id": "pacat",
+     "ar": "قسطرة الشريان الرئوي (Swan-Ganz)",
+     "en": "Pulmonary artery catheter (Swan-Ganz)",
+     "level1": {
+      "ar": [
+       "الغرض: قياس ضغط الشريان الرئوي والضغط الإسفيني PAOP (Edwards، تعليمات الاستخدام)",
+       "البالون بيتنفخ بـCO2 أو هوا للحجم الأقصى الموصى بيه، وممنوع سائل (Edwards)",
+       "حجم نفخ البالون للكبار 7Fr: 1.5 مل (Edwards)",
+       "لو مفيش مقاومة عند النفخ: افترض إن البالون انفجر ووقف النفخ فورًا (Edwards)",
+       "ممنوع تسيبها في وضع wedge دائم؛ وأقصر وقت للـwedge: دورتين تنفس أو من 10 إلى 15 ثانية (Edwards)",
+       "في شك شنت يمين لشمال — داخل القلب أو الرئة: ممنوع هوا، استخدم CO2 مفلتر (Edwards)",
+       "الطول القابل للاستخدام 110 سم، وعلامات العمق كل 10 سم (Edwards)",
+       "عمق الوصول للوصلة بين الأذين الأيمن والوريد الأجوف: من 15 إلى 20 سم من الوداجي، ومن 10 إلى 15 من تحت الترقوة، وحوالي 30 من الفخذي، وحوالي 40 من الأكحل الأيمن، و50 من الأيسر (Edwards)"
+      ],
+      "en": [
+       "Purpose: measuring pulmonary artery pressure and the occlusion pressure, PAOP (Edwards, instructions for use)",
+       "The balloon is inflated with CO2 or air to the maximum recommended volume; never with liquid (Edwards)",
+       "Balloon inflation volume for an adult 7 Fr catheter: 1.5 mL (Edwards)",
+       "If there is no resistance on inflation, assume the balloon has ruptured and stop inflating at once (Edwards)",
+       "Never leave the catheter in a permanent wedge position; keep wedge time to two respiratory cycles or 10 to 15 seconds (Edwards)",
+       "With a suspected right-to-left shunt, cardiac or pulmonary, never use air; use filtered CO2 (Edwards)",
+       "Usable length is 110 cm, with depth markings every 10 cm (Edwards)",
+       "Depth to reach the right atrium and vena cava junction: 15 to 20 cm from the jugular, 10 to 15 from the subclavian, about 30 from the femoral, about 40 from the right antecubital and 50 from the left (Edwards)"
+      ]
+     },
+     "level2": {
+      "ar": [
+       "سيب السرنجة متوصلة بالصمام — عشان ممنوع سائل يدخل لمن البالون (Edwards)",
+       "قبل إعادة النفخ بـCO2 أو هوا: فرّغ البالون بالكامل (Edwards)",
+       "الـwedge بيتقاس وقت الحاجة بس، ولما الطرف يبقى في مكانه الصح (Edwards)",
+       "لو صعب توصل لـwedge: بلاش تحاول طويل — الدليل بيقول تنازل عن الـwedge (Edwards)"
+      ],
+      "en": [
+       "Keep the syringe attached to the gate valve, so no liquid can enter the balloon lumen (Edwards)",
+       "Before reinflating with CO2 or air, deflate the balloon completely (Edwards)",
+       "Measure the wedge only when needed and only when the tip is properly positioned (Edwards)",
+       "If the wedge is hard to reach, do not persist; the instructions say to give up the wedge (Edwards)"
+      ]
+     },
+     "numbers": [
+      {
+       "ar": "حجم البالون (كبار 7Fr)",
+       "en": "balloon volume (adult 7 Fr)",
+       "value": "1.5 مل (Edwards)",
+       "value_en": "1.5 mL (Edwards)"
+      },
+      {
+       "ar": "وقت الـwedge",
+       "en": "wedge time",
+       "value": "دورتين تنفس أو من 10 إلى 15 ثانية (Edwards)",
+       "value_en": "two breaths or 10 to 15 seconds (Edwards)"
+      },
+      {
+       "ar": "طول القسطرة",
+       "en": "usable length",
+       "value": "110 سم (Edwards)",
+       "value_en": "110 cm (Edwards)"
+      },
+      {
+       "ar": "علامات العمق",
+       "en": "depth markings",
+       "value": "كل 10 سم (Edwards)",
+       "value_en": "every 10 cm (Edwards)"
+      },
+      {
+       "ar": "من الوداجي للوصلة",
+       "en": "from the jugular to the junction",
+       "value": "من 15 إلى 20 سم (Edwards)",
+       "value_en": "15 to 20 cm (Edwards)"
+      }
+     ],
+     "note": {
+      "ar": "الغرض الأساسي من الصفحة دي إنك متعملش wedge طويل ولا تنفخ البالون بسائل. المؤشرات السريرية للقسطرة قرار طبيب، ومش على الصفحة دي.",
+      "en": "This page is mainly about not wedging for long and not inflating the balloon with liquid. The clinical indications for the catheter are a physician decision and are not on this page."
+     },
+     "error": {
+      "ar": "أشهر غلطة: نفخ البالون لهوا في مريض عنده شنت يمين لشمال، أو تسيبه في wedge وتنسى.",
+      "en": "Commonest error: inflating with air in a patient with a right-to-left shunt, or leaving it wedged and forgetting it."
+     },
+     "sources": [
+      "edwards_sg"
+     ],
+     "figures": [
+      {
+       "file": "img/dev_pacat.svg",
+       "ar": "المسار: الأجوف العلوي ثم الأذين الأيمن ثم البطين الأيمن ثم الشريان الرئوي",
+       "en": "Path: SVC, right atrium, right ventricle, pulmonary artery",
+       "credit": "رسم توضيحي من إعداد التطبيق — مش صورة حقيقية",
+       "credit_en": "Diagram made for this app, not a real patient image",
+       "n": 1,
+       "page": "",
+       "licence": "app-own"
+      }
+     ]
+    },
+    {
+     "id": "iabp",
+     "ar": "البالون داخل الأورطي (IABP)",
+     "en": "Intra-aortic balloon pump (IABP)",
+     "level1": {
+      "ar": [
+       "المقاس بيتحدد بالطول: أقل من 152 سم → 25 أو 30 مل حسب نوع القسطرة (Getinge)",
+       "من 152 إلى 162 سم → 34 أو 40 مل (Getinge)",
+       "من 162 إلى 183 سم → 40 أو 50 مل (Getinge)",
+       "الدليل نفسه بيقول إن ده إرشاد بس، وطول الجذع وبيانات المريض بتتحسب (Getinge)",
+       "عمود الطول 162 سم وأكتر في الدليل فاضي — مفيش مقاس مكتوب فيه، فاتبع ورقة المصنع بتاعتك (Getinge)",
+       "التجهيز: صمام اتجاه واحد على المدخل، شفط 30 مل، وبعدها شطف اللمن الداخلي بـ3 إلى 5 مل (Getinge)",
+       "الكنسول بيشتغل بالهيليوم، وفي الوضع التلقائي بيختار التوقيت لوحده (Getinge)"
+      ],
+      "en": [
+       "Size follows height: under 152 cm, 25 or 30 mL depending on the catheter type (Getinge)",
+       "152 to 162 cm: 34 or 40 mL (Getinge)",
+       "162 to 183 cm: 40 or 50 mL (Getinge)",
+       "The guide itself says this is guidance only and that torso length and patient factors are taken into account (Getinge)",
+       "The height column for 162 cm and taller is blank in the guide, with no size written; follow your own manufacturer sheet (Getinge)",
+       "Preparation: a one-way valve on the port, 30 mL of vacuum, then flush the inner lumen with 3 to 5 mL (Getinge)",
+       "The console runs on helium, and in auto mode it sets the timing itself (Getinge)"
+      ]
+     },
+     "level2": {
+      "ar": [
+       "بعد التشغيل في الوضع التلقائي: راجع النبض والضغط والتفريغ قبل ما تعتمد عليه (Getinge)",
+       "الدليل ده مرجع سريع مختصر — التعليمات الكاملة في IAB IFU وCS300 Operating Instructions (Getinge)",
+       "اختيار البالون مش بالطول بس: بيانات المريض وطول الجذع بيدخلوا في القرار (Getinge)"
+      ],
+      "en": [
+       "After starting in auto mode, check the waveform, pressure and deflation before relying on it (Getinge)",
+       "This guide is an abbreviated quick reference; full instructions are in the IAB IFU and the CS300 Operating Instructions (Getinge)",
+       "Balloon choice is not height alone; patient factors and torso length are part of the decision (Getinge)"
+      ]
+     },
+     "numbers": [
+      {
+       "ar": "أقل من 152 سم",
+       "en": "under 152 cm",
+       "value": "25 أو 30 مل (Getinge)",
+       "value_en": "25 or 30 mL (Getinge)"
+      },
+      {
+       "ar": "من 152 إلى 162 سم",
+       "en": "152 to 162 cm",
+       "value": "34 أو 40 مل (Getinge)",
+       "value_en": "34 or 40 mL (Getinge)"
+      },
+      {
+       "ar": "من 162 إلى 183 سم",
+       "en": "162 to 183 cm",
+       "value": "40 أو 50 مل (Getinge)",
+       "value_en": "40 or 50 mL (Getinge)"
+      },
+      {
+       "ar": "شفط التجهيز",
+       "en": "preparation vacuum",
+       "value": "30 مل (Getinge)",
+       "value_en": "30 mL (Getinge)"
+      },
+      {
+       "ar": "شطف اللمن الداخلي",
+       "en": "inner lumen flush",
+       "value": "من 3 إلى 5 مل (Getinge)",
+       "value_en": "3 to 5 mL (Getinge)"
+      }
+     ],
+     "note": {
+      "ar": "المقاس بالطول من جدول الدليل نفسه. العمود اللي فيه 162 سم وأكتر فاضي في الدليل — مش هنحط رقم من عندنا.",
+      "en": "Sizes by height come from the guide's own table. The column for 162 cm and taller is blank in the guide, so no number is written here."
+     },
+     "error": {
+      "ar": "أشهر غلطة: تختار البالون بالطول بس من غير ما تبص على نوع القسطرة وطول الجذع.",
+      "en": "Commonest error: choosing the balloon by height alone without the catheter type and torso length."
+     },
+     "sources": [
+      "getinge_iab"
+     ],
+     "figures": [
+      {
+       "file": "img/dev_iabp.svg",
+       "ar": "الطرف تحت الشريان تحت الترقوة الأيسر، والبالون فوق الشرايين الكلوية",
+       "en": "Tip below the left subclavian artery, balloon above the renal arteries",
+       "credit": "رسم توضيحي من إعداد التطبيق — مش صورة حقيقية",
+       "credit_en": "Diagram made for this app, not a real patient image",
+       "n": 1,
+       "page": "",
+       "licence": "app-own"
+      }
+     ]
+    },
+    {
+     "id": "ngtube",
+     "ar": "الأنبوبة المعدية (NG)",
+     "en": "Nasogastric tube",
+     "level1": {
+      "ar": [
+       "أول اختبار للموضع: pH من 1 إلى 5.5 يستبعد الموضع التنفسي — وممنوع توسيع المدى (NHS England 2016)",
+       "ممنوع اختبار whoosh أو bubble بالسمع (NHS England 2016)",
+       "ممنوع ورق litmus الأزرق (NHS England 2016)",
+       "غياب الضيق التنفسي أو شكل الشفط مش دليل على الموضع (NHS England 2016)",
+       "لو مفيش سائل في المدى الآمن: أشعة صدر (NHS England 2016)",
+       "الأنبوبة لازم تكون radio-opaque بطولها كله وبعلامات طول خارجية (NHS England 2016)",
+       "الأشعة: تأكد إنها أحدث أشعة للمريض الصح، وسجّل الشروط الأربعة (NHS England 2016)",
+       "الشروط الأربعة: المسار بيتبع المرّيء وبيتجنب حدود الشعب · الأنبوبة بتقسم الكارينا أو الشعب بوضوح · بتعدي الحجاب في النص · والطرف باين تحت الحجاب الأيسر (NHS England 2016)"
+      ],
+      "en": [
+       "First check of position: a pH of 1 to 5.5 excludes respiratory placement, and the range must not be widened (NHS England 2016)",
+       "Never use the whoosh or bubble test with a stethoscope (NHS England 2016)",
+       "Never test with blue litmus paper (NHS England 2016)",
+       "Absence of respiratory distress, or the look of the aspirate, is not evidence of position (NHS England 2016)",
+       "If no fluid in the safe range is obtained, take a chest X-ray (NHS England 2016)",
+       "The tube must be radio-opaque along its whole length and carry external length markings (NHS England 2016)",
+       "On the X-ray: confirm it is the most current film for the right patient, and record the four criteria (NHS England 2016)",
+       "The four criteria: the path follows the oesophagus and avoids the contours of the bronchi; the tube clearly bisects the carina or the bronchi; it crosses the diaphragm in the midline; and the tip is clearly visible below the left hemidiaphragm (NHS England 2016)"
+      ]
+     },
+     "level2": {
+      "ar": [
+       "ممنوع تعتمد على شفط طلع بعد غسل الأنبوبة — بيدي pH مضلل (NHS England 2016)",
+       "طلب الأشعة لازم يقول بوضوح إن الغرض تحديد موضع الأنبوبة للتغذية أو الدوا (NHS England 2016)",
+       "التسجيل المنظم (المريض الصح، الفيلم الصح، الشروط الأربعة) جزء من الإجراء مش زيادة (NHS England 2016)"
+      ],
+      "en": [
+       "Do not rely on aspirate obtained after flushing the tube; it gives a misleading pH (NHS England 2016)",
+       "The X-ray request must state clearly that the purpose is to locate the tube for feeding or medication (NHS England 2016)",
+       "Structured recording, the right patient, the right film and the four criteria, is part of the procedure, not an extra (NHS England 2016)"
+      ]
+     },
+     "numbers": [
+      {
+       "ar": "مدى pH الآمن",
+       "en": "safe pH range",
+       "value": "من 1 إلى 5.5 (NHS England 2016)",
+       "value_en": "1 to 5.5 (NHS England 2016)"
+      },
+      {
+       "ar": "شروط الأشعة",
+       "en": "X-ray criteria",
+       "value": "4 شروط (NHS England 2016)",
+       "value_en": "4 criteria (NHS England 2016)"
+      }
+     ],
+     "note": {
+      "ar": "المدى ده لاستبعاد الموضع التنفسي، مش لتأكيد إن الأنبوبة في المعدة بالظبط. ولو المريض على دوا بيقلل حمض المعدة، الـpH ممكن يطلع فوق 5.5.",
+      "en": "This range excludes respiratory placement; it does not confirm exactly gastric position. And on acid-reducing drugs the pH may come out above 5.5."
+     },
+     "error": {
+      "ar": "أشهر غلطة: تسمع whoosh وتطمن، أو تحسب الشفط شكله gastric وتغذي.",
+      "en": "Commonest error: hearing a whoosh and being reassured, or feeding because the aspirate looked gastric."
+     },
+     "sources": [
+      "nhs_ng"
+     ],
+     "figures": [
+      {
+       "file": "img/dev_ngtube.svg",
+       "ar": "المسار: من الأنف إلى المرّيء ويعدي الحجاب في النص، والطرف تحت الحجاب الأيسر",
+       "en": "Path: nose, oesophagus, crossing the diaphragm in the midline, tip below the left hemidiaphragm",
+       "credit": "رسم توضيحي من إعداد التطبيق — مش صورة حقيقية",
+       "credit_en": "Diagram made for this app, not a real patient image",
+       "n": 1,
+       "page": "",
+       "licence": "app-own"
+      }
+     ],
+     "go": {
+      "s": "cxr",
+      "t": "devices",
+      "ar": "موضع الأنبوبة على أشعة الصدر",
+      "en": "Tube position on the chest X-ray"
+     }
+    },
+    {
+     "id": "chesttube",
+     "ar": "الأنبوبة الصدرية (chest drain)",
+     "en": "Chest tube (chest drain)",
+     "level1": {
+      "ar": [
+       "المقاس في الصديد: أنبوبة رفيعة 14F أو أصغر كأول درناج (BTS 2023)",
+       "بعد التركيب: الفتحات الجانبية جوه التجويف الصدري، مش في جدار الصدر ولا برّه (Mathew 2019)",
+       "للهوا: الطرف لأعلى وأمام؛ وللسائل: لأسفل وخلف (Mathew 2019)",
+       "أشهر مواضع الخطأ: الشق الفصلي، وداخل حمة الرئة، وتحت الجلد (Mathew 2019)",
+       "الفيلم الأمامي لوحده مش كفاية لتقييم الأنبوبة — محتاج جانبي كمان (Mathew 2019)",
+       "قرار الدرناج نفسه ومعايير السائل والـpH في موضوع الأنبوبة الصدرية الكامل (BTS 2023)"
+      ],
+      "en": [
+       "Size in empyema: a small-bore tube of 14 F or smaller as the first drainage (BTS 2023)",
+       "After insertion: the side holes sit inside the pleural space, not in the chest wall and not outside (Mathew 2019)",
+       "For air: the tip goes up and anterior; for fluid: down and posterior (Mathew 2019)",
+       "Commonest misplacements: the fissure, inside the lung parenchyma, and under the skin (Mathew 2019)",
+       "A frontal film alone is not enough to assess the tube; a lateral is needed too (Mathew 2019)",
+       "The drainage decision itself, and fluid and pH criteria, are in the full chest tube topic (BTS 2023)"
+      ]
+     },
+     "level2": {
+      "ar": [
+       "أي تغيير في التنفس أو الألم أو التسريب بعد التركيب: راجع الأنبوبة والفيلم قبل أي حكم",
+       "الموضوع الكامل للأنبوبة الصدرية في قسم الصدر، والتحقق على الأشعة في قسم أشعة الصدر (الروابط تحت)"
+      ],
+      "en": [
+       "Any change in breathing, pain or leakage after insertion: check the tube and the film before judging",
+       "The full chest tube topic is in the chest section, and the X-ray check is in the chest X-ray section, linked below"
+      ]
+     },
+     "numbers": [
+      {
+       "ar": "مقاس في الصديد",
+       "en": "size in empyema",
+       "value": "14 F أو أصغر (BTS 2023)",
+       "value_en": "14 F or smaller (BTS 2023)"
+      },
+      {
+       "ar": "الفتحات الجانبية",
+       "en": "side holes",
+       "value": "جوه التجويف الصدري (Mathew 2019)",
+       "value_en": "inside the pleural space (Mathew 2019)"
+      }
+     ],
+     "note": {
+      "ar": "الأنبوبة الصدرية ليها 3 مواضع في التطبيق: الصفحة دي للجهاز نفسه، وموضوع الدرناج الكامل في قسم الصدر، والتحقق على الفيلم في قسم أشعة الصدر.",
+      "en": "The chest drain has three places in the app: this page for the device itself, the full drainage topic in the chest section, and the film check in the chest X-ray section."
+     },
+     "error": {
+      "ar": "أشهر غلطة: تحكم على الأنبوبة من فيلم أمامي واحد، أو تسيب فتحة جانبية في جدار الصدر.",
+      "en": "Commonest error: judging the tube from one frontal film, or leaving a side hole in the chest wall."
+     },
+     "sources": [
+      "bts23",
+      "mathew2019"
+     ],
+     "figures": [
+      {
+       "file": "img/dev_chesttube.svg",
+       "ar": "للهوا لأعلى وأمام، وللسائل لأسفل وخلف، والفتحات الجانبية جوه التجويف",
+       "en": "Up and anterior for air, down and posterior for fluid, side holes inside the pleural space",
+       "credit": "رسم توضيحي من إعداد التطبيق — مش صورة حقيقية",
+       "credit_en": "Diagram made for this app, not a real patient image",
+       "n": 1,
+       "page": "",
+       "licence": "app-own"
+      }
+     ],
+     "go": {
+      "s": "chest",
+      "t": "chest",
+      "ar": "موضوع الأنبوبة الصدرية الكامل",
+      "en": "The full chest tube topic"
+     }
+    }
+   ]
+  },
+  {
    "id": "procedures",
    "ar": "الإجراءات",
    "en": "Procedures",
@@ -7009,6 +7443,26 @@
    "ar": "منظمة الصحة العالمية، WHO Manual of Diagnostic Imaging — Radiographic Anatomy and Interpretation of the Chest، 2006",
    "en": "WHO Manual of Diagnostic Imaging, Radiographic Anatomy and Interpretation of the Chest, 2006",
    "url": "https://iris.who.int/server/api/core/bitstreams/a45e1379-cf6f-4ae7-aa58-0da8452f97ed/content"
+  },
+  "teleflex_dial": {
+   "ar": "Teleflex (Arrow) — Two-Lumen Hemodialysis Catheter، تعليمات الاستخدام S-12122-109B",
+   "en": "Teleflex (Arrow), Two-Lumen Hemodialysis Catheter, instructions for use S-12122-109B",
+   "url": "https://www.teleflexvascular.com/files/ifu/S-12122-109B.pdf"
+  },
+  "edwards_sg": {
+   "ar": "Edwards Lifesciences — Swan-Ganz Flow-Directed Monitoring Catheters، تعليمات الاستخدام DOC-0053071A",
+   "en": "Edwards Lifesciences, Swan-Ganz Flow-Directed Monitoring Catheters, instructions for use DOC-0053071A",
+   "url": "https://eifu.edwards.com/eifu/5970f1b346e0fb00015e5f4d/DOC-0053071A.pdf"
+  },
+  "getinge_iab": {
+   "ar": "Getinge (Maquet) — IAB Insertion / CS300 Operation، دليل مرجعي سريع 89842",
+   "en": "Getinge (Maquet), IAB Insertion / CS300 Operation quick reference guide 89842",
+   "url": "https://www.getinge.com/dam/hospital/documents/english/iab_insertion_cs300_operation_quick_reference_guide-89842-en.pdf"
+  },
+  "nhs_ng": {
+   "ar": "NHS England — Resource set: Initial placement checks for nasogastric and orogastric tubes، يوليو 2016",
+   "en": "NHS England, Resource set: Initial placement checks for nasogastric and orogastric tubes, July 2016",
+   "url": "https://www.england.nhs.uk/wp-content/uploads/2016/07/Resource_set_-_Initial_placement_checks_for_NG_tubes_1.pdf"
   }
  },
  "probe_types": [
