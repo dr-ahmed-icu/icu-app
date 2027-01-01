@@ -9954,6 +9954,188 @@
      "figures": []
     }
    ]
+  },
+  {
+   "id": "dic",
+   "ar": "تخثر منتشر داخل الأوعية (⁦ISTH 2025⁩)",
+   "en": "Disseminated intravascular coagulation (ISTH 2025)",
+   "topics": [
+    {
+     "id": "dic-score",
+     "ar": "درجة ⁦⁦DIC⁩⁩ بتاعة ⁦⁦ISTH 2025⁩⁩: إزاي تتحسب",
+     "en": "The ISTH 2025 DIC score: how to calculate it",
+     "level1": {
+      "ar": [
+       "الدرجة على 4 تحاليل متاحة: الصفائح، و⁦⁦D-dimer⁩⁩، وزمن البروثرومبين، والفيبرينوجين؛ والمجموع 5 أو أكتر = ⁦⁦DIC⁩⁩ صريح (⁦ISTH 2025⁩)",
+       "الصفائح: أقل من 50 = نقطتين، ومن 50 لأقل من 100 = نقطة واحدة (⁦ISTH 2025⁩)",
+       "الـ⁦⁦D-dimer⁩⁩ بقى العلامة المفضلة بدل ⁦⁦FDP⁩⁩: أكتر من 7 أضعاف الحد الأعلى = 3 نقط، وأكتر من 3 أضعاف = نقطتين (⁦ISTH 2025⁩)",
+       "زمن البروثرومبين: إطالة 6 ثواني أو أكتر = نقطتين، ومن 3 لأقل من 6 = نقطة؛ والفيبرينوجين أقل من 100 مجم/دل = نقطة (⁦ISTH 2025⁩)",
+       "للبداية المبكرة في الإنتان فيه ⁦⁦SIC⁩⁩: صفائح أقل من 100 = نقطتين ومن 100 لأقل من 150 = نقطة، و⁦⁦PT-INR⁩⁩ أكتر من 1.4 = نقطتين ومن 1.2 لـ1.4 = نقطة، و⁦⁦SOFA⁩⁩ نقطتين أو أكتر = نقطتين، والمجموع 4 أو أكتر بشرط إن مجموع الصفائح والـ⁦⁦PT-INR⁩⁩ يعدّي ⁦2 (ISTH 2025⁩)"
+      ],
+      "en": [
+       "The score uses 4 available tests: platelet count, D-dimer, prothrombin time, and fibrinogen; a total of 5 or more is overt DIC. (ISTH 2025)",
+       "Platelets: under 50 scores 2 points, and 50 to under 100 scores 1 point. (ISTH 2025)",
+       "D-dimer is now the preferred fibrin-related marker instead of FDP: more than 7 times the upper normal limit scores 3 points, and more than 3 times scores 2 points. (ISTH 2025)",
+       "Prothrombin time: a prolongation of 6 seconds or more scores 2 points, and 3 to under 6 seconds scores 1 point; fibrinogen under 100 mg/dL scores 1 point. (ISTH 2025)",
+       "For early sepsis-associated DIC there is SIC: platelets under 100 scores 2 points and 100 to under 150 scores 1 point, PT-INR above 1.4 scores 2 points and 1.2 to 1.4 scores 1 point, and SOFA 2 or more scores 2 points, with a total of 4 or more provided the platelet and PT-INR subtotal exceeds 2. (ISTH 2025)"
+      ]
+     },
+     "level2": {
+      "ar": [
+       "حدود الـ⁦⁦D-dimer⁩⁩ مش موحّدة بين المعامل ولا بين الأمراض، فقراءة الدرجة لازم تكون مع نوع التحليل المستخدم (⁦ISTH 2025⁩)",
+       "الدرجة بتتأثر بحالات تانية: فشل الكبد ونقص الصفائح من سبب تاني بيطلّعوا نتيجة مضللة (⁦ISTH 2025⁩)",
+       "بداية ⁦⁦DIC⁩⁩ مختلفة حسب السبب (إنتان، رضح، أورام، حمل)، واللجنة بتقول إن معايير المرحلة المبكرة لازم تتفصل لكل سبب؛ اللي موجود لحد دلوقتي هو ⁦⁦SIC⁩⁩ للإنتان بس (⁦ISTH 2025⁩)"
+      ],
+      "en": [
+       "D-dimer cutoffs are not standardised across assays or across diseases, so the score has to be read against the assay in use. (ISTH 2025)",
+       "The score is distorted by other conditions: liver failure and thrombocytopenia from another cause both mislead it. (ISTH 2025)",
+       "Early-phase DIC differs by cause (sepsis, trauma, cancer, pregnancy), and the subcommittee says early-phase criteria must be developed for each cause; only SIC exists so far, for sepsis. (ISTH 2025)"
+      ]
+     },
+     "numbers": [
+      {
+       "ar": "الصفائح أقل من 50",
+       "en": "Platelets under 50",
+       "value": "نقطتين",
+       "value_en": "2 points"
+      },
+      {
+       "ar": "الصفائح من 50 لأقل من 100",
+       "en": "Platelets 50 to under 100",
+       "value": "نقطة واحدة",
+       "value_en": "1 point"
+      },
+      {
+       "ar": "⁦⁦D-dimer⁩⁩ أكتر من 7 أضعاف الحد",
+       "en": "D-dimer above 7 times upper limit",
+       "value": "3 نقط",
+       "value_en": "3 points"
+      },
+      {
+       "ar": "⁦⁦D-dimer⁩⁩ أكتر من 3 أضعاف الحد",
+       "en": "D-dimer above 3 times upper limit",
+       "value": "نقطتين",
+       "value_en": "2 points"
+      },
+      {
+       "ar": "إطالة زمن البروثرومبين",
+       "en": "Prothrombin time prolongation",
+       "value": "6 ثواني أو أكتر = نقطتين",
+       "value_en": "6 seconds or more = 2 points"
+      },
+      {
+       "ar": "الفيبرينوجين",
+       "en": "Fibrinogen",
+       "value": "أقل من 100 مجم/دل = نقطة",
+       "value_en": "under 100 mg/dL = 1 point"
+      },
+      {
+       "ar": "مجموع ⁦⁦DIC⁩⁩ الصريح",
+       "en": "Overt DIC total",
+       "value": "5 أو أكتر",
+       "value_en": "5 or more"
+      },
+      {
+       "ar": "مجموع ⁦⁦SIC⁩⁩",
+       "en": "SIC total",
+       "value": "4 أو أكتر",
+       "value_en": "4 or more"
+      }
+     ],
+     "error": {
+      "ar": "غلطة: تعتمد على ⁦⁦D-dimer⁩⁩ عالي لوحده. الـ⁦⁦D-dimer⁩⁩ بيعلى في حالات كتير من غير ⁦⁦DIC⁩⁩، والدرجة محتاجة الأربع عناصر مع سبب سريري واضح.",
+      "en": "Error: relying on a high D-dimer alone. D-dimer rises in many conditions without DIC, and the score needs all four items together with a clear clinical cause."
+     },
+     "sources": [
+      "isth25"
+     ],
+     "figures": []
+    },
+    {
+     "id": "dic-mgmt",
+     "ar": "⁦⁦DIC⁩⁩: الشكلين، والبدائل، وحدود نقل الدم",
+     "en": "DIC: the two phenotypes, the differentials, and transfusion limits",
+     "level1": {
+      "ar": [
+       "شكلين متقابلين: ⁦⁦DIC⁩⁩ تخثري بجلطات صغيرة في الأوعية وقصور أعضاء، و⁦⁦DIC⁩⁩ نزفي باستهلاك العوامل والصفائح، والنزفي غالبًا امتداد للتخثري (⁦ISTH 2025⁩)",
+       "علاج السبب إجباري وأساسي؛ وفي الشكل التخثري بيتكلم الإرشاد عن الهيبارين والأنتيثرومبين والثرومبوموديولين، وفي النزفي حمض الترانيكساميك، وفي الحالتين تعويض البلازما والفيبرينوجين والصفائح في المرحلة المتأخرة (⁦ISTH 2025⁩)",
+       "التحاليل بتفرّق الشكلين: التخثري ⁦⁦D-dimer⁩⁩ عالي مع نقص بسيط في الصفائح والعوامل، والنزفي نقص صفائح أوضح وفيبرينوجين أقل وزمن بروثرومبين أطول (⁦ISTH 2025⁩)",
+       "البدائل اللي لازم تتشال قبل الحكم: فشل الكبد، ونقص الصفائح من سبب تاني، والأنيميا الانحلالية الخثارية؛ الدرجة لوحدها مش تشخيص (⁦ISTH 2025⁩)"
+      ],
+      "en": [
+       "Two contrasting phenotypes: thrombotic DIC with microthrombi and organ dysfunction, and haemorrhagic DIC with consumption of factors and platelets; the haemorrhagic form is often a continuation of the thrombotic one. (ISTH 2025)",
+       "Treating the underlying cause is mandatory and central; in the thrombotic phenotype the guidance discusses heparin, antithrombin and thrombomodulin, in the haemorrhagic one tranexamic acid, and in both, plasma, fibrinogen and platelet support in the late decompensated phase. (ISTH 2025)",
+       "The labs separate the phenotypes: thrombotic DIC shows a high D-dimer with mild falls in platelets and factors, while haemorrhagic DIC shows deeper thrombocytopenia, lower fibrinogen and a longer prothrombin time. (ISTH 2025)",
+       "Differentials to exclude first: liver failure, thrombocytopenia from another cause, and thrombotic microangiopathy; the score alone is not a diagnosis. (ISTH 2025)"
+      ]
+     },
+     "level2": {
+      "ar": [
+       "في مسح ⁦⁦ISTH⁩⁩ على 153 طبيب من 27 دولة: 28% بس بيستخدموا درجة رسمية، والبلازما أول خيار عند 65%، والصفائح عند 38%، والكرايو عند ⁦32% (ISTH SSC⁩، ⁦J Thromb Haemost 2026⁩)",
+       "عتبات النقل في نفس المسح: 59% بيعتمدوا هيموجلوبين 70 جم/لتر، و43% صفائح 20 × 10⁹/لتر، و51% بيعطوا بلازما أو كرايو لما الفيبرينوجين أقل من 0.5 جم/لتر (⁦ISTH SSC⁩، ⁦J Thromb Haemost 2026⁩)",
+       "المسح بيوصف الواقع مش بيوصي: الأدلة على النقل والمانع للتخثر غير متسقة، والقرار بيفضل على النزيف النشط والإجراء الجاي والسبب الأساسي (⁦ISTH SSC⁩، ⁦J Thromb Haemost 2026⁩)"
+      ],
+      "en": [
+       "In an ISTH survey of 153 clinicians from 27 countries: only 28% used a formal score, fresh frozen plasma was first-line for 65%, platelets for 38%, and cryoprecipitate for 32%. (ISTH SSC, J Thromb Haemost 2026)",
+       "Transfusion thresholds in the same survey: 59% used a haemoglobin threshold of 70 g/L, 43% a platelet threshold of 20 x 10(9)/L, and 51% gave plasma or cryoprecipitate when fibrinogen was under 0.5 g/L. (ISTH SSC, J Thromb Haemost 2026)",
+       "The survey describes practice, it does not recommend it: the evidence for transfusion and anticoagulation is inconsistent, and the decision still rests on active bleeding, a coming procedure, and the underlying cause. (ISTH SSC, J Thromb Haemost 2026)"
+      ]
+     },
+     "numbers": [
+      {
+       "ar": "بيستخدموا درجة رسمية",
+       "en": "Use a formal DIC score",
+       "value": "28%",
+       "value_en": "28%"
+      },
+      {
+       "ar": "البلازما أول خيار",
+       "en": "Plasma as first-line",
+       "value": "65%",
+       "value_en": "65%"
+      },
+      {
+       "ar": "الصفائح أول خيار",
+       "en": "Platelets as first-line",
+       "value": "38%",
+       "value_en": "38%"
+      },
+      {
+       "ar": "الكرايو أول خيار",
+       "en": "Cryoprecipitate as first-line",
+       "value": "32%",
+       "value_en": "32%"
+      },
+      {
+       "ar": "عتبة الهيموجلوبين",
+       "en": "Haemoglobin threshold",
+       "value": "70 جم/لتر عند 59%",
+       "value_en": "70 g/L in 59%"
+      },
+      {
+       "ar": "عتبة الصفائح",
+       "en": "Platelet threshold",
+       "value": "20 × 10⁹/لتر عند 43%",
+       "value_en": "20 x 10(9)/L in 43%"
+      },
+      {
+       "ar": "الفيبرينوجين لنقل البلازما",
+       "en": "Fibrinogen trigger for plasma",
+       "value": "أقل من 0.5 جم/لتر عند 51%",
+       "value_en": "under 0.5 g/L in 51%"
+      }
+     ],
+     "error": {
+      "ar": "غلطة: تنقل بلازما وصفائح لكل مريض ⁦⁦DIC⁩⁩. التعويض في الإرشاد مبني على النزيف والمرحلة، مش على الدرجة لوحدها.",
+      "en": "Error: transfusing plasma and platelets into every DIC patient. In the guidance, support follows bleeding and phase, not the score alone."
+     },
+     "sources": [
+      "isth25",
+      "isth26"
+     ],
+     "figures": []
+    }
+   ]
   }
  ],
  "sources": {
@@ -10517,6 +10699,16 @@
    "ar": "McLaren J وآخرون، JACC Adv 2024، من STEMI إلى OMI (doi:10.1016/j.jacadv.2024.101314)",
    "en": "McLaren J et al., JACC Adv 2024, from STEMI to OMI (doi:10.1016/j.jacadv.2024.101314)",
    "url": "https://www.jacc.org/doi/10.1016/j.jacadv.2024.101314"
+  },
+  "isth25": {
+   "ar": "Iba T وآخرون (ISTH SSC)، J Thromb Haemost 2025، تعريف ودرجة DIC المحدّثة (doi:10.1016/j.jtha.2025.03.038)",
+   "en": "Iba T et al. (ISTH SSC), J Thromb Haemost 2025, updated DIC definition and scoring (doi:10.1016/j.jtha.2025.03.038)",
+   "url": "https://www.jthjournal.org/article/S1538-7836(25)00220-X/fulltext"
+  },
+  "isth26": {
+   "ar": "Nwagha TU وآخرون (ISTH SSC)، J Thromb Haemost 2026;24(5):1896-1905، واقع تشخيص وعلاج DIC عالميًا",
+   "en": "Nwagha TU et al. (ISTH SSC), J Thromb Haemost 2026;24(5):1896-1905, global DIC practice",
+   "url": "https://www.jthjournal.org/article/S1538-7836(26)00064-4/fulltext"
   }
  },
  "probe_types": [
