@@ -8335,6 +8335,107 @@
       "kdigo12"
      ],
      "figures": []
+    },
+    {
+     "id": "aki-timing",
+     "ar": "إمتى نبدأ الغسيل: البدء المبكر مقابل الانتظار",
+     "en": "When to start dialysis: accelerated versus watchful waiting",
+     "level1": {
+      "ar": [
+       "السؤال اللي التجارب حاولت تجاوبه: نبدأ الغسيل بدري ولا نستنى؟ المراجعة المنهجية دي جمعت 10 تجارب عشوائية على 4932 مريض في العناية (⁦Chen⁩ وآخرون، ⁦Clin Kidney J 2022⁩)",
+       "الوفاة عند 28 يوم: 38.5% في المجموعتين، ونسبة الأرجحية 1.001 ومجال الثقة من 0.892 إلى 1.124، يعني مفيش فرق (⁦Chen⁩ وآخرون، ⁦Clin Kidney J 2022⁩)",
+       "الوفاة عند 90 يوم: مفيش فرق كمان، ونسبة الأرجحية ⁦0.999 (Chen⁩ وآخرون، ⁦Clin Kidney J 2022⁩)",
+       "الاعتماد على الغسيل عند 90 يوم أعلى مع البدء المبكر: نسبة الأرجحية 1.589 ومجال الثقة من 1.135 إلى ⁦2.225 (Chen⁩ وآخرون، ⁦Clin Kidney J 2022⁩)",
+       "97.4% من مجموعة البدء المبكر اتعملهم غسيل، مقابل 62.8% من مجموعة الانتظار، يعني في التانية أكتر من التلت ما احتاجوش الغسيل خالص (⁦Chen⁩ وآخرون، ⁦Clin Kidney J 2022⁩)",
+       "أضرار البدء المبكر: هبوط ضغط بنسبة أرجحية 1.687، وعدوى بنسبة ⁦1.38 (Chen⁩ وآخرون، ⁦Clin Kidney J 2022⁩)",
+       "متوسط الفرق في التوقيت بين الاستراتيجيتين كان 36.7 ساعة (⁦Chen⁩ وآخرون، ⁦Clin Kidney J 2022⁩)"
+      ],
+      "en": [
+       "The question the trials tried to answer: start dialysis early or wait? This systematic review pooled 10 randomised trials in 4932 critically ill patients. (Chen et al., Clin Kidney J 2022)",
+       "Mortality at 28 days was 38.5% in both groups, with a pooled odds ratio of 1.001 and a confidence interval of 0.892 to 1.124, so no difference. (Chen et al., Clin Kidney J 2022)",
+       "Mortality at 90 days showed no difference either, with an odds ratio of 0.999. (Chen et al., Clin Kidney J 2022)",
+       "Dialysis dependence at 90 days was higher with accelerated start: odds ratio 1.589 with a confidence interval of 1.135 to 2.225. (Chen et al., Clin Kidney J 2022)",
+       "97.4% of the accelerated group received dialysis against 62.8% of the watchful-waiting group, so in the latter more than a third never needed it at all. (Chen et al., Clin Kidney J 2022)",
+       "Harms of the accelerated strategy: hypotension with an odds ratio of 1.687 and infection with an odds ratio of 1.38. (Chen et al., Clin Kidney J 2022)",
+       "The average difference in timing between the two strategies was 36.7 hours. (Chen et al., Clin Kidney J 2022)"
+      ]
+     },
+     "level2": {
+      "ar": [
+       "الاستنتاج اللي المراجعة وصلت له: استراتيجية الانتظار مع المراقبة أقرب في مريض العناية اللي مش عنده دواعي فورية (⁦Chen⁩ وآخرون، ⁦Clin Kidney J 2022⁩)",
+       "الثقة في النتيجة متفاوتة: جودة الدليل متوسطة للوفاة عند 28 يوم وعالية عند 90 يوم، وفي تجارب صغيرة كتير داخل التحليل (⁦Chen⁩ وآخرون، ⁦Clin Kidney J 2022⁩)",
+       "الدواعي الفورية للغسيل نفسها (الكهارل والسوائل والحمض والقاعدة) مش هنا: موضوع إصابة الكلى الحادة فوق فيه نص ⁦KDIGO (Chen⁩ وآخرون، ⁦Clin Kidney J 2022⁩)"
+      ],
+      "en": [
+       "The review's own conclusion: the watchful-waiting strategy is the closer one to take in a critically ill patient without immediate indications. (Chen et al., Clin Kidney J 2022)",
+       "Confidence varies: the quality of evidence was moderate for 28-day mortality and high for 90-day, and the pooled analysis includes many small trials. (Chen et al., Clin Kidney J 2022)",
+       "The immediate indications for dialysis (electrolytes, fluid, acid-base) are not here: the AKI topic above carries the KDIGO text. (Chen et al., Clin Kidney J 2022)"
+      ]
+     },
+     "numbers": [
+      {
+       "ar": "عدد التجارب في التحليل",
+       "en": "Trials pooled",
+       "value": "10 تجارب",
+       "value_en": "10 trials"
+      },
+      {
+       "ar": "عدد المرضى",
+       "en": "Patients",
+       "value": "4932 مريض",
+       "value_en": "4932 patients"
+      },
+      {
+       "ar": "وفاة 28 يوم في المجموعتين",
+       "en": "28-day mortality in both arms",
+       "value": "38.5%",
+       "value_en": "38.5%"
+      },
+      {
+       "ar": "نسبة الأرجحية للوفاة عند 28 يوم",
+       "en": "Odds ratio for 28-day mortality",
+       "value": "1.001 (من 0.892 إلى 1.124)",
+       "value_en": "1.001 (0.892 to 1.124)"
+      },
+      {
+       "ar": "الاعتماد على الغسيل عند 90 يوم",
+       "en": "Dialysis dependence at 90 days",
+       "value": "1.589 (من 1.135 إلى 2.225)",
+       "value_en": "1.589 (1.135 to 2.225)"
+      },
+      {
+       "ar": "اللي اتعملهم غسيل: بدري مقابل انتظار",
+       "en": "Received dialysis: early versus wait",
+       "value": "97.4% مقابل 62.8%",
+       "value_en": "97.4% vs 62.8%"
+      },
+      {
+       "ar": "هبوط الضغط مع البدء المبكر",
+       "en": "Hypotension with early start",
+       "value": "1.687",
+       "value_en": "1.687"
+      },
+      {
+       "ar": "العدوى مع البدء المبكر",
+       "en": "Infection with early start",
+       "value": "1.38",
+       "value_en": "1.38"
+      },
+      {
+       "ar": "الفرق في التوقيت",
+       "en": "Difference in timing",
+       "value": "36.7 ساعة",
+       "value_en": "36.7 hours"
+      }
+     ],
+     "error": {
+      "ar": "غلطة: تبدأ الغسيل بدري «احتياطي». المراجعة دي بتقول إن البدء المبكر بيزود الاعتماد على الغسيل عند 90 يوم والهبوط الضغط والعدوى، من غير أي فايدة في الوفاة.",
+      "en": "Error: starting dialysis early as a precaution. This review shows the accelerated start raises dialysis dependence at 90 days, hypotension and infection, with no mortality benefit at all."
+     },
+     "sources": [
+      "ckj22krt"
+     ],
+     "figures": []
     }
    ]
   },
@@ -11053,6 +11154,11 @@
    "ar": "StatPearls 2023، Shock (آخر تحديث 24 يوليو 2023)",
    "en": "StatPearls 2023, Shock (last update 24 July 2023)",
    "url": "https://www.ncbi.nlm.nih.gov/books/NBK531492/"
+  },
+  "ckj22krt": {
+   "ar": "Chen JY وآخرون، Clin Kidney J 2022;15(5):974-984، البدء المبكر مقابل الانتظار في الغسيل (doi:10.1093/ckj/sfac011)",
+   "en": "Chen JY et al., Clin Kidney J 2022;15(5):974-984, accelerated versus watchful-waiting KRT (doi:10.1093/ckj/sfac011)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9050527/"
   }
  },
  "probe_types": [
