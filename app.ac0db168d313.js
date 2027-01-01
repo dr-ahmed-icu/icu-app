@@ -1734,7 +1734,7 @@ function EchoSec(props){
     var nrows=T.numbers.map(function(x,j){
       return (0,c.jsxs)("div",{className:"eu-num",children:[
         (0,c.jsx)("span",{className:"eu-nk",children:(0,c.jsx)("bdi",{dir:"rtl",children:ar?x.ar:x.en})}),
-        (0,c.jsx)("span",{className:"eu-nv",dir:"auto",children:(0,c.jsx)("bdi",{dir:"auto",children:x.value})})]},j);
+        (0,c.jsx)("span",{className:"eu-nv",dir:"ltr",children:(0,c.jsx)("bdi",{dir:"ltr",children:x.value})})]},j);
     });
     ch.push((0,c.jsxs)("section",{className:"eu-lv",key:"n",children:[
       (0,c.jsx)("h3",{className:"eu-lvh",children:ar?"الأرقام اللي بتغيّر القرار":"The numbers that change a decision"}),
