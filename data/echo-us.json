@@ -4439,6 +4439,85 @@
       "esc2023acs_full"
      ],
      "figures": []
+    },
+    {
+     "id": "shockmap",
+     "ar": "خريطة الصدمة: الأنواع الأربعة وأول حركة في كل نوع",
+     "en": "Shock map: the four types and the first move in each",
+     "level1": {
+      "ar": [
+       "أربع فئات للصدمة: توزيعية، ونقص حجم، وقلبية، وانسدادية؛ والصدمة غير محددة الفئة معناها إن التشخيص اتقال والسبب لسه ما اتحددش (⁦StatPearls 2023⁩)",
+       "اللي بيفرّقهم: التوزيعية فيها نقص في المقاومة الطرفية، والتلاتة التانية فيها نقص في النتاج القلبي ونقل الأكسجين (⁦StatPearls 2023⁩)",
+       "أول حركة في أي صدمة: مجرى هواء وتنفس وأكسجين، ومدخل وريدي أو داخل العظم، وسوايل وريدية فورًا، وبعدها رافع لو محتاج (⁦StatPearls 2023⁩)",
+       "الصدمة الإنتانية: سوايل أيزوتونيك 30 مل/كجم في أول 3 ساعات مع إعادة تقييم متكررة، ومضاد حيوي تجريبي في أول ساعة (⁦StatPearls 2023⁩)",
+       "نقص الحجم: سوائل أيزوتونيك من 2 إلى 4 لتر، وكريات محببة لو فيه نزيف مستمر، ومعالجة السبب (⁦StatPearls 2023⁩)",
+       "الأنافيلاكسي: سوائل من 4 إلى 6 لتر، وإيقاف السبب، وإبينفرين عضلي، ومضادات هيستامين وكورتيزون (⁦StatPearls 2023⁩)",
+       "الانسدادية: سوائل بحذر، ولو الصدمة استمرت يبدأ الرافع الوعائي (⁦StatPearls 2023⁩)",
+       "قصور الكظر: سوائل بحذر وديكساميثازون وريدي (⁦StatPearls 2023⁩)"
+      ],
+      "en": [
+       "Four categories of shock: distributive, hypovolaemic, cardiogenic and obstructive; undifferentiated shock means the diagnosis is made but the cause is not yet identified. (StatPearls 2023)",
+       "What separates them: distributive shock has reduced peripheral resistance, while the other three have reduced cardiac output and oxygen transport. (StatPearls 2023)",
+       "The first move in any shock: airway, breathing and oxygen, a peripheral or intraosseous line, intravenous fluid at once, then a vasopressor if needed. (StatPearls 2023)",
+       "Septic shock: isotonic crystalloid 30 mL/kg within the first 3 hours with frequent reassessment, and empirical antibiotics within the first hour. (StatPearls 2023)",
+       "Hypovolaemic shock: 2 to 4 L of isotonic crystalloid, packed red cells if bleeding continues, and treatment of the cause. (StatPearls 2023)",
+       "Anaphylaxis: 4 to 6 L of fluid, stopping the trigger, intramuscular epinephrine, antihistamines and steroids. (StatPearls 2023)",
+       "Obstructive shock: fluid given judiciously, and a vasopressor started if the shock persists. (StatPearls 2023)",
+       "Adrenal crisis: judicious fluid and intravenous dexamethasone. (StatPearls 2023)"
+      ]
+     },
+     "level2": {
+      "ar": [
+       "الصدمة الإنتانية هي أشهر نوع توزيعي، ووفياتها من 40% إلى ⁦50% (StatPearls 2023⁩)",
+       "الصدمة بتعدّي تلات مراحل: صدمة معاوضة بتعويض بيحافظ على التروية، وبعدها الصدمة الظاهرة، وبعدها فشل الأعضاء (⁦StatPearls 2023⁩)",
+       "الأرقام هنا للإنعاش الأولي بس؛ جرعات الرافعات وأهداف الضغط في موضوع الرافعات، ومراحل الصدمة القلبية في موضوع مراحلها، ومقاومة السوائل في موضوع الاستجابة للسوائل (⁦StatPearls 2023⁩)"
+      ],
+      "en": [
+       "Septic shock is the commonest distributive type, with mortality between 40% and 50%. (StatPearls 2023)",
+       "Shock passes through three stages: compensated shock where compensation maintains perfusion, then overt shock, then organ failure. (StatPearls 2023)",
+       "The numbers here are for initial resuscitation only; vasopressor doses and pressure targets are in the vasopressor topic, cardiogenic shock stages in their own topic, and fluid responsiveness in the fluid-response topic. (StatPearls 2023)"
+      ]
+     },
+     "numbers": [
+      {
+       "ar": "سوايل الصدمة الإنتانية",
+       "en": "Septic shock crystalloid",
+       "value": "30 مل/كجم في أول 3 ساعات",
+       "value_en": "30 mL/kg within 3 hours"
+      },
+      {
+       "ar": "المضاد الحيوي",
+       "en": "Antibiotics",
+       "value": "في أول ساعة",
+       "value_en": "within the first hour"
+      },
+      {
+       "ar": "سوايل نقص الحجم",
+       "en": "Hypovolaemic fluid",
+       "value": "من 2 إلى 4 لتر",
+       "value_en": "2 to 4 L"
+      },
+      {
+       "ar": "سوايل الأنافيلاكسي",
+       "en": "Anaphylaxis fluid",
+       "value": "من 4 إلى 6 لتر",
+       "value_en": "4 to 6 L"
+      },
+      {
+       "ar": "وفيات الصدمة الإنتانية",
+       "en": "Septic shock mortality",
+       "value": "من 40% إلى 50%",
+       "value_en": "40% to 50%"
+      }
+     ],
+     "error": {
+      "ar": "غلطة: تعالج كل صدمة بنفس السوايل بنفس السرعة. الإنتانية هي اللي بتاخد 30 مل/كجم بسرعة، أما الانسدادية والقلبية فالسوايل فيها بحذر وبتتقيّم في كل خطوة.",
+      "en": "Error: treating every shock with the same fluid at the same speed. Septic shock is the one that gets 30 mL/kg quickly, while in obstructive and cardiogenic shock fluid is given cautiously and reassessed at every step."
+     },
+     "sources": [
+      "sp_shock"
+     ],
+     "figures": []
     }
    ]
   },
@@ -10880,6 +10959,11 @@
    "ar": "EASL 2018، إرشاد تدبير مريض التليف الكبدي المتأزم (doi:10.1016/j.jhep.2018.03.024)",
    "en": "EASL 2018, clinical practice guidelines on decompensated cirrhosis (doi:10.1016/j.jhep.2018.03.024)",
    "url": "https://easl.eu/wp-content/uploads/2018/10/decompensated-cirrhosis-English-report.pdf"
+  },
+  "sp_shock": {
+   "ar": "StatPearls 2023، Shock (آخر تحديث 24 يوليو 2023)",
+   "en": "StatPearls 2023, Shock (last update 24 July 2023)",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK531492/"
   }
  },
  "probe_types": [
