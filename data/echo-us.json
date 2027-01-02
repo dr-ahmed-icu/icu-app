@@ -13642,6 +13642,105 @@
      "figures": []
     }
    ]
+  },
+  {
+   "id": "liver",
+   "ar": "وظايف الكبد",
+   "en": "Liver chemistry",
+   "topics": [
+    {
+     "id": "liver-patterns",
+     "ar": "أنماط تحاليل الكبد",
+     "en": "Patterns of liver chemistry tests",
+     "level1": {
+      "ar": [
+       "أول قرار في تحاليل كبد غير طبيعية هو النمط، مش الرقم: خلوي، ولا انسدادي، ولا مختلط، ولا بيليروبين لوحده (ACG 2017).",
+       "النمط الخلوي: ارتفاع غير متناسب في ⁦AST⁩ و⁦ALT⁩ مقارنة بالـ⁦ALP⁩ · والانسدادي العكس · والمختلط الاتنين مع بعض (ACG 2017).",
+       "نسبة ⁦R⁩ = (ALT ÷ الحد الأعلى الطبيعي للـALT) ÷ (ALP ÷ الحد الأعلى الطبيعي للـALP) · أكبر من 5 خلوي، وأقل من 2 انسدادي، ومن 2 إلى 5 مختلط (ACG 2017).",
+       "درجات الارتفاع: أقل من ضعف الحد حدّي، ومن 2 إلى 5 أضعاف خفيف، ومن 5 إلى 15 متوسط، وأكبر من 15 شديد، وأكبر من 10,000 وحدة ضخم (ACG 2017).",
+       "أكبر من 15 ضعف أو أكبر من 10,000: ضيف تسمم الباراسيتامول والاعتلال الكبدي الإقفاري (⁦shock liver⁩) (ACG 2017).",
+       "الحد الأعلى الطبيعي الحقيقي للـALT في ناس سليمة من غير عوامل خطر: من 29 إلى 33 للرجال، ومن 19 إلى 25 للنساء · والمختبر بيختلف، فاعتمد حد مختبرك (ACG 2017).",
+       "ALT طبيعي مش معناه إن مفيش مرض كبدي (ACG 2017).",
+       "فشل كبدي حاد: زمن بروثرومبين طويل واعتلال دماغي في مريض مفيهوش مرض كبدي معروف · تقييم فوري بغض النظر عن مستوى ⁦ALT⁩ (ACG 2017).",
+       "الـ⁦ALP⁩ العالي: أول خطوة سونار على المرارة والجهاز المراري، ولو طلع طبيعي فكّر في أسباب داخل الكبد (ACG 2017).",
+       "البيليروبين العالي: افصله مباشر وغير مباشر · والمباشر معناه مرض خلوي أو انسداد مراري في أغلب الحالات (ACG 2017)."
+      ],
+      "en": [
+       "The first decision on abnormal liver tests is the pattern, not the number: hepatocellular, cholestatic, mixed, or isolated hyperbilirubinaemia. (ACG 2017)",
+       "Hepatocellular means AST and ALT rise out of proportion to ALP, cholestatic is the reverse, and mixed is both together. (ACG 2017)",
+       "The R ratio = (ALT divided by the ALT upper limit of normal) divided by (ALP divided by the ALP upper limit of normal). Above 5 is hepatocellular, below 2 cholestatic, and 2 to 5 mixed. (ACG 2017)",
+       "Grades of elevation: under twice the upper limit is borderline, 2 to 5 times mild, 5 to 15 times moderate, above 15 times severe, and above 10,000 units massive. (ACG 2017)",
+       "Above 15 times or above 10,000: add paracetamol toxicity and ischaemic hepatopathy (shock liver). (ACG 2017)",
+       "The true upper limit of normal for ALT in healthy people without risk factors is 29 to 33 for men and 19 to 25 for women, and it differs between labs, so use your own lab's limit. (ACG 2017)",
+       "A normal ALT does not exclude significant liver disease. (ACG 2017)",
+       "Acute liver failure means a prolonged prothrombin time plus encephalopathy in a patient without known liver disease, and it needs immediate assessment whatever the ALT. (ACG 2017)",
+       "A raised ALP: first step is ultrasound of the biliary tree, and if that is normal think of intrahepatic causes. (ACG 2017)",
+       "A raised bilirubin: fractionate it into direct and indirect, and a conjugated rise means hepatocellular disease or biliary obstruction in most settings. (ACG 2017)"
+      ]
+     },
+     "level2": {
+      "ar": [
+       "ارتفاع غير متناسب في ⁦AST⁩ و⁦ALT⁩ مقارنة بالـ⁦ALP⁩ · ونسبة ⁦R⁩ أكبر من 5 (ACG 2017)",
+       "ارتفاع غير متناسب في ⁦ALP⁩ مقارنة بالـ⁦AST⁩ و⁦ALT⁩ · ونسبة ⁦R⁩ أقل من 2 (ACG 2017)",
+       "ارتفاع في ⁦ALP⁩ وفي ⁦AST⁩/⁦ALT⁩ مع بعض · ونسبة ⁦R⁩ من 2 إلى 5 (ACG 2017)",
+       "بيليروبين عالي مع ⁦ALP⁩ و⁦AST⁩/⁦ALT⁩ طبيعيين · وافصله مباشر وغير مباشر (ACG 2017)",
+       "ابحث عن فيروس ⁦B⁩ و⁦C⁩، والكحول، والكبد الدهني غير الكحولي، والهيموكروماتوز، ومرض ويلسون، ونقص ألفا-1 أنتي تريبسين، والتهاب الكبد المناعي الذاتي، والأدوية والمكملات (ACG 2017)",
+       "ضيف على اللي فوق: التهاب الكبد ⁦A⁩ و⁦B⁩ و⁦C⁩ الحاد (ACG 2017)",
+       "ضيف على اللي فوق: تسمم الباراسيتامول والاعتلال الكبدي الإقفاري (⁦shock liver⁩) (ACG 2017)",
+       "انحلال العضلات، وإصابة عضلة القلب، وأمراض الغدة الدرقية، وانحلال الدم، وضربة الشمس، والمجهود العنيف، و⁦macro-AST⁩، وقصور الكظر (ACG 2017)",
+       "أكّده بارتفاع ⁦GGT⁩ · ومتستخدمش ⁦GGT⁩ كاختبار فحص لوحده · واطلب ⁦AMA⁩ للالتهاب المراري الأولي، و⁦MRCP⁩ أو ⁦ERCP⁩ مع ⁦IgG4⁩ للالتهاب المصلب (ACG 2017)",
+       "زمن بروثرومبين طويل أو اعتلال دماغي = تحويل فوري لمتخصص كبد (ACG 2017)",
+       "الملخص مش فيه أرقام للـ⁦INR⁩ ولا للأمونيا ولا مدة المتابعة، ومش فيه بروتوكول خاص بالعناية · واللي مكتوب هنا هو اللي في النص بالحرف (ACG 2017)"
+      ],
+      "en": [
+       "AST and ALT rise out of proportion to ALP, and the R ratio is above 5. (ACG 2017)",
+       "ALP rises out of proportion to AST and ALT, and the R ratio is below 2. (ACG 2017)",
+       "Both ALP and AST/ALT are raised, and the R ratio is 2 to 5. (ACG 2017)",
+       "A raised bilirubin with normal ALP and AST/ALT, and it should be fractionated into direct and indirect. (ACG 2017)",
+       "Look for hepatitis B and C, alcohol, non-alcoholic fatty liver, haemochromatosis, Wilson's disease, alpha-1-antitrypsin deficiency, autoimmune hepatitis, and drugs or supplements. (ACG 2017)",
+       "Add to the above: acute hepatitis A, B and C. (ACG 2017)",
+       "Add to the above: paracetamol toxicity and ischaemic hepatopathy (shock liver). (ACG 2017)",
+       "Muscle damage or rhabdomyolysis, cardiac muscle injury, thyroid disease, haemolysis, heat stroke, strenuous exercise, macro-AST, and adrenal insufficiency. (ACG 2017)",
+       "Confirm it with a raised GGT, do not use GGT as a screening test on its own, request AMA for primary biliary cholangitis, and MRCP or ERCP with IgG4 for primary sclerosing cholangitis. (ACG 2017)",
+       "A prolonged prothrombin time or encephalopathy means immediate referral to a liver specialist. (ACG 2017)",
+       "The summary gives no numbers for INR, ammonia or follow-up intervals, and no ICU-specific protocol; what is written here is what the text states. (ACG 2017)"
+      ]
+     },
+     "numbers": [
+      {
+       "ar": "نسبة ⁦R⁩",
+       "en": "R ratio",
+       "value": "أكبر من 5 خلوي · أقل من 2 انسدادي · من 2 إلى 5 مختلط (ACG 2017)",
+       "value_en": "above 5 hepatocellular, below 2 cholestatic, 2 to 5 mixed (ACG 2017)"
+      },
+      {
+       "ar": "درجات ارتفاع ⁦ALT⁩/⁦AST⁩",
+       "en": "Grades of ALT/AST elevation",
+       "value": "أقل من 2 حدّي · 2 إلى 5 خفيف · 5 إلى 15 متوسط · أكبر من 15 شديد (ACG 2017)",
+       "value_en": "under 2 borderline, 2 to 5 mild, 5 to 15 moderate, above 15 severe (ACG 2017)"
+      },
+      {
+       "ar": "ارتفاع ضخم",
+       "en": "Massive elevation",
+       "value": "أكبر من 10,000 وحدة (ACG 2017)",
+       "value_en": "above 10,000 IU/L (ACG 2017)"
+      },
+      {
+       "ar": "الحد الأعلى الطبيعي للـ⁦ALT⁩",
+       "en": "Upper limit of normal for ALT",
+       "value": "من 29 إلى 33 للرجال، ومن 19 إلى 25 للنساء (ACG 2017)",
+       "value_en": "29 to 33 for men and 19 to 25 for women (ACG 2017)"
+      }
+     ],
+     "error": {
+      "ar": "أشهر غلطة: تشوف ⁦ALT⁩ عالي وتطلب فيروسات وبس، وتنسى الأسباب غير الكبدية والاعتلال الإقفاري، أو تفسر ⁦ALP⁩ عالي على إنه كبدي من غير ⁦GGT⁩ وسونار (ACG 2017)",
+      "en": "Commonest error: seeing a high ALT, ordering hepatitis serology only, and missing the non-hepatic causes and ischaemic hepatopathy, or calling a raised ALP hepatic without GGT and ultrasound. (ACG 2017)"
+     },
+     "sources": [
+      "acg17"
+     ]
+    }
+   ]
   }
  ],
  "sources": {
@@ -14442,6 +14541,11 @@
    "ar": "⁦Zuercher P⁩ وآخرون، 2019 · عسر البلع في العناية المركزة: الوبائيات والآليات والتدبير السريري، ⁦Critical Care⁩ 2019;23:103 (نُشر 28 مارس 2019، doi:10.1186/s13054-019-2400-2)",
    "en": "Zuercher P, Moret CS, Dziewas R, Schefold JC. Dysphagia in the intensive care unit: epidemiology, mechanisms, and clinical management. Critical Care 2019;23:103 (published 28 March 2019, doi:10.1186/s13054-019-2400-2)",
    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6438038/"
+  },
+  "acg17": {
+   "ar": "إرشاد الكلية الأمريكية لأمراض الجهاز الهضمي 2017 · تقييم تحاليل الكبد غير الطبيعية، ⁦Am J Gastroenterol⁩ 2017;112:18-35، doi:10.1038/ajg.2016.517 (نُشر أونلاين 20 ديسمبر 2016) · النسخة اللي قريت منها هي ملخص الإرشاد المنشور على موقع الكلية",
+   "en": "ACG Clinical Guideline: Evaluation of Abnormal Liver Chemistries. Am J Gastroenterol 2017;112:18-35, doi:10.1038/ajg.2016.517 (published online 20 December 2016). The copy read was the guideline summary published by the College.",
+   "url": "https://acgcdn.gi.org/wp-content/uploads/2018/04/ACG-Abnormal-Liver-Chemistries-Guideline-Summary.pdf"
   }
  },
  "probe_types": [
