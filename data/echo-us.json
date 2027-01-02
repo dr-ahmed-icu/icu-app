@@ -9768,6 +9768,114 @@
       "atschest2017"
      ],
      "figures": []
+    },
+    {
+     "id": "wean-dysphagia",
+     "ar": "البلع بعد نزع الأنبوبة",
+     "en": "Swallowing after extubation",
+     "level1": {
+      "ar": [
+       "البلع غير الآمن بعد نزع الأنبوبة (⁦post-extubation dysphagia⁩) بيحصل أكتر مما بيتوقع، وبيستمر بعد خروج العناية (Zuercher 2019).",
+       "في أكبر دراسة فحصت كل المرضى بشكل منهجي (1304 مريض): 12.4% عندهم بلع غير آمن، و18.3% في الدخول الطارئ غير المنتقى (Zuercher 2019).",
+       "الخطر مش بسيط: الوفاة بعد 90 يوم بزيادة 9.2% في اللي عندهم بلع غير آمن، بعد تعديل العوامل المربكة (Zuercher 2019).",
+       "المشكلة إنه مش بيتفحص روتينيًا في معظم العنايات، فالعدد الحقيقي مش باين (Zuercher 2019).",
+       "أهم عامل خطر متفق عليه في المراجعة: مدة التنبيب والتهوية الميكانيكية (Zuercher 2019).",
+       "أول خطوة عملية: فحص بلع سريري منظم بواسطة تمريض مدرّب خلال ساعات قليلة من نزع الأنبوبة، وبعدها فحص خبير، ويفضّل تأكيد بـ⁦FEES⁩ (Zuercher 2019).",
+       "مفيش في المراجعة اختبار واحد معتمد ولا بروتوكول موحد؛ بتعرض الأدوات المتاحة وتقول مفيش توافق دولي على التعريف (Zuercher 2019).",
+       "خطوط العلاج التلاتة: تعديل قوام الأكل، وأوضاع ومناورات تعويضية، وتدخلات لتحسين البلع (Zuercher 2019).",
+       "القاعدة اللي بتمنع الأذى: مفيش أكل ولا شرب بالفم لحد ما الفحص يخلص، والوعي لوحده مش دليل على بلع آمن (Zuercher 2019)."
+      ],
+      "en": [
+       "Unsafe swallowing after extubation (post-extubation dysphagia) is commoner than expected and often persists beyond ICU discharge. (Zuercher 2019)",
+       "In the largest study that screened every patient systematically (1304 patients), 12.4% had unsafe swallowing, and 18.3% of unselected emergency admissions did. (Zuercher 2019)",
+       "The risk is not small: 90-day mortality was 9.2% higher in patients with unsafe swallowing after adjustment for confounders. (Zuercher 2019)",
+       "The problem is that most ICUs do not screen for it routinely, so the real number stays hidden. (Zuercher 2019)",
+       "The risk factor the review settles on most: duration of intubation and mechanical ventilation. (Zuercher 2019)",
+       "First practical step: a structured bedside swallowing screen by trained nurses within a few hours of extubation, then an expert examination, ideally confirmed with FEES. (Zuercher 2019)",
+       "The review gives no single approved test and no unified protocol; it lists the available tools and says there is no international consensus on definitions. (Zuercher 2019)",
+       "The three treatment pillars: texture modification, postural changes and compensatory manoeuvres, and interventions to improve swallowing. (Zuercher 2019)",
+       "The rule that prevents harm: nothing by mouth until the screen is done, and consciousness alone is not evidence of safe swallowing. (Zuercher 2019)"
+      ]
+     },
+     "level2": {
+      "ar": [
+       "المدى في مراجعة منهجية سنة 2010: من 3 إلى 62% في 14 دراسة و3520 مريض · المدى الواسع سببه اختلاف تصميم الدراسات واختيار المرضى وأعدادهم الصغيرة (Zuercher 2019)",
+       "البلع غير الآمن فضل لحد خروج العناية في أكتر من 80% من الحالات، وأكتر من 60% كان عندهم مشكلة لسه عند خروج المستشفى (Zuercher 2019)",
+       "ست آليات مقترحة: رضح مباشر من الأنبوبة، واعتلال عضلي عصبي، ونقص الإحساس الحنجري، واضطراب الوعي، وارتجاع مريئي، وعدم تزامن التنفس مع البلع · والمراجعة بتقول الآلية الدقيقة لسه مش مفهومة (Zuercher 2019)",
+       "أكثر حاجة الدراسات بتنفيها كعوامل خطر: ⁦APACHE II⁩ و⁦SOFA⁩، و⁦BMI⁩، والجنس، والأمراض المزمنة زي الضغط والسكر والكلى والقلب، والتدخين، ومقاس الأنبوبة (Zuercher 2019)",
+       "المراجعة بتعرض أدوات سريرية كتير (⁦BSE⁩، ⁦V-VST⁩، ⁦MASA⁩، ⁦GUSS⁩) ومفيش واحدة مثبت إنها الأفضل في العناية · ومفيش نص فيها على بروتوكول اختبار ماء محدد بالتفصيل (Zuercher 2019)",
+       "⁦FEES⁩ بتتعمل على السرير بمنظار رفيع من الأنف · ودرجة ⁦PAS⁩ من 1 (لا اختراق) لـ8 (شفط من غير كحة، يعني شفط صامت) (Zuercher 2019)",
+       "⁦VFSS⁩ بتحتاج نقل المريض لقسم الأشعة، وبتشوف مراحل البلع الأربعة كلها · لكن الشفط اللي بيحصل أثناء البلع نفسه مش بيتشاف في ⁦FEES⁩ بسبب ⁦white out⁩ من ارتفاع الحنك الرخو (Zuercher 2019)",
+       "المريض بيضغط اللقمة على الحنك الصلب بأقصى قوة لحد 3 ثواني، وده بيرفع الحنجرة وبيحسّن فتح العضلة العاصرة العلوية للمريء وتنضيف البقايا (Zuercher 2019)",
+       "وضع الرأس لتحت بيقلل المسافة بين قاعدة اللسان وجدار البلعوم الخلفي، فبيضيّق المجرى ويقلل خطر دخول اللقمة بدري أو الشفط في اللي عندهم تأخر في منعكس البلع (Zuercher 2019)",
+       "العلاج المكثف بخمس تدريبات في الأسبوع فعّال أكتر في المرحلة الحادة من عسر البلع (Zuercher 2019)",
+       "⁦PES⁩ اتدرب في عسر البلع بعد السكتة: في مرضى عندهم فشل فك الأنبوبة الرغامية، نسبة فك الأنبوبة كانت 75% مع ⁦PES⁩ مقابل 20% في المجموعة الشام · وده في السكتة، مش في كل مريض عناية (Zuercher 2019)"
+      ],
+      "en": [
+       "The range in a 2010 systematic review: 3 to 62% across 14 studies and 3520 patients, and the wide range comes from differences in design, patient selection and small numbers. (Zuercher 2019)",
+       "Unsafe swallowing persisted until ICU discharge in more than 80% of cases, and more than 60% still had a problem at hospital discharge. (Zuercher 2019)",
+       "Six proposed mechanisms: direct trauma from the tube, neuromyopathy, reduced laryngeal sensation, impaired consciousness, gastro-oesophageal reflux, and dyssynchrony between breathing and swallowing. The review says the exact mechanism is still not understood. (Zuercher 2019)",
+       "Most consistently rejected as risk factors: APACHE II and SOFA, BMI, sex, chronic conditions such as hypertension, diabetes, kidney disease and heart failure, smoking, and tube size. (Zuercher 2019)",
+       "The review lists many bedside tools (BSE, V-VST, MASA, GUSS) with no single one proven best in ICU, and it does not describe a specific water-swallow protocol in detail. (Zuercher 2019)",
+       "FEES is done at the bedside with a thin endoscope through the nose, and the PAS scale runs from 1 (no penetration) to 8 (aspiration without coughing, meaning silent aspiration). (Zuercher 2019)",
+       "VFSS needs transfer to radiology and shows all four phases of swallowing, while aspiration that happens during the swallow itself cannot be seen on FEES because of the white-out from soft palate elevation. (Zuercher 2019)",
+       "The patient presses the bolus against the hard palate as hard as possible for up to 3 seconds, which lifts the larynx and improves opening of the upper oesophageal sphincter and clearance of residue. (Zuercher 2019)",
+       "Chin-down posture reduces the distance between the tongue base and the posterior pharyngeal wall, narrowing the airway and lowering the risk of premature spill or aspiration in patients with a delayed swallow reflex. (Zuercher 2019)",
+       "Intensive therapy with five sessions a week is more effective in the acute stage of dysphagia. (Zuercher 2019)",
+       "PES was studied in post-stroke dysphagia: in patients who failed decannulation, decannulation was 75% with PES versus 20% in the sham group, and that is in stroke, not in every ICU patient. (Zuercher 2019)"
+      ]
+     },
+     "numbers": [
+      {
+       "ar": "حدوث البلع غير الآمن",
+       "en": "Incidence of unsafe swallowing",
+       "value": "12.4% في 1304 مريض، و18.3% في الدخول الطارئ غير المنتقى (Zuercher 2019)",
+       "value_en": "12.4% in 1304 patients, and 18.3% of unselected emergency admissions (Zuercher 2019)"
+      },
+      {
+       "ar": "المدى في المراجعة المنهجية",
+       "en": "Range in the systematic review",
+       "value": "من 3 إلى 62% في 14 دراسة (Zuercher 2019)",
+       "value_en": "3 to 62% across 14 studies (Zuercher 2019)"
+      },
+      {
+       "ar": "زيادة الوفاة بعد 90 يوم",
+       "en": "Excess 90-day mortality",
+       "value": "9.2% (Zuercher 2019)",
+       "value_en": "9.2% (Zuercher 2019)"
+      },
+      {
+       "ar": "استمرار المشكلة",
+       "en": "Persistence",
+       "value": "أكتر من 80% لحد خروج العناية، وأكتر من 60% لحد خروج المستشفى (Zuercher 2019)",
+       "value_en": "more than 80% to ICU discharge, and more than 60% to hospital discharge (Zuercher 2019)"
+      },
+      {
+       "ar": "درجة ⁦PAS⁩",
+       "en": "PAS scale",
+       "value": "من 1 (لا اختراق) إلى 8 (شفط صامت) (Zuercher 2019)",
+       "value_en": "1 (no penetration) to 8 (silent aspiration) (Zuercher 2019)"
+      },
+      {
+       "ar": "مناورة ⁦Mendelsohn⁩",
+       "en": "Mendelsohn manoeuvre",
+       "value": "ضغط لحد 3 ثواني (Zuercher 2019)",
+       "value_en": "press for up to 3 seconds (Zuercher 2019)"
+      },
+      {
+       "ar": "كثافة العلاج",
+       "en": "Treatment intensity",
+       "value": "خمس تدريبات في الأسبوع (Zuercher 2019)",
+       "value_en": "five sessions a week (Zuercher 2019)"
+      }
+     ],
+     "error": {
+      "ar": "أشهر غلطة: تسمح بأكل أو شرب لمجرد إن المريض صاحي وبيتكلم وبينفخ كويس، من غير فحص بلع منظم · والشفط الصامت (درجة 8 على ⁦PAS⁩) مش بيتشاف بالكحة ولا بدرجة الوعي (Zuercher 2019)",
+      "en": "Commonest error: allowing food or drink just because the patient is awake, talking and coughing well, without a structured swallowing screen. Silent aspiration (PAS grade 8) is not detected by cough or by level of consciousness. (Zuercher 2019)"
+     },
+     "sources": [
+      "zuercher19"
+     ]
     }
    ]
   },
@@ -14329,6 +14437,11 @@
    "ar": "⁦GE CARESCAPE R860⁩، دليل المستخدم، إصدار السوفتوير 10 · الفصل 8: الإنذارات واستكشاف الأعطال · جدول الإنذار والسبب والحل · رقم المستند 2065490-001",
    "en": "GE CARESCAPE R860 User's Reference Manual, Software Revision 10, chapter 8 (Alarms and troubleshooting), alarm/cause/action table, document 2065490-001",
    "url": "https://sakomed.com/wp-content/uploads/2026/08/CARESCAPE%E2%84%A2-R860-Ventilator-User-Manual.pdf"
+  },
+  "zuercher19": {
+   "ar": "⁦Zuercher P⁩ وآخرون، 2019 · عسر البلع في العناية المركزة: الوبائيات والآليات والتدبير السريري، ⁦Critical Care⁩ 2019;23:103 (نُشر 28 مارس 2019، doi:10.1186/s13054-019-2400-2)",
+   "en": "Zuercher P, Moret CS, Dziewas R, Schefold JC. Dysphagia in the intensive care unit: epidemiology, mechanisms, and clinical management. Critical Care 2019;23:103 (published 28 March 2019, doi:10.1186/s13054-019-2400-2)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6438038/"
   }
  },
  "probe_types": [
