@@ -5233,7 +5233,7 @@
    ],
    "warnings": [
     {
-     "ar": "النشرة بتمنع أي تخفيف أو خلط بعد إذابة اإلى 5 مل: ممنوع يتضاف لأي محلول أو دوا تاني. ده حظر من النشرة، مش تفضيل.",
+     "ar": "النشرة بتمنع أي تخفيف أو خلط بعد الإذابة إلى 5 مل: ممنوع يتضاف لأي محلول أو دوا تاني. ده حظر من النشرة، مش تفضيل.",
      "en": "The label forbids any dilution or mixing after the 5 mL reconstitution: it must not be added to any other solution or drug. A hard stop from the label, not a preference.",
      "source": "label"
     }
@@ -6068,7 +6068,7 @@
    ],
    "warnings": [
     {
-     "ar": "الجرعة دايمًا بالـ ⁦mg PE⁩ — واإلى ⁦50 mg PE⁩/مل ده تركيز الفيال، مش محتواه الكلي. الفيال 500 مجم ⁦PE⁩ فيه 10 مل، والفيال 100 مجم ⁦PE⁩ فيه 2 مل. قراية التركيز على إنه المحتوى بتدي جرعة أكبر مرتين أو عشرة.",
+     "ar": "الجرعة دايمًا بالـ ⁦mg PE⁩ — والـ⁦50 mg PE⁩/مل ده تركيز الفيال، مش محتواه الكلي. الفيال 500 مجم ⁦PE⁩ فيه 10 مل، والفيال 100 مجم ⁦PE⁩ فيه 2 مل. قراية التركيز على إنه المحتوى بتدي جرعة أكبر مرتين أو عشرة.",
      "en": "The dose is always in mg PE. 50 mg PE/mL is the vial's concentration, not its total content: the 500 mg PE vial holds 10 mL and the 100 mg PE vial holds 2 mL. Reading the concentration as the content has produced two- and ten-fold overdoses.",
      "source": "label"
     }
