@@ -9772,6 +9772,143 @@
    ]
   },
   {
+   "id": "valarms",
+   "ar": "إنذارات الفنت",
+   "en": "Ventilator alarms",
+   "topics": [
+    {
+     "id": "valarms-all",
+     "ar": "إنذارات الفنت: السبب والحل",
+     "en": "Ventilator alarms: cause and fix",
+     "level1": {
+      "ar": [
+       "أغلب الإنذارات سببها المريض أو الدايرة، مش الماكينة · فقبل ما تلمس أي إعداد: شوف المريض، وبعدين امشي على الدايرة من المريض ناحية الماكينة (GE R860 SW Rev 10).",
+       "الإنذارات هنا مقسومة أربع مجموعات: ضغط عالي، وضغط واطي أو تسريب، وحجم و⁦apnea⁩، وأعطال تقنية (GE R860 SW Rev 10).",
+       "أخطر إنذار ضغط عالي: ⁦Ppeak high⁩ · الأرجح انسداد في الدايرة أو في فلاترها، والحل بترتيب: المريض، وبعدين الأنبوبة، وبعدين الفلاتر، وبعدين الإعدادات (GE R860 SW Rev 10).",
+       "الضغط الواطي والتسريب: ⁦Ppeak low⁩ و⁦Circuit leak⁩ و⁦Patient disconnected⁩ · الأرجح تسريب أو فصل، والحل بيبدأ من وصلات الدايرة (GE R860 SW Rev 10).",
+       "الحجم و⁦apnea⁩ : ⁦Apnea⁩ معناها مفيش نفس صالح خلال الوقت المضبوط، والماكينة بتدخل ⁦backup ventilation⁩ لوحدها (GE R860 SW Rev 10).",
+       "الأعطال التقنية مش بتتحل من الإعدادات: مصدر الأكسجين، ومصدر الهوا، والبطارية، وأعطال السنسورات · دي شغلها خدمة أو مصدر خارجي (GE R860 SW Rev 10).",
+       "كل إنذار ليه حد مضبوط في ⁦Alarm Setup⁩ · والحد بيتظبط على المريض، ومش بيتظبط عشان الصوت يهدى (GE R860 SW Rev 10).",
+       "تحت: لكل إنذار السبب الأرجح، والحل بالترتيب اللي يتعمل في السرير، واللي تتأكد منه الأول قبل أي إعداد (GE R860 SW Rev 10).",
+       "النسخة اللي اشتغلت منها هي إصدار السوفتوير 10 ورقم المستند 2065490-001 · الدليل مكتوب عليه إصدار ورقم مستند، مش تاريخ نشر · وده اللي أنا بنسب له كل بند فوق (GE R860 SW Rev 10)."
+      ],
+      "en": [
+       "Most alarms come from the patient or the circuit, not the machine, so before touching any setting look at the patient, then walk the circuit from the patient towards the machine. (GE R860 SW Rev 10)",
+       "The alarms here fall into four groups: high pressure, low pressure or leak, volume and apnea, and technical faults. (GE R860 SW Rev 10)",
+       "The most dangerous high-pressure alarm is Ppeak high: most likely an occlusion in the circuit or its filters, and the order is patient, then tube, then filters, then settings. (GE R860 SW Rev 10)",
+       "Low pressure and leak: Ppeak low, Circuit leak and Patient disconnected, most likely a leak or a disconnection, and the fix starts at the circuit connections. (GE R860 SW Rev 10)",
+       "Volume and apnea: Apnea means no valid breath within the set time, and the ventilator starts backup ventilation on its own. (GE R860 SW Rev 10)",
+       "Technical faults are not fixed from the settings: the oxygen supply, the air supply, the battery and sensor faults belong to service or an external source. (GE R860 SW Rev 10)",
+       "Every alarm has a limit set in Alarm Setup, and the limit is set for the patient, not set to quieten the sound. (GE R860 SW Rev 10)",
+       "Below: for each alarm the most likely cause, the bedside fix in order, and what to check first before any setting. (GE R860 SW Rev 10)",
+       "The copy used is Software Revision 10, document 2065490-001. The manual carries an edition and a document number rather than a publication date, and every item above is attributed to it. (GE R860 SW Rev 10)"
+      ]
+     },
+     "level2": {
+      "ar": [
+       "⁦Ppeak high⁩ : الضغط المقاس عدّى ⁦Pmax⁩ · الأرجح انسداد في الدايرة أو في فلاترها · الترتيب: شوف المريض الأول، وبعدين الأنبوبة (متعوجة أو فيها إفرازات)، وبعدين الفلاتر، وبعدين الإعدادات والحد (GE R860 SW Rev 10)",
+       "⁦Plimit reached⁩ : الضغط وصل ⁦Plimit⁩ المضبوط · الأرجح مقاومة عالية أو مريض مش متزامن، أو تدفق الـ⁦nebulizer⁩ عالي · الترتيب: راجع إعدادات المود وتدفق الـ⁦nebulizer⁩ قبل ما ترفع ⁦Plimit⁩ (GE R860 SW Rev 10)",
+       "⁦Sustained airway pressure⁩ : ضغط عالي مستمر · الأرجح انسداد · الترتيب: لو الضغط مش بيرجع، افصل المريض واتّهوّي بالكيس، وبعدها شوف الانسداد (GE R860 SW Rev 10)",
+       "⁦Relief valve opened⁩ : الماكينة فتحت صمام الأمان عند ضغط متطرف · الأرجح انسداد في الدايرة أو في فلتر أو في سنسور التدفق الخارج · الترتيب: المريض، وبعدها الانسداد، وبعدها راجع ⁦Pmax⁩ (GE R860 SW Rev 10)",
+       "⁦PEEPe high⁩ : الضغط الانتهائي أعلى من الحد · الترتيب: راجع إعدادات التهوية، وبعدها الحد في ⁦Alarm Setup⁩ (GE R860 SW Rev 10)",
+       "⁦Ppeak low⁩ : الضغط المقاس أقل من الحد · الأرجح تسريب في الدايرة أو في المجرى الهوائي · الترتيب: المريض، وبعدها الوصلات، وبعدها الإعدادات والحد (GE R860 SW Rev 10)",
+       "⁦Patient disconnected⁩ : المريض مفصول · الماكينة بتحس بضغط زفير أو تدفق واطي · الترتيب: شوف المريض، وبعدها التسريب، وبعدها وقت ⁦Tdisconnect⁩ في ⁦Alarm Setup⁩ (GE R860 SW Rev 10)",
+       "⁦Circuit leak⁩ : نسبة التسريب عدّت الحد · الترتيب: دور على التسريب من المريض للماكينة، ونضّف أو غيّر سنسور التدفق الخارج (GE R860 SW Rev 10)",
+       "⁦PEEPe low⁩ : الضغط الانتهائي أقل من الحد · الأرجح تسريب · الترتيب: المريض، وبعدها التسريب، وبعدها الإعدادات (GE R860 SW Rev 10)",
+       "⁦No patient effort⁩ : مفيش trigger من المريض خلال الوقت المضبوط · الترتيب: شوف المريض (مهدّى زيادة؟)، وبعدها التسريب، وبعدها وقت ⁦Patient Effort⁩ (GE R860 SW Rev 10)",
+       "⁦Apnea⁩ : مفيش نفس صالح خلال الوقت المضبوط · الترتيب: المريض، وبعدها التسريب، وبعدها وقت ⁦Apnea Time⁩ في ⁦Alarm Setup⁩ · والماكينة بتدخل ⁦backup ventilation⁩ لوحدها (GE R860 SW Rev 10)",
+       "⁦Backup ventilation on⁩ : الماكينة شغالة على إعدادات الـ⁦backup⁩ بعد ⁦apnea⁩ · الترتيب: المريض والإعدادات، وبعدها ترجع للمود القديم أو تكمل على الـ⁦backup⁩ (GE R860 SW Rev 10)",
+       "⁦VTexp low⁩ : الحجم الزفيري أقل من الحد لتلات أنفاس · الأرجح تسريب · الترتيب: المريض، وبعدها التسريب، وبعدها الإعدادات والحد (GE R860 SW Rev 10)",
+       "⁦Tidal volume not delivered⁩ : الماكينة ديّت أقل من الحجم المضبوط بـ20% لمدة ست أنفاس · الترتيب: دور على تسريب، وبعدها راجع الإعدادات (GE R860 SW Rev 10)",
+       "⁦MVexp low⁩ و⁦MVexp high⁩ : الحجم الدقيقي الزفيري بره الحد · الترتيب: حالة المريض، وبعدها الإعدادات، وبعدها الحد (GE R860 SW Rev 10)",
+       "⁦RR low⁩ و⁦RR high⁩ : معدل النفس بره الحد · الترتيب: حالة المريض، وبعدها التسريب، وبعدها الإعدادات (GE R860 SW Rev 10)",
+       "⁦O2 supply pressure low⁩ : ضغط الأكسجين أقل من 24.3 ⁦psig⁩ لأكتر من 0.5 ثانية · الماكينة بقت بتدي هوا بس · الترتيب: وصلة الأكسجين، وبعدها المصدر (GE R860 SW Rev 10)",
+       "⁦O2 supply pressure high⁩ : ضغط الأكسجين أعلى من 95 ⁦psig⁩ لأكتر من 0.5 ثانية · الترتيب: المصدر، وخلي ⁦FiO2⁩ على 21% (GE R860 SW Rev 10)",
+       "⁦Air and O2 supply pressure low⁩ : مصدر الهوا والأكسجين واطيين · الترتيب: شوف المصدرين ووصلاتهم (GE R860 SW Rev 10)",
+       "⁦Battery in use⁩ : الماكينة على البطارية · الترتيب: وصّلها بالكهربا، وبعدها شوف وصلات الكهربا (GE R860 SW Rev 10)",
+       "⁦System shutdown⁩ : وقت البطارية فاضل فيه 1 أو 5 أو 10 أو 20 دقيقة · الترتيب: وصّل الكهربا، وجهّز المريض للفصل والتهوية اليدوية (GE R860 SW Rev 10)",
+       "⁦Flow control valve error⁩ و⁦Inspiratory flow sensor error⁩ و⁦Cooling fan error⁩ و⁦Power supply error⁩ : أعطال داخلية · مفيش حل من الإعدادات · الترتيب: جهّز المريض للفصل لو التهوية بقت مش مضمونة، وبعدها خدمة (GE R860 SW Rev 10)"
+      ],
+      "en": [
+       "Ppeak high: measured pressure above Pmax. Most likely an occlusion in the circuit or its filters. Order: look at the patient first, then the tube (kinked or secretions), then the filters, then the settings and the limit. (GE R860 SW Rev 10)",
+       "Plimit reached: pressure has reached the set Plimit. Most likely high resistance or asynchrony, or a high nebulizer flow. Order: review the mode settings and the nebulizer flow before raising Plimit. (GE R860 SW Rev 10)",
+       "Sustained airway pressure: high pressure that persists. Most likely an occlusion. Order: if the pressure does not fall, disconnect the patient and ventilate by bag, then look for the occlusion. (GE R860 SW Rev 10)",
+       "Relief valve opened: the ventilator opened its relief valve at an extreme pressure. Most likely an occlusion in the circuit, a filter or the expiratory flow sensor. Order: the patient, then the occlusion, then review Pmax. (GE R860 SW Rev 10)",
+       "PEEPe high: end-expiratory pressure above the limit. Order: review the ventilation settings, then the limit in Alarm Setup. (GE R860 SW Rev 10)",
+       "Ppeak low: measured pressure below the limit. Most likely a leak in the circuit or the airway. Order: the patient, then the connections, then the settings and the limit. (GE R860 SW Rev 10)",
+       "Patient disconnected: the patient is off the circuit, sensed as low expiratory pressure or flow. Order: the patient, then the leak, then the Tdisconnect time in Alarm Setup. (GE R860 SW Rev 10)",
+       "Circuit leak: the leak percentage is above the set limit. Order: look for the leak from the patient towards the machine, then clean or replace the expiratory flow sensor. (GE R860 SW Rev 10)",
+       "PEEPe low: end-expiratory pressure below the limit. Most likely a leak. Order: the patient, then the leak, then the settings. (GE R860 SW Rev 10)",
+       "No patient effort: no trigger from the patient within the set time. Order: the patient (over-sedated?), then the leak, then the Patient Effort time. (GE R860 SW Rev 10)",
+       "Apnea: no valid breath within the set time. Order: the patient, then the leak, then the Apnea Time in Alarm Setup. The ventilator starts backup ventilation on its own. (GE R860 SW Rev 10)",
+       "Backup ventilation on: the ventilator is running its backup settings after an apnea. Order: the patient and the settings, then either return to the previous mode or continue on backup. (GE R860 SW Rev 10)",
+       "VTexp low: expired tidal volume below the limit for three breaths. Most likely a leak. Order: the patient, then the leak, then the settings and the limit. (GE R860 SW Rev 10)",
+       "Tidal volume not delivered: the ventilator delivered 20% less than the set tidal volume for six breaths. Order: look for a leak, then review the settings. (GE R860 SW Rev 10)",
+       "MVexp low and MVexp high: expired minute volume outside the limit. Order: the patient's condition, then the settings, then the limit. (GE R860 SW Rev 10)",
+       "RR low and RR high: respiratory rate outside the limit. Order: the patient's condition, then the leak, then the settings. (GE R860 SW Rev 10)",
+       "O2 supply pressure low: oxygen pressure below 24.3 psig for more than 0.5 seconds, and the ventilator delivers air only. Order: the oxygen connection, then the source. (GE R860 SW Rev 10)",
+       "O2 supply pressure high: oxygen pressure above 95 psig for more than 0.5 seconds. Order: the source, and set FiO2 to 21%. (GE R860 SW Rev 10)",
+       "Air and O2 supply pressure low: both supply pressures are low. Order: check both sources and their connections. (GE R860 SW Rev 10)",
+       "Battery in use: the ventilator is on its internal battery. Order: connect mains power, then check the mains connections. (GE R860 SW Rev 10)",
+       "System shutdown: battery time left is 1, 5, 10 or 20 minutes. Order: connect mains power, and prepare the patient for disconnection and manual ventilation. (GE R860 SW Rev 10)",
+       "Flow control valve error, Inspiratory flow sensor error, Cooling fan error and Power supply error are internal faults with no fix from the settings. Order: prepare the patient for disconnection if ventilation is no longer reliable, then call service. (GE R860 SW Rev 10)"
+      ]
+     },
+     "numbers": [
+      {
+       "ar": "ضغط الأكسجين العالي",
+       "en": "Oxygen supply pressure high",
+       "value": "أعلى من 95 ⁦psig⁩ لأكتر من 0.5 ثانية (GE R860 SW Rev 10)",
+       "value_en": "above 95 psig for more than 0.5 seconds (GE R860 SW Rev 10)"
+      },
+      {
+       "ar": "ضغط الأكسجين الواطي",
+       "en": "Oxygen supply pressure low",
+       "value": "أقل من 24.3 ⁦psig⁩ لأكتر من 0.5 ثانية (GE R860 SW Rev 10)",
+       "value_en": "below 24.3 psig for more than 0.5 seconds (GE R860 SW Rev 10)"
+      },
+      {
+       "ar": "حجم مش متوصّل",
+       "en": "Tidal volume not delivered",
+       "value": "أقل من الحجم المضبوط بـ20% لمدة ست أنفاس (GE R860 SW Rev 10)",
+       "value_en": "20% less than the set tidal volume for six breaths (GE R860 SW Rev 10)"
+      },
+      {
+       "ar": "حجم زفيري واطي",
+       "en": "VTexp low",
+       "value": "أقل من الحد لتلات أنفاس (GE R860 SW Rev 10)",
+       "value_en": "below the limit for three breaths (GE R860 SW Rev 10)"
+      },
+      {
+       "ar": "ضغط انتهائي واطي في ⁦nCPAP⁩",
+       "en": "PEEPe low in nCPAP",
+       "value": "أقل من الحد لمدة ثانيتين (GE R860 SW Rev 10)",
+       "value_en": "below the limit for 2 seconds (GE R860 SW Rev 10)"
+      },
+      {
+       "ar": "الماكينة على البطارية",
+       "en": "Battery in use",
+       "value": "بعد أكتر من 3 ثواني على البطارية، وفيه إنذار منفصل لو الباقي أقل من 30 دقيقة (GE R860 SW Rev 10)",
+       "value_en": "more than 3 seconds on battery, with a separate alarm if less than 30 minutes remain (GE R860 SW Rev 10)"
+      },
+      {
+       "ar": "قرب فصل الجهاز",
+       "en": "System shutdown",
+       "value": "إنذارات عند باقي 1 و5 و10 و20 دقيقة بطارية (GE R860 SW Rev 10)",
+       "value_en": "alarms at 1, 5, 10 and 20 minutes of battery left (GE R860 SW Rev 10)"
+      }
+     ],
+     "error": {
+      "ar": "أشهر غلطة: ترفع الحد أو تقفل الإنذار قبل ما تشوف المريض والدايرة · دليل الجهاز نفسه بيحط «راجع الحد» آخر خطوة في كل إنذار، مش أولها (GE R860 SW Rev 10)",
+      "en": "Commonest error: raising the limit or silencing the alarm before looking at the patient and the circuit. The device manual itself puts \"review the limit\" last in every alarm, not first. (GE R860 SW Rev 10)"
+     },
+     "sources": [
+      "r860man"
+     ]
+    }
+   ]
+  },
+  {
    "id": "ards",
    "ar": "متلازمة الضائقة التنفسية ⁨(⁦ARDS)⁩⁩",
    "en": "Acute respiratory distress syndrome",
@@ -14187,6 +14324,11 @@
    "en": "Effect of extracorporeal membrane oxygenation on mortality rate of aluminum phosphide poisoning: a systematic review and meta-analysis. 2024",
    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11691068/",
    "rev": "نُشر 24 أكتوبر 2024"
+  },
+  "r860man": {
+   "ar": "⁦GE CARESCAPE R860⁩، دليل المستخدم، إصدار السوفتوير 10 · الفصل 8: الإنذارات واستكشاف الأعطال · جدول الإنذار والسبب والحل · رقم المستند 2065490-001",
+   "en": "GE CARESCAPE R860 User's Reference Manual, Software Revision 10, chapter 8 (Alarms and troubleshooting), alarm/cause/action table, document 2065490-001",
+   "url": "https://sakomed.com/wp-content/uploads/2026/08/CARESCAPE%E2%84%A2-R860-Ventilator-User-Manual.pdf"
   }
  },
  "probe_types": [
