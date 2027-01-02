@@ -6571,6 +6571,176 @@
    ]
   },
   {
+   "id": "anti",
+   "ar": "الترياقات",
+   "en": "Antidotes",
+   "topics": [
+    {
+     "id": "anti-list",
+     "ar": "الترياق إيه؟ قائمة موحدة",
+     "en": "Which antidote? A single list",
+     "level1": {
+      "ar": [
+       "الصفحة دي أسماء الترياقات بس، من غير أي جرعة. كل جرعة تتحط لوحدها بمصدرها في مرحلة تانية، عشان الرقم ما يتنقلش من غير نشرة.",
+       "أربعة ترياقات مش موجودة في نشرة الدوا بتاعها، ومكتوبة بمصدر إرشادي: بيكربونات الصوديوم للتريكليك، والغلوكاغون لحاصرات بيتا، والأوكتريوتيد للسلفونيل يوريا، والمستحلب الدهني للمخدر الموضعي.",
+       "فيه سموم ملهاش ترياق خالص: الألمنيوم فوسفيد (قرص الغلة) مالوش ترياق، والمراجعة المنهجية 2023 بتقول مفيش بروتوكول موحّد معتمد، فالعلاج دعم.",
+       "الترياق بيتحط بعد تشخيص أو شك قوي، ومش كل تعرض محتاج ترياق: كل نشرة بتحدد دواعيها بنفسها، واللي برّه النشرة مكتوب جنبه إنه برّه النشرة."
+      ],
+      "en": [
+       "This page carries antidote names only, with no doses. Each dose goes on its own with its own source in a second stage, so no number travels without its label.",
+       "Four antidotes are not in their own drug's label and are written with a guideline source instead: sodium bicarbonate for tricyclics, glucagon for beta-blockers, octreotide for sulfonylureas, and lipid emulsion for local anaesthetic toxicity.",
+       "Some poisons have no antidote at all: aluminium phosphide has none, and the 2023 systematic review says there is no standardised protocol, so treatment is supportive.",
+       "An antidote follows a diagnosis or a strong suspicion, and not every exposure needs one: each label sets its own indication, and anything outside the label is marked as such."
+      ]
+     },
+     "level2": {
+      "ar": [
+       "الغلوكاغون في حاصرات قنوات الكالسيوم مش موصى به في مراجعة 2023، وبتوصي بيه كجسر في حاصرات بيتا بس (⁦EHJ ACC⁩ 2023).",
+       "بيكربونات الصوديوم في التريكليك بتتحط في المريض غير المستقر أو اللي عنده تشنجات أو ⁦QRS⁩ أطول من 100 مللي ثانية، والهدف تضييق الـ⁦QRS⁩ (⁦StatPearls⁩ 2026).",
+       "الأوكتريوتيد بيتحط بعد تصحيح السكر بالدكستروز الأول، مش قبله، والهدف منع نوبات نقص السكر المتكررة (⁦Klein‑Schwartz⁩ وآخرون، 2016).",
+       "إنعاش تسمم المخدر الموضعي مختلف عن ⁦ACLS⁩، والتشيك ليست بتمنع أدوية معينة زي حاصرات بيتا وحاصرات الكالسيوم (⁦ASRA⁩ 2020).",
+       "الألمنيوم فوسفيد: المنشور المحلي بيمنع غسل المعدة والمنظار، والأدبيات بتوصف غسل بمحلول برمنجنات البوتاسيوم في أول ساعتين بمجرى هوائي محمي. الاتنين هيتعرضوا في صفحة الموضوع نفسه، كل واحد بمصدره."
+      ],
+      "en": [
+       "Glucagon is not recommended in calcium channel blocker toxicity in the 2023 review, which recommends it as a bridge in beta-blocker toxicity only. (EHJ ACC 2023)",
+       "Sodium bicarbonate in tricyclic toxicity is given for haemodynamic instability, seizures, or a QRS above 100 ms, aiming to narrow the QRS. (StatPearls 2026)",
+       "Octreotide is given after the glucose is corrected with dextrose, not before, to prevent recurrent hypoglycaemia. (Klein-Schwartz et al., 2016)",
+       "Local anaesthetic toxicity resuscitation differs from ACLS, and the checklist advises against specific drugs such as beta-blockers and calcium channel blockers. (ASRA 2020)",
+       "Aluminium phosphide: the local circular forbids gastric lavage and endoscopy, while the literature describes lavage with potassium permanganate within the first two hours with a protected airway. Both will appear on the topic's own page, each with its source."
+      ]
+     },
+     "numbers": [
+      {
+       "ar": "أفيونات: هبوط تنفسي",
+       "en": "Opioids: respiratory depression",
+       "value": "نالوكسون (نشرة ⁦naloxone⁩)",
+       "value_en": "Naloxone (naloxone label)"
+      },
+      {
+       "ar": "بنزوديازيبين: تهدئة أو جرعة زايدة",
+       "en": "Benzodiazepines: sedation or overdose",
+       "value": "فلومازينيل (نشرة ⁦flumazenil⁩)",
+       "value_en": "Flumazenil (flumazenil label)"
+      },
+      {
+       "ar": "هيبارين: جرعة زايدة",
+       "en": "Heparin overdose",
+       "value": "بروتامين (نشرة ⁦protamine⁩)",
+       "value_en": "Protamine (protamine label)"
+      },
+      {
+       "ar": "دابيغاتران",
+       "en": "Dabigatran",
+       "value": "إيداروسيزوماب (نشرة ⁦idarucizumab⁩)",
+       "value_en": "Idarucizumab (idarucizumab label)"
+      },
+      {
+       "ar": "ريفاروكسابان أو أبيكسابان",
+       "en": "Rivaroxaban or apixaban",
+       "value": "أندكسانيت ألفا (نشرة ⁦andexanet alfa⁩)",
+       "value_en": "Andexanet alfa (andexanet alfa label)"
+      },
+      {
+       "ar": "وارفارين ومضادات فيتامين K",
+       "en": "Warfarin and vitamin K antagonists",
+       "value": "فيتامين K وريدي (نشرة ⁦phytonadione⁩)",
+       "value_en": "Intravenous vitamin K (phytonadione label)"
+      },
+      {
+       "ar": "باراسيتامول: جرعة سامة",
+       "en": "Paracetamol: toxic ingestion",
+       "value": "أسيتيل سيستين (نشرة ⁦acetylcysteine⁩)",
+       "value_en": "Acetylcysteine (acetylcysteine label)"
+      },
+      {
+       "ar": "ديجوكسين: سمية مهددة للحياة",
+       "en": "Digoxin: life-threatening toxicity",
+       "value": "ديجوكسين إميوت فاب (نشرة ⁦digoxin immune fab⁩)",
+       "value_en": "Digoxin immune Fab (digoxin immune fab label)"
+      },
+      {
+       "ar": "حديد: تسمم حاد",
+       "en": "Iron: acute intoxication",
+       "value": "ديفيروكسامين (نشرة ⁦deferoxamine⁩)",
+       "value_en": "Deferoxamine (deferoxamine label)"
+      },
+      {
+       "ar": "ميثانول أو إيثيلين جليكول",
+       "en": "Methanol or ethylene glycol",
+       "value": "فوميبزول (نشرة ⁦fomepizole⁩)",
+       "value_en": "Fomepizole (fomepizole label)"
+      },
+      {
+       "ar": "سيانيد",
+       "en": "Cyanide",
+       "value": "هيدروكسوكوبالامين (نشرة ⁦hydroxocobalamin⁩)",
+       "value_en": "Hydroxocobalamin (hydroxocobalamin label)"
+      },
+      {
+       "ar": "ميثيموغلوبين الدم المكتسب",
+       "en": "Acquired methaemoglobinaemia",
+       "value": "أزرق الميثيلين (نشرة ⁦methylene blue⁩)",
+       "value_en": "Methylene blue (methylene blue label)"
+      },
+      {
+       "ar": "مبيدات فوسفورية عضوية",
+       "en": "Organophosphate pesticides",
+       "value": "أتروبين وبراليدوكسيم (نشرتا ⁦atropine⁩ و⁦pralidoxime⁩)",
+       "value_en": "Atropine and pralidoxime (atropine and pralidoxime labels)"
+      },
+      {
+       "ar": "مضادات الاكتئاب الثلاثية",
+       "en": "Tricyclic antidepressants",
+       "value": "بيكربونات الصوديوم (⁦StatPearls⁩ 2026)",
+       "value_en": "Sodium bicarbonate (StatPearls 2026)"
+      },
+      {
+       "ar": "حاصرات بيتا",
+       "en": "Beta-blockers",
+       "value": "غلوكاغون كجسر (⁦EHJ ACC⁩ 2023)",
+       "value_en": "Glucagon as a bridge (EHJ ACC 2023)"
+      },
+      {
+       "ar": "حاصرات قنوات الكالسيوم",
+       "en": "Calcium channel blockers",
+       "value": "مفيش ترياق موصى به · العلاج إنسولين بجرعة عالية ورافعات (⁦EHJ ACC⁩ 2023)",
+       "value_en": "No recommended antidote · treatment is high-dose insulin and vasopressors (EHJ ACC 2023)"
+      },
+      {
+       "ar": "سلفونيل يوريا",
+       "en": "Sulfonylureas",
+       "value": "أوكتريوتيد بعد تصحيح السكر بالدكستروز (⁦Klein‑Schwartz⁩ وآخرون، 2016)",
+       "value_en": "Octreotide after dextrose correction (Klein-Schwartz et al., 2016)"
+      },
+      {
+       "ar": "مخدر موضعي: تسمم جهازي",
+       "en": "Local anaesthetic: systemic toxicity",
+       "value": "مستحلب دهني 20% (⁦ASRA⁩ 2020)",
+       "value_en": "20% lipid emulsion (ASRA 2020)"
+      },
+      {
+       "ar": "ألمنيوم فوسفيد",
+       "en": "Aluminium phosphide (grain tablet)",
+       "value": "مفيش ترياق · دعم فقط (مراجعة منهجية 2023)",
+       "value_en": "No antidote · supportive care only (Critical Reviews in Toxicology 2023)"
+      }
+     ],
+     "error": {
+      "ar": "أشهر غلطة: تفترض إن كل سم ليه ترياق. الألمنيوم فوسفيد مالوش ترياق والعلاج دعم، وفي حاصرات قنوات الكالسيوم الغلوكاغون مش موصى به (⁦EHJ ACC⁩ 2023).",
+      "en": "Commonest error: assuming every poison has an antidote. Aluminium phosphide has none and treatment is supportive, and in calcium channel blocker toxicity glucagon is not recommended. (EHJ ACC 2023)"
+     },
+     "sources": [
+      "applabels",
+      "sptca26",
+      "ehjacc23",
+      "sulfon16",
+      "asra20",
+      "crtx23"
+     ]
+    }
+   ]
+  },
+  {
    "id": "mening",
    "ar": "التهاب السحايا البكتيري",
    "en": "Bacterial meningitis",
@@ -13861,6 +14031,30 @@
    "ar": "Delgado وآخرون، 2023 — إرشادات الجمعية الأوروبية لأمراض القلب لإدارة التهاب الشغاف (European Heart Journal، 25 أغسطس 2023، doi:10.1093/eurheartj/ehad193)",
    "en": "Delgado V et al. 2023 ESC Guidelines for the management of endocarditis. European Heart Journal, 25 August 2023 (doi:10.1093/eurheartj/ehad193)",
    "url": "https://doi.org/10.1093/eurheartj/ehad193"
+  },
+  "ehjacc23": {
+   "ar": "مراجعة 2023 — سمية حاصرات بيتا وحاصرات قنوات الكالسيوم: الأدلة الحالية في التقييم والعلاج، ⁦European Heart Journal: Acute Cardiovascular Care⁩ 2023;13(2):247",
+   "en": "Beta-blocker and calcium-channel blocker toxicity: current evidence on evaluation and management. European Heart Journal: Acute Cardiovascular Care 2023;13(2):247",
+   "url": "https://doi.org/10.1093/ehjacc/zuad138",
+   "rev": "نُشر 17 نوفمبر 2023"
+  },
+  "sulfon16": {
+   "ar": "⁦Klein-Schwartz W⁩ و⁦Stassinos GL⁩ و⁦Isbister GK⁩، 2016 — علاج تسمم السلفونيل يوريا والأنسولين، ⁦British Journal of Clinical Pharmacology⁩ 2016;81(3):496-504",
+   "en": "Klein-Schwartz W, Stassinos GL, Isbister GK. Treatment of sulfonylurea and insulin overdose. British Journal of Clinical Pharmacology 2016;81(3):496-504",
+   "url": "https://doi.org/10.1111/bcp.12822",
+   "rev": "نُشر 6 يناير 2016"
+  },
+  "asra20": {
+   "ar": "⁦Neal JM⁩ و⁦Neal EJ⁩ و⁦Weinberg GL⁩، 2020 — تشيك ليست الجمعية الأمريكية للتخدير الإقليمي لسمية المخدر الموضعي الجهازية ⁦(LAST)⁩، ⁦Regional Anesthesia & Pain Medicine⁩ 2021;46(1):81",
+   "en": "Neal JM, Neal EJ, Weinberg GL. ASRA Local Anesthetic Systemic Toxicity checklist: 2020 version. Regional Anesthesia & Pain Medicine 2021;46(1):81",
+   "url": "https://rapm.bmj.com/content/46/1/81",
+   "rev": "نسخة 2020، نُشرت 4 نوفمبر 2020"
+  },
+  "crtx23": {
+   "ar": "مراجعة منهجية 2023 — فجوات البحث واتجاهاته في علاج تسمم الفوسفيدات الحاد، ⁦Critical Reviews in Toxicology⁩ 2023",
+   "en": "Exploring research gaps and trends in the management of acute phosphide poisoning: a systematic review. Critical Reviews in Toxicology 2023",
+   "url": "https://doi.org/10.1080/10408444.2023.2225539",
+   "rev": "نُشر 16 مارس 2023"
   }
  },
  "probe_types": [
