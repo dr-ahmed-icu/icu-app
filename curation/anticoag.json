@@ -5,7 +5,8 @@
    "name": "Egyptian National Drug Formulary — Blood Disorder Medications",
    "authority": "EDA (Egyptian Drug Authority)",
    "version": "EDREX: GL.CAP.Care.032 · Version 1 · 2025",
-   "url": "https://www.edaegypt.gov.eg/media/nmrbvrfi/egyptian-national-blood-diorders-formulary.pdf"
+   "url": "https://www.edaegypt.gov.eg/media/nmrbvrfi/egyptian-national-blood-diorders-formulary.pdf",
+   "link_status": "The URL published by EDA returns an HTML page, not the PDF, on repeated checks 2 Jan 2027. Cite by name, version and page."
   },
   "eda-high-alert-2025": {
    "name": "EDA National Egyptian High Alert Medication List",
