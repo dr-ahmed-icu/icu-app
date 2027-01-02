@@ -9786,7 +9786,7 @@
        "الإنذارات هنا مقسومة أربع مجموعات: ضغط عالي، وضغط واطي أو تسريب، وحجم و⁦apnea⁩، وأعطال تقنية (GE R860 SW Rev 10).",
        "أخطر إنذار ضغط عالي: ⁦Ppeak high⁩ · الأرجح انسداد في الدايرة أو في فلاترها، والحل بترتيب: المريض، وبعدين الأنبوبة، وبعدين الفلاتر، وبعدين الإعدادات (GE R860 SW Rev 10).",
        "الضغط الواطي والتسريب: ⁦Ppeak low⁩ و⁦Circuit leak⁩ و⁦Patient disconnected⁩ · الأرجح تسريب أو فصل، والحل بيبدأ من وصلات الدايرة (GE R860 SW Rev 10).",
-       "الحجم و⁦apnea⁩ : ⁦Apnea⁩ معناها مفيش نفس صالح خلال الوقت المضبوط، والماكينة بتدخل ⁦backup ventilation⁩ لوحدها (GE R860 SW Rev 10).",
+       "الحجم و⁦apnea⁩: ⁦Apnea⁩ معناها مفيش نفس صالح خلال الوقت المضبوط، والماكينة بتدخل ⁦backup ventilation⁩ لوحدها (GE R860 SW Rev 10).",
        "الأعطال التقنية مش بتتحل من الإعدادات: مصدر الأكسجين، ومصدر الهوا، والبطارية، وأعطال السنسورات · دي شغلها خدمة أو مصدر خارجي (GE R860 SW Rev 10).",
        "كل إنذار ليه حد مضبوط في ⁦Alarm Setup⁩ · والحد بيتظبط على المريض، ومش بيتظبط عشان الصوت يهدى (GE R860 SW Rev 10).",
        "تحت: لكل إنذار السبب الأرجح، والحل بالترتيب اللي يتعمل في السرير، واللي تتأكد منه الأول قبل أي إعداد (GE R860 SW Rev 10).",
@@ -9856,19 +9856,19 @@
      },
      "numbers": [
       {
-       "ar": "ضغط الأكسجين العالي",
+       "ar": "أكسجين عالي",
        "en": "Oxygen supply pressure high",
        "value": "أعلى من 95 ⁦psig⁩ لأكتر من 0.5 ثانية (GE R860 SW Rev 10)",
        "value_en": "above 95 psig for more than 0.5 seconds (GE R860 SW Rev 10)"
       },
       {
-       "ar": "ضغط الأكسجين الواطي",
+       "ar": "أكسجين واطي",
        "en": "Oxygen supply pressure low",
        "value": "أقل من 24.3 ⁦psig⁩ لأكتر من 0.5 ثانية (GE R860 SW Rev 10)",
        "value_en": "below 24.3 psig for more than 0.5 seconds (GE R860 SW Rev 10)"
       },
       {
-       "ar": "حجم مش متوصّل",
+       "ar": "حجم ناقص",
        "en": "Tidal volume not delivered",
        "value": "أقل من الحجم المضبوط بـ20% لمدة ست أنفاس (GE R860 SW Rev 10)",
        "value_en": "20% less than the set tidal volume for six breaths (GE R860 SW Rev 10)"
@@ -9880,19 +9880,19 @@
        "value_en": "below the limit for three breaths (GE R860 SW Rev 10)"
       },
       {
-       "ar": "ضغط انتهائي واطي في ⁦nCPAP⁩",
+       "ar": "ضغط انتهائي واطي",
        "en": "PEEPe low in nCPAP",
        "value": "أقل من الحد لمدة ثانيتين (GE R860 SW Rev 10)",
        "value_en": "below the limit for 2 seconds (GE R860 SW Rev 10)"
       },
       {
-       "ar": "الماكينة على البطارية",
+       "ar": "بطارية",
        "en": "Battery in use",
        "value": "بعد أكتر من 3 ثواني على البطارية، وفيه إنذار منفصل لو الباقي أقل من 30 دقيقة (GE R860 SW Rev 10)",
        "value_en": "more than 3 seconds on battery, with a separate alarm if less than 30 minutes remain (GE R860 SW Rev 10)"
       },
       {
-       "ar": "قرب فصل الجهاز",
+       "ar": "فصل الجهاز",
        "en": "System shutdown",
        "value": "إنذارات عند باقي 1 و5 و10 و20 دقيقة بطارية (GE R860 SW Rev 10)",
        "value_en": "alarms at 1, 5, 10 and 20 minutes of battery left (GE R860 SW Rev 10)"
