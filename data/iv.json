@@ -8261,7 +8261,7 @@
       {
        "id": "lev-500mg-in-100ml",
        "value": "500 mg/5 mL vial (100 mg/mL)",
-       "final_concentration": "approximately 4.8 mg/mL",
+       "final_concentration": "approximately 4.8 mg/mL (calculated: 500 mg in 105 mL; the label states the volumes, not the concentration)",
        "diluent": "A compatible diluent (100 mL)",
        "final_volume": "100 mL (5 mL withdrawn and diluted in 100 mL)",
        "max_concentration": "15 mg/mL is the maximum levetiracetam concentration of the diluted solution",
@@ -8285,7 +8285,7 @@
       {
        "id": "lev-1000mg-in-100ml",
        "value": "Two 500 mg/5 mL vials (1,000 mg)",
-       "final_concentration": "approximately 9.5 mg/mL",
+       "final_concentration": "approximately 9.5 mg/mL (calculated: 1,000 mg in 110 mL; not stated in the label)",
        "diluent": "A compatible diluent (100 mL)",
        "final_volume": "100 mL (10 mL withdrawn and diluted in 100 mL)",
        "max_concentration": "15 mg/mL",
@@ -8309,7 +8309,7 @@
       {
        "id": "lev-1500mg-in-100ml",
        "value": "Three 500 mg/5 mL vials (1,500 mg)",
-       "final_concentration": "approximately 13.6 mg/mL",
+       "final_concentration": "approximately 13.6 mg/mL (calculated: 1,500 mg in 115 mL; not stated in the label)",
        "diluent": "A compatible diluent (100 mL)",
        "final_volume": "100 mL (15 mL withdrawn and diluted in 100 mL)",
        "max_concentration": "15 mg/mL",
@@ -11212,7 +11212,7 @@
       {
        "id": "kcl-10meq-100ml",
        "value": "10 mEq/100 mL premixed in Viaflex Plus container",
-       "final_concentration": "10 mEq/100 mL (0.1 mEq/mL)",
+       "final_concentration": "10 mEq/100 mL (0.1 mEq/mL, calculated)",
        "diluent": "None: premixed",
        "final_volume": "100 mL container as supplied",
        "max_concentration": "400 mEq/L is the highest concentration the label mentions, and it must be given only by the central route",
@@ -11239,7 +11239,7 @@
       {
        "id": "kcl-20meq-50ml",
        "value": "20 mEq/50 mL premixed",
-       "final_concentration": "20 mEq/50 mL (0.4 mEq/mL)",
+       "final_concentration": "20 mEq/50 mL (0.4 mEq/mL, calculated)",
        "diluent": "None: premixed",
        "final_volume": "50 mL container as supplied",
        "max_concentration": "400 mEq/L",
@@ -11266,7 +11266,7 @@
       {
        "id": "kcl-40meq-100ml",
        "value": "40 mEq/100 mL premixed",
-       "final_concentration": "40 mEq/100 mL (0.4 mEq/mL)",
+       "final_concentration": "40 mEq/100 mL (0.4 mEq/mL, calculated)",
        "diluent": "None: premixed",
        "final_volume": "100 mL container as supplied",
        "max_concentration": "400 mEq/L",
@@ -12863,7 +12863,7 @@
       {
        "id": "tig-50mg-in-100ml",
        "value": "50 mg vial (reconstituted with 5.3 mL = 10 mg/mL)",
-       "final_concentration": "0.5 mg/mL",
+       "final_concentration": "0.5 mg/mL (calculated: 50 mg in 100 mL; the label states the 1 mg/mL maximum, not this figure)",
        "diluent": "0.9% Sodium Chloride Injection, 5% Dextrose Injection, or Lactated Ringer's Injection for reconstitution; the 5 mL withdrawn is added to a 100 mL intravenous bag",
        "final_volume": "100 mL bag after withdrawing 5 mL (50 mg) into it",
        "max_concentration": "1 mg/mL is the maximum concentration in the intravenous bag",
