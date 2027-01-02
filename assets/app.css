@@ -5791,3 +5791,6 @@ details.abx-row{border-top:1px solid rgba(120,90,60,.18);padding:6px 0}
 html[data-theme="dark"] .qc-bw{background:#3a1512;border-color:#e05c4b}
 html[data-theme="dark"] .qc-bw-h,html[data-theme="dark"] .qc-bw-m summary{color:#ff9d8f}
 html[data-theme="dark"] .qc-bw-l,html[data-theme="dark"] .qc-bw-t{color:#f2c9c2}
+
+.eu-num-icu{grid-template-columns:1fr auto;border-right:3px solid var(--dp-01);background:rgba(140,29,44,.06);border-radius:6px;padding:6px 8px;border-top:1px solid var(--dp-48)}
+.eu-icubadge{grid-column:1/-1;justify-self:start;display:inline-block;font-size:10.5px;font-weight:700;line-height:1.5;padding:2px 9px;border-radius:999px;background:var(--dp-01);color:#fff;margin:0 0 3px}
