@@ -13545,6 +13545,327 @@
    ]
   },
   {
+   "id": "foot",
+   "ar": "القدم السكري",
+   "en": "Diabetic foot",
+   "topics": [
+    {
+     "id": "foot-inf",
+     "ar": "عدوى القدم السكري: التشخيص والشدة والقرار",
+     "en": "Diabetic foot infection: diagnosis, severity, decision",
+     "level1": {
+      "ar": [
+       "تشخيص العدوى إكلينيكي مش بالمزرعة: علامتين موضعيتين على الأقل من خمسة، وبشرط مفيش سبب تاني للالتهاب (IWGDF/IDSA 2023).",
+       "العلامات الخمسة: تورّم أو تصلّب، أو احمرار من 0.5 لأقل من 2 سم حول الجرح، أو إيلام أو ألم موضعي، أو سخونة موضعية، أو صديد (IWGDF/IDSA 2023).",
+       "الأسباب التانية اللي لازم تستبعدها: الرَضح، والنقرس، وشاركو الحاد، والكسر، والجلطة، والارتجاع الوريدي (IWGDF/IDSA 2023).",
+       "الشدة بتتصنف أربع درجات، وبيتضاف «(O)» لو في التهاب عظم: 1 غير مصاب · 2 خفيف · 3 متوسط · 4 شديد (IWGDF/IDSA 2023).",
+       "الحمى والكرات البيضاء الطبيعية مش بتنفي العدوى: العلامات الجهازية قليلة في عدوى القدم، والاعتلال العصبي ونقص التروية بيستخبوا الالتهاب (IWGDF/IDSA 2023).",
+       "التنويم: الشديد دايمًا، والمتوسط لو معاه اعتلال مهم زي نقص التروية · والتهاب العظم لوحده مش سبب كفاية للتنويم (IWGDF/IDSA 2023).",
+       "المزرعة: عينة نسيج بالكشط أو الخزعة، مش مسحة سطحية · والطريقة التقليدية أول اختيار، والجزيئية مش بديل في الروتين (IWGDF/IDSA 2023).",
+       "لو مفيش عدوى مفيش مضاد: الإرشاد بيقول لا مضاد جهازي ولا موضعي لقرحة غير مصابة، لا لمنع العدوى ولا لتسريع الالتئام (IWGDF/IDSA 2023).",
+       "تغطية الـ⁦Pseudomonas⁩: مش تجريبيًا في المناخ المعتدل · غطيها لو اتزرعت من نفس المكان في الأسابيع القليلة اللي فاتت، أو عدوى متوسطة أو شديدة ومريض مقيم في آسيا أو شمال أفريقيا (IWGDF/IDSA 2023).",
+       "مدة المضاد للأنسجة الرخوة من أسبوع لأسبوعين، وممكن تتمدّد لحد 3 أو 4 أسابيع لو العدوى واسعة وبتستجيب ببطء أو في نقص تروية شديد (IWGDF/IDSA 2023).",
+       "ولو مفيش تحسّن بعد 4 أسابيع على علاج يبان مناسب: راجع المريض والتشخيص من الأول، ومتفترضش إن المشكلة في الميكروب بس (IWGDF/IDSA 2023).",
+       "الجراحة جزء من العلاج مش آخر حل: استشارة جراحية عاجلة في الشديد أو المتوسط مع غرغرينا واسعة أو عدوى منخرة أو خراج تحت اللفافة أو سمة حيز أو نقص تروية شديد (IWGDF/IDSA 2023).",
+       "في نقص التروية مع العدوى: جراح وأوعية دموية مع بعض وبسرعة لتحديد التصريف وإعادة التروية (IWGDF/IDSA 2023).",
+       "ممنوعات الإرشاد: ⁦G-CSF⁩، ومضادات الجراثيم الموضعية والفضة والعسل والبكتيريوفاج، والضغط السلبي، والمضاد الموضعي مع الجهازي، والأكسجين عالي الضغط لعلاج العدوى لوحده (IWGDF/IDSA 2023).",
+       "الصفوف اللي مكتوب عليها «من غير مصدر مسجّل» معناها إني مش لاقي إرشاد مسمّى يغطيها، ومسيبتها ظاهرة بدل ما أخترع رقم."
+      ],
+      "en": [
+       "The diagnosis of infection is clinical, not microbiological: at least two of five local signs, and only when no other cause of the inflammation is present. (IWGDF/IDSA 2023)",
+       "The five signs: swelling or induration, erythema extending from 0.5 to under 2 cm around the wound, local tenderness or pain, local warmth, or purulent discharge. (IWGDF/IDSA 2023)",
+       "Other causes to exclude: trauma, gout, acute Charcot neuro-arthropathy, fracture, thrombosis, and venous stasis. (IWGDF/IDSA 2023)",
+       "Severity is graded in four classes, with \"(O)\" added when bone is involved: 1 uninfected, 2 mild, 3 moderate, 4 severe. (IWGDF/IDSA 2023)",
+       "A normal temperature and white cell count do not rule infection out: systemic signs are uncommon in foot infection, and neuropathy and ischaemia mask the inflammation. (IWGDF/IDSA 2023)",
+       "Hospitalisation: always for severe infection, and for moderate infection with a key comorbidity such as ischaemia; osteomyelitis alone is not an indication. (IWGDF/IDSA 2023)",
+       "Culture: a tissue specimen by curettage or biopsy, not a surface swab; conventional microbiology is first line and molecular methods are not a routine substitute. (IWGDF/IDSA 2023)",
+       "No infection, no antibiotic: the guideline advises neither systemic nor local antibiotics for an uninfected ulcer, whether to prevent infection or to speed healing. (IWGDF/IDSA 2023)",
+       "Pseudomonas cover: not empirical in temperate climates; cover it when isolated from the site in the previous few weeks, or in moderate or severe infection in a patient living in Asia or North Africa. (IWGDF/IDSA 2023)",
+       "Soft tissue antibiotic duration is one to two weeks, extendable to 3 or 4 weeks when the infection is extensive and resolving slowly, or when severe ischaemia is present. (IWGDF/IDSA 2023)",
+       "If infection has not resolved after 4 weeks of apparently appropriate therapy, re-evaluate the patient and the diagnosis rather than assuming a resistant organism. (IWGDF/IDSA 2023)",
+       "Surgery is part of treatment, not a last resort: an urgent surgical consultation for severe infection, or moderate infection with extensive gangrene, necrotising infection, a deep abscess below the fascia, compartment syndrome, or severe ischaemia. (IWGDF/IDSA 2023)",
+       "With ischaemia plus infection: surgical and vascular specialists together and urgently, to decide drainage and revascularisation. (IWGDF/IDSA 2023)",
+       "The guideline advises against: G-CSF, topical antiseptics, silver, honey, bacteriophage therapy, negative-pressure wound therapy, topical antibiotics added to systemic ones, and hyperbaric oxygen for the sole indication of treating the infection. (IWGDF/IDSA 2023)",
+       "Rows marked \"no registered source\" mean no named guideline covers them, and they are left visible rather than invented."
+      ]
+     },
+     "level2": {
+      "ar": [
+       "مفيش علامات موضعية ولا جهازية للعدوى (IWGDF/IDSA 2023)",
+       "علامتين أو أكتر من الخمسة، والاحمرار من 0.5 لأقل من 2 سم حول الجرح، وبدون علامات جهازية (IWGDF/IDSA 2023)",
+       "بدون علامات جهازية، وفيها واحد من اتنين: احمرار 2 سم أو أكتر من حرف الجرح، أو أنسجة أعمق من الجلد والدهن (وتر أو عضلة أو مفصل أو عظم) (IWGDF/IDSA 2023)",
+       "علامتين أو أكتر من ⁦SIRS⁩: حرارة أعلى من 38 أو أقل من 36، نبض أعلى من 90، تنفس أعلى من 20 أو ⁦PaCO2⁩ أقل من 32 ملم زئبق، كرات بيضاء أعلى من 12000 أو أقل من 4000 أو أكتر من 10% أشكال غير ناضجة (IWGDF/IDSA 2023)",
+       "بتتضاف للدرجة لو في التهاب عظم، ولو العظم مصاب من غير علامتين التهاب بتتصنف حسب عدد معايير ⁦SIRS⁩ (IWGDF/IDSA 2023)",
+       "شديد · أو متوسط مع غرغرينا واسعة أو عدوى منخرة أو خراج تحت اللفافة أو سمة حيز أو نقص تروية شديد (IWGDF/IDSA 2023)",
+       "خلال 24 إلى 48 ساعة مع المضاد في المتوسط والشديد، لإزالة الأنسجة المصابة والميتة (IWGDF/IDSA 2023)",
+       "حرارة القدم بأي طريقة، والتحليل الميكروبي الكمي · الإرشاد بيوصي بعدم استخدامهم لتشخيص العدوى (IWGDF/IDSA 2023)",
+       "الـ⁦CRP⁩ أو الـ⁦ESR⁩ أو الـ⁦PCT⁩ لما الفحص الإكلينيكي يكون ملتبس أو مش مقروء (IWGDF/IDSA 2023)",
+       "حسب الميكروب المتوقع أو المثبت وحساسيته، وشدة العدوى، والأدلة على فعاليته في القدم، والأعراض الجانبية والتفاعلات والتوفر والتكلفة (IWGDF/IDSA 2023)",
+       "غطي المكورات العنقودية الذهبية (بما فيها المقاومة للميثيسيلين لو لازم) والمكورات السبحية بيتا-الانحلالية فقط (IWGDF/IDSA 2023)"
+      ],
+      "en": [
+       "No local or systemic signs of infection. (IWGDF/IDSA 2023)",
+       "Two or more of the five signs, with erythema from 0.5 to under 2 cm around the wound, and no systemic signs. (IWGDF/IDSA 2023)",
+       "No systemic signs, plus either erythema of 2 cm or more from the wound margin, or tissue deeper than skin and subcutaneous fat (tendon, muscle, joint or bone). (IWGDF/IDSA 2023)",
+       "Two or more SIRS criteria: temperature above 38 or below 36, heart rate above 90, respiratory rate above 20 or PaCO2 below 32 mmHg, white cell count above 12,000 or below 4,000, or more than 10% immature forms. (IWGDF/IDSA 2023)",
+       "Added to the grade when osteomyelitis is present; bone infection without two inflammatory signs is graded by the number of SIRS criteria. (IWGDF/IDSA 2023)",
+       "Severe infection, or moderate infection with extensive gangrene, necrotising infection, a deep abscess below the fascia, compartment syndrome, or severe ischaemia. (IWGDF/IDSA 2023)",
+       "Within 24 to 48 hours together with antibiotics for moderate and severe infection, to remove infected and necrotic tissue. (IWGDF/IDSA 2023)",
+       "Foot temperature however measured, and quantitative microbial analysis; the guideline advises against both for diagnosing infection. (IWGDF/IDSA 2023)",
+       "CRP, ESR or PCT when the clinical examination is equivocal or uninterpretable. (IWGDF/IDSA 2023)",
+       "Based on the likely or proven organism and its susceptibilities, the severity of infection, the published evidence for the foot, adverse effects and interactions, availability and cost. (IWGDF/IDSA 2023)",
+       "Target aerobic gram-positive organisms only: beta-haemolytic streptococci and Staphylococcus aureus, including MRSA when indicated. (IWGDF/IDSA 2023)"
+      ]
+     },
+     "numbers": [
+      {
+       "ar": "احمرار الخفيف",
+       "en": "Mild: erythema",
+       "value": "من 0.5 إلى أقل من 2 سم حول الجرح (IWGDF/IDSA 2023)",
+       "value_en": "0.5 to under 2 cm around the wound (IWGDF/IDSA 2023)"
+      },
+      {
+       "ar": "احمرار المتوسط",
+       "en": "Moderate: erythema",
+       "value": "2 سم أو أكتر من حرف الجرح (IWGDF/IDSA 2023)",
+       "value_en": "2 cm or more from the wound margin (IWGDF/IDSA 2023)"
+      },
+      {
+       "ar": "حرارة ⁦SIRS⁩",
+       "en": "SIRS temperature",
+       "value": "أعلى من 38 أو أقل من 36 (IWGDF/IDSA 2023)",
+       "value_en": "above 38 or below 36 (IWGDF/IDSA 2023)"
+      },
+      {
+       "ar": "النبض",
+       "en": "Heart rate",
+       "value": "أعلى من 90 في الدقيقة (IWGDF/IDSA 2023)",
+       "value_en": "above 90 beats per minute (IWGDF/IDSA 2023)"
+      },
+      {
+       "ar": "التنفس",
+       "en": "Respiratory rate",
+       "value": "أعلى من 20، أو ⁦PaCO2⁩ أقل من 32 ملم زئبق (IWGDF/IDSA 2023)",
+       "value_en": "above 20, or PaCO2 below 32 mmHg (IWGDF/IDSA 2023)"
+      },
+      {
+       "ar": "الكرات البيضاء",
+       "en": "White cell count",
+       "value": "أعلى من 12000 أو أقل من 4000، أو أكتر من 10% أشكال غير ناضجة (IWGDF/IDSA 2023)",
+       "value_en": "above 12,000 or below 4,000, or more than 10% immature forms (IWGDF/IDSA 2023)"
+      },
+      {
+       "ar": "مدة المضاد للأنسجة الرخوة",
+       "en": "Soft tissue antibiotic duration",
+       "value": "من أسبوع إلى أسبوعين (IWGDF/IDSA 2023)",
+       "value_en": "1 to 2 weeks (IWGDF/IDSA 2023)"
+      },
+      {
+       "ar": "التمديد",
+       "en": "Extension",
+       "value": "لحد 3 أو 4 أسابيع لو العدوى واسعة وبطيئة الاستجابة أو في نقص تروية شديد (IWGDF/IDSA 2023)",
+       "value_en": "up to 3 or 4 weeks if extensive and slow to resolve, or with severe ischaemia (IWGDF/IDSA 2023)"
+      },
+      {
+       "ar": "إعادة التقييم",
+       "en": "Re-evaluation",
+       "value": "بعد 4 أسابيع من علاج يبان مناسب بدون تحسّن (IWGDF/IDSA 2023)",
+       "value_en": "after 4 weeks of apparently appropriate therapy without improvement (IWGDF/IDSA 2023)"
+      },
+      {
+       "ar": "الجراحة المبكرة",
+       "en": "Early surgery",
+       "value": "خلال 24 إلى 48 ساعة (IWGDF/IDSA 2023)",
+       "value_en": "within 24 to 48 hours (IWGDF/IDSA 2023)"
+      }
+     ],
+     "error": {
+      "ar": "أشهر غلطة: تسحب مسحة من سطح القرحة وتحسبها مزرعة، أو تدي مضاد حيوي لقرحة مش مصابة، أو تفضل على مضاد أسابيع من غير ما تراجع التشخيص والتروية · الإرشاد بيقول عينة نسيج، ومفيش مضاد بدون عدوى، وإعادة تقييم بعد 4 أسابيع (IWGDF/IDSA 2023)",
+      "en": "Commonest error: swabbing the surface of the ulcer and calling it a culture, giving antibiotics to an uninfected ulcer, or continuing antibiotics for weeks without revisiting the diagnosis and the perfusion. The guideline asks for a tissue specimen, no antibiotics without infection, and re-evaluation after 4 weeks. (IWGDF/IDSA 2023)"
+     },
+     "sources": [
+      "iwgdf23inf"
+     ]
+    },
+    {
+     "id": "foot-om",
+     "ar": "التهاب عظم القدم السكري: التشخيص والمدة",
+     "en": "Diabetic foot osteomyelitis: diagnosis and duration",
+     "level1": {
+      "ar": [
+       "الشك في التهاب العظم بيزيد لو الجرح قديم بأسابيع، أو واسع، أو عميق، أو على بروز عظمي، أو العظم ظاهر، أو الإصبع متورّم وأحمر (IWGDF/IDSA 2023).",
+       "أول خطوة تشخيص: اختبار الجس للعظم مع أشعة عادية مع ⁦CRP⁩ أو ⁦ESR⁩ أو ⁦PCT⁩ · التلاتة مع بعض مش واحد بس (IWGDF/IDSA 2023).",
+       "لو الشك فضل بعد الإكلينيكي والأشعة والتحاليل: ⁦MRI⁩ (IWGDF/IDSA 2023).",
+       "لو الـ⁦MRI⁩ مش متاح أو مش مناسب: ⁦PET⁩ أو سينتيجرافي الكريات البيضاء أو ⁦SPECT⁩ بديل (IWGDF/IDSA 2023).",
+       "الزرع من العظم نفسه، مش من النسيج الرخو فوقه، سواء أثناء الجراحة أو بالسحب (IWGDF/IDSA 2023).",
+       "مدة المضاد: لحد 3 أسابيع بعد بتر صغير مع حد عظمي موجب، و6 أسابيع لالتهاب العظم بدون استئصال عظم أو بتر (IWGDF/IDSA 2023).",
+       "الشفاء بيتقيم بعد 6 شهور على الأقل من وقف المضاد، مش بعد أسبوعين (IWGDF/IDSA 2023).",
+       "الجراحة: استئصال العظم المصاب مع مضاد جهازي · توصية مش إلزام، بتقدر تعملها (IWGDF/IDSA 2023).",
+       "مضاد بدون جراحة ممكن لو تلاتة مع بعض: التهاب عظم في مقدمة القدم بدون حاجة عاجلة لفتح وتصريف، وبدون نقص تروية، وبدون عظم مكشوف (IWGDF/IDSA 2023).",
+       "الريفامبيسين: الإرشاد ما قدرش يعمل توصية بيه في التهاب عظم القدم · يعني مفيش توصية، مش توصية ضده (IWGDF/IDSA 2023)."
+      ],
+      "en": [
+       "Suspect bone infection more when the wound is weeks old, wide, deep, over a bony prominence, or has visible bone, or when the toe is red and swollen. (IWGDF/IDSA 2023)",
+       "First-line diagnosis: the probe-to-bone test together with plain radiographs and CRP, ESR or PCT, used in combination rather than one alone. (IWGDF/IDSA 2023)",
+       "If doubt remains after the examination, radiographs and blood markers: MRI. (IWGDF/IDSA 2023)",
+       "When MRI is unavailable or unsuitable: PET, labelled leucocyte scintigraphy, or SPECT as the alternative. (IWGDF/IDSA 2023)",
+       "Culture bone rather than the overlying soft tissue, obtained intraoperatively or percutaneously. (IWGDF/IDSA 2023)",
+       "Antibiotic duration: up to 3 weeks after a minor amputation with a positive bone margin, and 6 weeks for osteomyelitis without bone resection or amputation. (IWGDF/IDSA 2023)",
+       "Remission is judged at a minimum of 6 months after stopping antibiotics, not after a couple of weeks. (IWGDF/IDSA 2023)",
+       "Surgery: resection of the infected bone together with systemic antibiotics, as a conditional recommendation. (IWGDF/IDSA 2023)",
+       "Antibiotics without surgery is an option when three things hold: forefoot osteomyelitis without an immediate need for incision and drainage, no ischaemia, and no exposed bone. (IWGDF/IDSA 2023)",
+       "Rifampicin: the panel could not make a recommendation for foot osteomyelitis, which means no recommendation rather than a recommendation against. (IWGDF/IDSA 2023)"
+      ]
+     },
+     "level2": {
+      "ar": [
+       "اختبار إكلينيكي بسيط بيتعمل بالمسحة أو الأداة، وبيتقوي لما يتحط مع الأشعة والتحاليل (IWGDF/IDSA 2023)",
+       "أول تصوير، لكن التغييرات بتتأخر أسابيع من بداية العدوى، فصورة طبيعية في الأول مش بتنفي (IWGDF/IDSA 2023)",
+       "بيتعمل لما التشخيص يفضل مشكوك فيه بعد الإكلينيكي والأشعة والتحاليل (IWGDF/IDSA 2023)",
+       "بديل لما الـ⁦MRI⁩ مش متاح أو مش مناسب، زي وجود جهاز معدني (IWGDF/IDSA 2023)",
+       "من العظم نفسه، أثناء الجراحة أو بالسحب، مش من النسيج الرخو (IWGDF/IDSA 2023)",
+       "مضاد لحد 3 أسابيع لو الحد العظمي موجب (IWGDF/IDSA 2023)",
+       "مضاد 6 أسابيع (IWGDF/IDSA 2023)",
+       "متابعة 6 شهور على الأقل بعد وقف المضاد (IWGDF/IDSA 2023)",
+       "مقدمة القدم · بدون حاجة عاجلة لفتح وتصريف · بدون نقص تروية · بدون عظم مكشوف (IWGDF/IDSA 2023)",
+       "التهاب العظم لوحده مش سبب للتنويم لو المريض مستقر وممكن يتعالج بمضاد فموي (IWGDF/IDSA 2023)"
+      ],
+      "en": [
+       "A simple bedside test done with a probe, and it is stronger when combined with radiographs and blood markers. (IWGDF/IDSA 2023)",
+       "The first imaging, but changes lag weeks behind the infection, so an early normal film does not exclude it. (IWGDF/IDSA 2023)",
+       "Performed when the diagnosis remains in doubt after examination, radiographs and blood markers. (IWGDF/IDSA 2023)",
+       "An alternative when MRI is unavailable or unsuitable, for example with implanted hardware. (IWGDF/IDSA 2023)",
+       "From the bone itself, intraoperatively or percutaneously, not from the soft tissue. (IWGDF/IDSA 2023)",
+       "Antibiotics for up to 3 weeks when the bone margin culture is positive. (IWGDF/IDSA 2023)",
+       "Antibiotics for 6 weeks. (IWGDF/IDSA 2023)",
+       "Follow-up of at least 6 months after stopping antibiotics. (IWGDF/IDSA 2023)",
+       "Forefoot, no immediate need for incision and drainage, no ischaemia, no exposed bone. (IWGDF/IDSA 2023)",
+       "Osteomyelitis alone is not a reason to admit a stable patient who can take oral antibiotics. (IWGDF/IDSA 2023)"
+      ]
+     },
+     "numbers": [
+      {
+       "ar": "بعد بتر صغير مع حد عظمي موجب",
+       "en": "After minor amputation, positive margin",
+       "value": "لحد 3 أسابيع مضاد (IWGDF/IDSA 2023)",
+       "value_en": "up to 3 weeks of antibiotics (IWGDF/IDSA 2023)"
+      },
+      {
+       "ar": "بدون استئصال عظم أو بتر",
+       "en": "Without bone resection or amputation",
+       "value": "6 أسابيع مضاد (IWGDF/IDSA 2023)",
+       "value_en": "6 weeks of antibiotics (IWGDF/IDSA 2023)"
+      },
+      {
+       "ar": "تقييم الشفاء",
+       "en": "Judging remission",
+       "value": "6 شهور على الأقل بعد وقف المضاد (IWGDF/IDSA 2023)",
+       "value_en": "at least 6 months after stopping antibiotics (IWGDF/IDSA 2023)"
+      }
+     ],
+     "error": {
+      "ar": "أشهر غلطة: تاخد مزرعة من النسيج الرخو وتحسبها عينة عظم، أو توقف المضاد بعد أسابيع قليلة وتعلن شفاء قبل الـ6 شهور، أو تعتمد على أشعة عادية طبيعية في أول أسبوعين وتستبعد العظم (IWGDF/IDSA 2023)",
+      "en": "Commonest error: culturing soft tissue and treating it as a bone sample, stopping antibiotics after a few weeks and calling it cured before 6 months, or excluding bone infection on a normal radiograph taken in the first two weeks. (IWGDF/IDSA 2023)"
+     },
+     "sources": [
+      "iwgdf23inf"
+     ]
+    },
+    {
+     "id": "foot-off",
+     "ar": "التخفيف عن القدم: من الجهاز لحد الجراحة",
+     "en": "Offloading the foot: from device to surgery",
+     "level1": {
+      "ar": [
+       "قرحة عصبية باطنية في مقدمة أو وسط القدم: جهاز كاحل-ركبة غير قابل للإزالة هو الاختيار الأول، سواء ⁦TCC⁩ أو walker غير قابل للإزالة (IWGDF 2023).",
+       "الاختيار بين ⁦TCC⁩ والـwalker حسب الموارد المتاحة وعوامل المريض وقبوله للجهاز (IWGDF 2023).",
+       "لو الجهاز غير القابل للإزالة ممنوع أو مش متحمّل: جهاز كاحل-ركبة أو كاحل قابل للإزالة، مع تعليم المريض يلبسه في كل وقت بيقف فيه على رجله (IWGDF 2023).",
+       "ممنوع الحذاء العادي أو العلاجي فوق جهاز التخفيف · الإرشاد بيوصي بمنعه صراحة وتعليم المريض (IWGDF 2023).",
+       "لو مفيش أجهزة متاحة: فوم لباد مع حذاء مناسب (IWGDF 2023).",
+       "قرحة رأس مشط وفشل العلاج غير الجراحي: تطويل وتر أكيلس، أو استئصال رأس المشط، أو رأب المفصل، أو قطع العظم · مع جهاز التخفيف (IWGDF 2023).",
+       "قرحة إصبع من 2 إلى 5 مع تشوّه إصبع مرن: قطع وتر الثني الرقمي (IWGDF 2023).",
+       "مع عدوى أو نقص تروية: خفيف في أي منهما يسمح بجهاز غير قابل للإزالة · متوسط في أي منهما يروح لجهاز قابل للإزالة · شديد في أي منهما يعني عالج العدوى أو التروية الأول (IWGDF 2023).",
+       "قرحة الكعب: جهاز كاحل-ركبة غير قابل للإزالة أفضل من القابل للإزالة (IWGDF 2023).",
+       "قرحة مش باطنية: جهاز قابل للإزالة، أو تعديل حذاء، أو مباعد أصابع، أو قالب، أو قطع وتر · حسب نوع القرحة ومكانها (IWGDF 2023).",
+       "لو المريض ماشي بجهاز كاحل-ركبة أو كاحل: ارفع حذاء الطرف المقابل لتحسين الراحة والتوازن (IWGDF 2023)."
+      ],
+      "en": [
+       "A neuropathic plantar ulcer on the forefoot or midfoot: a non-removable knee-high device is the first choice, either a total contact cast or a non-removable walker. (IWGDF 2023)",
+       "The choice between a total contact cast and a walker depends on local resources, the person's individual factors and their acceptance of the device. (IWGDF 2023)",
+       "When a non-removable device is contraindicated or not tolerated: a removable knee-high or ankle-high device, with the person taught to wear it during all weight-bearing. (IWGDF 2023)",
+       "Conventional or standard therapeutic footwear over an offloading device is not used, and the person should be taught not to use it. (IWGDF 2023)",
+       "Where offloading devices are not available: felted foam combined with appropriately fitting footwear. (IWGDF 2023)",
+       "A metatarsal head ulcer that fails non-surgical treatment: Achilles tendon lengthening, metatarsal head resection, joint arthroplasty, or metatarsal osteotomy, together with an offloading device. (IWGDF 2023)",
+       "A plantar or apex ulcer on digits 2 to 5 with a flexible toe deformity: digital flexor tenotomy. (IWGDF 2023)",
+       "With infection or ischaemia: mild in either allows a non-removable device; moderate in either moves to a removable device; severe in either means treat the infection or the ischaemia first. (IWGDF 2023)",
+       "A plantar rearfoot ulcer: a non-removable knee-high device over a removable one. (IWGDF 2023)",
+       "A non-plantar ulcer: a removable device, footwear modification, toe spacers, orthoses, or a flexor tenotomy, depending on the type and site. (IWGDF 2023)",
+       "When a knee-high or ankle-high device is used, a shoe lift on the contralateral limb improves comfort and balance. (IWGDF 2023)"
+      ]
+     },
+     "level2": {
+      "ar": [
+       "جهاز كاحل-ركبة غير قابل للإزالة: ⁦TCC⁩ أو walker غير قابل للإزالة، للقرحة العصبية الباطنية في مقدمة أو وسط القدم (IWGDF 2023)",
+       "جهاز كاحل-ركبة أو كاحل قابل للإزالة، مع الالتزام في كل وقت وقوف (IWGDF 2023)",
+       "فوم لباد مع حذاء مناسب، لو مفيش أجهزة متاحة (IWGDF 2023)",
+       "ممنوع الحذاء العادي أو العلاجي فوق جهاز التخفيف (IWGDF 2023)",
+       "جهاز غير قابل للإزالة مسموح (IWGDF 2023)",
+       "جهاز قابل للإزالة (IWGDF 2023)",
+       "عالج العدوى أو التروية الأول، وبعدها جهاز قابل للإزالة أفضل من مفيش تخفيف (IWGDF 2023)"
+      ],
+      "en": [
+       "A non-removable knee-high device, either a total contact cast or a non-removable walker, for a neuropathic plantar forefoot or midfoot ulcer. (IWGDF 2023)",
+       "A removable knee-high or ankle-high device, worn during all weight-bearing. (IWGDF 2023)",
+       "Felted foam with appropriately fitting footwear, when no devices are available. (IWGDF 2023)",
+       "Conventional or standard therapeutic footwear over the device is not used. (IWGDF 2023)",
+       "A non-removable device is still appropriate. (IWGDF 2023)",
+       "Move to a removable device. (IWGDF 2023)",
+       "Treat the infection or the ischaemia first, then a removable device is better than no offloading. (IWGDF 2023)"
+      ]
+     },
+     "numbers": [
+      {
+       "ar": "القرحة العصبية الباطنية",
+       "en": "Neuropathic plantar ulcer",
+       "value": "جهاز كاحل-ركبة غير قابل للإزالة أول اختيار (IWGDF 2023)",
+       "value_en": "a non-removable knee-high device is first choice (IWGDF 2023)"
+      },
+      {
+       "ar": "عدوى أو نقص تروية خفيف",
+       "en": "Mild infection or ischaemia",
+       "value": "غير قابل للإزالة مسموح (IWGDF 2023)",
+       "value_en": "non-removable device still allowed (IWGDF 2023)"
+      },
+      {
+       "ar": "عدوى أو نقص تروية متوسط",
+       "en": "Moderate infection or ischaemia",
+       "value": "قابل للإزالة (IWGDF 2023)",
+       "value_en": "removable device (IWGDF 2023)"
+      },
+      {
+       "ar": "عدوى أو نقص تروية شديد",
+       "en": "Severe infection or ischaemia",
+       "value": "عالج السبب الأول (IWGDF 2023)",
+       "value_en": "treat the cause first (IWGDF 2023)"
+      },
+      {
+       "ar": "أصابع القرحة المرنة",
+       "en": "Flexible toe deformity",
+       "value": "من 2 إلى 5 (IWGDF 2023)",
+       "value_en": "digits 2 to 5 (IWGDF 2023)"
+      }
+     ],
+     "error": {
+      "ar": "أشهر غلطة: تسيب المريض يمشي بحذاء عادي فوق القرحة، أو تديله جهاز قابل للإزالة من غير تعليم إنه يلبسه في كل وقت وقوف، أو تحط جهاز غير قابل للإزالة على عدوى متوسطة أو نقص تروية متوسط (IWGDF 2023)",
+      "en": "Commonest error: letting the patient walk in ordinary shoes over the ulcer, giving a removable device without teaching them to wear it whenever weight-bearing, or putting a non-removable device on a moderate infection or moderate ischaemia. (IWGDF 2023)"
+     },
+     "sources": [
+      "iwgdf23off"
+     ]
+    }
+   ]
+  },
+  {
    "id": "ascites",
    "ar": "الاستسقاء و⁦SBP⁩",
    "en": "Ascites and SBP",
@@ -14740,6 +15061,16 @@
    "ar": "Someko H وآخرون، 2023 · الحمى الدوائية: مراجعة سردية، ⁦Ann Clin Epidemiol⁩ 2023;5(4):95-106، doi:10.37737/ace.23013 (نُشر 18 مايو 2023)",
    "en": "Someko H, Kataoka Y, Obara T. Drug fever: a narrative review. Ann Clin Epidemiol 2023;5(4):95-106, doi:10.37737/ace.23013 (published 18 May 2023)",
    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10944987/"
+  },
+  "iwgdf23inf": {
+   "ar": "إرشاد IWGDF/IDSA 2023 · تشخيص وعلاج عدوى القدم المرتبطة بالسكري، ⁦Diabetes Metab Res Rev⁩ 2024، doi:10.1002/dmrr.3687 (نُشر 1 أكتوبر 2023، ومنشور في نفس الوقت في ⁦Clin Infect Dis⁩، doi:10.1093/cid/ciad527)",
+   "en": "Senneville E, Albalawi Z, van Asten SA, Abbas ZG, Allison G, Aragon-Sanchez J, Embil JM, Lavery LA, Alhasan M, Oz O, et al. IWGDF/IDSA guidelines on the diagnosis and treatment of diabetes-related foot infections (IWGDF/IDSA 2023). Diabetes Metab Res Rev 2024, doi:10.1002/dmrr.3687 (published 1 October 2023; published simultaneously in Clin Infect Dis, doi:10.1093/cid/ciad527)",
+   "url": "https://onlinelibrary.wiley.com/doi/full/10.1002/dmrr.3687"
+  },
+  "iwgdf23off": {
+   "ar": "إرشاد IWGDF 2023 · التخفيف عن القدم لقرح القدم في مرضى السكري، ⁦Diabetes Metab Res Rev⁩ 2024، doi:10.1002/dmrr.3647",
+   "en": "Bus SA, Armstrong DG, Crews RT, Gooday C, Jarl G, Kirketerp-Moller K, Viswanathan V, Lazzarini PA, on behalf of the IWGDF. Guidelines on offloading foot ulcers in persons with diabetes (IWGDF 2023 update). Diabetes Metab Res Rev 2024, doi:10.1002/dmrr.3647",
+   "url": "https://onlinelibrary.wiley.com/doi/full/10.1002/dmrr.3647"
   }
  },
  "probe_types": [
