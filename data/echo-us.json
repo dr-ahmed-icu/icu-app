@@ -4662,6 +4662,160 @@
    ]
   },
   {
+   "id": "fever",
+   "ar": "الحمى في العناية",
+   "en": "Fever in the ICU",
+   "topics": [
+    {
+     "id": "fever-icu",
+     "ar": "الحمى في العناية: من أول قراءة للحرارة لحد السبب",
+     "en": "Fever in the ICU: from the first reading to the cause",
+     "level1": {
+      "ar": [
+       "تعريف الحمى الجديدة في العناية في الإرشاد: قراءة واحدة 38.3 أو أكتر (SCCM/IDSA 2023).",
+       "قبل أي حاجة قيسها صح: المركزي (قسطرة الشريان الرئوي أو المثانة أو المريء) أفضل، وبعده الفم أو الشرج، ومتقيسش بالإبط ولا الأذن ولا الجبهة لو القرار بيتوقف على الرقم (SCCM/IDSA 2023).",
+       "القاعدة: عالج السبب مش الرقم · الإرشاد بيوصي بتجنب خافض الحرارة الروتيني لمجرد تنزيل الحرارة (SCCM/IDSA 2023).",
+       "أشهر سبب للحمى في العناية هو العدوى، لكن نسبة معتبرة مش معدية، والتفريق محتاج فحص وتحاليل مش درجة الحرارة (Niven 2016).",
+       "الحمى لوحدها مؤشر ضعيف على مزرعة موجبة: في 20,466 مريض كانت المزارع موجبة في 17% من نوبات الحمى و31% من نوبات الحمى العالية (Niven 2016).",
+       "الـ⁦PCT⁩ مش تحليل روتيني: قيسه لو احتمال العدوى البكتيرية منخفض أو متوسط، ومتقيسهوش عشان تنفي عدوى بكتيرية لما الاحتمال عالي (SCCM/IDSA 2023).",
+       "التصوير حسب الإرشاد مش مفتوح: أشعة صدر لكل مريض حمى تقريبًا، وCT لو في جراحة حديثة ومفيش مصدر واضح، وضد السونار البطني الروتيني لو مفيش أعراض بطن ولا خلل في وظايف الكبد (SCCM/IDSA 2023).",
+       "الأجهزة جزء من التقييم: بدّل القسطرة البولية وازرع من الجديدة، وخد مزارع الدم بالتفصيل اللي تحت (SCCM/IDSA 2023).",
+       "الأسباب غير المعدية اللي بتتنسى: قصور الكظر، وجلطة القلب، والانخماص، والحمى الدوائية، ونقل الدم، والانسداد الدهني، والنقرس، والتعظم المغاير، ومتلازمة إعادة بناء المناعة، وإطلاق السيتوكينات (SCCM/IDSA 2023).",
+       "مريض مخ وأعصاب: الحمى في أول 72 ساعة بعد النزف تحت العنكبوتية أو إصابة المخ أكتر احتمال تكون مركزية، لكنها تشخيص استبعاد مش تشخيص أول (Niven 2016).",
+       "الصفوف اللي مكتوب عليها «من غير مصدر مسجّل» معناها إني مش لاقي إرشاد مسمّى يغطيها، ومسيبتها ظاهرة بدل ما أخترع رقم أو مصدر."
+      ],
+      "en": [
+       "The guideline's definition of new fever in the ICU is a single reading of 38.3 or more. (SCCM/IDSA 2023)",
+       "Before anything, measure it properly: a central thermometer (pulmonary artery catheter, bladder or oesophageal) is preferred, then oral or rectal, and do not use axillary, tympanic or temporal when the decision turns on the number. (SCCM/IDSA 2023)",
+       "The rule: treat the cause, not the number. The guideline recommends against routine antipyretics given only to lower the temperature. (SCCM/IDSA 2023)",
+       "The commonest cause of fever in the ICU is infection, but a significant share is non-infectious, and telling them apart needs examination and tests, not the height of the temperature. (Niven 2016)",
+       "Fever on its own is a weak predictor of a positive culture: in 20,466 patients, cultures were positive in 17% of fever episodes and 31% of high-fever episodes. (Niven 2016)",
+       "PCT is not a routine test: measure it when the probability of bacterial infection is low to intermediate, and do not measure it to rule out bacterial infection when the probability is high. (SCCM/IDSA 2023)",
+       "Imaging follows the guideline rather than being open-ended: a chest radiograph in nearly every febrile patient, CT for recent surgery with no clear source, and against routine abdominal ultrasound when there are no abdominal signs and no liver test abnormality. (SCCM/IDSA 2023)",
+       "Devices are part of the assessment: replace the urinary catheter and culture from the new one, and take blood cultures as set out below. (SCCM/IDSA 2023)",
+       "Non-infectious causes that get forgotten: adrenal insufficiency, myocardial infarction, atelectasis, drug fever, transfusion, fat embolism, gout, heterotopic ossification, immune reconstitution syndrome, and cytokine release. (SCCM/IDSA 2023)",
+       "In a neuro patient, fever in the first 72 hours after subarachnoid haemorrhage or brain injury is more likely central, but central fever is a diagnosis of exclusion, not a first diagnosis. (Niven 2016)",
+       "Rows marked \"no registered source\" mean no named guideline covers them, and they are left visible rather than invented."
+      ]
+     },
+     "level2": {
+      "ar": [
+       "قراءة واحدة 38.3 أو أكتر · وقيسها بجهاز مركزي لو موجود، وبعده الفم أو الشرج · الإبط والأذن والجبهة مش موثوقين للقرار (SCCM/IDSA 2023)",
+       "الحمى في أول 72 ساعة بعد جراحة اختيارية أكتر احتمال تكون غير معدية، والعدوى بتظهر بعد كده · وده مش تقرير، ده نمط اتلاحظ في الدراسات (Niven 2016)",
+       "مجموعتين على الأقل، وحوالي 60 مل دم إجمالي، من مواقع مختلفة، من غير فاصل زمني، و10 مل في كل قارورة · ولو في سنترال: مركزي وطرفي مع بعض لفرق وقت الإيجابية، ومن لمتين على الأقل · والاختبارات الجزيئية السريعة مع المزارع مش بدلها (SCCM/IDSA 2023)",
+       "لو في قسطرة واشتباه عدوى بول: بدّلها وازرع من الجديدة · والبيلة المعتبرة 5 إلى 10 كرات بيضاء لكل حقل · ومتزرعش بيلة بدون أعراض (SCCM/IDSA 2023)",
+       "لو اشتباه التهاب رئوي أو أعراض تنفس علوي: ⁦NAAT⁩ للفيروسات · و⁦SARS-CoV-2⁩ بالـ⁦PCR⁩ حسب مستوى الانتشار في المجتمع · ومفيش فحص فيروسي روتيني في الدم لمريض مناعة سليمة (SCCM/IDSA 2023)",
+       "أشعة صدر لكل مريض حمى تقريبًا · CT لو جراحة صدر أو بطن أو حوض حديثة ومفيش مصدر واضح · ⁦FDG-PET/CT⁩ لو التقييم فشل وخطر النقل مقبول · وضد السونار البطني الروتيني كاختبار أول لو مفيش أعراض بطن ولا خلل في وظايف الكبد · وسونار صدري لو أشعة الصدر غير طبيعية (SCCM/IDSA 2023)",
+       "الإرشاد بيوصي بتجنب الخافض الروتيني لمجرد تنزيل الحرارة · ولو المريض أو أهله بيهتموا بالراحة، فالأدوية أفضل من الوسايل الفيزيائية (SCCM/IDSA 2023)",
+       "التعريف: التهاب رئوي بعد 48 ساعة من التنبيب · والتشخيص ارتشاح جديد في الأشعة مع دليل سريري على إنه معدٍ: حرارة جديدة، أو بلغم صديدي، أو زيادة كرات بيضاء، أو نقص أكسجة · ومفيش معيار ذهبي (ATS/IDSA 2016)",
+       "متزرعش بيلة بدون أعراض · ولو في أعراض أو بيلة: بدّل القسطرة وازرع من الجديدة (SCCM/IDSA 2023)",
+       "مركزي وطرفي متزامنين لفرق وقت الإيجابية، ومن لمتين على الأقل، ومن غير ما تعتمد على مزرعة من القسطرة لوحدها (SCCM/IDSA 2023)",
+       "لو في جراحة حديثة والحمى ظهرت بعد كام يوم ومفيش سبب واضح: CT على منطقة العملية بالتعاون مع الجراحة · وقرار التوقيت في الجراحة ومراعاة استقرار المريض والنقل (SCCM/IDSA 2023)",
+       "سبب خفي شائع للحمى: من 7 إلى 40% في مرضى العناية بحمى غير مفسرة · وأنابيب المعدة الأنفية بتقلل التصريف · والتشخيص CT مع مزرعة، والتصوير لوحده مش كافي لأن السائل العقيم شائع · والسحب بالمنظار مع مزرعة بيعالج الحمى في أغلب الحالات (Joshua 2018)",
+       "أي عرض في أول 24 ساعة بعد النقل بيتعامل كتفاعل نقل · وأول إجراء: وقف النقل فورًا مع الحفاظ على الوريد ومراجعة هوية المريض وبيانات الكيس · والحرارة في التفاعل غير الانحلالي أكتر من 1 درجة أو أكتر من 38 من غير انحلال في أول 4 ساعات · و⁦TRALI⁩ في أول 6 ساعات · و⁦TACO⁩ لازم يتفرق عن ⁦TRALI⁩ (Ackfeld 2022)",
+       "التعريف: تبدأ بعد الدوا، وتنزل في 72 ساعة من وقفه من غير علاج مخصص، ومفيش سبب تاني، ومفيش رجوع بعد 72 ساعة من نزولها · وبتشكل من 1.8 إلى 5.7% من حالات الحمى اللي بتتفحص، وحوالي 2% من حمى مجهولة المصدر (Someko 2023)",
+       "افحص اللي عنده 3 مرات إسهال غير متشكل في 24 ساعة · ومتكررش التحليل في نفس النوبة · ومتفحصش عينة من مريض من غير أعراض · والتحليل متعدد الخطوات (توكسين مع ⁦GDH⁩ أو ⁦NAAT⁩) مش توكسين لوحده (IDSA/SHEA 2017)",
+       "سبب غير معدي معروف للحمى، وممكن يكون مصدر الحمى من غير أي علامة تنفسية واضحة (Niven 2016)",
+       "التهاب البنكرياس: الحمى ممكن ترجع لو في نخر أو كيس كاذب · والمرارة: معايير طوكيو 2018 محتاجة علامة موضعية (ألم أو إيلام في الربع العلوي الأيمن أو علامة ⁦Murphy⁩) وعلامة جهازية (حرارة أو ⁦CRP⁩ أو كرات بيضاء) وتصوير · علامة موضعية وجهازية = اشتباه، والتلاتة = تشخيص مؤكد (Niven 2016 · TG18)",
+       "في مرضى الأعصاب: العدوى كانت 53% والحمى المركزية 47% في 526 مريض · والتشخيص استبعاد، ومفيش تحليل بيأكده · ومفيش مصدر في الصفحة دي بيربطها بعدم الاستجابة للخافض (Niven 2016)",
+       "من غير مصدر مسجّل · الصف ده موجود في ورق كتير كسبب نادر للحمى في العناية، ومش لاقي إرشاد مسمّى يغطيه، فمش هكتب عليه رقم ولا قاعدة."
+      ],
+      "en": [
+       "A single reading of 38.3 or more, measured with a central device when one is in place, then oral or rectal; axillary, tympanic and temporal readings are not reliable enough for the decision. (SCCM/IDSA 2023)",
+       "Fever in the first 72 hours after elective surgery is more likely non-infectious, and infection tends to appear later; this is a pattern observed in studies, not a rule. (Niven 2016)",
+       "At least two sets, about 60 mL of blood in total, from different sites, with no time interval between them, and 10 mL in each bottle. With a central catheter: simultaneous central and peripheral samples for differential time to positivity, from at least two lumens. Rapid molecular tests are used with cultures, not instead of them. (SCCM/IDSA 2023)",
+       "With a catheter and suspected urinary infection: replace it and culture from the new one. Significant pyuria is 5 to 10 white cells per high-power field, and asymptomatic bacteriuria is not cultured. (SCCM/IDSA 2023)",
+       "With suspected pneumonia or upper respiratory symptoms: viral NAAT panels. SARS-CoV-2 by PCR according to community transmission. No routine blood viral testing in an immunocompetent patient. (SCCM/IDSA 2023)",
+       "A chest radiograph in nearly every febrile patient; CT for recent thoracic, abdominal or pelvic surgery with no clear source; FDG-PET/CT if the workup fails and transport risk is acceptable; against routine abdominal ultrasound as an initial test when there are no abdominal signs and no liver test abnormality; and thoracic ultrasound when the chest radiograph is abnormal. (SCCM/IDSA 2023)",
+       "The guideline recommends against routine antipyretics given only to lower the temperature, and when the patient or family value comfort, drugs are preferred over physical methods. (SCCM/IDSA 2023)",
+       "Defined as pneumonia more than 48 hours after intubation, diagnosed as a new infiltrate plus clinical evidence that it is infective: new fever, purulent sputum, leukocytosis or a fall in oxygenation. There is no gold standard. (ATS/IDSA 2016)",
+       "Do not culture asymptomatic bacteriuria; with symptoms or pyuria, replace the catheter and culture from the new one. (SCCM/IDSA 2023)",
+       "Simultaneous central and peripheral cultures for differential time to positivity, from at least two lumens, and do not rely on a catheter culture alone. (SCCM/IDSA 2023)",
+       "With recent surgery, fever appearing days later and no clear source: CT of the operative area in collaboration with the surgical team, weighing stability and transport risk. (SCCM/IDSA 2023)",
+       "A common occult cause of fever: 7 to 40% of ICU patients with unexplained fever. Nasogastric tubes impair drainage. Diagnosis combines CT with culture, and imaging alone is not enough because sterile fluid is common; endoscopic puncture with culture-directed antibiotics resolves the fever in most cases. (Joshua 2018)",
+       "Any symptom within 24 hours of a transfusion is treated as a transfusion reaction, and the first step is to stop the transfusion, keep the line open and check patient identity and the unit label. Febrile non-haemolytic reaction is a rise above 1 degree or above 38 without haemolysis within 4 hours; TRALI occurs within 6 hours; and TACO must be separated from TRALI. (Ackfeld 2022)",
+       "Defined as fever starting after a drug, resolving within 72 hours of stopping it without specific treatment, with no other cause found and no relapse 72 hours after it settles. It accounts for 1.8 to 5.7% of investigated fever and about 2% of fever of unknown origin. (Someko 2023)",
+       "Test patients with 3 unformed stools in 24 hours; do not repeat the test within the same episode, and do not test asymptomatic patients; use a multistep algorithm (toxin with GDH or NAAT) rather than toxin alone. (IDSA/SHEA 2017)",
+       "A recognised non-infectious cause of fever, and it can be the source without obvious respiratory signs. (Niven 2016)",
+       "Pancreatitis: fever can recur with necrosis or a pseudocyst. Cholecystitis: the Tokyo 2018 criteria need a local sign (right upper quadrant pain or tenderness, or Murphy's sign), a systemic sign (fever, CRP or white cell count) and imaging; local plus systemic is suspected, and all three is definite. (Niven 2016, TG18)",
+       "In neuro patients, infection was 53% and central fever 47% in 526 patients. It is a diagnosis of exclusion with no confirming test, and no source here links it to a failure to respond to antipyretics. (Niven 2016)",
+       "No registered source. This row appears in many fever lists as a rare cause, but no named guideline covering it was found, so no number or rule is written here."
+      ]
+     },
+     "numbers": [
+      {
+       "ar": "تعريف الحمى",
+       "en": "Fever definition",
+       "value": "قراءة واحدة 38.3 أو أكتر (SCCM/IDSA 2023)",
+       "value_en": "a single reading of 38.3 or more (SCCM/IDSA 2023)"
+      },
+      {
+       "ar": "مزارع الدم",
+       "en": "Blood cultures",
+       "value": "مجموعتين على الأقل، حوالي 60 مل إجمالي، 10 مل لكل قارورة (SCCM/IDSA 2023)",
+       "value_en": "at least two sets, about 60 mL total, 10 mL per bottle (SCCM/IDSA 2023)"
+      },
+      {
+       "ar": "البيلة",
+       "en": "Pyuria",
+       "value": "من 5 إلى 10 كرات بيضاء لكل حقل (SCCM/IDSA 2023)",
+       "value_en": "5 to 10 white cells per high-power field (SCCM/IDSA 2023)"
+      },
+      {
+       "ar": "تفاعل نقل غير انحلالي",
+       "en": "Febrile non-haemolytic reaction",
+       "value": "أكتر من 1 درجة أو أكتر من 38 خلال 4 ساعات (Ackfeld 2022)",
+       "value_en": "above 1 degree or above 38 within 4 hours (Ackfeld 2022)"
+      },
+      {
+       "ar": "⁦TRALI⁩",
+       "en": "TRALI",
+       "value": "خلال 6 ساعات من النقل (Ackfeld 2022)",
+       "value_en": "within 6 hours of transfusion (Ackfeld 2022)"
+      },
+      {
+       "ar": "حمى دوائية",
+       "en": "Drug fever",
+       "value": "نزول في 72 ساعة من وقف الدوا (Someko 2023)",
+       "value_en": "resolution within 72 hours of stopping the drug (Someko 2023)"
+      },
+      {
+       "ar": "⁦C. difficile⁩",
+       "en": "C. difficile testing",
+       "value": "3 مرات إسهال غير متشكل في 24 ساعة (IDSA/SHEA 2017)",
+       "value_en": "3 unformed stools in 24 hours (IDSA/SHEA 2017)"
+      },
+      {
+       "ar": "التهاب رئوي مرتبط بالفنت",
+       "en": "Ventilator-associated pneumonia",
+       "value": "بعد 48 ساعة من التنبيب (ATS/IDSA 2016)",
+       "value_en": "more than 48 hours after intubation (ATS/IDSA 2016)"
+      },
+      {
+       "ar": "التهاب الجيوب",
+       "en": "Sinusitis",
+       "value": "من 7 إلى 40% من مرضى العناية بحمى غير مفسرة (Joshua 2018)",
+       "value_en": "7 to 40% of ICU patients with unexplained fever (Joshua 2018)"
+      }
+     ],
+     "error": {
+      "ar": "أشهر غلطة: تعطي خافض حرارة وتعيد التحليل بدل ما تدور على السبب، أو تعتبر الـ⁦PCT⁩ والـ⁦CRP⁩ حاسمين، أو تسحب مزرعة واحدة وتحسبها كفاية · الإرشاد بيقول الـ⁦PCT⁩ مش ينفي عدوى لما الاحتمال عالي، ومزارع الدم مجموعتين مش واحدة (SCCM/IDSA 2023)",
+      "en": "Commonest error: giving an antipyretic and repeating the test instead of looking for the cause, treating PCT and CRP as decisive, or drawing a single blood culture set and calling it enough. The guideline says PCT does not rule out infection when the probability is high, and blood cultures are two sets, not one. (SCCM/IDSA 2023)"
+     },
+     "sources": [
+      "sccm23",
+      "niven16",
+      "ats16vap",
+      "txf22",
+      "ent18",
+      "cdi17",
+      "tg18",
+      "dfever23"
+     ]
+    }
+   ]
+  },
+  {
    "id": "hit",
    "ar": "نقص الصفائح المحرّض بالهيبارين ⁨(⁦ASH 2018)⁩⁩",
    "en": "Heparin-induced thrombocytopenia (ASH 2018)",
@@ -14546,6 +14700,46 @@
    "ar": "إرشاد الكلية الأمريكية لأمراض الجهاز الهضمي 2017 · تقييم تحاليل الكبد غير الطبيعية، ⁦Am J Gastroenterol⁩ 2017;112:18-35، doi:10.1038/ajg.2016.517 (نُشر أونلاين 20 ديسمبر 2016) · النسخة اللي قريت منها هي ملخص الإرشاد المنشور على موقع الكلية",
    "en": "ACG Clinical Guideline: Evaluation of Abnormal Liver Chemistries. Am J Gastroenterol 2017;112:18-35, doi:10.1038/ajg.2016.517 (published online 20 December 2016). The copy read was the guideline summary published by the College.",
    "url": "https://acgcdn.gi.org/wp-content/uploads/2018/04/ACG-Abnormal-Liver-Chemistries-Guideline-Summary.pdf"
+  },
+  "sccm23": {
+   "ar": "إرشاد SCCM/IDSA 2023 · تقييم الحمى الجديدة في المرضى البالغين في العناية المركزة، ⁦Crit Care Med⁩ 2023;51(11):1570-1586، doi:10.1097/CCM.0000000000006022 (نُشر 12 أكتوبر 2023)",
+   "en": "O'Grady NP, Alexander E, Alhazzani W, et al. Society of Critical Care Medicine and the Infectious Diseases Society of America Guidelines for Evaluating New Fever in Adult Patients in the ICU. Crit Care Med 2023;51(11):1570-1586, doi:10.1097/CCM.0000000000006022 (published 12 October 2023)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13667910/"
+  },
+  "niven16": {
+   "ar": "Niven DJ وLaupland KB، 2016 · الحمى: الأسباب في العناية المركزة، ⁦Critical Care⁩ 2016;20:247، doi:10.1186/s13054-016-1406-2 (نُشر 1 سبتمبر 2016)",
+   "en": "Niven DJ, Laupland KB. Pyrexia: aetiology in the ICU. Critical Care 2016;20:247, doi:10.1186/s13054-016-1406-2 (published 1 September 2016)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5007859/"
+  },
+  "ats16vap": {
+   "ar": "إرشاد ATS/IDSA 2016 · التهاب الرئة المكتسب من المستشفى والمرتبط بالفنت، ⁦Clin Infect Dis⁩ 2016;63(5):e61-e111، doi:10.1093/cid/ciw353",
+   "en": "Kalil AC, Metersky ML, Klompas M, et al. Management of Adults With Hospital-acquired and Ventilator-associated Pneumonia: 2016 Clinical Practice Guidelines by IDSA and ATS. Clin Infect Dis 2016;63(5):e61-e111, doi:10.1093/cid/ciw353",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4981759/"
+  },
+  "txf22": {
+   "ar": "Ackfeld T وآخرون، 2022 · تفاعلات نقل الدم: مراجعة شاملة، ⁦J Clin Med⁩ 2022;11(10):2859، doi:10.3390/jcm11102859 (نُشر 19 مايو 2022)",
+   "en": "Ackfeld T, Schmutz T, Guechi Y, Le Terrier C. Blood Transfusion Reactions: A Comprehensive Review of the Literature including a Swiss Perspective. J Clin Med 2022;11(10):2859, doi:10.3390/jcm11102859 (published 19 May 2022)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9144124/"
+  },
+  "ent18": {
+   "ar": "Joshua J وScholten E، 2018 · الأنف والأذن والحنجرة في العناية المركزة، ⁦Ann Am Thorac Soc⁩ 2018;15(6):643-654، doi:10.1513/AnnalsATS.201708-695FR",
+   "en": "Joshua J, Scholten E. Otolaryngology in Critical Care. Ann Am Thorac Soc 2018;15(6):643-654, doi:10.1513/AnnalsATS.201708-695FR",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6207134/"
+  },
+  "cdi17": {
+   "ar": "إرشاد IDSA/SHEA 2017 · عدوى ⁦Clostridioides difficile⁩ عند البالغين والأطفال، ⁦Clin Infect Dis⁩ 2018;66(7):e1-e48، doi:10.1093/cid/cix1085",
+   "en": "McDonald LC, Gerding DN, Johnson S, et al. Clinical Practice Guidelines for Clostridium difficile Infection in Adults and Children: 2017 Update by IDSA and SHEA. Clin Infect Dis 2018;66(7):e1-e48, doi:10.1093/cid/cix1085",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6018983/"
+  },
+  "tg18": {
+   "ar": "Tokyo Guidelines 2018 · معايير التشخيص وتدريج الشدة في التهاب المرارة الحاد، ⁦J Hepatobiliary Pancreat Sci⁩ 2018;25:41-54، doi:10.1002/jhbp.515",
+   "en": "Yokoe M, Hata J, Takada T, et al. Tokyo Guidelines 2018: diagnostic criteria and severity grading of acute cholecystitis. J Hepatobiliary Pancreat Sci 2018;25:41-54, doi:10.1002/jhbp.515",
+   "url": "https://onlinelibrary.wiley.com/doi/full/10.1002/jhbp.515"
+  },
+  "dfever23": {
+   "ar": "Someko H وآخرون، 2023 · الحمى الدوائية: مراجعة سردية، ⁦Ann Clin Epidemiol⁩ 2023;5(4):95-106، doi:10.37737/ace.23013 (نُشر 18 مايو 2023)",
+   "en": "Someko H, Kataoka Y, Obara T. Drug fever: a narrative review. Ann Clin Epidemiol 2023;5(4):95-106, doi:10.37737/ace.23013 (published 18 May 2023)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10944987/"
   }
  },
  "probe_types": [
